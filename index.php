@@ -1,24 +1,16 @@
 <?php
-
+/**
+ * Plantilla de respaldo requerida por WordPress.
+ */
 get_header(); ?>
 
-<div class="max-w-4xl mx-auto px-4">
-
-  <!-- example react component -->
-  <div id="render-react-example-here"></div>
-  <!-- end example react component -->
-
-  <div class="prose max-w-full">
-    <?php if (have_posts()) {
-      while(have_posts()) {
-        the_post(); ?>
-        <div>
-          <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
-          <?php the_content(); ?>
-        </div>
-      <?php }
-    } ?>
-  </div>
-</div>
+<main id="main" class="mx-auto max-w-3xl px-6 py-16">
+  <?php while (have_posts()) : the_post(); ?>
+    <article class="border-b border-line py-8">
+      <h2 class="text-2xl font-semibold text-ink"><a href="<?php the_permalink(); ?>" class="hover:underline"><?php the_title(); ?></a></h2>
+      <p class="mt-3 text-ink-muted"><?php echo esc_html(get_the_excerpt()); ?></p>
+    </article>
+  <?php endwhile; ?>
+</main>
 
 <?php get_footer();

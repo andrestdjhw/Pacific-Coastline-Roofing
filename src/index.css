@@ -1,2 +1,29 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+
+/*
+  Tokens de diseño PROVISIONALES: paleta neutra hasta recibir el manual de marca PCR aprobado
+  (brief p. 4: "No definir colores del nuevo logo sin aprobación").
+  Para aplicar la marca, cambiar solo estos valores.
+*/
+@theme {
+  --color-ink: #1c1f23;
+  --color-ink-muted: #4a5058;
+  --color-surface: #f4f4f2;
+  --color-line: #e2e2de;
+  --color-accent: #1c1f23;
+  --color-accent-hover: #3a3f46;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+
+  .bg-ink :focus-visible {
+    outline-color: #fff;
+  }
+}
