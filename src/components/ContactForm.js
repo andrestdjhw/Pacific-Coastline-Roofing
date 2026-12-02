@@ -6,7 +6,7 @@ const SERVICES = ["Roof Installation", "Roof Replacement", "Roof Repair", "Roof 
 const MAX_FILE_MB = 10
 const ACCEPTED_FILES = ".pdf,.jpg,.jpeg,.png"
 
-const inputClass = "mt-2 block w-full rounded-md border border-line bg-white px-3 py-2.5 text-ink placeholder:text-ink-muted/70 focus:border-ink"
+const inputClass = "mt-2 block w-full rounded-xl border-0 bg-surface px-4 py-3 text-ink ring-1 ring-inset ring-line transition placeholder:text-ink-muted/70 focus:bg-white focus:ring-2 focus:ring-accent focus:outline-none"
 const labelClass = "block text-sm font-semibold text-ink"
 
 function Field({ id, label, optional, children }) {
@@ -59,7 +59,10 @@ export default function ContactForm({ site }) {
 
   if (status === "success") {
     return (
-      <div role="status" className="space-y-3">
+      <div role="status" className="animate-hero-in space-y-4 py-6 text-center">
+        <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-accent-soft text-accent" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="currentColor" className="h-7 w-7"><path fillRule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0Z" clipRule="evenodd" /></svg>
+        </span>
         <h2 className="text-2xl font-semibold text-ink">Thank you for contacting Pacific Coastline Roofing.</h2>
         <p className="text-lg text-ink-muted">Your request has been received. Our team will review your information and follow up using the contact details provided.</p>
       </div>
@@ -70,12 +73,12 @@ export default function ContactForm({ site }) {
     <form onSubmit={onSubmit} className="space-y-6">
       <fieldset>
         <legend className={labelClass}>Project type</legend>
-        <div className="mt-2 grid grid-cols-2 gap-2 rounded-lg bg-surface p-1">
+        <div className="mt-2 grid grid-cols-2 gap-1 rounded-full bg-surface p-1 ring-1 ring-line">
           {[
             ["residential", "Residential Project"],
             ["commercial", "Commercial Project"]
           ].map(([value, label]) => (
-            <label key={value} className={`cursor-pointer rounded-md px-4 py-2.5 text-center text-sm font-semibold has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-ink ${type === value ? "bg-white text-ink shadow-sm" : "text-ink-muted"}`}>
+            <label key={value} className={`cursor-pointer rounded-full px-4 py-3 text-center text-sm font-semibold transition-all duration-300 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent ${type === value ? "bg-ink text-white shadow-md" : "text-ink-muted hover:text-ink"}`}>
               <input type="radio" name="type" value={value} checked={type === value} onChange={() => setType(value)} className="sr-only" />
               {label}
             </label>
@@ -99,7 +102,7 @@ export default function ContactForm({ site }) {
       </div>
 
       {isCommercial && (
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="animate-hero-in grid gap-6 md:grid-cols-2">
           <Field id="company" label="Company Name">
             <input id="company" name="company" type="text" autoComplete="organization" required className={inputClass} />
           </Field>
@@ -128,27 +131,30 @@ export default function ContactForm({ site }) {
 
       {isCommercial && (
         <Field id="specs" label="Project Specifications" optional>
-          <input id="specs" name="specs" type="file" accept={ACCEPTED_FILES} onChange={onFileChange} aria-describedby="specs-help" className="mt-2 block w-full text-sm text-ink-muted file:mr-4 file:rounded-md file:border-0 file:bg-surface file:px-4 file:py-2 file:font-semibold file:text-ink" />
+          <input id="specs" name="specs" type="file" accept={ACCEPTED_FILES} onChange={onFileChange} aria-describedby="specs-help" className="mt-2 block w-full rounded-xl border-2 border-dashed border-line p-4 text-sm text-ink-muted file:mr-4 file:rounded-full file:border-0 file:bg-ink file:px-4 file:py-2 file:font-semibold file:text-white" />
           <p id="specs-help" className="mt-2 text-sm text-ink-muted">PDF, JPG or PNG, up to {MAX_FILE_MB} MB.</p>
           {fileError && <p role="alert" className="mt-2 text-sm font-semibold text-red-700">{fileError}</p>}
         </Field>
       )}
 
       <label className="flex items-start gap-3 text-sm text-ink-muted">
-        <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 rounded border-line" />
+        <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 rounded border-line accent-accent" />
         <span>
           I agree to be contacted about my request and have read the <a href={site.privacyUrl} className="font-semibold text-ink underline underline-offset-4">Privacy Policy</a>.
         </span>
       </label>
 
       {status === "error" && (
-        <p role="alert" className="rounded-md border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800">
+        <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800">
           We couldn’t submit your request. Please try again or contact our team by phone.
         </p>
       )}
 
-      <button type="submit" disabled={status === "sending"} className="inline-flex w-full items-center justify-center rounded-md bg-accent px-5 py-3 font-semibold text-white hover:bg-accent-hover disabled:opacity-60 md:w-auto">
+      <button type="submit" disabled={status === "sending"} className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-8 py-4 font-semibold text-white shadow-lg shadow-accent/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-hover disabled:translate-y-0 disabled:opacity-60 md:w-auto">
         {status === "sending" ? "Submitting…" : "Submit Project Request"}
+        {status !== "sending" && (
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"><path fillRule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z" clipRule="evenodd" /></svg>
+        )}
       </button>
     </form>
   )

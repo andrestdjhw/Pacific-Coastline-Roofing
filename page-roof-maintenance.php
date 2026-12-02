@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'tiles-red',
     'eyebrow'  => 'Roofing Services',
     'title'    => 'Roof Maintenance in the Bay Area',
     'intro'    => 'Regular attention to roof condition can help identify concerns before they become more disruptive. We discuss maintenance needs according to the system and property.',
     'sections' => array(
-      array('title' => 'Care for the Existing System', 'body' => 'Roofing materials, drainage and exposed details can require different types of attention over time.'),
+      array('image' => 'commercial-metal', 'title' => 'Care for the Existing System', 'body' => 'Roofing materials, drainage and exposed details can require different types of attention over time.'),
       array('title' => 'Plan the Next Steps', 'body' => 'We discuss observed concerns and potential next steps based on the agreed scope.'),
     ),
     'faq'      => array(

@@ -16,8 +16,8 @@ get_header(); ?>
     ?>
 
     <?php if (has_post_thumbnail()) : ?>
-      <div class="mx-auto max-w-6xl px-6 pt-12">
-        <?php the_post_thumbnail('full', array('class' => 'w-full rounded-lg')); ?>
+      <div class="mx-auto max-w-7xl px-6 pt-12">
+        <?php the_post_thumbnail('full', array('class' => 'w-full rounded-3xl shadow-2xl shadow-ink/10')); ?>
       </div>
     <?php endif; ?>
 

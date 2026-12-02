@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'commercial-vent-glass',
     'eyebrow'  => 'Roofing Systems',
     'title'    => 'TPO Roofing Solutions',
     'intro'    => 'TPO is a roofing membrane commonly used in low-slope applications. We discuss the suitability of the system in relation to the building and project requirements.',
     'sections' => array(
-      array('title' => 'Details Beyond the Membrane', 'body' => 'Drainage, penetrations, seams and the existing roof assembly are important considerations when evaluating a membrane system.'),
+      array('image' => 'commercial-metal', 'title' => 'Details Beyond the Membrane', 'body' => 'Drainage, penetrations, seams and the existing roof assembly are important considerations when evaluating a membrane system.'),
     ),
     'faq'      => array(
       array('q' => 'Is TPO the same as flat roofing?', 'a' => 'No. TPO is a type of membrane; flat roofing describes a roof configuration.'),

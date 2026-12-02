@@ -17,12 +17,12 @@ function pcr_site_config() {
         'label'    => 'Services',
         'url'      => pcr_url('roofing-services'),
         'children' => array(
-          array('label' => 'Installation', 'url' => pcr_url('roof-installation')),
-          array('label' => 'Replacement', 'url' => pcr_url('roof-replacement')),
-          array('label' => 'Repair', 'url' => pcr_url('roof-repair')),
-          array('label' => 'Maintenance', 'url' => pcr_url('roof-maintenance')),
-          array('label' => 'Gutters', 'url' => pcr_url('gutters')),
-          array('label' => 'Roofing Systems', 'url' => pcr_url('roofing-systems')),
+          pcr_nav_item('Installation', 'roof-installation', 'roofer-work'),
+          pcr_nav_item('Replacement', 'roof-replacement', 'shingles-remove'),
+          pcr_nav_item('Repair', 'roof-repair', 'flashing'),
+          pcr_nav_item('Maintenance', 'roof-maintenance', 'tiles-red'),
+          pcr_nav_item('Gutters', 'gutters', 'tiles-plant'),
+          pcr_nav_item('Roofing Systems', 'roofing-systems', 'metal-seam'),
         ),
       ),
       array('label' => 'Our Work', 'url' => pcr_url('projects')),
@@ -41,16 +41,47 @@ function pcr_site_config() {
     ),
 
     // PENDIENTE DE VALIDACIÓN (brief p. 27 y 29): teléfono, email, horario, dirección y licencia.
-    // Dejar vacío hasta confirmar; los componentes solo muestran los datos que tengan valor.
+    // Los componentes (Topbar, Footer, Chatbot) solo muestran los datos que tengan valor.
     'contact' => array(
-      'phone'   => '',
-      'email'   => '',
-      'license' => '',
+      // ⚠ Teléfono de intake citado en el brief (p. 27): VALIDAR con el cliente antes del lanzamiento.
+      'phone'      => '(415) 715-4042',
+      // ⚠ DEMO: correo de muestra (dominio reservado example.com). Sustituir antes del lanzamiento.
+      'email'      => 'info@example.com',
+      // Dirección pública. Brief: no publicar la dirección de facturación incompleta.
+      // ⚠ DEMO: dirección ficticia de muestra. Sustituir por la dirección pública real antes del lanzamiento.
+      'address'    => '123 Example Street, San Francisco, CA',
+      // Enlace opcional a Google Maps para la dirección.
+      'addressUrl' => '',
+      'license'    => '',
     ),
+
+    // Perfiles sociales oficiales (URL completas). Solo se muestran los que tengan valor.
+    // Claves admitidas: facebook, instagram, linkedin, youtube, x, google (Google Business Profile).
+    // ⚠ DEMO: '#' es un enlace de muestra que no lleva a ningún lado. Sustituir por las URL reales
+    //   (o dejar '' para ocultar el ícono) antes del lanzamiento.
+    'social' => array_filter(array(
+      'facebook'  => '#',
+      'instagram' => '#',
+      'linkedin'  => '#',
+      'youtube'   => '#',
+      'x'         => '',
+      'google'    => '#',
+    )),
 
     'privacyUrl' => pcr_url('privacy-policy'),
     'restUrl'    => esc_url_raw(rest_url('pcr/v1/')),
     'nonce'      => wp_create_nonce('wp_rest'),
+  );
+}
+
+/**
+ * Ítem del menú Services con imagen (versión 800px; foto de stock, ver inc/images.php).
+ */
+function pcr_nav_item($label, $slug, $image) {
+  return array(
+    'label' => $label,
+    'url'   => pcr_url($slug),
+    'image' => pcr_img_url($image, true),
   );
 }
 

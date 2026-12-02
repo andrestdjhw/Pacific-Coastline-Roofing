@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'metal-seam',
     'eyebrow'  => 'Roofing Systems',
     'title'    => 'Metal Roofing Solutions',
     'intro'    => 'Metal roofing can be considered when appearance, roof design and system requirements are important. The appropriate configuration depends on the project.',
     'sections' => array(
-      array('title' => 'System Details Matter', 'body' => 'Panel configuration, connections and roof details influence the proposed approach.'),
+      array('image' => 'metal-dormer', 'title' => 'System Details Matter', 'body' => 'Panel configuration, connections and roof details influence the proposed approach.'),
     ),
     'faq'      => array(
       array('q' => 'Is metal roofing suitable for every property?', 'a' => 'Suitability depends on the building, roof configuration and system requirements.'),

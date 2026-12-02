@@ -8,6 +8,7 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/hero', null, array(
+    'image'   => 'shingles-carry',
     'eyebrow' => 'Our Process',
     'title'   => 'Clarity From the First Conversation to the Final Details',
     'body'    => 'We believe you should understand what is happening on your property, why it matters, and what comes next.',
@@ -15,6 +16,7 @@ get_header(); ?>
 
   get_template_part('template-parts/steps', null, array(
     'item_heading' => 'h2',
+    'image'        => 'roofer-standing',
     'items'        => array(
       array('title' => 'Listen & Assess', 'body' => 'We begin by discussing your concerns and reviewing the roofing needs of your property.'),
       array('title' => 'Explain the Options', 'body' => 'We discuss materials, the proposed scope and the estimate so you can make an informed decision.'),

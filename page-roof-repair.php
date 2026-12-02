@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'flashing',
     'eyebrow'  => 'Roofing Services',
     'title'    => 'Roof Repair in the Bay Area',
     'intro'    => 'A visible roof concern may have more than one cause. We help assess the reported issue and discuss repair options based on the condition of the roof.',
     'sections' => array(
-      array('title' => 'Address the Concern, Not Just the Symptom', 'body' => 'Water entry, damaged roofing materials and deteriorated details may require different approaches. The condition of the affected area helps guide the recommended work.'),
+      array('image' => 'roofer-standing', 'title' => 'Address the Concern, Not Just the Symptom', 'body' => 'Water entry, damaged roofing materials and deteriorated details may require different approaches. The condition of the affected area helps guide the recommended work.'),
       array('title' => 'Understand the Repair Scope', 'body' => 'We explain the proposed work and any relevant limitations before proceeding.'),
     ),
     'faq'      => array(

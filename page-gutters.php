@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'tiles-plant',
     'eyebrow'  => 'Roofing Services',
     'title'    => 'Gutter Services in the Bay Area',
     'intro'    => 'Gutters help direct water away from the roof and surrounding areas. We discuss gutter needs in the context of the roof and the property’s drainage requirements.',
     'sections' => array(
-      array('title' => 'Roofing and Drainage Work Together', 'body' => 'The roof configuration and drainage paths influence how water moves away from the building.'),
+      array('image' => 'house-white', 'title' => 'Roofing and Drainage Work Together', 'body' => 'The roof configuration and drainage paths influence how water moves away from the building.'),
       array('title' => 'Evaluate Your Gutter Needs', 'body' => 'Share the concerns you are experiencing so we can discuss the scope that may be appropriate.'),
     ),
     'faq'      => array(

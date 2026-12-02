@@ -7,6 +7,7 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/hero', null, array(
+    'image'   => 'house-modern',
     'eyebrow' => 'Residential Roofing',
     'title'   => 'Residential Roofing That Respects Your Home',
     'body'    => 'Your home is more than a building. It is an investment that deserves informed decisions and careful work. We help homeowners understand roofing options, the proposed scope, and what to expect throughout the project.',
@@ -18,6 +19,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Find a Solution That Fits Your Home',
+    'image'   => 'metal-dormer',
     'body'  => 'Roof condition, architecture, material preferences, and the requirements of your property all influence the right approach. We discuss options with you before the work begins.',
     'ctas'  => array(
       array('label' => 'Roof Replacement', 'url' => pcr_url('roof-replacement'), 'variant' => 'link'),
@@ -27,6 +29,8 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Care Beyond the Roof',
+    'image'   => 'roofer-standing',
+    'reverse' => true,
     'body'  => 'A roofing project affects the space around your home, too. Our approach emphasizes property protection, safe work practices, and cleanup as part of the project.',
     'tone'  => 'muted',
     'ctas'  => array(array('label' => 'Learn About Our Process', 'url' => pcr_url('our-process'), 'variant' => 'link')),
@@ -34,6 +38,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Materials That Complement Your Property',
+    'image'   => 'tiles-plant',
     'body'  => 'Explore shingle, metal and tile roofing options. We help you consider their appearance and suitability for your roof.',
     'ctas'  => array(
       array('label' => 'Asphalt Shingles', 'url' => pcr_url('asphalt-shingle-roofing'), 'variant' => 'link'),

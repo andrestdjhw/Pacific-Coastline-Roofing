@@ -1,41 +1,58 @@
 import { isCurrent } from "./utils"
+import { Wordmark } from "./Navbar"
 
 export default function Footer({ site }) {
   const contact = site.contact || {}
   const year = new Date().getFullYear()
 
   return (
-    <footer className="bg-ink text-white">
-      <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-12">
+    <footer className="is-dark relative overflow-hidden bg-ink text-white">
+      {/* Línea de acento superior */}
+      <div className="h-1 bg-gradient-to-r from-accent via-accent/60 to-transparent" aria-hidden="true" />
+
+      <div className="mx-auto grid max-w-7xl gap-14 px-6 py-20 md:grid-cols-12">
         <div className="md:col-span-5">
-          <a href={site.homeUrl} className="text-lg font-semibold tracking-tight">
-            {site.name}
+          <a href={site.homeUrl} aria-label={`${site.name} home`}>
+            <Wordmark name={site.name} dark />
           </a>
-          <p className="mt-4 max-w-sm text-white/70">Commercial &amp; residential roofing in the Bay Area.</p>
+          <p className="mt-6 max-w-sm text-lg leading-relaxed text-white/70">Commercial &amp; residential roofing in the Bay Area, built around clear communication and careful workmanship.</p>
           {site.cta && (
-            <a href={site.cta.url} className="mt-6 inline-flex rounded-md bg-white px-5 py-3 text-sm font-semibold text-ink hover:bg-surface">
+            <a href={site.cta.url} className="group mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-hover">
               {site.cta.label}
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1">
+                <path fillRule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z" clipRule="evenodd" />
+              </svg>
             </a>
           )}
         </div>
 
-        <nav aria-label="Footer" className="grid grid-cols-2 gap-8 md:col-span-7">
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-10 md:col-span-7 md:grid-cols-3">
           <div>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-white/60">Explore</h2>
-            <ul className="mt-4 space-y-2">
-              {(site.primaryNav || []).filter(item => item.label !== "Home").map(item => (
+            <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-accent">Explore</h2>
+            <ul className="mt-5 space-y-3">
+              {(site.primaryNav || []).filter(item => !item.children && item.label !== "Home").map(item => (
                 <li key={item.label}>
-                  <a href={item.url} className="text-white/85 hover:text-white hover:underline">{item.label}</a>
+                  <a href={item.url} className="text-white/75 transition-colors hover:text-white">{item.label}</a>
                 </li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-white/60">Company</h2>
-            <ul className="mt-4 space-y-2">
+            <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-accent">Services</h2>
+            <ul className="mt-5 space-y-3">
+              {((site.primaryNav || []).find(item => item.children) || { children: [] }).children.map(item => (
+                <li key={item.label}>
+                  <a href={item.url} className="text-white/75 transition-colors hover:text-white">{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-accent">Company</h2>
+            <ul className="mt-5 space-y-3">
               {(site.footerNav || []).map(item => (
                 <li key={item.label}>
-                  <a href={item.url} className="text-white/85 hover:text-white hover:underline">{item.label}</a>
+                  <a href={item.url} className="text-white/75 transition-colors hover:text-white">{item.label}</a>
                 </li>
               ))}
             </ul>
@@ -43,8 +60,8 @@ export default function Footer({ site }) {
         </nav>
       </div>
 
-      <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-6 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 text-sm text-white/50 md:flex-row md:items-center md:justify-between">
           <p>© {year} {site.name}. All rights reserved.</p>
           {/* Datos legales y de contacto: solo se muestran cuando están validados en inc/site-config.php */}
           <div className="flex flex-wrap gap-x-6 gap-y-1">
@@ -56,7 +73,7 @@ export default function Footer({ site }) {
       </div>
 
       {/* Espacio para el CTA fijo en móvil */}
-      {site.cta && !isCurrent(site.cta.url) && <div className="h-[4.5rem] sm:hidden" aria-hidden="true" />}
+      {site.cta && !isCurrent(site.cta.url) && <div className="h-[4.75rem] sm:hidden" aria-hidden="true" />}
     </footer>
   )
 }

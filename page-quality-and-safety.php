@@ -8,6 +8,7 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/hero', null, array(
+    'image'   => 'house-white',
     'eyebrow' => 'Safety & Quality',
     'title'   => 'Quality Without Shortcuts',
     'body'    => 'We believe the way a roofing project is carried out matters as much as the finished result. Our approach is grounded in honesty, respect, quality and attention to safety.',
@@ -15,11 +16,14 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Respect for Your Property',
+    'image'   => 'house-modern',
     'body'  => 'Before work begins, we discuss how the project may affect the property and the areas that need protection. Respect continues through the work and the final cleanup.',
   ));
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Safety Is Part of the Work',
+    'image'   => 'roofer-work',
+    'reverse' => true,
     'body'  => 'We value the safety of our team and the people who use the property. Planning and communication are important parts of that commitment.',
     'tone'  => 'muted',
   ));

@@ -23,13 +23,13 @@ $projects = new WP_Query(array(
 
   <?php if ($projects->have_posts()) : ?>
     <section class="bg-white">
-      <div class="mx-auto grid max-w-6xl gap-8 px-6 py-16 md:grid-cols-2 md:py-24 lg:grid-cols-3">
+      <div class="mx-auto grid max-w-7xl gap-8 px-6 py-16 md:grid-cols-2 md:py-24 lg:grid-cols-3">
         <?php while ($projects->have_posts()) : $projects->the_post(); ?>
-          <article class="flex flex-col overflow-hidden rounded-lg border border-line">
+          <article class="group relative flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-line transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-ink/10" data-reveal="up">
             <?php if (has_post_thumbnail()) : ?>
-              <?php the_post_thumbnail('large', array('class' => 'aspect-[4/3] w-full object-cover')); ?>
+              <div class="aspect-[4/3] overflow-hidden"><?php the_post_thumbnail('large', array('class' => 'h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-110')); ?></div>
             <?php endif; ?>
-            <div class="flex flex-1 flex-col p-6">
+            <div class="flex flex-1 flex-col p-8">
               <?php
               $terms = array_merge(
                 (array) get_the_terms(get_the_ID(), 'project_division'),
@@ -38,9 +38,9 @@ $projects = new WP_Query(array(
               $terms = array_filter($terms, function ($t) { return $t instanceof WP_Term; });
               ?>
               <?php if ($terms) : ?>
-                <p class="text-sm font-semibold uppercase tracking-widest text-ink-muted"><?php echo esc_html(implode(' · ', wp_list_pluck($terms, 'name'))); ?></p>
+                <p class="text-xs font-bold uppercase tracking-[0.22em] text-accent"><?php echo esc_html(implode(' · ', wp_list_pluck($terms, 'name'))); ?></p>
               <?php endif; ?>
-              <h2 class="mt-2 text-xl font-semibold text-ink"><a href="<?php the_permalink(); ?>" class="hover:underline"><?php the_title(); ?></a></h2>
+              <h2 class="mt-2 text-xl font-semibold text-ink"><a href="<?php the_permalink(); ?>" class="after:absolute after:inset-0 after:content-['']"><?php the_title(); ?></a></h2>
               <?php if (has_excerpt()) : ?>
                 <p class="mt-3 text-ink-muted"><?php echo esc_html(get_the_excerpt()); ?></p>
               <?php endif; ?>

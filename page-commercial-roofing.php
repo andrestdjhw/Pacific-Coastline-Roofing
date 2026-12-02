@@ -7,6 +7,7 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/hero', null, array(
+    'image'   => 'commercial-vents',
     'eyebrow' => 'Commercial Roofing',
     'title'   => 'Commercial Roofing Built Around Your Building',
     'body'    => 'Commercial roofing requires a clear understanding of the building, the roof system, and the people responsible for the property. We help clients evaluate their roofing needs and plan the work with clear expectations.',
@@ -18,6 +19,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Roofing Solutions for Commercial Properties',
+    'image'   => 'commercial-metal',
     'body'  => 'Whether you manage an occupied property or coordinate work for a building owner, we discuss the condition of the roof, project requirements and material options before defining the next steps.',
   ));
 
@@ -30,6 +32,8 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Systems and Services',
+    'image'   => 'commercial-vent-glass',
+    'reverse' => true,
     'body'  => 'Explore TPO, low-slope and metal roofing options, along with installation, replacement, repair and maintenance services. System suitability depends on the building and project requirements.',
     'ctas'  => array(
       array('label' => 'TPO Roofing', 'url' => pcr_url('tpo-roofing'), 'variant' => 'link'),

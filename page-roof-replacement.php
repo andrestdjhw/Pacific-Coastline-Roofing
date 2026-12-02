@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'shingles-remove',
     'eyebrow'  => 'Roofing Services',
     'title'    => 'Roof Replacement in the Bay Area',
     'intro'    => 'When a roof reaches the point where repairs may no longer address its condition, replacement becomes a decision worth evaluating. We help you understand the existing system and the options available.',
     'sections' => array(
-      array('title' => 'Repair or Replace?', 'body' => 'The condition of the roof, the extent of damage and the needs of the property all matter. An assessment helps establish whether replacement should be considered.'),
+      array('image' => 'shingles-black', 'title' => 'Repair or Replace?', 'body' => 'The condition of the roof, the extent of damage and the needs of the property all matter. An assessment helps establish whether replacement should be considered.'),
       array('title' => 'A Clear Replacement Plan', 'body' => 'We discuss materials, the proposed scope, property protection and the steps involved before work begins.'),
     ),
     'faq'      => array(

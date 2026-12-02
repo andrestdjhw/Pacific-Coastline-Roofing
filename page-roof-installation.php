@@ -7,11 +7,12 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/detail-page', null, array(
+    'image'    => 'roofer-work',
     'eyebrow'  => 'Roofing Services',
     'title'    => 'Roof Installation in the Bay Area',
     'intro'    => 'A roofing installation starts with understanding the building, selecting a suitable system, and defining the scope of work. We help you discuss these decisions before work begins.',
     'sections' => array(
-      array('title' => 'Planning the Right System', 'body' => 'The roof configuration, material requirements and property conditions influence the installation approach. We discuss these factors so you understand the proposed work.'),
+      array('image' => 'metal-dormer', 'title' => 'Planning the Right System', 'body' => 'The roof configuration, material requirements and property conditions influence the installation approach. We discuss these factors so you understand the proposed work.'),
       array('title' => 'Preparation and Coordination', 'body' => 'Before installation, we discuss access, site preparation and the steps involved in the agreed scope.'),
     ),
     'faq'      => array(

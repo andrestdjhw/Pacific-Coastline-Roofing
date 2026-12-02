@@ -8,6 +8,7 @@ get_header(); ?>
 <main id="main">
   <?php
   get_template_part('template-parts/hero', null, array(
+    'image'   => 'tiles-red',
     'eyebrow' => 'About PCR',
     'title'   => 'Built on Experience. Defined by Integrity.',
     'body'    => 'Our story began with a decision to build something of our own. After years of working in roofing, our founder started taking on projects through referrals. A kitchen became the first office, and the business grew one project and one relationship at a time.',
@@ -24,6 +25,8 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Our Mission',
+    'image'   => 'metal-dormer',
+    'reverse' => true,
     'body'  => 'To provide quality roofing solutions through honest workmanship, attention to safety, thoughtful material choices, and clear communication throughout each project.',
     'tone'  => 'muted',
   ));

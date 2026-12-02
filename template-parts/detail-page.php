@@ -1,12 +1,13 @@
 <?php
 /**
  * Layout compartido para fichas de servicio y de sistema.
- * Args: eyebrow, title, intro, sections [['title', 'body']], faq [['q', 'a']], ctas, related [['label', 'url']].
+ * Args: eyebrow, title, intro, image, sections [['title', 'body', 'image']], faq [['q', 'a']], ctas, related [['label', 'url']].
  */
 $a = wp_parse_args($args, array(
   'eyebrow'  => '',
   'title'    => '',
   'intro'    => '',
+  'image'    => '',
   'sections' => array(),
   'faq'      => array(),
   'ctas'     => array(),
@@ -18,13 +19,16 @@ get_template_part('template-parts/hero', null, array(
   'title'   => $a['title'],
   'body'    => $a['intro'],
   'ctas'    => $a['ctas'],
+  'image'   => $a['image'],
 ));
 
 foreach ($a['sections'] as $i => $section) {
   get_template_part('template-parts/section', null, array(
-    'title' => $section['title'],
-    'body'  => $section['body'],
-    'tone'  => $i % 2 ? 'muted' : 'default',
+    'title'   => $section['title'],
+    'body'    => $section['body'],
+    'image'   => isset($section['image']) ? $section['image'] : '',
+    'tone'    => $i % 2 ? 'muted' : 'default',
+    'reverse' => (bool) ($i % 2),
   ));
 }
 
