@@ -30,14 +30,14 @@ $icons = array(
   <div class="mx-auto grid max-w-7xl gap-14 px-6 py-20 md:py-28 lg:grid-cols-12">
     <div class="lg:col-span-5" data-reveal="up">
       <?php pcr_eyebrow($a['eyebrow'], true); ?>
-      <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-balance md:text-4xl"><?php echo esc_html($a['title']); ?></h2>
+      <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance md:text-4xl"><?php echo pcr_headline($a['title']); ?></h2>
       <p class="mt-6 text-lg leading-relaxed text-white/75"><?php echo esc_html($a['body']); ?></p>
 
       <?php if ($cities) : ?>
         <ul class="mt-8 flex flex-wrap gap-2" aria-label="Cities we serve">
           <?php foreach ($cities as $city) : ?>
-            <li class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold ring-1 ring-white/15">
-              <svg class="h-4 w-4 text-accent" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 18s6-5.3 6-10a6 6 0 1 0-12 0c0 4.7 6 10 6 10Zm0-7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" clip-rule="evenodd"/></svg>
+            <li class="inline-flex items-center gap-2 rounded-sm bg-white/10 px-4 py-2 text-sm font-semibold ring-1 ring-white/15">
+              <svg class="h-4 w-4 text-bridge" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 18s6-5.3 6-10a6 6 0 1 0-12 0c0 4.7 6 10 6 10Zm0-7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" clip-rule="evenodd"/></svg>
               <?php echo esc_html($city); ?>
             </li>
           <?php endforeach; ?>
@@ -49,7 +49,7 @@ $icons = array(
 
     <div class="grid gap-6 sm:grid-cols-2 lg:col-span-7 lg:self-center">
       <?php foreach ($coverage as $i => $item) : ?>
-        <div class="rounded-3xl bg-white/5 p-8 ring-1 ring-white/10 backdrop-blur-sm transition-colors duration-300 hover:bg-white/10" data-reveal="up" style="--d: <?php echo (int) $i * 120 + 120; ?>ms">
+        <div data-spot class="relative overflow-hidden rounded-3xl bg-white/5 p-8 ring-1 ring-white/10 backdrop-blur-sm transition-colors duration-300 hover:bg-white/10" data-reveal="up" style="--d: <?php echo (int) $i * 120 + 120; ?>ms">
           <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-accent text-white" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-6 w-6"><?php echo $icons[$item['icon']]; ?></svg>
           </span>

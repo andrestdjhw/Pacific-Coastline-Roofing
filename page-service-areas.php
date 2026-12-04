@@ -30,6 +30,12 @@ get_header(); ?>
     'ctas'  => array(array('label' => 'Residential Roofing', 'url' => pcr_url('residential-roofing'), 'variant' => 'link')),
   ));
 
+  get_template_part('template-parts/contact-details', null, array(
+    'eyebrow' => 'Coverage Map',
+    'title'   => 'Based in the San Francisco Bay Area',
+    'body'    => 'Share your city or ZIP code when requesting an estimate so we can confirm availability for your property.',
+  ));
+
   get_template_part('template-parts/cta', null, array(
     'ctas' => array(array('label' => 'Check Project Availability', 'url' => pcr_url('contact'))),
   ));

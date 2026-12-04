@@ -36,7 +36,7 @@ get_header(); ?>
   get_template_part('template-parts/cta', null, array(
     'title' => 'Not Sure Which Service You Need?',
     'body'  => 'Tell us about the condition of your roof and the concerns you have. We can discuss which next step makes sense for your property.',
-    'ctas'  => array(array('label' => 'Request an Estimate', 'url' => pcr_url('contact'))),
+    'ctas'  => array(array('label' => 'Schedule an inspection', 'url' => pcr_url('contact'))),
   ));
   ?>
 </main>

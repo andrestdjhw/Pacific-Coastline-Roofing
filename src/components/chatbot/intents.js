@@ -2,7 +2,7 @@
 // Regla del brief: solo copy aprobado. No precios, plazos, garantías, 24/7 ni cifras.
 // Cada intent: id, keywords (para texto libre), text (respuesta), links, options (siguientes botones).
 
-export const MAIN_OPTIONS = ["commercial", "residential", "services", "systems", "faq", "estimate"]
+export const MAIN_OPTIONS = ["commercial", "residential", "services", "systems", "faq", "contact", "estimate"]
 
 export const OPTION_LABELS = {
   commercial: "Commercial roofing",
@@ -10,7 +10,7 @@ export const OPTION_LABELS = {
   services: "Roofing services",
   systems: "Roofing materials",
   faq: "Common questions",
-  estimate: "Request an estimate",
+  estimate: "Schedule an inspection",
   areas: "Service areas",
   process: "Our process",
   "faq-both": "Commercial and residential?",
@@ -19,18 +19,26 @@ export const OPTION_LABELS = {
   "faq-materials": "Will you explain the materials?",
   "faq-permits": "Who handles permits?",
   "tpo-flat": "Is TPO the same as flat roofing?",
+  contact: "Talk to our team",
+  hours: "Office hours",
+  license: "Are you licensed?",
   menu: "Main menu"
 }
 
 export function buildIntents(site) {
   const url = (slug, query = "") => `${(site.homeUrl || "/").replace(/\/$/, "")}/${slug}/${query}`
-  const phone = site.contact && site.contact.phone
+  const contact = site.contact || {}
+  const phone = contact.phone
+  // Enlaces de contacto directo: llamadas y WhatsApp (el sitio actual ofrece ambos)
+  const phones = contact.phones && contact.phones.length ? contact.phones : phone ? [{ label: "", number: phone }] : []
+  const callLinks = phones.map(p => ({ label: `Call ${p.number}${p.label ? ` (${p.label.toLowerCase()})` : ""}`, url: `tel:+1${p.number.replace(/\D/g, "")}` }))
+  const whatsappLink = contact.whatsapp ? [{ label: "Message us on WhatsApp", url: `https://wa.me/${contact.whatsapp}`, external: true }] : []
 
   return [
     {
       id: "greeting",
       keywords: ["hi", "hello", "hey", "hola", "good morning", "good afternoon"],
-      text: "Hi! I can help you find the right information about our commercial and residential roofing services. What can I help you with?",
+      text: "Hi. I can help you find the right information about our commercial and residential roofing services. What can I help you with?",
       options: MAIN_OPTIONS
     },
     {
@@ -49,7 +57,7 @@ export function buildIntents(site) {
       text: "Your home deserves informed decisions and careful work. We help homeowners understand roofing options, the proposed scope, and what to expect throughout the project.",
       links: [
         { label: "Residential Roofing", url: url("residential-roofing") },
-        { label: "Request a Residential Estimate", url: url("contact", "?type=residential"), primary: true }
+        { label: "Schedule an inspection", url: url("contact", "?type=residential"), primary: true }
       ],
       options: ["systems", "process", "menu"]
     },
@@ -92,10 +100,10 @@ export function buildIntents(site) {
     {
       id: "repair",
       keywords: ["leak", "leaking", "repair", "damage", "damaged", "broken", "fix", "water"],
-      text: "A visible roof concern may have more than one cause. Not every leak can be fixed with a small repair — the source and extent of the problem need to be evaluated before defining a repair.",
+      text: "A visible roof concern may have more than one cause. Not every leak can be fixed with a small repair. The source and extent of the problem need to be evaluated before defining a repair.",
       links: [
         { label: "Roof Repair", url: url("roof-repair") },
-        { label: "Request an Estimate", url: url("contact"), primary: true }
+        { label: "Schedule an Inspection", url: url("contact"), primary: true }
       ],
       options: ["faq-repair-replace", "menu"]
     },
@@ -155,7 +163,7 @@ export function buildIntents(site) {
     {
       id: "faq-materials",
       keywords: ["explain", "choose material", "which material", "know which material"],
-      text: "Yes. Our approach includes discussing material options and the proposed scope so you understand the work. You don’t need to know which material you want — start by telling us about your property and roofing concerns.",
+      text: "Yes. Our approach includes discussing material options and the proposed scope so you understand the work. You don’t need to know which material you want. Start by telling us about your property and roofing concerns.",
       options: ["systems", "faq"]
     },
     {
@@ -167,8 +175,8 @@ export function buildIntents(site) {
     {
       id: "faq-estimate",
       keywords: ["estimate", "quote", "bid", "proposal"],
-      text: "Share your contact information, property location and roofing concerns through our estimate form. Our team will review your request and discuss the next steps with you.",
-      links: [{ label: "Request an Estimate", url: url("contact"), primary: true }],
+      text: "Share your contact information, property location and roofing concerns through our inspection form. Our team will review your request and discuss the next steps with you.",
+      links: [{ label: "Schedule an Inspection", url: url("contact"), primary: true }],
       options: ["menu"]
     },
     {
@@ -176,15 +184,15 @@ export function buildIntents(site) {
       id: "price",
       keywords: ["price", "prices", "cost", "costs", "how much", "expensive", "cheap", "budget", "pricing", "financing"],
       text: "Every roof is different: cost depends on the roof condition, the materials and the scope of work, so we don’t provide prices online. Share your project details and our team will review your request.",
-      links: [{ label: "Request an Estimate", url: url("contact"), primary: true }],
+      links: [{ label: "Schedule an Inspection", url: url("contact"), primary: true }],
       options: ["process", "menu"]
     },
     {
       // Garantías y urgencias: no prometer nada no documentado.
       id: "warranty",
-      keywords: ["warranty", "warranties", "guarantee", "guaranteed", "insurance", "licensed", "license", "certified", "certification"],
+      keywords: ["warranty", "warranties", "guarantee", "guaranteed", "certified", "certification"],
       text: "Those details depend on the project and should come directly from our team. Ask about them when you request an estimate and we’ll discuss them with you.",
-      links: [{ label: "Request an Estimate", url: url("contact"), primary: true }],
+      links: [{ label: "Schedule an Inspection", url: url("contact"), primary: true }],
       options: ["menu"]
     },
     {
@@ -193,22 +201,41 @@ export function buildIntents(site) {
       text: phone
         ? `Please describe the issue in our estimate form so our team can review it, or call us at ${phone}.`
         : "Please describe the issue in our estimate form so our team can review it and follow up with you.",
-      links: [{ label: "Request an Estimate", url: url("contact"), primary: true }],
+      links: [...callLinks.slice(0, 1), { label: "Schedule an Inspection", url: url("contact"), primary: true }],
       options: ["faq-repair-replace", "menu"]
     },
     {
       id: "contact",
-      keywords: ["contact", "talk", "human", "person", "call", "phone", "email", "someone", "agent", "representative"],
-      text: phone
-        ? `You can reach our team at ${phone}, or send your project details through the estimate form.`
-        : "The best way to reach our team is through the estimate form. We’ll review your request and follow up using the contact details you provide.",
-      links: [{ label: "Request an Estimate", url: url("contact"), primary: true }],
-      options: ["menu"]
+      keywords: ["contact", "talk", "human", "person", "call", "phone", "email", "someone", "agent", "representative", "whatsapp", "text", "message"],
+      text: phones.length
+        ? `You can call our team${contact.hours ? ` (${contact.hours})` : ""}, message us${contact.email ? ` or email ${contact.email}` : ""}, or send your project details through the estimate form.`
+        : "You can reach our team through the inspection form. We’ll review your request and follow up using the contact details you provide.",
+      links: [...callLinks, ...whatsappLink, { label: "Schedule an Inspection", url: url("contact"), primary: true }],
+      options: ["hours", "menu"]
+    },
+    {
+      id: "hours",
+      keywords: ["hours", "open", "opening", "office hours", "business hours", "when are you open", "saturday", "sunday", "weekend", "closed"],
+      text: contact.hours
+        ? `Our office hours are ${contact.hours}. You can send your project details through the estimate form at any time and our team will follow up.`
+        : "You can send your project details through the estimate form at any time and our team will follow up.",
+      links: [...callLinks.slice(0, 1), { label: "Schedule an Inspection", url: url("contact"), primary: true }],
+      options: ["contact", "menu"]
+    },
+    {
+      // Solo el número de licencia publicado; seguros y garantías se confirman con el equipo (brief).
+      id: "license",
+      keywords: ["license", "licensed", "licence", "cslb", "bonded", "insured", "insurance"],
+      text: contact.license
+        ? `Yes. Our license: ${contact.license}. Insurance details depend on the project and should come directly from our team — ask about them when you request an estimate.`
+        : "License and insurance details should come directly from our team. Ask about them when you request an estimate.",
+      links: [{ label: "Schedule an Inspection", url: url("contact"), primary: true }],
+      options: ["contact", "menu"]
     },
     {
       id: "estimate",
       keywords: [],
-      text: "Great! Tell us about your property and roofing needs in our estimate form. Is this a residential or commercial project?",
+      text: "Tell us about your property and roofing needs in our estimate form. Is this a residential or commercial project?",
       links: [
         { label: "Residential Project", url: url("contact", "?type=residential"), primary: true },
         { label: "Commercial Project", url: url("contact", "?type=commercial"), primary: true }
@@ -225,7 +252,7 @@ export function buildIntents(site) {
     {
       id: "thanks",
       keywords: ["thanks", "thank you", "great", "perfect", "ok", "okay", "bye"],
-      text: "You’re welcome! If you have another question, I’m here.",
+      text: "You’re welcome. If you have another question, I’m here.",
       options: MAIN_OPTIONS
     }
   ]

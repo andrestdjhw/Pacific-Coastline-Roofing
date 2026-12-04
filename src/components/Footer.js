@@ -1,79 +1,117 @@
-import { isCurrent } from "./utils"
-import { Wordmark } from "./Navbar"
+import { SOCIAL_ICONS } from "./Topbar"
+
+// Footer (CLAUDE_PCR.md §5.11): Deep Pacific en tres franjas para no dejar espacio muerto:
+// 1) logo extended a todo el ancho + "Holding the line." (sin botón: cada página ya cierra con su CTA o formulario), 2) datos/redes y columnas de links, 3) © y créditos.
+// Solo muestra los datos con valor en inc/site-config.php.
 
 export default function Footer({ site }) {
   const contact = site.contact || {}
+  const social = Object.entries(site.social || {}).filter(([key, url]) => url && SOCIAL_ICONS[key])
+  const columns = site.footerColumns || []
   const year = new Date().getFullYear()
+  const tel = phone => `tel:+1${phone.replace(/\D/g, "")}`
+
+  const rows = [
+    contact.phone && { label: "phone", value: <a href={tel(contact.phone)} className="hover:text-white">{contact.phone}</a> },
+    contact.email && { label: "email", value: <a href={`mailto:${contact.email}`} className="break-all hover:text-white">{contact.email}</a> },
+    contact.address && { label: "office", value: contact.address },
+    contact.hours && { label: "hours", value: contact.hours },
+    contact.license && { label: "license", value: contact.license }
+  ].filter(Boolean)
 
   return (
-    <footer className="is-dark relative overflow-hidden bg-ink text-white">
-      {/* Línea de acento superior */}
-      <div className="h-1 bg-gradient-to-r from-accent via-accent/60 to-transparent" aria-hidden="true" />
+    <footer className="is-dark relative overflow-hidden bg-ink text-fog">
+      {/* 1. Cabecera del footer: logo extended a todo el ancho + lema */}
+      <div className="mx-auto max-w-7xl px-6 pt-16 md:pt-20">
+        <a href={site.homeUrl} aria-label={`${site.name} home`} className="block">
+          {site.logoExtended ? (
+            <>
+              {/* Móvil: el extended queda diminuto, así que va el principal de tres renglones */}
+              {/* (.pcr-mask fija display:block, por eso la visibilidad va en un contenedor) */}
+              {site.logoStacked && <span className="block sm:hidden"><span className="pcr-mask aspect-[90/34] w-52" style={{ "--src": `url("${site.logoStacked}")` }} aria-hidden="true" /></span>}
+              <span className={site.logoStacked ? "hidden sm:block" : "block"}><span className="pcr-mask aspect-[2400/146] w-full" style={{ "--src": `url("${site.logoExtended}")` }} aria-hidden="true" /></span>
+            </>
+          ) : (
+            <span className="font-display text-2xl font-bold uppercase">{site.name}</span>
+          )}
+        </a>
+        <div className="mt-8 flex flex-col gap-6 sm:mt-10 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="font-display text-2xl font-bold uppercase md:text-3xl">Holding the line.</p>
+            {site.descriptor && <p className="mt-2 font-mono text-sm text-fog/60">{site.descriptor}</p>}
+          </div>
+        </div>
+      </div>
 
-      <div className="mx-auto grid max-w-7xl gap-14 px-6 py-20 md:grid-cols-12">
-        <div className="md:col-span-5">
-          <a href={site.homeUrl} aria-label={`${site.name} home`}>
-            <Wordmark name={site.name} dark />
-          </a>
-          <p className="mt-6 max-w-sm text-lg leading-relaxed text-white/70">Commercial &amp; residential roofing in the Bay Area, built around clear communication and careful workmanship.</p>
-          {site.cta && (
-            <a href={site.cta.url} className="group mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-hover">
-              {site.cta.label}
-              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1">
-                <path fillRule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z" clipRule="evenodd" />
-              </svg>
-            </a>
+      {/* 2. Datos + redes (izquierda) y columnas de enlaces (derecha), con alturas parecidas */}
+      <div className="mx-auto mt-10 max-w-7xl px-6 sm:mt-12">
+      <div className="grid gap-12 border-t border-fog/10 pb-20 pt-10 sm:pb-16 sm:pt-12 lg:grid-cols-12 lg:gap-10">
+        <div className="lg:col-span-5">
+          <table className="log-table pcr-footer-log text-fog/90">
+            <tbody>
+              {rows.map(row => (
+                <tr key={row.label}>
+                  <th scope="row">{row.label}</th>
+                  <td>{row.value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+
+          {social.length > 0 && (
+            <ul className="mt-8 flex flex-wrap gap-1.5 sm:gap-2" aria-label="Social media">
+              {social.map(([key, url]) => (
+                <li key={key}>
+                  <a href={url} target="_blank" rel="noopener noreferrer" className="flex h-9 w-9 items-center justify-center text-fog/75 ring-1 ring-fog/20 transition-colors hover:bg-bridge hover:text-ink hover:ring-bridge">
+                    <span className="sr-only">{SOCIAL_ICONS[key].label} (opens in a new tab)</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4"><path d={SOCIAL_ICONS[key].path} /></svg>
+                  </a>
+                </li>
+              ))}
+            </ul>
           )}
         </div>
 
-        <nav aria-label="Footer" className="grid grid-cols-2 gap-10 md:col-span-7 md:grid-cols-3">
-          <div>
-            <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-accent">Explore</h2>
-            <ul className="mt-5 space-y-3">
-              {(site.primaryNav || []).filter(item => !item.children && item.label !== "Home").map(item => (
-                <li key={item.label}>
-                  <a href={item.url} className="text-white/75 transition-colors hover:text-white">{item.label}</a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-accent">Services</h2>
-            <ul className="mt-5 space-y-3">
-              {((site.primaryNav || []).find(item => item.children) || { children: [] }).children.map(item => (
-                <li key={item.label}>
-                  <a href={item.url} className="text-white/75 transition-colors hover:text-white">{item.label}</a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-accent">Company</h2>
-            <ul className="mt-5 space-y-3">
-              {(site.footerNav || []).map(item => (
-                <li key={item.label}>
-                  <a href={item.url} className="text-white/75 transition-colors hover:text-white">{item.label}</a>
-                </li>
-              ))}
-            </ul>
-          </div>
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-10 sm:grid-cols-4 lg:col-span-7 lg:pl-6">
+          {columns.map(col => (
+            <div key={col.title}>
+              <h2 className="font-mono text-sm font-medium normal-case text-bridge" style={{ fontStretch: "100%" }}>{col.title.toLowerCase()}</h2>
+              <ul className="mt-5 space-y-3 text-sm">
+                {col.links.map(link => (
+                  <li key={link.label}>
+                    {link.action === "cookie-settings" ? (
+                      <button type="button" data-cookie-settings className="text-left text-fog/75 transition-colors hover:text-white">{link.label}</button>
+                    ) : (
+                    <a href={link.url} {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="text-fog/75 transition-colors hover:text-white">
+                      {link.label}
+                      {link.external && <span className="sr-only"> (opens in a new tab)</span>}
+                    </a>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </nav>
       </div>
+      </div>
 
-      <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 text-sm text-white/50 md:flex-row md:items-center md:justify-between">
-          <p>© {year} {site.name}. All rights reserved.</p>
-          {/* Datos legales y de contacto: solo se muestran cuando están validados en inc/site-config.php */}
-          <div className="flex flex-wrap gap-x-6 gap-y-1">
-            {contact.phone && <a href={`tel:${contact.phone.replace(/[^\d+]/g, "")}`} className="hover:text-white">{contact.phone}</a>}
-            {contact.email && <a href={`mailto:${contact.email}`} className="hover:text-white">{contact.email}</a>}
-            {contact.license && <span>{contact.license}</span>}
-          </div>
+      {/* 3. Barra final */}
+      <div data-pcr-dock className="border-t border-fog/10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 font-mono text-xs text-fog/55 md:flex-row md:items-center md:justify-between">
+          <p>© {year} {site.name}</p>
+          <p>residential and commercial roofing / san francisco bay area</p>
+          <p>
+            Crafted by{" "}
+            <a href="https://828marketingsolutions.com" target="_blank" rel="noopener" className="text-fog/80 underline decoration-fog/30 underline-offset-4 transition-colors hover:text-bridge hover:decoration-bridge">
+              828 Marketing Solutions<span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </p>
         </div>
       </div>
 
-      {/* Espacio para el CTA fijo en móvil */}
-      {site.cta && !isCurrent(site.cta.url) && <div className="h-[4.75rem] sm:hidden" aria-hidden="true" />}
+      {/* Espacio para la barra fija de móvil (Navbar.js) */}
+      <div className="h-[4.75rem] sm:hidden" aria-hidden="true" />
     </footer>
   )
 }

@@ -1,0 +1,89 @@
+/* Pacific Coastline Roofing — design tokens (fuente: Propuesta de marca PCR, 828, dic 2026) */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Paleta — proporción de uso entre paréntesis */
+  --deep-pacific:  #1C2527; /* 40% ancla: fondos oscuros, texto principal sobre claro */
+  --coastal-fog:   #E4E2DD; /* 24% fondo claro */
+  --slate:         #545C5F; /* 12% texto secundario, bloques */
+  --marine-layer:  #9DA6A8; /* 10% grises de apoyo, bordes */
+  --iron-oxide:    #963722; /*  8% acento: CTA principal, numeración */
+  --bridge-orange: #D86C4D; /*  6% acento: números, detalles sobre fondo oscuro */
+
+  /* Tipografía
+     Archivo Expanded = Archivo con eje de ancho (wdth 125). Si tu stack no maneja
+     ejes variables, usa font-stretch: expanded o carga "Archivo Expanded" estático. */
+  --font-display: 'Archivo', system-ui, sans-serif;  /* usar con font-stretch:125% + 700 + uppercase */
+  --font-body:    'Archivo', system-ui, sans-serif;  /* 300 / 400 / 700, ancho normal */
+  --font-mono:    'IBM Plex Mono', ui-monospace, monospace;
+
+  --fs-hero: clamp(2.6rem, 6vw, 5.25rem);
+  --fs-h2:   clamp(1.9rem, 3.6vw, 3.25rem);
+  --fs-h3:   clamp(1.2rem, 1.8vw, 1.5rem);
+  --fs-body: 1.0625rem;
+  --fs-mono: 0.875rem;
+
+  --lh-tight: 1.02;
+  --lh-body: 1.6;
+
+  /* Espaciado y layout */
+  --space-1: .5rem; --space-2: 1rem; --space-3: 1.5rem; --space-4: 2.5rem;
+  --space-5: 4rem;  --space-6: 6.5rem; --space-7: 9rem;
+  --container: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --radius: 0; /* bordes rectos: la marca usa cortes limpios */
+
+  --ease: cubic-bezier(.2,.7,.2,1);
+}
+
+/* Titulares de marca */
+.display {
+  font-family: var(--font-display);
+  font-stretch: 125%;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: var(--lh-tight);
+}
+
+/* Etiquetas técnicas / bitácora */
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+}
+
+/* Línea con muescas: barra sólida con pequeños cortes regulares en el borde inferior.
+   Las muescas se REPITEN (nunca se estiran). Siempre horizontal y bajo un texto. */
+.notched-line {
+  --h: 8px;          /* grosor total */
+  --cut-h: 3px;      /* alto de la muesca */
+  --cut-w: 3px;      /* ancho de la muesca */
+  --pitch: 34px;     /* distancia entre muescas */
+  display: block;
+  height: var(--h);
+  background: currentColor;
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(var(--h) - var(--cut-h)) no-repeat,
+    repeating-linear-gradient(90deg, #000 0 calc(var(--pitch) - var(--cut-w)), transparent 0 var(--pitch)) bottom / 100% var(--cut-h) no-repeat;
+          mask:
+    linear-gradient(#000 0 0) top / 100% calc(var(--h) - var(--cut-h)) no-repeat,
+    repeating-linear-gradient(90deg, #000 0 calc(var(--pitch) - var(--cut-w)), transparent 0 var(--pitch)) bottom / 100% var(--cut-h) no-repeat;
+}
+
+/* Tabla de bitácora: solo líneas horizontales, etiqueta izquierda, dato derecha */
+.log-table { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: var(--fs-mono); }
+.log-table th, .log-table td { text-align: left; padding: .7rem 0; border-bottom: 1px solid currentColor; font-weight: 400; }
+.log-table th { opacity: .6; width: 38%; }
+
+/* CTA */
+.btn-primary { background: var(--iron-oxide); color: var(--coastal-fog); font-family: var(--font-mono); padding: .95rem 1.4rem; border-radius: 0; }
+.btn-primary:hover { background: #7d2e1c; }
+.btn-ghost { border: 1px solid currentColor; color: inherit; font-family: var(--font-mono); padding: .95rem 1.4rem; border-radius: 0; }
+
+:focus-visible { outline: 2px solid var(--bridge-orange); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

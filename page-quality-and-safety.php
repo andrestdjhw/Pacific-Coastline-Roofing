@@ -36,7 +36,7 @@ get_header(); ?>
   get_template_part('template-parts/cta', null, array(
     'ctas' => array(
       array('label' => 'Learn About Our Process', 'url' => pcr_url('our-process')),
-      array('label' => 'Request an Estimate', 'url' => pcr_url('contact'), 'variant' => 'secondary'),
+      array('label' => 'Schedule an inspection', 'url' => pcr_url('contact'), 'variant' => 'secondary'),
     ),
   ));
 

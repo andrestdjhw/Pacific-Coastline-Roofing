@@ -22,3 +22,26 @@ export default function initReveal() {
 
   items.forEach(el => observer.observe(el))
 }
+
+// Parallax leve del print del Bay Area (máximo 20 px, CLAUDE_PCR.md §2). Sin efecto con reduced motion.
+export function initParallax() {
+  const items = [...document.querySelectorAll("[data-parallax]")]
+  if (!items.length || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
+  let ticking = false
+  function update() {
+    const vh = window.innerHeight
+    items.forEach(el => {
+      const r = el.getBoundingClientRect()
+      const progress = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh))
+      el.style.transform = `translate3d(0, ${(progress * 20).toFixed(1)}px, 0)`
+    })
+    ticking = false
+  }
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      ticking = true
+      requestAnimationFrame(update)
+    }
+  }, { passive: true })
+  update()
+}

@@ -4,7 +4,7 @@
  * Crea las páginas del brief si no existen (una sola vez por versión).
  * Cada slug usa automáticamente su plantilla page-{slug}.php.
  */
-define('PCR_PAGES_VERSION', '1');
+define('PCR_PAGES_VERSION', '3');
 
 function pcr_required_pages() {
   return array(
@@ -29,6 +29,10 @@ function pcr_required_pages() {
     'service-areas'          => 'Service Areas',
     'resources'              => 'Resources & FAQs',
     'contact'                => 'Contact',
+    'privacy-policy'         => 'Privacy Policy',
+    'terms-and-conditions'   => 'Terms and Conditions',
+    'home'                   => 'Home',
+    'blog'                   => 'Blog',
   );
 }
 
@@ -46,6 +50,20 @@ function pcr_create_pages() {
         'post_title'  => $title,
       ));
     }
+  }
+
+  // Portada estática (front-page.php) y página de entradas /blog/ (home.php).
+  $home = get_page_by_path('home');
+  $blog = get_page_by_path('blog');
+  if ($home && $blog) {
+    update_option('show_on_front', 'page');
+    update_option('page_on_front', $home->ID);
+    update_option('page_for_posts', $blog->ID);
+  }
+
+  // Las entradas conservan las URL del sitio actual (joroofinginc.com/blog/slug).
+  if (get_option('permalink_structure') === '/%postname%/') {
+    update_option('permalink_structure', '/blog/%postname%/');
   }
 
   update_option('pcr_pages_version', PCR_PAGES_VERSION);

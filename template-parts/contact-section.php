@@ -6,7 +6,7 @@
  */
 $a = wp_parse_args($args, array(
   'heading_tag'     => 'h2',
-  'eyebrow'         => 'Request an Estimate',
+  'eyebrow'         => 'Schedule an inspection',
   'title'           => 'Tell Us About Your Roofing Project',
   'body'            => 'Share a few details about your property and roofing needs. Our team will review your request and discuss the next steps with you.',
   'image'           => 'metal-seam',
@@ -27,14 +27,14 @@ $anim_class = $a['animate_on_load'] ? 'animate-hero-in' : '';
   <div class="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-12 lg:py-28">
     <div class="lg:col-span-5">
       <div class="<?php echo $anim_class; ?>" <?php echo $a['animate_on_load'] ? '' : 'data-reveal="up"'; ?>><?php pcr_eyebrow($a['eyebrow'], true); ?></div>
-      <<?php echo $tag; ?> class="<?php echo $anim_class; ?> mt-5 font-extrabold tracking-tight text-balance <?php echo $tag === 'h1' ? 'text-4xl md:text-6xl' : 'text-4xl md:text-5xl'; ?>" <?php echo $a['animate_on_load'] ? '' : 'data-reveal="up"'; ?> style="--d: 120ms"><?php echo esc_html($a['title']); ?></<?php echo $tag; ?>>
+      <<?php echo $tag; ?> class="<?php echo $anim_class; ?> mt-5 font-bold tracking-tight text-balance <?php echo $tag === 'h1' ? 'text-4xl md:text-6xl' : 'text-4xl md:text-5xl'; ?>" <?php echo $a['animate_on_load'] ? '' : 'data-reveal="up"'; ?> style="--d: 120ms"><?php echo esc_html($a['title']); ?></<?php echo $tag; ?>>
       <p class="<?php echo $anim_class; ?> mt-6 text-lg leading-relaxed text-white/80 md:text-xl" <?php echo $a['animate_on_load'] ? '' : 'data-reveal="up"'; ?> style="--d: 240ms"><?php echo esc_html($a['body']); ?></p>
 
       <?php if ($a['steps']) : ?>
         <ol class="<?php echo $anim_class; ?> mt-12 space-y-5" <?php echo $a['animate_on_load'] ? '' : 'data-reveal="up"'; ?> style="--d: 360ms">
           <?php foreach ($a['steps'] as $i => $step) : ?>
             <li class="flex items-center gap-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 font-display font-bold ring-1 ring-white/20" aria-hidden="true"><?php echo (int) $i + 1; ?></span>
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-white/10 font-display font-bold ring-1 ring-white/20" aria-hidden="true"><?php echo (int) $i + 1; ?></span>
               <span class="text-white/85"><?php echo esc_html($step); ?></span>
             </li>
           <?php endforeach; ?>

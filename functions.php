@@ -8,6 +8,8 @@ require_once get_theme_file_path('/inc/reviews.php');
 require_once get_theme_file_path('/inc/seo.php');
 require_once get_theme_file_path('/inc/post-types.php');
 require_once get_theme_file_path('/inc/setup-pages.php');
+require_once get_theme_file_path('/inc/forms.php');
+require_once get_theme_file_path('/inc/redirects.php');
 
 function pcr_load_assets() {
   $asset = include get_theme_file_path('/build/index.asset.php');
@@ -28,3 +30,31 @@ function pcr_add_support() {
 }
 
 add_action('after_setup_theme', 'pcr_add_support');
+
+/**
+ * Favicon con el monograma PCR. Imágenes en assets/favicon/, generadas desde el vector
+ * PCR_Claude_Code/assets/monograma_PCR_sobre_deep_pacific.svg (limpiado). Si se sube un "Icono del sitio" en el Personalizador, WordPress usa ese.
+ */
+function pcr_favicon() {
+  if (has_site_icon()) {
+    return;
+  }
+  $dir = get_theme_file_uri('/assets/favicon/');
+  printf('<link rel="icon" href="%s" sizes="48x48">' . "\n", esc_url($dir . 'favicon.ico'));
+  printf('<link rel="icon" type="image/svg+xml" href="%s">' . "\n", esc_url($dir . 'favicon.svg'));
+  printf('<link rel="icon" type="image/png" href="%s" sizes="192x192">' . "\n", esc_url($dir . 'pcr-192.png'));
+  printf('<link rel="apple-touch-icon" href="%s">' . "\n", esc_url($dir . 'apple-touch-icon.png'));
+  echo '<meta name="theme-color" content="#1c2527">' . "\n";
+}
+add_action('wp_head', 'pcr_favicon');
+add_action('admin_head', 'pcr_favicon');
+
+/**
+ * UpdraftPlus: node_modules del tema fuera del backup de Themes.
+ * Son dependencias de desarrollo (npm install las regenera) y no las usa el sitio en producción (usa build/).
+ * La versión gratuita de UpdraftPlus no tiene exclusiones en pantalla para Themes, así que se hace con su filtro.
+ */
+add_filter('updraftplus_exclude_directory', function ($exclude, $fullpath) {
+  $node_modules = wp_normalize_path(get_template_directory() . '/node_modules');
+  return wp_normalize_path(untrailingslashit($fullpath)) === $node_modules ? true : $exclude;
+}, 10, 2);

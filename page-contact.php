@@ -10,6 +10,11 @@ get_header(); ?>
     'heading_tag'     => 'h1',
     'animate_on_load' => true,
   ));
+
+  get_template_part('template-parts/contact-details', null, array(
+    'title' => 'Prefer to Call or Write?',
+    'body'  => 'Reach our team directly during office hours, or send your project details through the form above at any time.',
+  ));
   ?>
 </main>
 

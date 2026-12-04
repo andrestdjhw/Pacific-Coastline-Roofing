@@ -9,63 +9,124 @@ function pcr_site_config() {
     'name'    => 'Pacific Coastline Roofing',
     'homeUrl' => pcr_url(),
 
+    // Navegación del header (CLAUDE_PCR.md §5.0): services · how we work · projects · commercial · about.
+    // Se muestra en Plex Mono minúsculas. Residential se alcanza desde el home (dos puertas), Services y el footer.
     'primaryNav' => array(
-      array('label' => 'Home', 'url' => pcr_url()),
-      array('label' => 'Commercial Roofing', 'url' => pcr_url('commercial-roofing')),
-      array('label' => 'Residential Roofing', 'url' => pcr_url('residential-roofing')),
       array(
-        'label'    => 'Services',
+        'label'    => 'services',
         'url'      => pcr_url('roofing-services'),
         'children' => array(
-          pcr_nav_item('Installation', 'roof-installation', 'roofer-work'),
-          pcr_nav_item('Replacement', 'roof-replacement', 'shingles-remove'),
-          pcr_nav_item('Repair', 'roof-repair', 'flashing'),
-          pcr_nav_item('Maintenance', 'roof-maintenance', 'tiles-red'),
-          pcr_nav_item('Gutters', 'gutters', 'tiles-plant'),
-          pcr_nav_item('Roofing Systems', 'roofing-systems', 'metal-seam'),
+          pcr_nav_item('Installation', 'roof-installation', 'roofer-work', 'New roofing systems, planned around your property.'),
+          pcr_nav_item('Replacement', 'roof-replacement', 'shingles-remove', 'When repair is no longer enough. A clear plan first.'),
+          pcr_nav_item('Repair', 'roof-repair', 'flashing', 'Address the concern, not just the symptom.'),
+          pcr_nav_item('Maintenance', 'roof-maintenance', 'tiles-red', 'Care for the existing system over time.'),
+          pcr_nav_item('Gutters', 'gutters', 'tiles-plant', 'Roofing and drainage, working together.'),
+          pcr_nav_item('Roofing Systems', 'roofing-systems', 'metal-seam', 'Shingles, metal, tile, TPO and flat roofing.'),
         ),
       ),
-      array('label' => 'Our Work', 'url' => pcr_url('projects')),
-      array('label' => 'About', 'url' => pcr_url('about')),
+      array('label' => 'how we work', 'url' => pcr_url('our-process')),
+      array('label' => 'projects', 'url' => pcr_url('projects')),
+      array('label' => 'commercial', 'url' => pcr_url('commercial-roofing')),
+      array('label' => 'about', 'url' => pcr_url('about')),
     ),
 
-    'cta' => array('label' => 'Request an Estimate', 'url' => pcr_url('contact')),
+    // Descriptor del logotipo (propuesta de marca: "Formerly J.O. Roofing" en Plex Mono).
+    'descriptor' => 'Formerly J.O. Roofing',
 
-    'footerNav' => array(
-      array('label' => 'Process', 'url' => pcr_url('our-process')),
-      array('label' => 'Safety & Quality', 'url' => pcr_url('quality-and-safety')),
-      array('label' => 'Service Areas', 'url' => pcr_url('service-areas')),
-      array('label' => 'Resources', 'url' => pcr_url('resources')),
-      array('label' => 'Contact', 'url' => pcr_url('contact')),
-      array('label' => 'Privacy Policy', 'url' => pcr_url('privacy-policy')),
+    'cta' => array('label' => 'Schedule an inspection', 'url' => pcr_url('contact')),
+
+    // Logos oficiales de 828 (assets/logos/, PNG de una tinta usados como máscara CSS: toman el color del texto).
+    // - logoHeader: horizontal con "Formerly J.O. Roofing" (cabecera).
+    // - logoStacked: principal de tres renglones (footer y About).
+    // - logoMonogram: PCR (chatbot; el favicon sale del mismo archivo).
+    'logoHeader'   => get_theme_file_uri('/assets/logos/logo-horizontal-formerly.png'),
+    // - logoHeaderMobile: horizontal sin bajada (en móvil "Formerly J.O. Roofing" quedaría ilegible; va en el menú).
+    'logoHeaderMobile' => get_theme_file_uri('/assets/logos/logo-horizontal.png'),
+    'logoStacked'  => get_theme_file_uri('/assets/logos/logo-primary.png'),
+    'logoMonogram' => get_theme_file_uri('/assets/logos/monogram.png'),
+    // - logoExtended: logo pequeño + línea con muescas a todo el ancho (firma al final del footer).
+    'logoExtended' => get_theme_file_uri('/assets/logos/logo-extended.png'),
+
+    // Columnas del footer (CLAUDE_PCR.md §5.11): Services, Systems, Company, Resources.
+    'footerColumns' => array(
+      array('title' => 'Services', 'links' => array(
+        array('label' => 'Residential Roofing', 'url' => pcr_url('residential-roofing')),
+        array('label' => 'Commercial Roofing', 'url' => pcr_url('commercial-roofing')),
+        array('label' => 'Installation', 'url' => pcr_url('roof-installation')),
+        array('label' => 'Replacement', 'url' => pcr_url('roof-replacement')),
+        array('label' => 'Repair', 'url' => pcr_url('roof-repair')),
+        array('label' => 'Maintenance', 'url' => pcr_url('roof-maintenance')),
+        array('label' => 'Gutters', 'url' => pcr_url('gutters')),
+      )),
+      array('title' => 'Systems', 'links' => array(
+        array('label' => 'Asphalt Shingle', 'url' => pcr_url('asphalt-shingle-roofing')),
+        array('label' => 'Metal', 'url' => pcr_url('metal-roofing')),
+        array('label' => 'Tile', 'url' => pcr_url('tile-roofing')),
+        array('label' => 'TPO', 'url' => pcr_url('tpo-roofing')),
+        array('label' => 'Flat Roofing', 'url' => pcr_url('flat-roofing')),
+      )),
+      array('title' => 'Company', 'links' => array(
+        array('label' => 'About', 'url' => pcr_url('about')),
+        array('label' => 'How We Work', 'url' => pcr_url('our-process')),
+        array('label' => 'Projects', 'url' => pcr_url('projects')),
+        array('label' => 'Service Areas', 'url' => pcr_url('service-areas')),
+        array('label' => 'Contact', 'url' => pcr_url('contact')),
+      )),
+      array('title' => 'Resources', 'links' => array(
+        array('label' => 'Resources & FAQs', 'url' => pcr_url('resources')),
+        array('label' => 'Blog', 'url' => pcr_url('blog')),
+        array('label' => 'Leave a review', 'url' => 'https://g.page/r/CR1GOpiRHNPXEBM/review', 'external' => true),
+        array('label' => 'Privacy Policy', 'url' => pcr_url('privacy-policy')),
+        array('label' => 'Terms and Conditions', 'url' => pcr_url('terms-and-conditions')),
+        // Abre el panel de template-parts/cookie-settings.php (src/scripts/consent.js)
+        array('label' => 'Cookie Settings', 'url' => '#cookie-settings', 'action' => 'cookie-settings'),
+      )),
     ),
 
-    // PENDIENTE DE VALIDACIÓN (brief p. 27 y 29): teléfono, email, horario, dirección y licencia.
+    // Datos de contacto tomados del sitio actual (joroofinginc.com, revisado 2026-12-03).
+    // ⚠ VALIDAR con el cliente antes del lanzamiento (brief p. 27 y 29; propuesta de marca p. 57-58):
+    //   el sitio actual muestra dos direcciones (Alameda y San Francisco) y el correo usa el dominio de J.O. Roofing.
     // Los componentes (Topbar, Footer, Chatbot) solo muestran los datos que tengan valor.
     'contact' => array(
-      // ⚠ Teléfono de intake citado en el brief (p. 27): VALIDAR con el cliente antes del lanzamiento.
-      'phone'      => '(415) 715-4042',
-      // ⚠ DEMO: correo de muestra (dominio reservado example.com). Sustituir antes del lanzamiento.
-      'email'      => 'info@example.com',
-      // Dirección pública. Brief: no publicar la dirección de facturación incompleta.
-      // ⚠ DEMO: dirección ficticia de muestra. Sustituir por la dirección pública real antes del lanzamiento.
-      'address'    => '123 Example Street, San Francisco, CA',
-      // Enlace opcional a Google Maps para la dirección.
-      'addressUrl' => '',
-      'license'    => '',
+      // Teléfono principal: el que el sitio actual usa en "Call Us Now" y en sus CTA (prompt de 828).
+      // Va en header, footer, botón de llamada, formulario, chatbot y schema.
+      'phone'      => '(415) 629-8604',
+      'phones'     => array(
+        array('label' => '', 'number' => '(415) 629-8604'),
+      ),
+      // Líneas secundarias: solo en la página de Contact (template-parts/contact-details.php).
+      'phonesSecondary' => array(
+        array('label' => 'Office', 'number' => '(415) 715-4042'),
+        array('label' => 'Yelp line', 'number' => '(415) 368-8942'),
+      ),
+      'email'      => 'info@joroofinginc.com',
+      // Dirección del encabezado del sitio actual. El sitio también lista 197 Desmond St, San Francisco, CA 94134.
+      'address'    => '1059 Santa Clara Ave, Alameda, CA 94501',
+      'addressUrl' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('1059 Santa Clara Ave, Alameda, CA 94501'),
+      'hours'      => 'Mon – Fri, 8:00 AM – 5:00 PM',
+      // Licencia CSLB publicada en el sitio actual (a nombre de J.O. Roofing Inc).
+      'license'    => 'CSLB Lic. #1091379',
+      // WhatsApp (el sitio actual tiene botón de WhatsApp). Solo dígitos con código de país.
+      'whatsapp'   => '14156298604',
+      // Enlace para dejar una reseña en Google (perfil de Google Business del sitio actual).
+      'reviewUrl'  => 'https://g.page/r/CR1GOpiRHNPXEBM/review',
+      // Mapa de cobertura (el mismo embed de San Francisco que usa el sitio actual).
+      'mapEmbed'   => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100939.98555140098!2d-122.5076399776751!3d37.75781499630449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan%20Francisco%2C%20California!5e0!3m2!1sen!2sus!4v1664388476810!5m2!1sen!2sus',
     ),
 
-    // Perfiles sociales oficiales (URL completas). Solo se muestran los que tengan valor.
-    // Claves admitidas: facebook, instagram, linkedin, youtube, x, google (Google Business Profile).
-    // ⚠ DEMO: '#' es un enlace de muestra que no lleva a ningún lado. Sustituir por las URL reales
-    //   (o dejar '' para ocultar el ícono) antes del lanzamiento.
+    // Perfiles oficiales del sitio actual. Solo se muestran los que tengan valor.
+    // Claves admitidas: facebook, instagram, linkedin, youtube, x, tiktok, pinterest, yelp, houzz, google.
     'social' => array_filter(array(
-      'facebook'  => '#',
-      'instagram' => '#',
-      'linkedin'  => '#',
-      'youtube'   => '#',
-      'x'         => '',
-      'google'    => '#',
+      'facebook'  => 'https://www.facebook.com/joroofinginc/',
+      'x'         => 'https://twitter.com/JORoofingInc1',
+      'youtube'   => 'https://www.youtube.com/channel/UC8kffwajiyg4dBU3yk8-JdA',
+      'tiktok'    => 'https://www.tiktok.com/@www.joroofinginc.com',
+      'pinterest' => 'https://www.pinterest.de/joroofingcompany/',
+      'yelp'      => 'https://www.yelp.com/biz/jo-roofing-san-francisco-2',
+      'houzz'     => 'https://www.houzz.com/pro/joroofinginc/__public',
+      'google'    => 'https://g.page/r/CR1GOpiRHNPXEBM/review',
+      'instagram' => '',
+      'linkedin'  => '',
     )),
 
     'privacyUrl' => pcr_url('privacy-policy'),
@@ -77,11 +138,12 @@ function pcr_site_config() {
 /**
  * Ítem del menú Services con imagen (versión 800px; foto de stock, ver inc/images.php).
  */
-function pcr_nav_item($label, $slug, $image) {
+function pcr_nav_item($label, $slug, $image, $desc = '') {
   return array(
     'label' => $label,
     'url'   => pcr_url($slug),
     'image' => pcr_img_url($image, true),
+    'desc'  => $desc,
   );
 }
 

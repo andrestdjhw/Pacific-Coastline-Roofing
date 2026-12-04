@@ -14,6 +14,7 @@ function pcr_image_map() {
     'commercial-metal'      => array('alt' => 'Ventilation units on a commercial metal roof', 'h' => 1067),
     'commercial-vent-glass' => array('alt' => 'Low-slope roof membrane with a rooftop vent beside a glass building', 'h' => 1067),
     'commercial-vents'      => array('alt' => 'Rooftop ventilation units on a commercial building', 'h' => 1200),
+    'commercial-white-roof' => array('alt' => 'Aerial view of an office building with a white low-slope roof and rooftop units', 'h' => 1165),
     'flashing'              => array('alt' => 'Roofer working on flashing details of a two-story home', 'h' => 1067),
     'house-modern'          => array('alt' => 'Modern residence with a flat roofline and pool', 'h' => 1200),
     'house-white'           => array('alt' => 'Contemporary white home under a blue sky', 'h' => 1061),
@@ -28,6 +29,14 @@ function pcr_image_map() {
     'tiles-dark'            => array('alt' => 'Pattern of dark roof tiles', 'h' => 1200),
     'tiles-plant'           => array('alt' => 'Tile roof with dormer windows and gutter line', 'h' => 1063),
     'tiles-red'             => array('alt' => 'Red tile roof with skylights against a blue sky', 'h' => 1200),
+    // Valores (About): imágenes conceptuales, sin obra de techo, para no parecer proyectos de PCR.
+    'value-honesty'         => array('alt' => 'Two people talking at a kitchen table', 'h' => 900),
+    'value-integrity'       => array('alt' => 'Hands signing a written agreement', 'h' => 2389),
+    'value-quality'         => array('alt' => 'Hand tools resting on a wood workbench', 'h' => 832),
+    'value-property'        => array('alt' => 'Covered front porch looking out on a residential street', 'h' => 1067),
+    'value-safety'          => array('alt' => 'Hard hats and work gloves hanging on hooks', 'h' => 2400),
+    'audience-managers'     => array('alt' => 'Apartment building with balconies in warm afternoon light', 'h' => 2400),
+    'audience-developers'   => array('alt' => 'Aerial view of a crew placing steel rebar on a construction site', 'h' => 1110),
   );
 }
 

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react"
 import { buildIntents, matchIntent, OPTION_LABELS } from "./chatbot/intents"
+import SocialDock, { SocialToggle } from "./SocialDock"
 
 // Asistente guiado (sin IA): responde solo con copy aprobado del brief y enlaza a las páginas del sitio.
 // No guarda conversaciones ni datos personales.
@@ -22,12 +23,20 @@ function CloseIcon({ className }) {
   )
 }
 
+// Avatar del asistente: monograma PCR oficial (window.pcrSite.logoMonogram) sobre Deep Pacific.
+function Avatar() {
+  const src = window.pcrSite && window.pcrSite.logoMonogram
+  return (
+    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-ink text-xs font-bold text-fog" aria-hidden="true">
+      {src ? <span className="pcr-mask aspect-[300/119] w-6" style={{ "--src": `url("${src}")` }} /> : "PCR"}
+    </span>
+  )
+}
+
 function BotMessage({ message }) {
   return (
     <div className="animate-hero-in flex items-end gap-2">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink text-xs font-bold text-white" aria-hidden="true">
-        PCR
-      </span>
+      <Avatar />
       <div className="max-w-[85%] space-y-3 rounded-2xl rounded-bl-md bg-surface px-4 py-3 text-sm leading-relaxed text-ink">
         <p>{message.text}</p>
         {message.links && message.links.length > 0 && (
@@ -36,11 +45,15 @@ function BotMessage({ message }) {
               <a
                 key={link.url + link.label}
                 href={link.url}
+                {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                 className={`group flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm font-semibold transition-colors ${
                   link.primary ? "bg-accent text-white hover:bg-accent-hover" : "bg-white text-ink ring-1 ring-line hover:ring-ink"
                 }`}
               >
-                {link.label}
+                <span>
+                  {link.label}
+                  {link.external && <span className="sr-only"> (opens in a new tab)</span>}
+                </span>
                 <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5">
                   <path fillRule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z" clipRule="evenodd" />
                 </svg>
@@ -64,13 +77,21 @@ function UserMessage({ message }) {
 function Typing() {
   return (
     <div className="flex items-end gap-2" aria-hidden="true">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink text-xs font-bold text-white">PCR</span>
+      <Avatar />
       <div className="flex gap-1 rounded-2xl rounded-bl-md bg-surface px-4 py-4">
         {[0, 150, 300].map(delay => (
           <span key={delay} className="h-2 w-2 animate-bounce rounded-full bg-ink-muted" style={{ animationDelay: `${delay}ms` }} />
         ))}
       </div>
     </div>
+  )
+}
+
+function PhoneIcon({ className }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={className}>
+      <path strokeLinejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" />
+    </svg>
   )
 }
 
@@ -90,6 +111,39 @@ export default function Chatbot({ site }) {
   const launcherRef = useRef(null)
   const timerRef = useRef(null)
 
+  // Posición de los botones flotantes:
+  // - lift: px que suben para no tapar la cinta de credenciales del hero, la franja de cierre de las capas… ([data-pcr-dock]) mientras está en pantalla.
+  // - pastHero: el botón de llamada aparece cuando el primer bloque de la página ya salió del viewport.
+  const [lift, setLift] = useState(0)
+  const [pastHero, setPastHero] = useState(false)
+  useEffect(() => {
+    const docks = [...document.querySelectorAll("[data-pcr-dock]")]
+    const hero = document.querySelector("#main > :first-child")
+    let frame = 0
+    const update = () => {
+      frame = 0
+      const vh = window.innerHeight
+      // Distancia base de los botones al borde inferior (bottom-24 en móvil por la barra fija, bottom-6 desde sm).
+      const base = window.innerWidth >= 640 ? 24 : 96
+      setLift(docks.reduce((max, dock) => {
+        const r = dock.getBoundingClientRect()
+        // Solo cuenta si la franja llega a la zona inferior donde están los botones (últimos ~110 px).
+        return r.bottom > vh - 110 && r.top < vh ? Math.max(max, Math.round(Math.max(0, Math.min(vh - r.top - base + 16, vh * 0.4)))) : max
+      }, 0))
+      if (hero) setPastHero(hero.getBoundingClientRect().bottom < 80)
+    }
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update) }
+    update()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    window.addEventListener("resize", onScroll)
+    return () => {
+      window.removeEventListener("scroll", onScroll)
+      window.removeEventListener("resize", onScroll)
+      cancelAnimationFrame(frame)
+    }
+  }, [])
+  const phone = site && site.contact && site.contact.phone
+
   // Mensaje de bienvenida al abrir por primera vez
   useEffect(() => {
     if (open && messages.length === 0) reply(byId.greeting)
@@ -102,10 +156,17 @@ export default function Chatbot({ site }) {
   // Burbuja de invitación tras unos segundos (una vez por sesión)
   useEffect(() => {
     if (sessionStorage.getItem("pcr-chat-teaser")) return
-    const t = setTimeout(() => {
+    let t
+    const show = () => {
+      // Si el modal de bienvenida está abierto, la burbuja espera a que se cierre (src/scripts/welcome.js)
+      if (document.documentElement.classList.contains("pcr-welcome-open")) {
+        window.addEventListener("pcr:welcome-closed", () => { t = setTimeout(show, 2500) }, { once: true })
+        return
+      }
       setShowTeaser(true)
       sessionStorage.setItem("pcr-chat-teaser", "1")
-    }, 6000)
+    }
+    t = setTimeout(show, 6000)
     return () => clearTimeout(t)
   }, [])
 
@@ -143,7 +204,7 @@ export default function Chatbot({ site }) {
   }
 
   function choose(optionId) {
-    const intent = optionId === "menu" ? { ...byId.greeting, text: "Sure! What else can I help you with?" } : byId[optionId]
+    const intent = optionId === "menu" ? { ...byId.greeting, text: "What else can I help you with?" } : byId[optionId]
     if (!intent) return
     setMessages(prev => [...prev, { from: "user", text: OPTION_LABELS[optionId] || optionId }])
     reply(intent)
@@ -159,7 +220,13 @@ export default function Chatbot({ site }) {
   }
 
   return (
-    <div className="fixed bottom-24 right-4 z-[60] flex flex-col items-end gap-3 sm:bottom-6 sm:right-6">
+    <>
+    {/* Ubicación y redes: barra fija a la izquierda, siempre visible desde md (SocialDock.js) */}
+    <SocialDock site={site} />
+    <div
+      className="fixed bottom-24 right-4 z-[60] flex flex-col items-end gap-3 transition-transform duration-300 ease-out sm:bottom-6 sm:right-6"
+      style={{ transform: lift ? `translateY(-${lift}px)` : undefined }}
+    >
       {/* Panel */}
       {open && (
         <div
@@ -169,7 +236,7 @@ export default function Chatbot({ site }) {
           className="animate-dropdown flex h-[min(36rem,calc(100vh-9rem))] w-[calc(100vw-2rem)] origin-bottom-right flex-col overflow-hidden rounded-3xl bg-white shadow-2xl shadow-ink/25 ring-1 ring-line sm:w-[24rem]"
         >
           <div className="flex items-center gap-3 bg-ink px-5 py-4 text-white">
-            <span className="relative flex h-10 w-10 items-center justify-center rounded-full bg-accent" aria-hidden="true">
+            <span className="relative flex h-10 w-10 items-center justify-center rounded-sm bg-accent" aria-hidden="true">
               <ChatIcon className="h-5 w-5" />
             </span>
             <div className="flex-1">
@@ -182,7 +249,7 @@ export default function Chatbot({ site }) {
                 setOpen(false)
                 launcherRef.current && launcherRef.current.focus()
               }}
-              className="flex h-9 w-9 items-center justify-center rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+              className="flex h-9 w-9 items-center justify-center rounded-sm text-white/80 hover:bg-white/10 hover:text-white"
             >
               <span className="sr-only">Close chat</span>
               <CloseIcon className="h-5 w-5" />
@@ -199,7 +266,7 @@ export default function Chatbot({ site }) {
                     key={id}
                     type="button"
                     onClick={() => choose(id)}
-                    className="rounded-full bg-white px-3.5 py-2 text-xs font-semibold text-ink ring-1 ring-line transition-colors hover:bg-accent-soft hover:text-accent hover:ring-accent"
+                    className="rounded-sm bg-white px-3.5 py-2 text-xs font-semibold text-ink ring-1 ring-line transition-colors hover:bg-accent-soft hover:text-accent hover:ring-accent"
                   >
                     {OPTION_LABELS[id] || id}
                   </button>
@@ -219,9 +286,9 @@ export default function Chatbot({ site }) {
               value={input}
               onChange={e => setInput(e.target.value)}
               placeholder="Type your question…"
-              className="flex-1 rounded-full bg-surface px-4 py-2.5 text-sm text-ink ring-1 ring-inset ring-line placeholder:text-ink-muted/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-accent"
+              className="flex-1 rounded-sm bg-surface px-4 py-2.5 text-sm text-ink ring-1 ring-inset ring-line placeholder:text-ink-muted/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-accent"
             />
-            <button type="submit" disabled={!input.trim()} className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent text-white transition-colors hover:bg-accent-hover disabled:opacity-40">
+            <button type="submit" disabled={!input.trim()} className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-accent text-white transition-colors hover:bg-accent-hover disabled:opacity-40">
               <span className="sr-only">Send</span>
               <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4">
                 <path d="M3.1 2.3a.75.75 0 0 0-.98.95l2.04 6H11a.75.75 0 0 1 0 1.5H4.16l-2.04 6a.75.75 0 0 0 .98.95l15-7a.75.75 0 0 0 0-1.36l-15-7Z" />
@@ -242,18 +309,38 @@ export default function Chatbot({ site }) {
         </button>
       )}
 
+      {/* Móvil: ubicación y redes en un botón desplegable sobre el chat (en md+ van en la barra izquierda) */}
+      {!open && <SocialToggle site={site} />}
+
+      <div className="flex items-center gap-3">
+      {/* Llamada flotante: solo después del hero y en sm+ (en móvil ya existe la barra inferior con "Call") */}
+      {phone && !open && (
+        <a
+          href={`tel:+1${phone.replace(/\D/g, "")}`}
+          aria-hidden={!pastHero}
+          tabIndex={pastHero ? undefined : -1}
+          className={`hidden h-14 items-center gap-3 bg-ink px-5 font-mono text-sm text-fog shadow-lg shadow-ink/20 ring-1 ring-fog/20 transition-all duration-300 hover:bg-ink/90 sm:flex ${pastHero ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`}
+        >
+          <PhoneIcon className="h-5 w-5 text-bridge" />
+          <span className="sr-only">Call </span>
+          <span>{phone}</span>
+        </a>
+      )}
+
       {/* Botón flotante */}
       <button
         ref={launcherRef}
         type="button"
         aria-expanded={open}
         onClick={() => setOpen(!open)}
-        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-xl shadow-accent/30 transition-all duration-300 hover:scale-105 hover:bg-accent-hover"
+        className="group relative flex h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover"
       >
         <span className="sr-only">{open ? "Close chat" : "Open chat assistant"}</span>
-        {!open && showTeaser && <span className="absolute inset-0 animate-ping rounded-full bg-accent opacity-20 motion-reduce:hidden" aria-hidden="true" />}
+        {!open && showTeaser && <span className="absolute inset-0 animate-ping rounded-sm bg-accent opacity-20 motion-reduce:hidden" aria-hidden="true" />}
         {open ? <CloseIcon className="h-6 w-6" /> : <ChatIcon className="h-6 w-6" />}
       </button>
+      </div>
     </div>
+    </>
   )
 }

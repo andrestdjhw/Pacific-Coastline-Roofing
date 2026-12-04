@@ -30,7 +30,7 @@ $articles = new WP_Query(array(
   <?php if ($articles->have_posts()) : ?>
     <section class="bg-surface">
       <div class="mx-auto max-w-7xl px-6 py-16 md:py-24">
-        <h2 class="text-3xl font-extrabold tracking-tight text-ink md:text-4xl">Articles</h2>
+        <h2 class="text-3xl font-bold tracking-tight text-ink md:text-4xl">Articles</h2>
         <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           <?php while ($articles->have_posts()) : $articles->the_post(); ?>
             <article class="group relative flex flex-col rounded-3xl bg-white p-8 shadow-sm ring-1 ring-line transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-ink/10" data-reveal="up">
@@ -46,8 +46,8 @@ $articles = new WP_Query(array(
   <?php
   get_template_part('template-parts/cta', null, array(
     'ctas' => array(
-      array('label' => 'Request an Estimate', 'url' => pcr_url('contact')),
-      array('label' => 'Roofing Services', 'url' => pcr_url('roofing-services'), 'variant' => 'secondary'),
+      array('label' => 'Schedule an inspection', 'url' => pcr_url('contact')),
+      array('label' => 'Read the Blog', 'url' => pcr_url('blog'), 'variant' => 'secondary'),
     ),
   ));
   ?>
