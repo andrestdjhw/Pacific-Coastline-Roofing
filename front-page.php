@@ -24,9 +24,14 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
   <!-- 5.3 Dos puertas: Residential / Commercial (CLAUDE_PCR.md §5.3).
        Tarjetas altas de foto completa con el texto encima (referencia: premium.828marketingsolutions.com, "Solutions by project type").
        Toda la tarjeta es el enlace. Hover: la foto se acerca 3 %, la línea con muescas se extiende y la flecha avanza. -->
-  <section class="bg-white" aria-label="Residential and commercial roofing">
+  <section class="bg-white" aria-labelledby="services-title">
     <div class="mx-auto max-w-7xl px-6 py-20 md:py-28">
-      <ul class="grid gap-4 md:grid-cols-2 md:gap-6">
+      <!-- Encabezado de la sección (mismo patrón que "how we work"); las tarjetas quedan como H3 debajo -->
+      <div class="max-w-3xl" data-reveal="up">
+        <p class="font-mono text-sm text-accent">residential and commercial</p>
+        <h2 id="services-title" class="mt-4 w-fit text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Our Services'); ?><span class="notched-line mt-4 w-full" data-draw aria-hidden="true"></span></h2>
+      </div>
+      <ul class="mt-14 grid gap-4 md:grid-cols-2 md:gap-6">
         <?php
         $doors = array(
           array('label' => 'residential', 'photo' => 29, 'title' => 'Your home, covered.', 'body' => 'Never think about your roof again. Every layer documented, every decision explained.', 'link' => 'Residential roofing', 'url' => pcr_url('residential-roofing'), 'extra' => array('label' => 'Explore all services', 'url' => pcr_url('roofing-services'))),
