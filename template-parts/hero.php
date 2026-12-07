@@ -15,15 +15,15 @@ $large = $a['size'] === 'large';
   <div class="absolute inset-0 -z-10" aria-hidden="true" data-hero-bg>
     <?php if ($media_id || $a['photo'] || $a['image']) : ?>
       <?php echo $media_id
-        ? wp_get_attachment_image($media_id, 'full', false, array('class' => trim('h-full w-full object-cover grayscale-[0.3] animate-hero-zoom ' . $a['position']), 'sizes' => '100vw', 'loading' => 'eager', 'fetchpriority' => 'high', 'decoding' => 'async', 'alt' => ''))
+        ? wp_get_attachment_image($media_id, 'full', false, array('class' => trim('h-full w-full object-cover grayscale-[0.3] animate-hero-zoom ' . $a['position']), 'sizes' => '100vw', 'loading' => 'eager', 'fetchpriority' => 'high', 'decoding' => 'async'))
         : ($a['photo']
-        ? pcr_photo($a['photo'], array('class' => 'h-full w-full object-cover grayscale-[0.4] animate-hero-zoom', 'sizes' => '100vw', 'eager' => true, 'alt' => ''))
-        : pcr_img($a['image'], array('class' => 'h-full w-full object-cover grayscale-[0.3] animate-hero-zoom', 'sizes' => '100vw', 'eager' => true, 'alt' => ''))); ?>
+        ? pcr_photo($a['photo'], array('class' => 'h-full w-full object-cover grayscale-[0.4] animate-hero-zoom', 'sizes' => '100vw', 'eager' => true))
+        : pcr_img($a['image'], array('class' => 'h-full w-full object-cover grayscale-[0.3] animate-hero-zoom', 'sizes' => '100vw', 'eager' => true))); ?>
       <div class="absolute inset-0 bg-ink/55"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/70 to-ink/20"></div>
       <div class="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent"></div>
     <?php else : ?>
-      <?php echo pcr_img('tiles-dark', array('class' => 'h-full w-full object-cover opacity-15 animate-hero-zoom', 'sizes' => '100vw', 'eager' => true, 'alt' => '')); ?>
+      <?php echo pcr_img('tiles-dark', array('class' => 'h-full w-full object-cover opacity-15 animate-hero-zoom', 'sizes' => '100vw', 'eager' => true)); ?>
       <div class="absolute inset-0 bg-gradient-to-br from-ink via-ink/95 to-ink/80"></div>
     <?php endif; ?>
   </div>

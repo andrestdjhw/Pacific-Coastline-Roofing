@@ -34,7 +34,7 @@ get_header(); ?>
   <section class="is-dark relative isolate overflow-hidden bg-ink text-fog">
     <div class="absolute inset-0 -z-10" aria-hidden="true">
       <?php $sf = pcr_media_id('bay-bridge-san-francisco-skyline'); ?>
-      <?php if ($sf) echo wp_get_attachment_image($sf, 'full', false, array('class' => 'h-full w-full object-cover object-[65%_50%] grayscale-[0.3]', 'sizes' => '100vw', 'loading' => 'lazy', 'decoding' => 'async', 'alt' => '')); ?>
+      <?php if ($sf) echo wp_get_attachment_image($sf, 'full', false, array('class' => 'h-full w-full object-cover object-[65%_50%] grayscale-[0.3]', 'sizes' => '100vw', 'loading' => 'lazy', 'decoding' => 'async')); ?>
       <div class="absolute inset-0 bg-ink/70"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/75 to-ink/30"></div>
       <!-- Fundido abajo: la sección siguiente (Roof Record) también es Deep Pacific -->
@@ -61,6 +61,13 @@ get_header(); ?>
   <?php
   get_template_part('template-parts/roof-record');
   get_template_part('template-parts/form-map');
+
+  // Auditoría (punto 7): Safety & Quality no tenía ningún enlace interno.
+  get_template_part('template-parts/related-links', null, array('links' => array(
+    array('label' => 'Safety & Quality', 'url' => pcr_url('quality-and-safety')),
+    array('label' => 'About Us', 'url' => pcr_url('about')),
+    array('label' => 'Projects', 'url' => pcr_url('projects')),
+  )));
   ?>
 </main>
 

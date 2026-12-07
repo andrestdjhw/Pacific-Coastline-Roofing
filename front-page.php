@@ -72,9 +72,9 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
         // Fotos del proyecto de techo plano que Juan mandó por WhatsApp (1600 px, más nítidas que las de la galería).
         // 'photo' queda de respaldo si el adjunto no está en la biblioteca de medios (p. ej. en producción sin migrar).
         $moments = array(
-          array('title' => 'Protect it.', 'body' => 'Your property gets covered before your roof gets opened. Gardens, walkways and facades first. Neighbors get a note.', 'media' => 'IMG_3362.jpg', 'photo' => 3, 'alt' => 'New flat roof sealed with metal flashing along the wall of the house, San Francisco'),
-          array('title' => 'Explain it.', 'body' => 'We’ll tell you what your roof needs. And what it doesn’t. Every decision in writing, every layer photographed.', 'media' => 'IMG_3367.jpg', 'photo' => 272, 'alt' => 'Vent pipe sealed into the membrane of a new flat roof'),
-          array('title' => 'Leave it better.', 'body' => 'We don’t leave until the site is cleaner than we found it. Magnetic sweep every afternoon. Final walkthrough with you.', 'media' => 'IMG_3372.jpg', 'photo' => 273, 'alt' => 'Finished flat roof, clean and clear of debris, overlooking a San Francisco neighborhood'),
+          array('title' => 'Protect it.', 'body' => 'Your property gets covered before your roof gets opened. Gardens, walkways and facades first. Neighbors get a note.', 'media' => 'IMG_3362.', 'photo' => 3, 'alt' => 'New flat roof sealed with metal flashing along the wall of the house, San Francisco'),
+          array('title' => 'Explain it.', 'body' => 'We’ll tell you what your roof needs. And what it doesn’t. Every decision in writing, every layer photographed.', 'media' => 'IMG_3367.', 'photo' => 272, 'alt' => 'Vent pipe sealed into the membrane of a new flat roof'),
+          array('title' => 'Leave it better.', 'body' => 'We don’t leave until the site is cleaner than we found it. Magnetic sweep every afternoon. Final walkthrough with you.', 'media' => 'IMG_3372.', 'photo' => 273, 'alt' => 'Finished flat roof, clean and clear of debris, overlooking a San Francisco neighborhood'),
         );
         foreach ($moments as $i => $m) : ?>
           <div data-reveal="up" style="--d: <?php echo 120 * $i; ?>ms">
@@ -103,7 +103,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
           <p class="font-mono text-sm text-accent">projects</p>
           <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Judge us by what we leave.'); ?></h2>
         </div>
-        <a href="<?php echo esc_url(pcr_url('projects')); ?>" class="font-mono text-sm font-medium text-accent hover:text-accent-hover">→ View all projects</a>
+        <a href="<?php echo esc_url(pcr_url('projects')); ?>" class="inline-block py-1 font-mono text-sm font-medium text-accent hover:text-accent-hover">→ View all projects</a>
       </div>
       <?php
       $projects = get_posts(array('post_type' => 'pcr_project', 'numberposts' => 6, 'fields' => 'ids'));
@@ -207,7 +207,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
     <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Same family. Same crew. A new name.'); ?></h2>
     <p class="mt-6 leading-relaxed text-ink-muted">Juan Osorio started in the roofing trade in 2006 and opened his own company, J.O. Roofing, in 2022. It grew the way it still grows: one satisfied customer telling the next. J.O. Roofing is now Pacific Coastline Roofing. New name, same owner, same crews.</p>
     <p class="mt-6 border-t border-ink/15 pt-4 font-mono text-sm text-ink">juan osorio <span class="text-ink-muted">· founder, project lead</span></p>
-    <a href="<?php echo esc_url(pcr_url('about')); ?>" class="mt-6 inline-flex font-mono text-sm font-medium text-accent hover:text-accent-hover">→ Read our story</a>
+    <a href="<?php echo esc_url(pcr_url('about')); ?>" class="mt-6 inline-flex py-1 font-mono text-sm font-medium text-accent hover:text-accent-hover">→ Read our story</a>
   <?php
   get_template_part('template-parts/split', null, array(
     'media'   => pcr_photo(71, array('class' => 'absolute inset-0 h-full w-full object-cover grayscale-[0.2] transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]', 'sizes' => '(min-width: 1024px) 50vw, 100vw', 'alt' => 'Crew installing a roof in the San Francisco Bay Area')),
@@ -220,8 +220,8 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
   // Preguntas frecuentes: respuestas basadas solo en lo que el sitio ya promete (sin plazos, precios ni garantías sin validar).
   get_template_part('template-parts/faq', null, array(
     'title'  => 'Questions before you call',
-    // Skyline de San Francisco (biblioteca de medios) como fondo, igual que en las páginas de servicio
-    'media'  => 'san-francisco-skyline-2026-09',
+    // Foto real de la galería como fondo, igual que en las páginas de servicio (antes skyline de stock; auditoría, punto 10)
+    'media'  => 'pcr-project-390.webp',
     'tone'   => 'default',
     'class'  => 'border-t border-ink/10',
     'schema' => true,
@@ -251,7 +251,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
         <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
           <?php pcr_render_ctas(array(array('label' => 'Schedule an inspection', 'url' => pcr_url('contact'))), false, 'mt-0'); ?>
           <?php if ($tel) : ?>
-            <p class="font-mono text-sm text-ink-muted">or call <a href="<?php echo esc_url($tel); ?>" class="font-medium text-ink hover:text-accent"><?php echo esc_html($c['phone']); ?></a></p>
+            <p class="font-mono text-sm text-ink-muted">or call <a href="<?php echo esc_url($tel); ?>" class="inline-block py-1 font-medium text-ink hover:text-accent"><?php echo esc_html($c['phone']); ?></a></p>
           <?php endif; ?>
         </div>
       </div>

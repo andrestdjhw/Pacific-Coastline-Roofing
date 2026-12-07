@@ -19,7 +19,7 @@ $tag = $a['title'] ? 'h3' : 'h2';
   <?php if ($dark) : ?>
     <!-- Foto de fondo (biblioteca de medios) con velo para que el texto se lea -->
     <div class="absolute inset-0 -z-10" aria-hidden="true" data-no-motion>
-      <?php echo wp_get_attachment_image($media_id, 'full', false, array('class' => 'h-full w-full object-cover object-[50%_60%] grayscale-[0.2]', 'sizes' => '100vw', 'loading' => 'lazy', 'decoding' => 'async', 'alt' => '')); ?>
+      <?php echo wp_get_attachment_image($media_id, 'full', false, array('class' => 'h-full w-full object-cover object-[50%_60%] grayscale-[0.2]', 'sizes' => '100vw', 'loading' => 'lazy', 'decoding' => 'async')); ?>
       <div class="absolute inset-0 bg-ink/60"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-ink/60 via-ink/45 to-ink/70"></div>
       <div class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink/70 to-transparent"></div>

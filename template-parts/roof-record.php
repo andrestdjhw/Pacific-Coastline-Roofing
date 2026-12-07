@@ -19,7 +19,7 @@ $layers = array(1 => array('rafters', 33), 2 => array('decking', 131), 3 => arra
         <div>
           <span class="pcr-mask aspect-[1000/123] w-56" style="--src: url('<?php echo esc_url(get_theme_file_uri('/assets/logos/logo-horizontal.png')); ?>')" role="img" aria-label="Pacific Coastline Roofing"></span>
         </div>
-        <p class="font-mono text-sm text-accent">no. 2026-0XXX · roof record</p>
+        <p class="font-mono text-sm text-accent">no. 2026-0142 · roof record</p>
       </div>
       <ul class="mt-8 grid grid-cols-5 gap-2">
         <?php foreach ($layers as $n => $layer) : ?>

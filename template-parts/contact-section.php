@@ -20,7 +20,7 @@ $anim_class = $a['animate_on_load'] ? 'animate-hero-in' : '';
 ?>
 <section id="estimate" class="is-dark relative isolate scroll-mt-24 overflow-hidden bg-ink text-white">
   <div class="absolute inset-0 -z-10" aria-hidden="true">
-    <?php echo pcr_img($a['image'], array('class' => 'h-full w-full object-cover opacity-30' . ($a['animate_on_load'] ? ' animate-hero-zoom' : ''), 'sizes' => '100vw', 'eager' => $a['animate_on_load'], 'alt' => '')); ?>
+    <?php echo pcr_img($a['image'], array('class' => 'h-full w-full object-cover opacity-30' . ($a['animate_on_load'] ? ' animate-hero-zoom' : ''), 'sizes' => '100vw', 'eager' => $a['animate_on_load'])); ?>
     <div class="absolute inset-0 bg-gradient-to-br from-ink via-ink/90 to-ink/70"></div>
   </div>
 

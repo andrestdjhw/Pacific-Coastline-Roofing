@@ -43,7 +43,7 @@ $layers = array(
         <div class="absolute inset-0 hidden lg:block" aria-hidden="true">
           <?php foreach ($layers as $n => $layer) : ?>
             <div class="pcr-stage-photo absolute inset-0" data-stage-photo="<?php echo $n; ?>">
-              <?php echo pcr_photo($layer['photo'], array('class' => 'h-full w-full object-cover grayscale-[0.35]', 'sizes' => '(min-width: 1024px) 55vw, 100vw', 'alt' => '')); ?>
+              <?php echo pcr_photo($layer['photo'], array('class' => 'h-full w-full object-cover grayscale-[0.35]', 'sizes' => '(min-width: 1024px) 55vw, 100vw')); ?>
             </div>
           <?php endforeach; ?>
           <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-ink/30"></div>
@@ -123,7 +123,7 @@ $layers = array(
   <div class="bg-bridge/95 text-ink" data-pcr-dock>
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-8">
       <p class="font-display text-2xl font-bold uppercase md:text-3xl">Nothing hidden overhead.</p>
-      <a href="<?php echo esc_url(pcr_url('our-process')); ?>" class="font-mono text-sm font-medium underline-offset-4 hover:underline">→ See how we work</a>
+      <a href="<?php echo esc_url(pcr_url('our-process')); ?>" class="inline-block py-1 font-mono text-sm font-medium underline-offset-4 hover:underline">→ See how we work</a>
     </div>
   </div>
 </section>

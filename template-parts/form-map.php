@@ -56,7 +56,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
             <tr><th scope="row">office</th><td><?php if (!empty($c['addressUrl'])) : ?><a class="hover:text-accent" href="<?php echo esc_url($c['addressUrl']); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($c['address']); ?><span class="sr-only"> (opens in a new tab)</span></a><?php else : echo esc_html($c['address']); endif; ?></td></tr>
           <?php endif; ?>
           <?php if ($tel) : ?>
-            <tr><th scope="row">phone</th><td><a class="hover:text-accent" href="<?php echo esc_attr($tel); ?>"><?php echo esc_html($c['phone']); ?></a></td></tr>
+            <tr><th scope="row">phone</th><td><a class="inline-block py-1 hover:text-accent" href="<?php echo esc_attr($tel); ?>"><?php echo esc_html($c['phone']); ?></a></td></tr>
           <?php endif; ?>
           <?php if (!empty($c['hours'])) : ?>
             <tr><th scope="row">hours</th><td><?php echo esc_html($c['hours']); ?></td></tr>

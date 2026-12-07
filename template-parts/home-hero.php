@@ -17,8 +17,8 @@ $promises = array(
     <?php
     // Foto del proyecto de techo plano que mandó Juan (vista a las colinas del Bay Area, cielo nublado: CLAUDE_PCR.md §5.1).
     // Si no está en la biblioteca, se usa la foto 158 de la galería.
-    $hero_opts = array('class' => 'h-full w-full object-cover grayscale-[0.5] animate-hero-zoom pcr-hero-photo', 'sizes' => '100vw', 'eager' => true, 'alt' => '');
-    echo pcr_media_id('IMG_3358.jpg') ? pcr_media_img('IMG_3358.jpg', $hero_opts) : pcr_photo(158, $hero_opts);
+    $hero_opts = array('class' => 'h-full w-full object-cover grayscale-[0.5] animate-hero-zoom pcr-hero-photo', 'sizes' => '100vw', 'eager' => true);
+    echo pcr_media_id('IMG_3358.') ? pcr_media_img('IMG_3358.', $hero_opts) : pcr_photo(158, $hero_opts);
     ?>
     <div class="absolute inset-0 bg-ink/65"></div>
     <div class="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/40 to-transparent"></div>
@@ -70,7 +70,7 @@ $promises = array(
     ob_start(); ?>
     <ul class="pcr-marquee-group flex shrink-0 items-center"<?php echo $a; ?>>
       <?php for ($r = 0; $r < 3; $r++) : ?>
-        <li class="px-8"><a href="https://www.diamondcertified.org/report/jo-roofing-inc/" target="_blank" rel="noopener noreferrer" class="hover:text-accent"<?php echo $tab; ?>><span class="text-accent">Diamond Certified</span> · 5.0 · 35 verified customer surveys<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li class="px-8"><a href="https://www.diamondcertified.org/report/jo-roofing-inc/" target="_blank" rel="noopener noreferrer" class="inline-block py-1 hover:text-accent"<?php echo $tab; ?>><span class="text-accent">Diamond Certified</span> · 5.0 · 35 verified customer surveys<span class="sr-only"> (opens in a new tab)</span></a></li>
         <li class="text-accent" aria-hidden="true">/</li>
         <?php if (!empty($c['license'])) : ?>
           <li class="px-8"><?php echo esc_html($c['license']); ?></li>

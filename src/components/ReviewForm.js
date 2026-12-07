@@ -88,7 +88,7 @@ export default function ReviewForm({ site }) {
       </div>
 
       <label className="flex items-start gap-3 pt-1 text-xs text-ink-muted">
-        <input type="checkbox" name="consent" value="1" required className="mt-0.5 h-4 w-4 accent-accent" />
+        <input type="checkbox" name="consent" value="1" required className="h-6 w-6 shrink-0 accent-accent" />
         <span>I allow {site.name} to publish my review and first name on this website.</span>
       </label>
 

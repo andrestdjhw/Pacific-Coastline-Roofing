@@ -33,6 +33,13 @@ export default function Navbar({ site }) {
   const [openDropdown, setOpenDropdown] = useState(null)
   const [scrolled, setScrolled] = useState(false)
   const [overHero, setOverHero] = useState(false)
+  // Estado del chat (Chatbot.js) para el botón de la barra fija en móvil
+  const [chatOpen, setChatOpen] = useState(false)
+  useEffect(() => {
+    const onState = e => setChatOpen(!!(e.detail && e.detail.open))
+    window.addEventListener("pcr:chat-state", onState)
+    return () => window.removeEventListener("pcr:chat-state", onState)
+  }, [])
   const navRef = useRef(null)
   const hoverTimer = useRef(0)
   // Mega menú: se abre al pasar el cursor (con una pausa corta al salir) y también con clic o teclado.
@@ -270,19 +277,33 @@ export default function Navbar({ site }) {
         </div>
       </header>
 
-      {/* Barra fija en móvil: llamada + inspección (CLAUDE_PCR.md §11). El Footer reserva su altura. */}
+      {/* Barra fija en móvil: llamada + inspección (CLAUDE_PCR.md §11) + chat (auditoría, punto 21: el botón
+          flotante del chat tapaba contenido justo encima de esta barra). El Footer reserva su altura. */}
       {!mobileOpen && (phone || (cta && !onContactPage)) && (
-        <div className="fixed inset-x-0 bottom-0 z-40 grid grid-flow-col gap-2 border-t border-white/10 bg-ink p-3 sm:hidden">
+        <div className="fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-white/10 bg-ink p-3 sm:hidden">
           {phone && (
-            <a href={tel(phone)} className="flex items-center justify-center gap-2 px-4 py-3.5 font-mono text-sm font-medium text-fog ring-1 ring-inset ring-fog/30">
+            <a href={tel(phone)} className="flex flex-1 items-center justify-center gap-2 px-4 py-3.5 font-mono text-sm font-medium text-fog ring-1 ring-inset ring-fog/30">
               <PhoneIcon /> Call
             </a>
           )}
           {cta && !onContactPage && (
-            <a href={cta.url} className="flex items-center justify-center gap-2 bg-accent px-4 py-3.5 font-mono text-sm font-medium text-fog">
+            <a href={cta.url} className="flex flex-[2] items-center justify-center gap-2 bg-accent px-4 py-3.5 font-mono text-sm font-medium text-fog">
               {cta.label}
             </a>
           )}
+          <button
+            type="button"
+            aria-expanded={chatOpen}
+            onClick={() => window.dispatchEvent(new CustomEvent("pcr:toggle-chat"))}
+            className="flex w-12 items-center justify-center text-fog ring-1 ring-inset ring-fog/30"
+          >
+            <span className="sr-only">{chatOpen ? "Close chat" : "Open chat assistant"}</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-5 w-5">
+              {chatOpen
+                ? <path strokeLinecap="round" d="M6 6l12 12M18 6 6 18" />
+                : <path strokeLinecap="round" strokeLinejoin="round" d="M8 10h8M8 14h5m-9 6 3-3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13Z" />}
+            </svg>
+          </button>
         </div>
       )}
     </>

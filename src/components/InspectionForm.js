@@ -72,7 +72,7 @@ export default function InspectionForm({ site }) {
         <textarea id="insp-details" name="details" rows="2" required className={inputClass} />
       </div>
       <label className="pcr-consent flex items-start gap-3 pt-1 text-xs text-ink-muted">
-        <input type="checkbox" name="consent" value="1" required className="mt-0.5 h-4 w-4 accent-accent" />
+        <input type="checkbox" name="consent" value="1" required className="h-6 w-6 shrink-0 accent-accent" />
         <span>
           I agree to be contacted about my request. <a href={site.privacyUrl} className="underline hover:text-accent">Privacy Policy</a>
         </span>

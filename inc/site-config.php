@@ -68,19 +68,21 @@ function pcr_site_config() {
       array('title' => 'Company', 'links' => array(
         array('label' => 'About', 'url' => pcr_url('about')),
         array('label' => 'How We Work', 'url' => pcr_url('our-process')),
+        array('label' => 'Safety & Quality', 'url' => pcr_url('quality-and-safety')),
         array('label' => 'Projects', 'url' => pcr_url('projects')),
         array('label' => 'Service Areas', 'url' => pcr_url('service-areas')),
         array('label' => 'Contact', 'url' => pcr_url('contact')),
       )),
-      array('title' => 'Resources', 'links' => array(
+      array('title' => 'Resources', 'links' => array_values(array_filter(array(
         array('label' => 'Resources & FAQs', 'url' => pcr_url('resources')),
-        array('label' => 'Blog', 'url' => pcr_url('blog')),
+        // Auditoría (punto 3): el Blog solo se enlaza cuando tiene artículos (pcr_blog_ready()).
+        pcr_blog_ready() ? array('label' => 'Blog', 'url' => pcr_url('blog')) : null,
         array('label' => 'Leave a review', 'url' => 'https://g.page/r/CR1GOpiRHNPXEBM/review', 'external' => true),
         array('label' => 'Privacy Policy', 'url' => pcr_url('privacy-policy')),
         array('label' => 'Terms and Conditions', 'url' => pcr_url('terms-and-conditions')),
         // Abre el panel de template-parts/cookie-settings.php (src/scripts/consent.js)
         array('label' => 'Cookie Settings', 'url' => '#cookie-settings', 'action' => 'cookie-settings'),
-      )),
+      )))),
     ),
 
     // Datos de contacto tomados del sitio actual (joroofinginc.com, revisado 2026-12-03).
@@ -94,11 +96,10 @@ function pcr_site_config() {
       'phones'     => array(
         array('label' => '', 'number' => '(415) 629-8604'),
       ),
-      // Líneas secundarias: solo en la página de Contact (template-parts/contact-details.php).
-      'phonesSecondary' => array(
-        array('label' => 'Office', 'number' => '(415) 715-4042'),
-        array('label' => 'Yelp line', 'number' => '(415) 368-8942'),
-      ),
+      // Auditoría de Eunice (2026-12-07, punto 5): un solo número público para no confundir ni dividir el NAP.
+      // Las líneas del sitio anterior quedan aquí por si el cliente pide volver a mostrarlas en Contact:
+      //   Office (415) 715-4042 · Yelp line (415) 368-8942 (etiqueta interna, no mostrar así).
+      'phonesSecondary' => array(),
       'email'      => 'info@joroofinginc.com',
       // Dirección del encabezado del sitio actual. El sitio también lista 197 Desmond St, San Francisco, CA 94134.
       'address'    => '1059 Santa Clara Ave, Alameda, CA 94501',

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react"
 import { buildIntents, matchIntent, OPTION_LABELS } from "./chatbot/intents"
-import SocialDock, { SocialToggle } from "./SocialDock"
+import SocialDock from "./SocialDock"
 
 // Asistente guiado (sin IA): responde solo con copy aprobado del brief y enlaza a las páginas del sitio.
 // No guarda conversaciones ni datos personales.
@@ -170,6 +170,17 @@ export default function Chatbot({ site }) {
     return () => clearTimeout(t)
   }, [])
 
+  // Móvil (auditoría de Eunice 2026-12-07, punto 21): el botón del chat vive en la barra fija de Navbar.js,
+  // que abre y cierra con "pcr:toggle-chat"; aquí se avisa el estado para su aria-expanded.
+  useEffect(() => {
+    const toggle = () => setOpen(o => !o)
+    window.addEventListener("pcr:toggle-chat", toggle)
+    return () => window.removeEventListener("pcr:toggle-chat", toggle)
+  }, [])
+  useEffect(() => {
+    window.dispatchEvent(new CustomEvent("pcr:chat-state", { detail: { open } }))
+  }, [open])
+
   // Escape cierra y devuelve el foco al botón
   useEffect(() => {
     function onKey(e) {
@@ -303,14 +314,14 @@ export default function Chatbot({ site }) {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="animate-hero-in max-w-60 rounded-2xl rounded-br-md bg-white px-4 py-3 text-left text-sm font-medium text-ink shadow-xl shadow-ink/15 ring-1 ring-line"
+          className="animate-hero-in hidden max-w-60 rounded-2xl rounded-br-md bg-white px-4 py-3 text-left text-sm font-medium text-ink shadow-xl shadow-ink/15 ring-1 ring-line sm:block"
         >
           Have a question about your roof? I can help you find the right page.
         </button>
       )}
 
-      {/* Móvil: ubicación y redes en un botón desplegable sobre el chat (en md+ van en la barra izquierda) */}
-      {!open && <SocialToggle site={site} />}
+      {/* Móvil: ya no flota nada sobre el contenido (auditoría, punto 21). Ubicación y redes están en la barra
+          superior y el chat se abre desde la barra fija inferior. SocialToggle queda en SocialDock.js por si se retoma. */}
 
       <div className="flex items-center gap-3">
       {/* Llamada flotante: solo después del hero y en sm+ (en móvil ya existe la barra inferior con "Call") */}
@@ -333,7 +344,7 @@ export default function Chatbot({ site }) {
         type="button"
         aria-expanded={open}
         onClick={() => setOpen(!open)}
-        className="group relative flex h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover"
+        className="group relative hidden h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover"
       >
         <span className="sr-only">{open ? "Close chat" : "Open chat assistant"}</span>
         {!open && showTeaser && <span className="absolute inset-0 animate-ping rounded-sm bg-accent opacity-20 motion-reduce:hidden" aria-hidden="true" />}

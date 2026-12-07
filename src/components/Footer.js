@@ -12,8 +12,8 @@ export default function Footer({ site }) {
   const tel = phone => `tel:+1${phone.replace(/\D/g, "")}`
 
   const rows = [
-    contact.phone && { label: "phone", value: <a href={tel(contact.phone)} className="hover:text-white">{contact.phone}</a> },
-    contact.email && { label: "email", value: <a href={`mailto:${contact.email}`} className="break-all hover:text-white">{contact.email}</a> },
+    contact.phone && { label: "phone", value: <a href={tel(contact.phone)} className="inline-block py-1 hover:text-white">{contact.phone}</a> },
+    contact.email && { label: "email", value: <a href={`mailto:${contact.email}`} className="inline-block break-all py-1 hover:text-white">{contact.email}</a> },
     contact.address && { label: "office", value: contact.address },
     contact.hours && { label: "hours", value: contact.hours },
     contact.license && { label: "license", value: contact.bonded ? `${contact.license} · ${contact.bonded}` : contact.license }
@@ -76,13 +76,13 @@ export default function Footer({ site }) {
           {columns.map(col => (
             <div key={col.title}>
               <h2 className="font-mono text-sm font-medium normal-case text-bridge" style={{ fontStretch: "100%" }}>{col.title.toLowerCase()}</h2>
-              <ul className="mt-5 space-y-3 text-sm">
+              <ul className="mt-4 space-y-1 text-sm">
                 {col.links.map(link => (
                   <li key={link.label}>
                     {link.action === "cookie-settings" ? (
-                      <button type="button" data-cookie-settings className="text-left text-fog/75 transition-colors hover:text-white">{link.label}</button>
+                      <button type="button" data-cookie-settings className="inline-block py-1 text-left text-fog/75 transition-colors hover:text-white">{link.label}</button>
                     ) : (
-                    <a href={link.url} {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="text-fog/75 transition-colors hover:text-white">
+                    <a href={link.url} {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="inline-block py-1 text-fog/75 transition-colors hover:text-white">
                       {link.label}
                       {link.external && <span className="sr-only"> (opens in a new tab)</span>}
                     </a>

@@ -21,7 +21,7 @@ get_header(); ?>
     array('Metal Roofing', 'Metal roofing configurations that may suit different architectural and project requirements.', 'metal-roofing', 'metal-seam', 'pcr-project-151.webp'),
     array('Tile Roofing', 'A material option with distinctive profiles and structural considerations.', 'tile-roofing', 'tiles-brown', 'pcr-project-070.webp'),
     array('TPO Roofing', 'A membrane system commonly associated with low-slope roofing applications.', 'tpo-roofing', 'commercial-vent-glass', 'pcr-project-013.webp'),
-    array('Flat Roofing', 'Roofing approaches for low-slope buildings, with attention to drainage and system details.', 'flat-roofing', 'commercial-vents', 'IMG_3358.jpg'),
+    array('Flat Roofing', 'Roofing approaches for low-slope buildings, with attention to drainage and system details.', 'flat-roofing', 'commercial-vents', 'IMG_3358.'),
   );
 
   get_template_part('template-parts/cards', null, array(

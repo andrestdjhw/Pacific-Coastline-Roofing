@@ -69,3 +69,17 @@ function pcr_img($key, $opts = array()) {
     $o['eager'] ? 'fetchpriority="high"' : 'loading="lazy"'
   );
 }
+
+/**
+ * Las fotos JPG que se suban generan sus tamaños en WebP (auditoría de Eunice 2026-12-07, punto 11).
+ * Para el archivo original ver bin/convert-jpg-to-webp.php.
+ */
+add_filter('image_editor_output_format', function ($formats) {
+  $formats['image/jpeg'] = 'image/webp';
+  return $formats;
+});
+
+// Calidad de los tamaños WebP que genera WordPress (por defecto 86, demasiado pesado para fotos con mucha textura).
+add_filter('wp_editor_set_quality', function ($quality, $mime) {
+  return $mime === 'image/webp' ? 75 : $quality;
+}, 10, 2);

@@ -74,7 +74,7 @@ export default function Topbar({ site, hidden }) {
 
   // Solo la calle (lo que va antes de la primera coma de la dirección)
   const street = (contact.address || "").split(",")[0].trim()
-  const linkClass = "inline-flex items-center gap-2 text-fog/80 transition-colors hover:text-white"
+  const linkClass = "inline-flex min-h-6 min-w-6 items-center justify-center gap-2 text-fog/80 transition-colors hover:text-white"
 
   return (
     // Se colapsa al hacer scroll para no ocupar espacio en la barra fija

@@ -1,7 +1,7 @@
 <?php
 /**
  * About Us (brief p. 21).
- * CLAUDE_PCR.md §7: logo de tres renglones, historia en tres momentos, misión y visión. Pendiente: foto de Juan y equipo.
+ * CLAUDE_PCR.md §7: logo de tres renglones, historia en tres momentos, misión y visión. Foto de Juan y equipo: aún no llega (se usa foto de obra).
  */
 get_header(); ?>
 
@@ -21,15 +21,29 @@ get_header(); ?>
 
   <!-- Logo principal de tres renglones (CLAUDE_PCR.md §2) + historia en tres momentos -->
   <section class="bg-white">
-    <div class="mx-auto grid max-w-7xl items-center gap-16 px-6 py-20 md:py-28 lg:grid-cols-3">
+    <div class="mx-auto grid max-w-7xl items-start gap-16 px-6 py-20 md:py-28 lg:grid-cols-3">
       <div class="text-ink" data-reveal="up">
         <span class="pcr-mask aspect-[90/34] w-full max-w-sm" style="--src: url('<?php echo esc_url(pcr_site_config()['logoStacked']); ?>')" role="img" aria-label="Pacific Coastline Roofing logo"></span>
         <p class="mt-6 font-mono text-sm text-ink-muted"><?php echo esc_html(pcr_site_config()['descriptor']); ?></p>
+        <!-- Foto real de obra de PCR (WhatsApp de Juan) para equilibrar la columna izquierda frente a la historia -->
+        <figure class="!m-0 pt-12"><!-- margin vía padding: el reset de figure de WP (sin capa) le gana a mt-* -->
+          <div class="aspect-[4/5] overflow-hidden bg-ink/5">
+            <?php
+            $story_alt = 'Finished flat roof by our crew, with new vent flashings and a view over the Bay Area hills';
+            echo pcr_media_img('IMG_3358.', array('class' => 'h-full w-full object-cover object-[35%_50%]', 'sizes' => '(min-width: 1024px) 30vw, 100vw', 'alt' => $story_alt))
+              ?: pcr_photo(273, array('class' => 'h-full w-full object-cover', 'sizes' => '(min-width: 1024px) 30vw, 100vw', 'alt' => $story_alt));
+            ?>
+          </div>
+          <figcaption class="mt-3 font-mono text-xs text-ink-muted">our work · finished flat roof</figcaption>
+        </figure>
       </div>
       <div class="lg:col-span-2" data-reveal="up" style="--d: 120ms">
         <p class="font-mono text-sm text-accent">our story</p>
-        <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Built one referral at a time.'); ?></h2>
-        <table class="log-table mt-8 text-ink">
+        <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Built on referrals. Backed by 20 years on the roof.'); ?></h2>
+        <!-- Copy de la historia entregado por Danny (2026-12-07) -->
+        <p class="mt-8 text-lg leading-relaxed text-ink-muted">Pacific Coastline Roofing is led by Juan Osorio, a roofer who has been working on Bay Area homes since 2006. In 2022 he started his own company, J.O. Roofing, and it grew the only way he trusted: one satisfied customer recommending him to the next.</p>
+        <p class="mt-6 text-lg leading-relaxed text-ink-muted">Today that same company carries a new name, Pacific Coastline Roofing. The owner, the crews and the standard of work are the same. Juan still leads every project himself, from the first inspection to the final walkthrough.</p>
+        <table class="log-table mt-10 text-ink">
           <tbody>
             <!-- Historia con datos confirmados por Juan (2026-12-07): 2006 entra al oficio, 2022 abre J.O. Roofing,
                  creció por referencias, hoy pasa a ser Pacific Coastline Roofing (misma compañía). Nada más sin confirmar. -->
@@ -38,9 +52,9 @@ get_header(); ?>
             <tr><th scope="row" class="text-accent !opacity-100">today</th><td>J.O. Roofing becomes Pacific Coastline Roofing. New name, same owner, same crews, same standard of work.</td></tr>
           </tbody>
         </table>
-        <p class="mt-8 text-lg leading-relaxed text-ink-muted">Juan spent sixteen years in the trade before he put his own name on the work. He still leads every project, and the company keeps growing the way it started: one satisfied customer telling the next.</p>
         <p class="mt-6 font-mono text-sm text-ink">juan osorio <span class="text-ink-muted">· founder, project lead</span></p>
-        <p class="mt-4 text-sm"><?php echo pcr_confirm('foto de Juan y del equipo'); ?></p>
+        <p class="mt-8 border-t border-ink/10 pt-6 font-mono text-sm text-ink-muted">Licensed, bonded &amp; insured · CSLB #1091379 · Serving the San Francisco Bay Area</p>
+        <?php pcr_render_ctas(array(array('label' => 'Schedule a roof inspection', 'url' => pcr_url('contact'))), false, 'mt-6'); ?>
       </div>
     </div>
   </section>
@@ -89,7 +103,7 @@ get_header(); ?>
         );
         foreach ($values as $i => $v) : ?>
           <li class="group relative isolate aspect-[4/5] overflow-hidden bg-ink text-fog shadow-xl shadow-ink/10" data-reveal="up" data-tilt data-spot style="--d: <?php echo 100 * $i; ?>ms">
-            <?php echo pcr_img('value-' . $v[0], array('class' => 'absolute inset-0 -z-10 h-full w-full object-cover ' . $v[3] . ' grayscale-[0.45] transition duration-700 group-hover:scale-[1.05] group-hover:grayscale-0', 'sizes' => '(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw', 'alt' => '')); ?>
+            <?php echo pcr_img('value-' . $v[0], array('class' => 'absolute inset-0 -z-10 h-full w-full object-cover ' . $v[3] . ' grayscale-[0.45] transition duration-700 group-hover:scale-[1.05] group-hover:grayscale-0', 'sizes' => '(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw')); ?>
             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink/95 via-ink/25 to-ink/0 transition-opacity duration-500 group-hover:opacity-90" aria-hidden="true"></div>
             <p class="absolute left-5 top-5 bg-ink/70 px-2 py-1 font-mono text-xs text-bridge backdrop-blur-sm"><?php printf('%02d', $i + 1); ?> / 05</p>
             <div class="absolute inset-x-0 bottom-0 p-6">
@@ -104,6 +118,10 @@ get_header(); ?>
   </section>
 
   <?php
+  // Pruebas de confianza (auditoría de Eunice 2026-12-07, punto 22): materiales que instalamos y membresías,
+  // el mismo bloque de la home en versión clara.
+  get_template_part('template-parts/brands');
+
   // FAQ general de la empresa y los servicios (pedido de Danny, 2026-12-07).
   // Solo datos que el sitio ya publica: historia de Juan, licencia de site-config, servicios y sistemas del menú,
   // y el proceso de la home y de How We Work. Sin plazos, precios, garantías ni condados (pendientes de confirmar).
@@ -152,6 +170,7 @@ get_header(); ?>
 
   get_template_part('template-parts/related-links', null, array('links' => array(
     array('label' => 'How We Work', 'url' => pcr_url('our-process')),
+    array('label' => 'Safety & Quality', 'url' => pcr_url('quality-and-safety')),
     array('label' => 'Projects', 'url' => pcr_url('projects')),
     array('label' => 'Contact', 'url' => pcr_url('contact')),
   )));

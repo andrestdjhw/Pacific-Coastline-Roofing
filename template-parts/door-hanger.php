@@ -18,7 +18,7 @@ $c = pcr_site_config()['contact'];
       <!-- Frente -->
       <div class="flex flex-col bg-fog text-ink shadow-xl shadow-ink/10">
         <div class="relative h-56 overflow-hidden bg-ink">
-          <?php echo pcr_photo(155, array('class' => 'h-full w-full object-cover grayscale-[0.4]', 'sizes' => '(min-width: 1024px) 30vw, 100vw', 'alt' => '')); ?>
+          <?php echo pcr_photo(155, array('class' => 'h-full w-full object-cover grayscale-[0.4]', 'sizes' => '(min-width: 1024px) 30vw, 100vw')); ?>
           <span class="absolute left-1/2 top-6 h-16 w-16 -translate-x-1/2 rounded-full bg-white" aria-hidden="true"></span>
         </div>
         <div class="flex flex-1 flex-col p-6">

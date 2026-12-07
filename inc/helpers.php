@@ -3,6 +3,19 @@
 /**
  * URL interna a partir de un slug: pcr_url('contact', ['type' => 'commercial']).
  */
+/**
+ * El Blog se enlaza (footer, Resources) y entra al sitemap solo con al menos 3 artículos publicados
+ * (auditoría de Eunice 2026-12-07, punto 3). La página /blog/ sigue existiendo.
+ */
+function pcr_blog_ready() {
+  static $ready = null;
+  if ($ready === null) {
+    $count = wp_count_posts('post');
+    $ready = isset($count->publish) && (int) $count->publish >= 3;
+  }
+  return $ready;
+}
+
 function pcr_url($path = '', $query = array()) {
   $url = $path === '' ? home_url('/') : home_url('/' . trim($path, '/') . '/');
   return $query ? add_query_arg($query, $url) : $url;
@@ -23,7 +36,7 @@ function pcr_button_classes($variant = 'primary', $inverse = false) {
   $base = 'group inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3.5 font-mono text-sm font-medium transition-colors duration-300';
 
   if ($variant === 'link') {
-    return 'group inline-flex items-center gap-2 font-semibold ' . ($inverse ? 'text-white' : 'text-accent hover:text-accent-hover');
+    return 'group inline-flex items-center gap-2 py-1 font-semibold ' . ($inverse ? 'text-white' : 'text-accent hover:text-accent-hover');
   }
 
   if ($variant === 'secondary') {
@@ -119,7 +132,7 @@ function pcr_media_id($fragment) {
 
 /**
  * <img> de un adjunto de la biblioteca de medios a partir de un fragmento de su nombre de archivo
- * (p. ej. las fotos que mandó Juan por WhatsApp: 'IMG_3371.jpg'). Mismas opciones que pcr_photo().
+ * (p. ej. las fotos que mandó Juan por WhatsApp: 'IMG_3371.', sin extensión para que valga en .jpg y .webp). Mismas opciones que pcr_photo().
  * El alt sale del adjunto si no se pasa uno.
  */
 function pcr_media_img($fragment, $opts = array()) {

@@ -47,7 +47,7 @@ $articles = new WP_Query(array(
   get_template_part('template-parts/cta', null, array(
     'ctas' => array(
       array('label' => 'Schedule an inspection', 'url' => pcr_url('contact')),
-      array('label' => 'Read the Blog', 'url' => pcr_url('blog'), 'variant' => 'secondary'),
+      pcr_blog_ready() ? array('label' => 'Read the Blog', 'url' => pcr_url('blog'), 'variant' => 'secondary') : array('label' => 'See how we work', 'url' => pcr_url('our-process'), 'variant' => 'secondary'),
     ),
   ));
   ?>

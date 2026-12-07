@@ -6,6 +6,8 @@ require_once get_theme_file_path('/inc/site-config.php');
 require_once get_theme_file_path('/inc/content.php');
 require_once get_theme_file_path('/inc/reviews.php');
 require_once get_theme_file_path('/inc/seo.php');
+require_once get_theme_file_path('/inc/analytics.php');
+require_once get_theme_file_path('/inc/hardening.php');
 require_once get_theme_file_path('/inc/post-types.php');
 require_once get_theme_file_path('/inc/setup-pages.php');
 require_once get_theme_file_path('/inc/forms.php');

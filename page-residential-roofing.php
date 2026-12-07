@@ -49,8 +49,8 @@ get_header(); ?>
   ));
 
   get_template_part('template-parts/faq', null, array(
-    // Skyline de San Francisco (biblioteca de medios) como fondo de la sección
-    'media' => 'san-francisco-skyline-2026-09',
+    // Foto real de la galería como fondo (antes skyline de stock; auditoría, punto 10)
+    'media' => 'pcr-project-390.webp',
     'title'  => 'Frequently Asked Questions',
     'schema' => true,
     // Respuestas basadas solo en lo que el sitio ya promete (sin plazos, precios, garantías ni financiamiento sin validar).

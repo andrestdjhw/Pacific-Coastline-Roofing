@@ -10,7 +10,7 @@ $compact = !$a['title'] && !$a['body'];
 ?>
 <section class="pcr-cta-band is-dark relative isolate overflow-hidden bg-accent text-white">
   <div class="absolute inset-0 -z-10" aria-hidden="true">
-    <?php echo pcr_img($a['image'], array('class' => 'h-full w-full object-cover opacity-30 mix-blend-multiply grayscale', 'sizes' => '100vw', 'alt' => '')); ?>
+    <?php echo pcr_img($a['image'], array('class' => 'h-full w-full object-cover opacity-30 mix-blend-multiply grayscale', 'sizes' => '100vw')); ?>
     <div class="absolute inset-0 bg-gradient-to-r from-accent via-accent/90 to-accent/50"></div>
   </div>
   <div class="mx-auto max-w-7xl px-6 <?php echo $compact ? 'py-14' : 'py-24 md:py-32'; ?>">

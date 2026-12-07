@@ -145,7 +145,7 @@ export default function ContactForm({ site }) {
       )}
 
       <label className="flex items-start gap-3 text-sm text-ink-muted">
-        <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 rounded border-line accent-accent" />
+        <input type="checkbox" name="consent" required className="h-6 w-6 shrink-0 border-line accent-accent" />
         <span>
           I agree to be contacted about my request and have read the <a href={site.privacyUrl} className="font-semibold text-ink underline underline-offset-4">Privacy Policy</a>.
         </span>

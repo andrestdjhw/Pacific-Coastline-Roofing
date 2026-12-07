@@ -8,7 +8,7 @@
 $a = wp_parse_args($args, array('eyebrow' => '', 'title' => '', 'items' => array(), 'item_heading' => 'h3', 'image' => '', 'photo' => 0, 'bg' => 16));
 if ($a['photo']) { $a['image'] = 'photo'; } // foto real de la galería
 $tag = in_array($a['item_heading'], array('h2', 'h3'), true) ? $a['item_heading'] : 'h3';
-$bg_img = $a['bg'] ? pcr_photo($a['bg'], array('class' => 'h-full w-full object-cover grayscale-[0.25]', 'sizes' => '100vw', 'alt' => '')) : '';
+$bg_img = $a['bg'] ? pcr_photo($a['bg'], array('class' => 'h-full w-full object-cover grayscale-[0.25]', 'sizes' => '100vw')) : '';
 $dark = (bool) $bg_img;
 ?>
 <section class="<?php echo $dark ? 'is-dark relative isolate overflow-clip bg-ink text-fog' : 'bg-white'; ?>">

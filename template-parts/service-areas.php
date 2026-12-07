@@ -23,7 +23,7 @@ $icons = array(
 ?>
 <section class="is-dark relative isolate overflow-hidden bg-ink text-white">
   <div class="absolute inset-0 -z-10" aria-hidden="true">
-    <?php echo pcr_img($a['image'], array('class' => 'h-full w-full object-cover opacity-25', 'sizes' => '100vw', 'alt' => '')); ?>
+    <?php echo pcr_img($a['image'], array('class' => 'h-full w-full object-cover opacity-25', 'sizes' => '100vw')); ?>
     <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/95 to-ink/75"></div>
   </div>
 

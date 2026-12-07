@@ -63,7 +63,7 @@ $projects = new WP_Query(array(
         <div class="max-w-3xl" data-reveal="up">
           <?php pcr_eyebrow('Project Gallery'); ?>
           <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl">Photos From the Job Site</h2>
-          <p class="mt-5 text-lg leading-relaxed text-ink-muted">Roof replacements, repairs and deck waterproofing across the Bay Area, documented by our crew.</p>
+          <p class="mt-5 text-lg leading-relaxed text-ink-muted">Roof replacements, repairs and new roofing systems across the Bay Area, documented by our crew.</p>
         </div>
         <div id="pcr-project-gallery" class="mt-10" data-gallery="<?php echo esc_attr(wp_json_encode($gallery)); ?>">
           <noscript>
