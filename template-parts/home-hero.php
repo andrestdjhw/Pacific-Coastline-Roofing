@@ -14,7 +14,12 @@ $promises = array(
 ?>
 <section class="pcr-home-hero is-dark relative isolate flex flex-col overflow-hidden bg-ink text-fog lg:min-h-[100svh]" data-hero-pointer data-hero-gsap>
   <div class="absolute inset-0 -z-10" aria-hidden="true" data-hero-bg>
-    <?php echo pcr_photo(158, array('class' => 'h-full w-full object-cover grayscale-[0.5] animate-hero-zoom pcr-hero-photo', 'sizes' => '100vw', 'eager' => true, 'alt' => '')); ?>
+    <?php
+    // Foto del proyecto de techo plano que mandó Juan (vista a las colinas del Bay Area, cielo nublado: CLAUDE_PCR.md §5.1).
+    // Si no está en la biblioteca, se usa la foto 158 de la galería.
+    $hero_opts = array('class' => 'h-full w-full object-cover grayscale-[0.5] animate-hero-zoom pcr-hero-photo', 'sizes' => '100vw', 'eager' => true, 'alt' => '');
+    echo pcr_media_id('IMG_3358.jpg') ? pcr_media_img('IMG_3358.jpg', $hero_opts) : pcr_photo(158, $hero_opts);
+    ?>
     <div class="absolute inset-0 bg-ink/65"></div>
     <div class="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/40 to-transparent"></div>
   </div>
@@ -39,7 +44,7 @@ $promises = array(
       </ol>
 
       <p class="animate-hero-in mt-10 font-mono text-xs text-fog/60" style="--d: 560ms" data-hero-in>
-        <?php echo !empty($c['license']) ? esc_html($c['license']) . ' ' . pcr_confirm('licencia a nombre de PCR', true) : 'CSLB Lic. #' . pcr_confirm('licencia', true); ?>
+        <?php echo !empty($c['license']) ? esc_html($c['license']) . (!empty($c['bonded']) ? ' · ' . esc_html($c['bonded']) : '') : 'CSLB Lic. #' . pcr_confirm('licencia', true); ?>
       </p>
     </div>
 
@@ -69,6 +74,10 @@ $promises = array(
         <li class="text-accent" aria-hidden="true">/</li>
         <?php if (!empty($c['license'])) : ?>
           <li class="px-8"><?php echo esc_html($c['license']); ?></li>
+          <li class="text-accent" aria-hidden="true">/</li>
+        <?php endif; ?>
+        <?php if (!empty($c['bonded'])) : ?>
+          <li class="px-8"><?php echo esc_html($c['bonded']); ?></li>
           <li class="text-accent" aria-hidden="true">/</li>
         <?php endif; ?>
         <li class="px-8 text-ink-muted"><?php echo esc_html(pcr_site_config()['descriptor']); ?></li>

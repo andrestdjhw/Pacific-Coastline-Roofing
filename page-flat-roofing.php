@@ -1,6 +1,7 @@
 <?php
 /**
  * Flat Roofing (brief p. 20). No enumerar PVC, EPDM u otros materiales hasta confirmación.
+ * Fotos: proyecto de techo plano que mandó Juan por WhatsApp (2026-12-07); el stock queda solo de respaldo.
  */
 get_header(); ?>
 
@@ -8,11 +9,12 @@ get_header(); ?>
   <?php
   get_template_part('template-parts/detail-page', null, array(
     'image'    => 'commercial-vents',
+    'media'    => 'IMG_3371.jpg',
     'eyebrow'  => 'Roofing Systems',
     'title'    => 'Flat Roofing Solutions',
     'intro'    => 'Low-slope roofing requires attention to the roof assembly, drainage and details around penetrations. We help discuss system options based on the needs of the building.',
     'sections' => array(
-      array('image' => 'commercial-vent-glass', 'title' => 'Plan for Drainage and Details', 'body' => 'The condition of the existing roof and how water moves across it help inform the proposed scope.'),
+      array('image' => 'commercial-vent-glass', 'media' => 'IMG_3365.jpg', 'title' => 'Plan for Drainage and Details', 'body' => 'The condition of the existing roof and how water moves across it help inform the proposed scope.'),
     ),
     'faq'      => array(
       array('q' => 'Which flat roofing system should I choose?', 'a' => 'The choice depends on the building, existing conditions and project requirements.'),

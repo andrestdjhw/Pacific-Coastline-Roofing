@@ -16,7 +16,7 @@ export default function Footer({ site }) {
     contact.email && { label: "email", value: <a href={`mailto:${contact.email}`} className="break-all hover:text-white">{contact.email}</a> },
     contact.address && { label: "office", value: contact.address },
     contact.hours && { label: "hours", value: contact.hours },
-    contact.license && { label: "license", value: contact.license }
+    contact.license && { label: "license", value: contact.bonded ? `${contact.license} · ${contact.bonded}` : contact.license }
   ].filter(Boolean)
 
   return (

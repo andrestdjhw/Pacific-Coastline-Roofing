@@ -659,3 +659,8 @@
 @keyframes pcr-welcome-right { from { opacity: 0; transform: translateX(32px); } to { opacity: 1; transform: none; } }
 @keyframes pcr-welcome-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 html.pcr-welcome-open { overflow: hidden; }
+
+/* Mientras la barra superior está visible, sus redes reemplazan a las flotantes (Navbar.js); vuelven al hacer scroll */
+.pcr-rail { transition: opacity .3s, visibility .3s; }
+.pcr-topbar-visible .pcr-rail { opacity: 0; visibility: hidden; pointer-events: none; }
+.pcr-topbar-visible .pcr-social-toggle { display: none; } /* en móvil no deja hueco en la columna flotante */

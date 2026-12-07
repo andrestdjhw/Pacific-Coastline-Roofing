@@ -2,7 +2,8 @@
 /**
  * Grid de tarjetas.
  * Args: eyebrow, title, intro, columns (2|3), item_heading (h2|h3), tone (default|muted|dark), numbered (bool),
- *       items: [['label' => '', 'title' => '', 'body' => '', 'image' => '', 'link' => ['label', 'url', 'sr']]].
+ *       items: [['label' => '', 'title' => '', 'body' => '', 'image' => '', 'media' => '', 'link' => ['label', 'url', 'sr']]].
+ *       media: foto de la biblioteca (fragmento del nombre de archivo); tiene prioridad sobre image (stock).
  * Si la tarjeta tiene link, toda la tarjeta es clicable.
  */
 $a = wp_parse_args($args, array('eyebrow' => '', 'title' => '', 'intro' => '', 'columns' => 3, 'item_heading' => 'h3', 'tone' => 'default', 'numbered' => false, 'items' => array()));
@@ -29,9 +30,11 @@ $bg = $dark ? 'is-dark bg-ink text-white' : ($a['tone'] === 'muted' ? 'bg-surfac
       <?php $total = count($a['items']); foreach ($a['items'] as $i => $item) : ?>
         <?php $has_link = !empty($item['link']); ?>
         <div data-reveal="up" style="--d: <?php echo (int) ($i % 3) * 120; ?>ms">
-          <?php if (!empty($item['image'])) : // Con foto: tarjeta de foto completa (pcr_photo_card en inc/helpers.php)
+          <?php if (!empty($item['image']) || (!empty($item['media']) && pcr_media_id($item['media']))) : // Con foto: tarjeta de foto completa (pcr_photo_card en inc/helpers.php)
             echo pcr_photo_card(array(
-              'img'    => pcr_img($item['image'], array('class' => '', 'sizes' => $a['columns'] === 2 ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw')),
+              'img'    => (!empty($item['media']) && pcr_media_id($item['media']))
+                ? pcr_media_img($item['media'], array('class' => '', 'sizes' => $a['columns'] === 2 ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw'))
+                : pcr_img($item['image'], array('class' => '', 'sizes' => $a['columns'] === 2 ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw')),
               'url'    => $has_link ? $item['link']['url'] : '',
               'index'  => sprintf('%02d / %02d', $i + 1, $total),
               'label'  => !empty($item['label']) ? $item['label'] : '',

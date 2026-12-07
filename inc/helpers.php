@@ -117,6 +117,27 @@ function pcr_media_id($fragment) {
   return $cache[$fragment];
 }
 
+/**
+ * <img> de un adjunto de la biblioteca de medios a partir de un fragmento de su nombre de archivo
+ * (p. ej. las fotos que mandó Juan por WhatsApp: 'IMG_3371.jpg'). Mismas opciones que pcr_photo().
+ * El alt sale del adjunto si no se pasa uno.
+ */
+function pcr_media_img($fragment, $opts = array()) {
+  $id = pcr_media_id($fragment);
+  if (!$id) {
+    return '';
+  }
+  $o = wp_parse_args($opts, array('class' => '', 'sizes' => '(min-width: 1024px) 66vw, 100vw', 'eager' => false, 'alt' => null));
+  $attr = array('class' => $o['class'], 'sizes' => $o['sizes'], 'decoding' => 'async', 'loading' => $o['eager'] ? 'eager' : 'lazy');
+  if ($o['eager']) {
+    $attr['fetchpriority'] = 'high';
+  }
+  if ($o['alt'] !== null) {
+    $attr['alt'] = $o['alt'];
+  }
+  return wp_get_attachment_image($id, 'full', false, $attr);
+}
+
 function pcr_photo($n, $opts = array()) {
   $id = pcr_photo_id($n);
   if (!$id) {
@@ -183,20 +204,28 @@ function pcr_graphic($name, $class = '') {
  *   height  Clases de altura (default 'h-[26rem] lg:h-[32rem]').
  *   size    'lg' (titular grande, para 1–2 columnas) | 'md' (3–4 columnas).
  *   tilt    Inclinación 3D al pasar el cursor (default true con url).
+ *   extra   Segundo enlace junto al principal: array('label' => '', 'url' => ''). Requiere url y link.
+ *           Como un <a> no puede ir dentro de otro, la tarjeta pasa a ser un <div> y el enlace principal
+ *           se estira sobre toda la tarjeta (after:inset-0); el segundo enlace queda encima (z-10).
  */
 function pcr_photo_card($args) {
-  $a = wp_parse_args($args, array('img' => '', 'url' => '', 'index' => '', 'label' => '', 'title' => '', 'tag' => 'h3', 'body' => '', 'link' => '', 'sr' => '', 'height' => 'h-[26rem] lg:h-[32rem]', 'size' => 'md', 'tilt' => null));
+  $a = wp_parse_args($args, array('img' => '', 'url' => '', 'index' => '', 'label' => '', 'title' => '', 'tag' => 'h3', 'body' => '', 'link' => '', 'sr' => '', 'height' => 'h-[26rem] lg:h-[32rem]', 'size' => 'md', 'tilt' => null, 'extra' => array()));
   $tag = in_array($a['tag'], array('h2', 'h3'), true) ? $a['tag'] : 'h3';
   $has_url = (bool) $a['url'];
   $tilt = $a['tilt'] === null ? $has_url : (bool) $a['tilt'];
-  $el = $has_url ? 'a' : 'div';
+  $extra = ($has_url && $a['link'] && !empty($a['extra']['label']) && !empty($a['extra']['url'])) ? $a['extra'] : array();
+  $el = ($has_url && !$extra) ? 'a' : 'div';
   $lg = $a['size'] === 'lg';
 
   // Clases de la foto: a sangre, detrás del texto, con zoom/color al pasar el cursor.
   $img = preg_replace('/class="/', 'class="absolute inset-0 -z-10 h-full w-full object-cover grayscale-[0.25] transition-[scale,filter] duration-700 ease-out group-hover:scale-[1.03] group-hover:grayscale-0 ', $a['img'], 1);
+  // sizes según el ancho real de la foto: la tarjeta es vertical y de alto fijo, así que una foto 16:9 en object-cover
+  // se pinta más ancha que la tarjeta (≈ 920px CSS a 32rem de alto, ≈ 760px a 26rem). Con el sizes de la columna (33vw)
+  // el navegador elegía una versión de ~1000px y la estiraba ×3 en pantallas retina.
+  $img = preg_replace('/\ssizes="[^"]*"/', ' sizes="(min-width: 1024px) max(50vw, 920px), max(100vw, 760px)"', $img, 1);
 
   ob_start(); ?>
-  <<?php echo $el; ?><?php echo $has_url ? ' href="' . esc_url($a['url']) . '"' : ''; ?><?php echo $tilt ? ' data-tilt' : ''; ?> class="pcr-photo-card group relative isolate flex flex-col justify-end overflow-hidden bg-ink text-fog shadow-xl shadow-ink/10 <?php echo esc_attr($a['height']); ?>">
+  <<?php echo $el; ?><?php echo $el === 'a' ? ' href="' . esc_url($a['url']) . '"' : ''; ?><?php echo $tilt ? ' data-tilt' : ''; ?> class="pcr-photo-card group relative isolate flex flex-col justify-end overflow-hidden bg-ink text-fog shadow-xl shadow-ink/10 <?php echo esc_attr($a['height']); ?>">
     <?php echo $img; ?>
     <span class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/70 via-45% to-ink/0" aria-hidden="true"></span>
     <span class="absolute inset-0 -z-10 bg-ink/25 opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden="true"></span>
@@ -217,12 +246,16 @@ function pcr_photo_card($args) {
         <span class="mt-4 block max-w-md font-light leading-relaxed text-fog/85 <?php echo $lg ? 'text-lg' : ''; ?>"><?php echo esc_html($a['body']); ?></span>
       <?php endif; ?>
       <?php if ($has_url && $a['link']) : ?>
-        <span class="mt-6 inline-flex items-center gap-3 font-mono text-sm font-medium text-fog">
+        <?php if ($extra) : ?><span class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="<?php echo esc_url($a['url']); ?>" class="inline-flex items-center gap-3 font-mono text-sm font-medium text-fog after:absolute after:inset-0 after:content-[''] focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:-outline-offset-4 focus-visible:after:outline-bridge"><?php else : ?>
+        <span class="mt-6 inline-flex items-center gap-3 font-mono text-sm font-medium text-fog"><?php endif; ?>
           <?php echo esc_html($a['link']); ?><?php if ($a['sr']) : ?><span class="sr-only"> <?php echo esc_html($a['sr']); ?></span><?php endif; ?>
           <span class="flex h-9 w-9 items-center justify-center ring-1 ring-fog/30 transition-all duration-300 group-hover:translate-x-1 group-hover:bg-bridge group-hover:text-ink group-hover:ring-bridge" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </span>
+        <?php if ($extra) : ?></a>
+          <a href="<?php echo esc_url($extra['url']); ?>" class="relative z-10 inline-flex items-center px-5 py-2.5 font-mono text-sm font-medium text-fog ring-1 ring-inset ring-fog/40 transition-colors duration-300 hover:bg-fog hover:text-ink"><?php echo esc_html($extra['label']); ?></a>
         </span>
+        <?php else : ?></span><?php endif; ?>
       <?php endif; ?>
     </span>
   </<?php echo $el; ?>>

@@ -2,12 +2,12 @@
 /**
  * Commercial: mensajes para property managers / HOA y para contratistas / desarrolladores (CLAUDE_PCR.md §1 y §7),
  * en dos tarjetas con foto como las puertas residencial / comercial de la home (pcr_photo_card).
- * Fotos de stock alusivas (Unsplash, assets/images/CREDITS.md): no se presentan como obras de PCR.
+ * Fotos reales de la galería de proyectos (pcr_photo): 97 techo entre edificios residenciales, 72 obra en curso.
  * Más la línea de cool roof (CRRC) pendiente de confirmar con Juan.
  */
 $audiences = array(
-  array('img' => 'audience-managers', 'label' => 'property managers and HOAs', 'title' => 'Fewer surprises for the people you answer to.', 'body' => 'One responsible lead for each building and clear updates on what was done, what’s next and what it means for your residents.'),
-  array('img' => 'audience-developers', 'label' => 'contractors and developers', 'title' => 'Written scope, schedule and cost before we start.', 'body' => 'Scope, calendar and cost in writing, so the roof fits the rest of your project schedule.'),
+  array('photo' => 97, 'alt' => 'Flat roof among residential buildings in the San Francisco Bay Area', 'label' => 'property managers and HOAs', 'title' => 'Fewer surprises for the people you answer to.', 'body' => 'One responsible lead for each building and clear updates on what was done, what’s next and what it means for your residents.'),
+  array('photo' => 72, 'alt' => 'Roofing materials staged on a roof during a project in the San Francisco Bay Area', 'label' => 'contractors and developers', 'title' => 'Written scope, schedule and cost before we start.', 'body' => 'Scope, calendar and cost in writing, so the roof fits the rest of your project schedule.'),
 );
 ?>
 <section class="bg-fog">
@@ -16,7 +16,7 @@ $audiences = array(
       <?php foreach ($audiences as $i => $a) : ?>
         <li data-reveal="up" style="--d: <?php echo 120 * $i; ?>ms">
           <?php echo pcr_photo_card(array(
-            'img'    => pcr_img($a['img'], array('class' => '', 'sizes' => '(min-width: 768px) 50vw, 100vw')),
+            'img'    => pcr_photo($a['photo'], array('class' => '', 'sizes' => '(min-width: 768px) 50vw, 100vw', 'alt' => $a['alt'])),
             'url'    => pcr_url('contact', array('type' => 'commercial')),
             'index'  => sprintf('%02d / 02', $i + 1),
             'label'  => $a['label'],

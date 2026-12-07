@@ -31,12 +31,14 @@ get_header(); ?>
         <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Built one referral at a time.'); ?></h2>
         <table class="log-table mt-8 text-ink">
           <tbody>
-            <tr><th scope="row" class="text-accent !opacity-100">2006</th><td>Juan Osorio starts in the roofing trade.</td></tr>
-            <tr><th scope="row" class="text-accent !opacity-100">2022</th><td>He opens his own company. The kitchen table is the first office and every job comes from a referral.</td></tr>
-            <tr><th scope="row" class="text-accent !opacity-100">today</th><td>The ground floor of his home is the shop and office. J.O. Roofing becomes Pacific Coastline Roofing.</td></tr>
+            <!-- Historia con datos confirmados por Juan (2026-12-07): 2006 entra al oficio, 2022 abre J.O. Roofing,
+                 creció por referencias, hoy pasa a ser Pacific Coastline Roofing (misma compañía). Nada más sin confirmar. -->
+            <tr><th scope="row" class="text-accent !opacity-100">2006</th><td>Juan Osorio starts in the roofing trade and learns it from the ground up.</td></tr>
+            <tr><th scope="row" class="text-accent !opacity-100">2022</th><td>He opens his own company, J.O. Roofing. Every new job comes from a customer who recommends him.</td></tr>
+            <tr><th scope="row" class="text-accent !opacity-100">today</th><td>J.O. Roofing becomes Pacific Coastline Roofing. New name, same owner, same crews, same standard of work.</td></tr>
           </tbody>
         </table>
-        <p class="mt-8 text-lg leading-relaxed text-ink-muted">He wanted to build something his family would be proud to carry on. The name changes. The people on your roof are the same.</p>
+        <p class="mt-8 text-lg leading-relaxed text-ink-muted">Juan spent sixteen years in the trade before he put his own name on the work. He still leads every project, and the company keeps growing the way it started: one satisfied customer telling the next.</p>
         <p class="mt-6 font-mono text-sm text-ink">juan osorio <span class="text-ink-muted">· founder, project lead</span></p>
         <p class="mt-4 text-sm"><?php echo pcr_confirm('foto de Juan y del equipo'); ?></p>
       </div>
@@ -102,6 +104,45 @@ get_header(); ?>
   </section>
 
   <?php
+  // FAQ general de la empresa y los servicios (pedido de Danny, 2026-12-07).
+  // Solo datos que el sitio ya publica: historia de Juan, licencia de site-config, servicios y sistemas del menú,
+  // y el proceso de la home y de How We Work. Sin plazos, precios, garantías ni condados (pendientes de confirmar).
+  $cfg = pcr_site_config()['contact'];
+  $license_answer = !empty($cfg['license'])
+    ? 'Yes. ' . $cfg['license'] . (!empty($cfg['bonded']) ? ', ' . strtolower($cfg['bonded']) : '') . '.'
+    : '';
+  $phone_answer = !empty($cfg['phone']) ? ' or call us at ' . $cfg['phone'] : '';
+  $about_faqs = array(
+    array('q' => 'Is Pacific Coastline Roofing the same company as J.O. Roofing?', 'a' => 'Yes. J.O. Roofing is now Pacific Coastline Roofing. New name, same owner, same crews, same standard of work.'),
+    array('q' => 'Who is behind the company?', 'a' => 'Juan Osorio. He started in the roofing trade in 2006 and opened his own company, J.O. Roofing, in 2022. It grew the way it still grows: one satisfied customer telling the next.'),
+  );
+  if ($license_answer) {
+    $about_faqs[] = array('q' => 'Are you licensed?', 'a' => $license_answer);
+  }
+  $about_faqs = array_merge($about_faqs, array(
+    array('q' => 'Do you work on homes and commercial buildings?', 'a' => 'Yes. We work on residential and commercial roofs across the San Francisco Bay Area. Share your city or ZIP code when you contact us so we can confirm availability for your property.'),
+    array('q' => 'What services do you offer?', 'a' => 'Roof installation, roof replacement, roof repair, roof maintenance and gutters. Sometimes a repair or a maintenance plan is the right answer, and we will tell you when it is.'),
+    array('q' => 'Which roofing systems do you work with?', 'a' => 'Asphalt shingle, metal, tile, TPO and flat or low-slope roofing. The right system depends on the building, its slope, its use and your goals, and we explain the options before you decide.'),
+    array('q' => 'What happens during an inspection?', 'a' => 'We look at your roof, walk you through what we found and give you a clear answer. That includes what your roof doesn’t need. No pressure to sign anything.'),
+    array('q' => 'Will I get the scope and cost in writing?', 'a' => 'Yes. The scope, the schedule and the cost are in writing before any work starts.'),
+    array('q' => 'Who do I talk to during the project?', 'a' => 'One project lead, from the first visit to the final walkthrough. You always know who to call.'),
+    array('q' => 'How do you protect my property?', 'a' => 'Your property gets covered before your roof gets opened. Gardens, walkways and facades first. Neighbors get a note before we start, and the site is cleaned every afternoon with a magnetic sweep for nails.'),
+    array('q' => 'What do I receive when the project is finished?', 'a' => 'The Roof Record: photos of each layer before it was covered, the materials we installed and the documents for your property.'),
+    array('q' => 'Who handles permits?', 'a' => 'Permit requirements depend on the city and the scope of work. Applicable permits and responsibilities are discussed as part of project coordination.'),
+    array('q' => 'How do I get started?', 'a' => 'Request an inspection through our contact form' . $phone_answer . '. Tell us about your property and your roof, and we’ll take it from there.'),
+  ));
+
+  get_template_part('template-parts/faq', null, array(
+    'title'  => 'Questions about us',
+    'tone'   => 'muted',
+    'schema' => true,
+    'items'  => $about_faqs,
+    'ctas'   => array(
+      array('label' => 'Schedule an inspection', 'url' => pcr_url('contact')),
+      array('label' => 'More questions and resources', 'url' => pcr_url('resources'), 'variant' => 'secondary'),
+    ),
+  ));
+
   get_template_part('template-parts/cta', null, array(
     'ctas' => array(
       array('label' => 'Schedule an inspection', 'url' => pcr_url('contact')),

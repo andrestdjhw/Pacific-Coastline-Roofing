@@ -13,6 +13,14 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
 <main id="main">
   <?php get_template_part('template-parts/home-hero'); ?>
 
+  <?php
+  // Justo después de la cinta de credenciales del hero: prueba social primero.
+  // 5.9 Reseñas de Google (widget de Trustindex) + botón para dejar una reseña nueva.
+  get_template_part('template-parts/reviews');
+  // Marcas y membresías (fabricantes, Diamond Certified, NRCA), en Deep Pacific.
+  get_template_part('template-parts/brands', null, array('dark' => true));
+  ?>
+
   <!-- 5.3 Dos puertas: Residential / Commercial (CLAUDE_PCR.md §5.3).
        Tarjetas altas de foto completa con el texto encima (referencia: premium.828marketingsolutions.com, "Solutions by project type").
        Toda la tarjeta es el enlace. Hover: la foto se acerca 3 %, la línea con muescas se extiende y la flecha avanza. -->
@@ -21,7 +29,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
       <ul class="grid gap-4 md:grid-cols-2 md:gap-6">
         <?php
         $doors = array(
-          array('label' => 'residential', 'photo' => 29, 'title' => 'Your home, covered.', 'body' => 'Never think about your roof again. Every layer documented, every decision explained.', 'link' => 'Residential roofing', 'url' => pcr_url('residential-roofing')),
+          array('label' => 'residential', 'photo' => 29, 'title' => 'Your home, covered.', 'body' => 'Never think about your roof again. Every layer documented, every decision explained.', 'link' => 'Residential roofing', 'url' => pcr_url('residential-roofing'), 'extra' => array('label' => 'Explore all services', 'url' => pcr_url('roofing-services'))),
           array('label' => 'commercial', 'photo' => 83, 'title' => 'Your building, on schedule.', 'body' => 'Written scope, schedule and cost before we start. Fewer surprises for the people you answer to.', 'link' => 'Commercial roofing', 'url' => pcr_url('commercial-roofing')),
         );
         foreach ($doors as $i => $door) : ?>
@@ -34,6 +42,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
               'title'  => $door['title'],
               'body'   => $door['body'],
               'link'   => $door['link'],
+              'extra'  => isset($door['extra']) ? $door['extra'] : array(),
               'height' => 'h-[30rem] lg:h-[36rem]',
               'size'   => 'lg',
             )); ?>
@@ -55,15 +64,17 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
       </div>
       <div class="mt-14 grid gap-4 md:grid-cols-3 md:gap-6">
         <?php
+        // Fotos del proyecto de techo plano que Juan mandó por WhatsApp (1600 px, más nítidas que las de la galería).
+        // 'photo' queda de respaldo si el adjunto no está en la biblioteca de medios (p. ej. en producción sin migrar).
         $moments = array(
-          array('title' => 'Protect it.', 'body' => 'Your property gets covered before your roof gets opened. Gardens, walkways and facades first. Neighbors get a note.', 'photo' => 3, 'alt' => 'Crew setting up a debris chute beside the driveway and landscaping during a roof tear-off in the San Francisco Bay Area'),
-          array('title' => 'Explain it.', 'body' => 'We’ll tell you what your roof needs. And what it doesn’t. Every decision in writing, every layer photographed.', 'photo' => 272, 'alt' => 'Roof opened to the rafters, showing decking, underlayment and shingles layer by layer'),
-          array('title' => 'Leave it better.', 'body' => 'We don’t leave until the site is cleaner than we found it. Magnetic sweep every afternoon. Final walkthrough with you.', 'photo' => 273, 'alt' => 'Finished shingle roof with clean ridge and flashing in the San Francisco Bay Area'),
+          array('title' => 'Protect it.', 'body' => 'Your property gets covered before your roof gets opened. Gardens, walkways and facades first. Neighbors get a note.', 'media' => 'IMG_3362.jpg', 'photo' => 3, 'alt' => 'New flat roof sealed with metal flashing along the wall of the house, San Francisco'),
+          array('title' => 'Explain it.', 'body' => 'We’ll tell you what your roof needs. And what it doesn’t. Every decision in writing, every layer photographed.', 'media' => 'IMG_3367.jpg', 'photo' => 272, 'alt' => 'Vent pipe sealed into the membrane of a new flat roof'),
+          array('title' => 'Leave it better.', 'body' => 'We don’t leave until the site is cleaner than we found it. Magnetic sweep every afternoon. Final walkthrough with you.', 'media' => 'IMG_3372.jpg', 'photo' => 273, 'alt' => 'Finished flat roof, clean and clear of debris, overlooking a San Francisco neighborhood'),
         );
         foreach ($moments as $i => $m) : ?>
           <div data-reveal="up" style="--d: <?php echo 120 * $i; ?>ms">
             <?php echo pcr_photo_card(array(
-              'img'    => pcr_photo($m['photo'], array('class' => '', 'sizes' => '(min-width: 768px) 33vw, 100vw', 'alt' => $m['alt'])),
+              'img'    => pcr_media_img($m['media'], array('class' => '', 'alt' => $m['alt'])) ?: pcr_photo($m['photo'], array('class' => '', 'alt' => $m['alt'])),
               'index'  => sprintf('%02d / 03', $i + 1),
               'title'  => $m['title'],
               'body'   => $m['body'],
@@ -100,13 +111,18 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
       <?php else :
         $gallery = pcr_gallery_photos();
         $names = wp_list_pluck($gallery['categories'], 'name', 'slug');
+        // Primero el proyecto más reciente (fotos de Juan, categoría Flat Roofing: 3 fotos); después hasta 2 por categoría.
+        $limits = array('flat-roofing' => 3);
+        $slugs = array_keys($names);
+        usort($slugs, function ($x, $y) use ($limits) { return isset($limits[$y]) - isset($limits[$x]); });
         $picked = array();
-        foreach (array_keys($names) as $slug) {
+        foreach ($slugs as $slug) {
+          $max = isset($limits[$slug]) ? $limits[$slug] : 2;
           foreach ($gallery['photos'] as $photo) {
             if (count($picked) >= 6) break 2;
             if (in_array($slug, $photo['cats'], true) && !isset($picked[$photo['id']])) {
               $picked[$photo['id']] = array($photo, $slug);
-              if (count(array_filter($picked, function ($p) use ($slug) { return $p[1] === $slug; })) >= 2) break;
+              if (count(array_filter($picked, function ($p) use ($slug) { return $p[1] === $slug; })) >= $max) break;
             }
           }
         }
@@ -154,6 +170,29 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
         </ul>
       </div>
     </div>
+
+    <?php
+    // Cinta de condados del Bay Area (pedido de Danny, 2026-12-07). Reusa .pcr-marquee del hero:
+    // pausa con hover/foco y se detiene con prefers-reduced-motion (src/index.css).
+    // ⚠ VALIDAR con Juan: son los 9 condados de la región, no una lista confirmada de cobertura
+    // (Service Areas no lista ciudades hasta confirmarlas). Quitar o ajustar los que no atienda.
+    $counties = array('San Francisco', 'San Mateo', 'Marin', 'Alameda', 'Contra Costa', 'Santa Clara', 'Sonoma', 'Napa', 'Solano');
+    $county_group = function ($hidden) use ($counties) {
+      ob_start(); ?>
+      <ul class="pcr-marquee-group flex shrink-0 items-center"<?php echo $hidden ? ' aria-hidden="true"' : ''; ?>>
+        <?php for ($r = 0; $r < 2; $r++) : foreach ($counties as $county) : ?>
+          <li class="px-8"><?php echo esc_html($county); ?> <span class="text-fog/45">County</span></li>
+          <li class="text-bridge" aria-hidden="true">/</li>
+        <?php endforeach; endfor; ?>
+      </ul>
+      <?php return ob_get_clean();
+    };
+    ?>
+    <div class="pcr-marquee relative overflow-hidden border-t border-fog/15 bg-ink/60 font-mono text-sm whitespace-nowrap text-fog/85" role="region" aria-label="San Francisco Bay Area counties we serve">
+      <div class="pcr-marquee-track flex w-max py-5">
+        <?php echo $county_group(false) . $county_group(true); ?>
+      </div>
+    </div>
   </section>
 
   <!-- 5.8 Historia: mitad y mitad (template-parts/split.php), foto a la izquierda -->
@@ -161,7 +200,7 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
   ob_start(); ?>
     <p class="font-mono text-sm text-accent">our story</p>
     <h2 class="mt-4 text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline('Same family. Same crew. A new name.'); ?></h2>
-    <p class="mt-6 leading-relaxed text-ink-muted">Juan Osorio started roofing in 2006. In 2022 he opened his own company, with the kitchen table as the first office and every job coming from a referral. He wanted to build something his family would be proud to carry on. J.O. Roofing is now Pacific Coastline Roofing. The people on your roof are the same.</p>
+    <p class="mt-6 leading-relaxed text-ink-muted">Juan Osorio started in the roofing trade in 2006 and opened his own company, J.O. Roofing, in 2022. It grew the way it still grows: one satisfied customer telling the next. J.O. Roofing is now Pacific Coastline Roofing. New name, same owner, same crews.</p>
     <p class="mt-6 border-t border-ink/15 pt-4 font-mono text-sm text-ink">juan osorio <span class="text-ink-muted">· founder, project lead</span></p>
     <a href="<?php echo esc_url(pcr_url('about')); ?>" class="mt-6 inline-flex font-mono text-sm font-medium text-accent hover:text-accent-hover">→ Read our story</a>
   <?php
@@ -173,11 +212,6 @@ $tel = !empty($c['phone']) ? 'tel:+1' . preg_replace('/\D/', '', $c['phone']) : 
   ?>
 
   <?php
-  // 5.9 Reseñas de Google (widget de Trustindex) + botón para dejar una reseña nueva.
-  get_template_part('template-parts/reviews');
-  // Marcas y membresías (fabricantes, Diamond Certified, NRCA).
-  get_template_part('template-parts/brands');
-
   // Preguntas frecuentes: respuestas basadas solo en lo que el sitio ya promete (sin plazos, precios ni garantías sin validar).
   get_template_part('template-parts/faq', null, array(
     'title'  => 'Questions before you call',

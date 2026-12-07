@@ -50,11 +50,13 @@ add_action('wp_head', 'pcr_favicon');
 add_action('admin_head', 'pcr_favicon');
 
 /**
- * UpdraftPlus: node_modules del tema fuera del backup de Themes.
- * Son dependencias de desarrollo (npm install las regenera) y no las usa el sitio en producción (usa build/).
+ * UpdraftPlus: carpetas del tema que no entran en el backup de Themes.
+ *  - node_modules: dependencias de desarrollo (npm install las regenera); el sitio usa build/.
+ *  - PCR_Claude_Code: paquete de trabajo de marca (brief, auditoría, referencias); no lo usa el sitio.
  * La versión gratuita de UpdraftPlus no tiene exclusiones en pantalla para Themes, así que se hace con su filtro.
  */
 add_filter('updraftplus_exclude_directory', function ($exclude, $fullpath) {
-  $node_modules = wp_normalize_path(get_template_directory() . '/node_modules');
-  return wp_normalize_path(untrailingslashit($fullpath)) === $node_modules ? true : $exclude;
+  $theme = wp_normalize_path(get_template_directory());
+  $skip  = array($theme . '/node_modules', $theme . '/PCR_Claude_Code');
+  return in_array(wp_normalize_path(untrailingslashit($fullpath)), $skip, true) ? true : $exclude;
 }, 10, 2);

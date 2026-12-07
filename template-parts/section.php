@@ -2,16 +2,19 @@
 /**
  * Sección editorial.
  * Args: eyebrow, title, body (string|array), ctas, tone (default|muted), list (array),
- *       image (clave de inc/images.php), reverse (bool: imagen a la izquierda).
+ *       image (clave de inc/images.php), media (fragmento del nombre de archivo en la biblioteca de medios),
+ *       reverse (bool: imagen a la izquierda).
  */
-$a = wp_parse_args($args, array('eyebrow' => '', 'title' => '', 'body' => '', 'ctas' => array(), 'tone' => 'default', 'list' => array(), 'image' => '', 'photo' => 0, 'reverse' => false));
+$a = wp_parse_args($args, array('eyebrow' => '', 'title' => '', 'body' => '', 'ctas' => array(), 'tone' => 'default', 'list' => array(), 'image' => '', 'photo' => 0, 'media' => '', 'reverse' => false));
 $bg = $a['tone'] === 'muted' ? 'bg-surface' : 'bg-white';
 // Con foto: mitad y mitad (template-parts/split.php), foto a sangre y texto enmarcado por la línea con muescas.
-if ($a['image'] || $a['photo']) {
+if ($a['image'] || $a['photo'] || ($a['media'] && pcr_media_id($a['media']))) {
     $img_class = 'absolute inset-0 h-full w-full object-cover grayscale-[0.2] transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]';
-    $media = $a['photo']
+    $media = $a['media'] && pcr_media_id($a['media'])
+      ? pcr_media_img($a['media'], array('class' => $img_class, 'sizes' => '(min-width: 1024px) 50vw, 100vw'))
+      : ($a['photo']
       ? pcr_photo($a['photo'], array('class' => $img_class, 'sizes' => '(min-width: 1024px) 50vw, 100vw', 'alt' => 'Roofing project in the San Francisco Bay Area'))
-      : pcr_img($a['image'], array('class' => $img_class, 'sizes' => '(min-width: 1024px) 50vw, 100vw'));
+      : pcr_img($a['image'], array('class' => $img_class, 'sizes' => '(min-width: 1024px) 50vw, 100vw')));
     ob_start();
     pcr_eyebrow($a['eyebrow']); ?>
     <h2 class="<?php echo $a['eyebrow'] ? 'mt-4' : ''; ?> text-3xl font-bold tracking-tight text-balance text-ink md:text-4xl"><?php echo pcr_headline($a['title']); ?></h2>

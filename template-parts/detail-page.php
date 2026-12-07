@@ -1,7 +1,8 @@
 <?php
 /**
  * Layout compartido para fichas de servicio y de sistema.
- * Args: eyebrow, title, intro, image, sections [['title', 'body', 'image']], faq [['q', 'a']], ctas, related [['label', 'url']],
+ * Args: eyebrow, title, intro, image, media (foto de la biblioteca para el hero), photo (nº de foto real de la galería),
+ *       sections [['title', 'body', 'image', 'media', 'photo']], faq [['q', 'a']], ctas, related [['label', 'url']],
  *       signs ['eyebrow', 'title', 'intro', 'items' => [['title', 'body']]] (bloque oscuro tras la primera sección),
  *       steps ['eyebrow', 'title', 'items' => [['title', 'body']]] (proceso numerado tras las secciones),
  *       form (bool: formulario + mapa en lugar del CTA final; solo si la página no tiene otro formulario).
@@ -11,6 +12,8 @@ $a = wp_parse_args($args, array(
   'title'    => '',
   'intro'    => '',
   'image'    => '',
+  'media'    => '',
+  'photo'    => 0,
   'sections' => array(),
   'faq'      => array(),
   'ctas'     => array(),
@@ -26,6 +29,8 @@ get_template_part('template-parts/hero', null, array(
   'body'    => $a['intro'],
   'ctas'    => $a['ctas'],
   'image'   => $a['image'],
+  'media'   => $a['media'],
+  'photo'   => $a['photo'],
 ));
 
 foreach ($a['sections'] as $i => $section) {
@@ -33,6 +38,8 @@ foreach ($a['sections'] as $i => $section) {
     'title'   => $section['title'],
     'body'    => $section['body'],
     'image'   => isset($section['image']) ? $section['image'] : '',
+    'media'   => isset($section['media']) ? $section['media'] : '',
+    'photo'   => isset($section['photo']) ? $section['photo'] : 0,
     'tone'    => $i % 2 ? 'muted' : 'default',
     'reverse' => (bool) ($i % 2),
   ));

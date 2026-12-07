@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import Topbar, { hasTopbar } from "./Topbar"
 import { isCurrent } from "./utils"
 import Wordmark from "./Wordmark"
 
@@ -78,6 +79,13 @@ export default function Navbar({ site }) {
     document.documentElement.classList.toggle("pcr-menu-open", mobileOpen)
   }, [mobileOpen])
 
+  // Mientras la barra superior está visible (arriba del todo, menú cerrado) sus redes reemplazan a las flotantes:
+  // la barra lateral y el botón de redes en móvil se ocultan (src/index.css, .pcr-topbar-visible) y vuelven al hacer scroll.
+  const topbarVisible = hasTopbar(site) && !scrolled && !mobileOpen
+  useEffect(() => {
+    document.documentElement.classList.toggle("pcr-topbar-visible", topbarVisible)
+  }, [topbarVisible])
+
   // Con el mega menú abierto se oculta la barra lateral de redes (quedaría encima del panel).
   useEffect(() => {
     document.documentElement.classList.toggle("pcr-mega-open", !!openDropdown)
@@ -89,6 +97,8 @@ export default function Navbar({ site }) {
 
   return (
     <>
+      {/* Barra superior: teléfono, correo y redes; se colapsa al hacer scroll o al abrir el menú */}
+      <Topbar site={site} hidden={!topbarVisible} />
       <header className={`is-dark relative text-fog transition-[background-color,box-shadow] duration-300 ${solid ? "bg-ink shadow-[0_1px_0_rgb(255_255_255/0.08)]" : "bg-transparent"}`}>
         <nav ref={navRef} aria-label="Main" className={`mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 transition-[height] duration-300 ${scrolled ? "h-16" : "h-20 md:h-24"}`}>
           <a href={site.homeUrl} aria-label={`${site.name} home`} className="shrink-0">

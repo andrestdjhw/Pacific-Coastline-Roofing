@@ -106,7 +106,7 @@ export function SocialToggle({ site }) {
   if (!items.length) return null
 
   return (
-    <div ref={ref} className="relative md:hidden">
+    <div ref={ref} className="pcr-social-toggle relative md:hidden">
       <ul
         id="pcr-social-toggle"
         aria-label="Location and social media"

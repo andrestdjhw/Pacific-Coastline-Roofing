@@ -22,7 +22,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Roofing Solutions for Commercial Properties',
-    'image'   => 'commercial-metal',
+    'photo'   => 77, // foto real de la galería (azotea comercial con equipos y tragaluces)
     'body'  => 'Whether you manage an occupied property or coordinate work for a building owner, we discuss the condition of the roof, project requirements and material options before defining the next steps.',
   ));
 
@@ -35,7 +35,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Systems and Services',
-    'image'   => 'commercial-white-roof',
+    'photo'   => 82, // foto real de la galería (techo blanco con tragaluces y equipos)
     'reverse' => true,
     'body'  => 'Explore TPO, low-slope and metal roofing options, along with installation, replacement, repair and maintenance services. System suitability depends on the building and project requirements.',
     'ctas'  => array(
@@ -49,8 +49,8 @@ get_header(); ?>
   // FAQs comerciales: respuestas basadas en lo que ya dice esta página, audiences.php y CLAUDE_PCR.md (§308, §309, §370).
   // Sin plazos, precios, garantías ni certificaciones sin validar.
   get_template_part('template-parts/faq', null, array(
-    // Skyline de San Francisco (biblioteca de medios) como fondo de la sección
-    'media' => 'san-francisco-skyline-2026-09',
+    // Foto real de la galería como fondo: techo plano con tragaluces sobre la ciudad (1600 px)
+    'media' => 'pcr-project-390.webp',
     'title'  => 'Frequently Asked Questions',
     'schema' => true,
     'items'  => array(

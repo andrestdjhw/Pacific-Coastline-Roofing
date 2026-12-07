@@ -19,7 +19,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Find a Solution That Fits Your Home',
-    'image'   => 'metal-dormer',
+    'photo'   => 189, // casa terminada con teja asfáltica (galería real)
     'body'  => 'Roof condition, architecture, material preferences, and the requirements of your property all influence the right approach. We discuss options with you before the work begins.',
     'ctas'  => array(
       array('label' => 'Roof Replacement', 'url' => pcr_url('roof-replacement'), 'variant' => 'link'),
@@ -29,7 +29,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Care Beyond the Roof',
-    'image'   => 'roofer-standing',
+    'photo'   => 243, // fachada y cochera cubiertas durante la obra (protección de la propiedad)
     'reverse' => true,
     'body'  => 'A roofing project affects the space around your home, too. Our approach emphasizes property protection, safe work practices, and cleanup as part of the project.',
     'tone'  => 'muted',
@@ -39,7 +39,7 @@ get_header(); ?>
 
   get_template_part('template-parts/section', null, array(
     'title' => 'Materials That Complement Your Property',
-    'image'   => 'tiles-plant',
+    'photo'   => 167, // techo de teja de barro terminado
     'body'  => 'Explore shingle, metal and tile roofing options. We help you consider their appearance and suitability for your roof.',
     'ctas'  => array(
       array('label' => 'Asphalt Shingles', 'url' => pcr_url('asphalt-shingle-roofing'), 'variant' => 'link'),

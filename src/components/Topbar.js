@@ -1,4 +1,6 @@
-// Barra superior: teléfono y correo (izquierda), dirección (centro), redes sociales (derecha).
+// Barra superior (pedido de Juan Osorio, revisión del 2026-12-07): teléfono y correo a la izquierda, todas las redes
+// de site.social a la derecha y, al centro, el pin con la calle de la oficina (enlace a Google Maps, pedido de Danny 2026-12-07).
+// Mientras está visible, la barra lateral de redes se oculta (Navbar.js).
 // Íconos de TikTok, Pinterest, Yelp y Houzz: Simple Icons (CC0).
 // Solo muestra los datos configurados en inc/site-config.php; si no hay ninguno, no se renderiza.
 
@@ -61,7 +63,7 @@ export { SOCIAL_ICONS }
 
 export function hasTopbar(site) {
   const c = site.contact || {}
-  return Boolean(c.phone || c.email || c.address || Object.keys(site.social || {}).length)
+  return Boolean(c.phone || c.email)
 }
 
 export default function Topbar({ site, hidden }) {
@@ -70,45 +72,43 @@ export default function Topbar({ site, hidden }) {
 
   if (!hasTopbar(site)) return null
 
-  const linkClass = "inline-flex items-center gap-2 text-white/80 transition-colors hover:text-white"
+  // Solo la calle (lo que va antes de la primera coma de la dirección)
+  const street = (contact.address || "").split(",")[0].trim()
+  const linkClass = "inline-flex items-center gap-2 text-fog/80 transition-colors hover:text-white"
 
   return (
     // Se colapsa al hacer scroll para no ocupar espacio en la barra fija
-    <div className={`grid bg-ink text-xs text-white transition-[grid-template-rows] duration-300 ${hidden ? "grid-rows-[0fr]" : "grid-rows-[1fr]"}`} aria-hidden={hidden || undefined}>
+    <div className={`grid border-b border-fog/10 bg-ink font-mono text-xs text-fog transition-[grid-template-rows] duration-300 ${hidden ? "grid-rows-[0fr]" : "grid-rows-[1fr]"}`} aria-hidden={hidden || undefined}>
       <div className="overflow-hidden">
-        <div className="mx-auto grid h-10 max-w-7xl grid-cols-[1fr_auto] items-center gap-6 px-6 lg:grid-cols-[1fr_auto_1fr]">
+        {/* Tres columnas: la del centro queda centrada en la pantalla aunque los lados midan distinto */}
+        <div className="mx-auto grid h-10 max-w-7xl grid-cols-[1fr_auto_1fr] items-center gap-4 px-6 md:gap-6">
           {/* Izquierda: teléfono y correo */}
           <div className="flex items-center gap-5">
             {contact.phone && (
               <a href={`tel:+1${contact.phone.replace(/\D/g, "")}`} className={linkClass} tabIndex={hidden ? -1 : undefined}>
                 <Icon d={PHONE} />
-                <span className="font-semibold">{contact.phone}</span>
+                <span className="whitespace-nowrap font-medium">{contact.phone}</span>
               </a>
             )}
             {contact.email && (
-              <a href={`mailto:${contact.email}`} className={`${linkClass} hidden sm:inline-flex`} tabIndex={hidden ? -1 : undefined}>
+              <a href={`mailto:${contact.email}`} className={linkClass} tabIndex={hidden ? -1 : undefined}>
                 <Icon d={MAIL} />
-                {contact.email}
+                {/* En móvil solo el ícono (el texto queda para lectores de pantalla) */}
+                <span className="sr-only sm:not-sr-only">{contact.email}</span>
               </a>
             )}
           </div>
 
-          {/* Centro: dirección */}
-          <div className="hidden lg:block">
-            {contact.address &&
-              (contact.addressUrl ? (
-                <a href={contact.addressUrl} target="_blank" rel="noopener noreferrer" className={linkClass} tabIndex={hidden ? -1 : undefined}>
-                  <Icon d={PIN} />
-                  {contact.address}
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
-              ) : (
-                <span className="inline-flex items-center gap-2 text-white/80">
-                  <Icon d={PIN} />
-                  {contact.address}
-                </span>
-              ))}
-          </div>
+          {/* Centro: calle de la oficina, abre Google Maps en otra pestaña. En móvil solo el pin. */}
+          {contact.addressUrl ? (
+            <a href={contact.addressUrl} target="_blank" rel="noopener noreferrer" className={`${linkClass} justify-self-center`} tabIndex={hidden ? -1 : undefined}>
+              <Icon d={PIN} />
+              <span className="sr-only whitespace-nowrap md:not-sr-only">{street || "find us"}</span>
+              <span className="sr-only">{contact.address ? `, ${contact.address}` : ""}, Google Maps (opens in a new tab)</span>
+            </a>
+          ) : (
+            <span aria-hidden="true" />
+          )}
 
           {/* Derecha: redes sociales */}
           {social.length > 0 ? (
@@ -123,7 +123,7 @@ export default function Topbar({ site, hidden }) {
                       ? { onClick: e => e.preventDefault() }
                       : { target: "_blank", rel: "noopener noreferrer" })}
                     tabIndex={hidden ? -1 : undefined}
-                    className="flex h-7 w-7 items-center justify-center rounded-sm text-white/70 transition-colors hover:bg-accent hover:text-white"
+                    className="flex h-7 w-7 items-center justify-center text-fog/70 transition-colors hover:bg-bridge hover:text-ink"
                   >
                     <span className="sr-only">{SOCIAL_ICONS[key].label}{url === "#" ? "" : " (opens in a new tab)"}</span>
                     <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">

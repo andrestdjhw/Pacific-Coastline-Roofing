@@ -106,6 +106,8 @@ function pcr_site_config() {
       'hours'      => 'Mon – Fri, 8:00 AM – 5:00 PM',
       // Licencia CSLB publicada en el sitio actual (a nombre de J.O. Roofing Inc).
       'license'    => 'CSLB Lic. #1091379',
+      // Pedido de Juan (2026-12-07). CLAUDE_PCR.md §8: solo como dato junto a la licencia, nunca como titular.
+      'bonded'     => 'Bonded and insured',
       // WhatsApp (el sitio actual tiene botón de WhatsApp). Solo dígitos con código de país.
       'whatsapp'   => '14156298604',
       // Enlace para dejar una reseña en Google (perfil de Google Business del sitio actual).
@@ -125,7 +127,7 @@ function pcr_site_config() {
       'yelp'      => 'https://www.yelp.com/biz/jo-roofing-san-francisco-2',
       'houzz'     => 'https://www.houzz.com/pro/joroofinginc/__public',
       'google'    => 'https://g.page/r/CR1GOpiRHNPXEBM/review',
-      'instagram' => '',
+      'instagram' => '', // ⚠ VALIDAR: Juan pidió Instagram en la barra superior; falta la URL (sin URL no se muestra)
       'linkedin'  => '',
     )),
 

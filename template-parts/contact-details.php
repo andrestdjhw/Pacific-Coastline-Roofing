@@ -42,7 +42,7 @@ if (!empty($c['hours'])) {
   $rows[] = array('label' => 'hours', 'html' => esc_html($c['hours']));
 }
 if (!empty($c['license'])) {
-  $rows[] = array('label' => 'license', 'html' => esc_html($c['license']));
+  $rows[] = array('label' => 'license', 'html' => esc_html($c['license'] . (!empty($c['bonded']) ? ' · ' . $c['bonded'] : '')));
 }
 
 if (!$rows) {
