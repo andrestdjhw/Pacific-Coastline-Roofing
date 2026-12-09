@@ -52,7 +52,7 @@ get_header(); ?>
             <tr><th scope="row" class="text-accent !opacity-100">today</th><td>J.O. Roofing becomes Pacific Coastline Roofing. New name, same owner, same crews, same standard of work.</td></tr>
           </tbody>
         </table>
-        <p class="mt-6 font-mono text-sm text-ink">juan osorio <span class="text-ink-muted">· founder, project lead</span></p>
+        <p class="mt-6 font-mono text-sm uppercase text-ink">juan osorio <span class="text-ink-muted">· founder, project lead</span></p>
         <p class="mt-8 border-t border-ink/10 pt-6 font-mono text-sm text-ink-muted">Licensed, bonded &amp; insured · CSLB #1091379 · Serving the San Francisco Bay Area</p>
         <?php pcr_render_ctas(array(array('label' => 'Schedule a roof inspection', 'url' => pcr_url('contact'))), false, 'mt-6'); ?>
       </div>

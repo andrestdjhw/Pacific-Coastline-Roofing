@@ -344,7 +344,7 @@ export default function Chatbot({ site }) {
         type="button"
         aria-expanded={open}
         onClick={() => setOpen(!open)}
-        className="group relative hidden h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover"
+        className="group relative hidden h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover sm:flex"
       >
         <span className="sr-only">{open ? "Close chat" : "Open chat assistant"}</span>
         {!open && showTeaser && <span className="absolute inset-0 animate-ping rounded-sm bg-accent opacity-20 motion-reduce:hidden" aria-hidden="true" />}
