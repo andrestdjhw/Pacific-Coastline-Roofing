@@ -1,1 +1,14496 @@
-(()=>{"use strict";const e=window.ReactDOM,t=window.React,r=window.ReactJSXRuntime,n={facebook:{label:"Facebook",path:"M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9Z"},instagram:{label:"Instagram",path:"M12 7.4A4.6 4.6 0 1 0 12 16.6 4.6 4.6 0 0 0 12 7.4Zm0 7.6a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm4.8-8.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2ZM21 8.3c-.1-1.4-.4-2.7-1.4-3.7S17.3 3.1 15.9 3c-1.5-.1-5.9-.1-7.4 0-1.4.1-2.7.4-3.7 1.4S3.1 6.9 3 8.3c-.1 1.5-.1 5.9 0 7.4.1 1.4.4 2.7 1.4 3.7s2.3 1.3 3.7 1.4c1.5.1 5.9.1 7.4 0 1.4-.1 2.7-.4 3.7-1.4s1.3-2.3 1.4-3.7c.1-1.5.1-5.9 0-7.4Zm-1.9 9a3 3 0 0 1-1.7 1.7c-1.2.5-3.9.4-5.2.4s-4 .1-5.2-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-3.9-.4-5.2s-.1-4 .4-5.2a3 3 0 0 1 1.7-1.7c1.2-.5 3.9-.4 5.2-.4s4-.1 5.2.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 3.9.4 5.2s.1 4-.4 5.2Z"},linkedin:{label:"LinkedIn",path:"M7 9H4v11h3V9Zm-1.5-1.4a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM20 13.6c0-3-1.6-4.8-4.1-4.8-1.4 0-2.4.8-2.8 1.5V9h-3v11h3v-6c0-1.4.7-2.4 2-2.4s1.9 1 1.9 2.4v6h3v-6.4Z"},youtube:{label:"YouTube",path:"M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3-5.2 3Z"},x:{label:"X",path:"M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.3 5.7L17.8 3Zm-1 16.2h1.7L7.3 4.7H5.5l11.3 14.5Z"},google:{label:"Google Business Profile",path:"M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3ZM12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Zm-5.6-8a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9l3.3-2.5ZM12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6Z"},tiktok:{label:"TikTok",path:"M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"},pinterest:{label:"Pinterest",path:"M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"},yelp:{label:"Yelp",path:"m7.6885 15.1415-3.6715.8483c-.3769.0871-.755.183-1.1452.155-.2611-.0188-.5122-.0414-.7606-.213a1.179 1.179 0 0 1-.331-.3594c-.3486-.5519-.3656-1.3661-.3697-2.0004a6.2874 6.2874 0 0 1 .3314-2.0642 1.857 1.857 0 0 1 .1073-.2474 2.3426 2.3426 0 0 1 .1255-.2165 2.4572 2.4572 0 0 1 .1563-.1975 1.1736 1.1736 0 0 1 .399-.2831 1.082 1.082 0 0 1 .4592-.0837c.2355.0016.5139.052.91.1734.0555.0191.1237.0382.1856.0572.3277.1013.7048.2404 1.1499.3987.6863.2404 1.3663.487 2.0463.7397l1.2117.4423c.2217.0807.4363.18.6412.297.174.0984.3273.2298.4512.387a1.217 1.217 0 0 1 .192.4309 1.2205 1.2205 0 0 1-.872 1.4522c-.0468.0151-.0852.0239-.1085.0293l-1.105.2553-.0031-.001zM18.8208 7.565a1.8506 1.8506 0 0 0-.2042-.1754 2.4082 2.4082 0 0 0-.2077-.1394 2.3607 2.3607 0 0 0-.2269-.109 1.1705 1.1705 0 0 0-.482-.0796 1.0862 1.0862 0 0 0-.4498.1263c-.2107.1048-.4388.2732-.742.5551-.042.0417-.0947.0886-.142.133-.2502.2351-.5286.5252-.8599.863a114.6363 114.6363 0 0 0-1.5166 1.5629l-.8962.9293a4.1897 4.1897 0 0 0-.4466.5483 1.541 1.541 0 0 0-.2364.5459 1.2199 1.2199 0 0 0 .0107.4518l.0046.02a1.218 1.218 0 0 0 1.4184.923 1.162 1.162 0 0 0 .1105-.0213l4.7781-1.104c.3766-.087.7587-.1667 1.097-.3631.2269-.1316.4428-.262.5909-.5252a1.1793 1.1793 0 0 0 .1405-.4683c.0733-.6512-.2668-1.3908-.5403-1.963a6.2792 6.2792 0 0 0-1.2001-1.7103zM8.9703.0754a8.6724 8.6724 0 0 0-.83.1564c-.2754.066-.548.1383-.8146.2236-.868.2844-2.0884.8063-2.295 1.8065-.1165.5655.1595 1.1439.3737 1.66.2595.6254.614 1.1889.9373 1.7777.8543 1.5545 1.7245 3.0993 2.5922 4.6457.259.4617.5416 1.0464 1.043 1.2856a1.058 1.058 0 0 0 .1013.0383c.2248.0851.4699.1016.7041.0471a4.3015 4.3015 0 0 0 .0418-.0097 1.2136 1.2136 0 0 0 .5658-.3397 1.1033 1.1033 0 0 0 .079-.0822c.3463-.435.3454-1.0833.3764-1.6134.1042-1.771.2139-3.5423.3009-5.3142.0332-.6712.1055-1.3333.0655-2.0096-.0328-.5579-.0368-1.1984-.3891-1.6563-.6218-.8073-1.9476-.741-2.8523-.6158zm2.084 15.9505a1.1053 1.1053 0 0 0-1.2306-.4145 1.1398 1.1398 0 0 0-.1526.0633 1.4806 1.4806 0 0 0-.2171.1354c-.1992.1475-.3668.3392-.5196.5315-.0386.049-.074.1143-.12.1562l-.7686 1.0573a113.9168 113.9168 0 0 0-1.2913 1.789c-.278.3895-.5184.7184-.7083 1.0094-.036.0547-.0734.116-.1075.1647-.2277.3522-.3566.6092-.4228.8381a1.0945 1.0945 0 0 0-.046.4721c.0211.1655.0768.3246.1635.467.046.0715.0957.1406.1487.207a2.334 2.334 0 0 0 .1754.1825 1.843 1.843 0 0 0 .2108.1732c.5304.369 1.1112.6342 1.722.8391a6.0958 6.0958 0 0 0 1.5716.3004c.091.0046.1821.0025.2728-.006a2.3878 2.3878 0 0 0 .2506-.0351 2.3862 2.3862 0 0 0 .2447-.071 1.1927 1.1927 0 0 0 .4175-.2658c.1127-.113.1994-.249.2541-.3989.0889-.2214.1473-.5026.1857-.92.0034-.0593.0118-.1305.0177-.1958.0304-.3463.0443-.7531.0666-1.2315.0375-.7357.067-1.4681.0903-2.2026 0 0 .0495-1.3053.0494-1.306.0113-.3008.002-.6342-.0814-.9336a1.396 1.396 0 0 0-.1756-.4054zm8.6754 2.0439c-.1605-.176-.3878-.3514-.7462-.5682-.0518-.0288-.1124-.0674-.1684-.1009-.2985-.1795-.658-.3684-1.078-.5965a120.7615 120.7615 0 0 0-1.9427-1.042l-1.1515-.6107c-.0597-.0175-.1203-.0607-.1766-.0878-.2212-.1058-.4558-.2045-.6992-.2498a1.4915 1.4915 0 0 0-.2545-.0265 1.1527 1.1527 0 0 0-.1648.01 1.1077 1.1077 0 0 0-.9227.9133 1.4186 1.4186 0 0 0 .0159.439c.0563.3065.1932.6096.3346.875l.615 1.1526c.3422.65.6884 1.2963 1.0435 1.9406.229.4202.4196.7799.5982 1.078.0338.056.0721.1163.1011.1682.2173.3584.392.584.569.7458.1146.1107.252.195.4026.247.1583.0525.326.071.4919.0546a2.368 2.368 0 0 0 .251-.0435c.0817-.022.1622-.048.241-.0784a1.863 1.863 0 0 0 .2475-.1143 6.1018 6.1018 0 0 0 1.2818-.9597c.4596-.4522.8659-.9454 1.182-1.51.044-.08.0819-.163.1138-.2483a2.49 2.49 0 0 0 .0773-.2411c.0186-.083.033-.1669.0429-.2513a1.188 1.188 0 0 0-.0565-.491 1.0933 1.0933 0 0 0-.248-.4041zm2.86 3.742a.8523.8523 0 0 1-.111.4236c-.074.132-.178.2377-.3115.3172a.8428.8428 0 0 1-.4385.119.847.847 0 0 1-.4373-.1179.8526.8526 0 0 1-.3125-.3171.8548.8548 0 0 1-.111-.4248c0-.1526.038-.2958.1143-.4294a.8405.8405 0 0 1 .315-.3159.849.849 0 0 1 .4315-.1156.8514.8514 0 0 1 .4294.1144.84.84 0 0 1 .316.3148.8494.8494 0 0 1 .1156.4317zm-.1202 0c0-.1328-.0332-.256-.0996-.3698s-.1564-.2038-.2702-.2702a.7125.7125 0 0 0-.371-.1007.7204.7204 0 0 0-.3698.0996.7487.7487 0 0 0-.2713.2702.7181.7181 0 0 0-.0996.3709c0 .132.0332.2557.0996.371a.7355.7355 0 0 0 .2713.2713.7354.7354 0 0 0 .3698.0985.7205.7205 0 0 0 .3698-.0996.7423.7423 0 0 0 .2702-.2691.7186.7186 0 0 0 .1008-.3721zm-.577.0584.2724.4522h-.1922l-.237-.4052h-.1546v.4052h-.1695v-1.02h.2988c.1268 0 .2195.0247.2783.0744.0595.0496.0892.1252.0892.2267a.2785.2785 0 0 1-.0492.1625c-.032.0466-.0775.0813-.1362.1042zm-.0412-.1408a.1532.1532 0 0 0 .056-.1214c0-.0573-.0164-.0981-.0491-.1225-.0329-.0251-.0847-.0377-.1557-.0377h-.1214v.3285h.1237c.061 0 .1098-.0157.1465-.047z"},houzz:{label:"Houzz",path:"M1.27 0V24H9.32V16.44H14.68V24H22.73V10.37L6.61 5.75V0H1.27Z"}};function i({d:e,className:t="h-4 w-4"}){return(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"1.8",className:`${t} shrink-0 text-bridge`,children:(0,r.jsx)("path",{strokeLinecap:"round",strokeLinejoin:"round",d:e})})}function s(e){const t=e.contact||{};return Boolean(t.phone||t.email)}function a({site:e,hidden:t}){const a=e.contact||{},o=Object.entries(e.social||{}).filter(([e,t])=>t&&n[e]);if(!s(e))return null;const l=(a.address||"").split(",")[0].trim(),c="inline-flex min-h-6 min-w-6 items-center justify-center gap-2 text-fog/80 transition-colors hover:text-white";return(0,r.jsx)("div",{className:"grid border-b border-fog/10 bg-ink font-mono text-xs text-fog transition-[grid-template-rows] duration-300 "+(t?"grid-rows-[0fr]":"grid-rows-[1fr]"),"aria-hidden":t||void 0,children:(0,r.jsx)("div",{className:"overflow-hidden",children:(0,r.jsxs)("div",{className:"mx-auto grid h-10 max-w-7xl grid-cols-[1fr_auto_1fr] items-center gap-4 px-6 md:gap-6",children:[(0,r.jsxs)("div",{className:"flex items-center gap-5",children:[a.phone&&(0,r.jsxs)("a",{href:`tel:+1${a.phone.replace(/\D/g,"")}`,className:c,tabIndex:t?-1:void 0,children:[(0,r.jsx)(i,{d:"M3 5.5A2.5 2.5 0 0 1 5.5 3h1.2c.6 0 1.1.4 1.3 1l1 3.2c.2.6 0 1.2-.5 1.5l-1.4 1a12 12 0 0 0 6.2 6.2l1-1.4c.4-.5 1-.7 1.5-.5l3.2 1c.6.2 1 .7 1 1.3v1.2a2.5 2.5 0 0 1-2.5 2.5h-1C9.5 21 3 14.5 3 6.5v-1Z"}),(0,r.jsx)("span",{className:"whitespace-nowrap font-medium",children:a.phone})]}),a.email&&(0,r.jsxs)("a",{href:`mailto:${a.email}`,className:c,tabIndex:t?-1:void 0,children:[(0,r.jsx)(i,{d:"M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6 9-6"}),(0,r.jsx)("span",{className:"sr-only sm:not-sr-only",children:a.email})]})]}),a.addressUrl?(0,r.jsxs)("a",{href:a.addressUrl,target:"_blank",rel:"noopener noreferrer",className:`${c} justify-self-center`,tabIndex:t?-1:void 0,children:[(0,r.jsx)(i,{d:"M12 21s7-6 7-11.5a7 7 0 1 0-14 0C5 15 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"}),(0,r.jsx)("span",{className:"sr-only whitespace-nowrap md:not-sr-only",children:l||"find us"}),(0,r.jsxs)("span",{className:"sr-only",children:[a.address?`, ${a.address}`:"",", Google Maps (opens in a new tab)"]})]}):(0,r.jsx)("span",{"aria-hidden":"true"}),o.length>0?(0,r.jsx)("ul",{className:"flex items-center justify-end gap-1","aria-label":"Social media",children:o.map(([e,i],s)=>(0,r.jsx)("li",{className:s>=4?"hidden sm:block":void 0,children:(0,r.jsxs)("a",{href:i,..."#"===i?{onClick:e=>e.preventDefault()}:{target:"_blank",rel:"noopener noreferrer"},tabIndex:t?-1:void 0,className:"flex h-7 w-7 items-center justify-center text-fog/70 transition-colors hover:bg-bridge hover:text-ink",children:[(0,r.jsxs)("span",{className:"sr-only",children:[n[e].label,"#"===i?"":" (opens in a new tab)"]}),(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"currentColor",className:"h-4 w-4",children:(0,r.jsx)("path",{d:n[e].path})})]})},e))}):(0,r.jsx)("span",{"aria-hidden":"true"})]})})})}function o(e){try{return new URL(e,window.location.origin).pathname.replace(/\/+$/,"")||"/"}catch{return e}}function l(e){return o(e)===o(window.location.href)}function c({variant:e="inline",dark:t=!1,descriptor:n=""}){const i=t?"text-fog":"text-ink";return"stacked"===e?(0,r.jsxs)("span",{className:`inline-flex flex-col font-display text-[1.6rem] font-bold uppercase leading-none ${i}`,"aria-hidden":"true",children:[(0,r.jsx)("span",{children:"Pacific"}),(0,r.jsx)("span",{className:"pcr-line mt-[0.14em] mb-[0.18em]"}),(0,r.jsx)("span",{children:"Coastline"}),(0,r.jsx)("span",{className:"pcr-line mt-[0.14em]"}),(0,r.jsx)("span",{className:"mt-[0.45em] font-mono text-[0.42em] font-medium tracking-[0.55em]",children:"Roofing"})]}):(0,r.jsxs)("span",{className:`inline-flex flex-col font-display text-[1.05rem] font-bold uppercase leading-none md:text-[1.2rem] ${i}`,"aria-hidden":"true",children:[(0,r.jsx)("span",{className:"whitespace-nowrap",children:"Pacific Coastline"}),(0,r.jsx)("span",{className:"pcr-line mt-[0.16em]"}),(0,r.jsxs)("span",{className:"mt-[0.4em] flex items-baseline justify-between gap-4 font-mono text-[0.45em] font-medium normal-case",children:[(0,r.jsx)("span",{className:"tracking-[0.04em]",children:n}),(0,r.jsx)("span",{className:"-mr-[0.5em] uppercase tracking-[0.5em]",children:"Roofing"})]})]})}function u({className:e="h-4 w-4"}){return(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 20 20",fill:"currentColor",className:`${e} shrink-0 transition-transform duration-300 group-hover:translate-x-1`,children:(0,r.jsx)("path",{fillRule:"evenodd",d:"M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z",clipRule:"evenodd"})})}function d({className:e="h-4 w-4"}){return(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 20 20",fill:"currentColor",className:e,children:(0,r.jsx)("path",{fillRule:"evenodd",d:"M2 3.5A1.5 1.5 0 0 1 3.5 2h1.15a1.5 1.5 0 0 1 1.46 1.14l.66 2.65a1.5 1.5 0 0 1-.5 1.52l-.88.7a11.03 11.03 0 0 0 6.6 6.6l.7-.88a1.5 1.5 0 0 1 1.52-.5l2.65.66A1.5 1.5 0 0 1 18 15.35v1.15a1.5 1.5 0 0 1-1.5 1.5h-1C8.04 18 2 11.96 2 4.5v-1Z",clipRule:"evenodd"})})}const h=e=>`tel:+1${e.replace(/\D/g,"")}`,p="pcr-consent";function f(){return{embeds:!0,analytics:!navigator.globalPrivacyControl}}function m(){try{const e=JSON.parse(localStorage.getItem(p)||"null");if(e&&"object"==typeof e)return{...f(),...e}}catch(e){}return f()}function g(e){const t=e.querySelector(":scope > template");t&&(e.querySelector(":scope > .pcr-consent-ph")?.setAttribute("hidden",""),e.append(document.importNode(t.content,!0)),t.remove(),e.dataset.consentActive="1")}function x(e){document.querySelectorAll("[data-consent-embed]").forEach(t=>{t.dataset.consentActive||(e.embeds?g(t):t.querySelector(":scope > .pcr-consent-ph")?.removeAttribute("hidden"))})}function v(e){"function"==typeof window.gtag&&window.gtag("consent","update",{analytics_storage:e.analytics?"granted":"denied"})}function y(e,t={}){m().analytics&&("function"==typeof window.gtag?window.gtag("event",e,t):Array.isArray(window.dataLayer)&&window.dataLayer.push({event:e,...t}))}function b(e){const t=e.closest("header, footer, main, aside");return t?t.tagName.toLowerCase():"page"}const _=["Roof Installation","Roof Replacement","Roof Repair","Roof Maintenance","Gutter Services","Not Sure Yet"],w="mt-2 block w-full rounded-xl border-0 bg-surface px-4 py-3 text-ink ring-1 ring-inset ring-line transition placeholder:text-ink-muted/70 focus:bg-white focus:ring-2 focus:ring-accent focus:outline-none",k="block text-sm font-semibold text-ink";function j({id:e,label:t,optional:n,children:i}){return(0,r.jsxs)("div",{children:[(0,r.jsxs)("label",{htmlFor:e,className:k,children:[t," ",n&&(0,r.jsx)("span",{className:"font-normal text-ink-muted",children:"(optional)"})]}),i]})}const T=["commercial","residential","services","systems","faq","contact","estimate"],N={commercial:"Commercial roofing",residential:"Residential roofing",services:"Roofing services",systems:"Roofing materials",faq:"Common questions",estimate:"Schedule an inspection",areas:"Service areas",process:"Our process","faq-both":"Commercial and residential?","faq-estimate":"How do I request an estimate?","faq-repair-replace":"Repair or replacement?","faq-materials":"Will you explain the materials?","faq-permits":"Who handles permits?","tpo-flat":"Is TPO the same as flat roofing?",contact:"Talk to our team",hours:"Office hours",license:"Are you licensed?",menu:"Main menu"},S={id:"fallback",text:"I’m not sure I understood. I can help with our services, roofing materials, common questions, or requesting an estimate. For anything specific to your project, our team can help through the estimate form.",options:T},C=["facebook","x","tiktok"];function E({className:e}){return(0,r.jsxs)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"1.8",className:e,children:[(0,r.jsx)("path",{strokeLinejoin:"round",d:"M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"}),(0,r.jsx)("circle",{cx:"12",cy:"9.5",r:"2.5"})]})}function M({site:e}){const t=function(e){const t=e&&e.contact||{},i=e&&e.social||{},s=[];return t.addressUrl&&s.push({key:"map",url:t.addressUrl,label:`Find us: ${t.address||"office location"}`,tip:"find us",icon:(0,r.jsx)(E,{className:"h-5 w-5"}),pin:!0}),C.forEach(e=>{const t=i[e];t&&"#"!==t&&n[e]&&s.push({key:e,url:t,label:n[e].label,tip:n[e].label.toLowerCase(),icon:(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"currentColor",className:"h-4 w-4",children:(0,r.jsx)("path",{d:n[e].path})})})}),s}(e);return t.length?(0,r.jsx)("nav",{"aria-label":"Location and social media",className:"pcr-rail fixed left-0 top-1/2 z-[55] hidden -translate-y-1/2 md:block",children:(0,r.jsx)("ul",{className:"flex flex-col shadow-lg shadow-ink/20",children:t.map((e,t)=>(0,r.jsx)("li",{className:"pcr-rail-item",style:{"--i":t},children:(0,r.jsxs)("a",{href:e.url,target:"_blank",rel:"noopener noreferrer",className:"group relative flex h-11 w-11 items-center justify-center transition-colors duration-200 "+(e.pin?"bg-bridge text-ink hover:bg-fog":"border-t border-fog/10 bg-ink text-fog hover:bg-bridge hover:text-ink"),children:[e.icon,(0,r.jsxs)("span",{className:"sr-only",children:[e.label," (opens in a new tab)"]}),(0,r.jsx)("span",{"aria-hidden":"true",className:"pointer-events-none absolute left-full ml-2 -translate-x-1 whitespace-nowrap bg-ink px-3 py-1.5 font-mono text-xs text-fog opacity-0 ring-1 ring-fog/15 transition-all duration-200 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100",children:e.tip})]})},e.key))})}):null}function A({className:e}){return(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"1.8",className:e,children:(0,r.jsx)("path",{strokeLinecap:"round",strokeLinejoin:"round",d:"M8 10h8M8 14h5m-9 6 3-3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13Z"})})}function O({className:e}){return(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"2",className:e,children:(0,r.jsx)("path",{strokeLinecap:"round",d:"M6 6l12 12M18 6L6 18"})})}function P(){const e=window.pcrSite&&window.pcrSite.logoMonogram;return(0,r.jsx)("span",{className:"flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-ink text-xs font-bold text-fog","aria-hidden":"true",children:e?(0,r.jsx)("span",{className:"pcr-mask aspect-[300/119] w-6",style:{"--src":`url("${e}")`}}):"PCR"})}function R({message:e}){return(0,r.jsxs)("div",{className:"animate-hero-in flex items-end gap-2",children:[(0,r.jsx)(P,{}),(0,r.jsxs)("div",{className:"max-w-[85%] space-y-3 rounded-2xl rounded-bl-md bg-surface px-4 py-3 text-sm leading-relaxed text-ink",children:[(0,r.jsx)("p",{children:e.text}),e.links&&e.links.length>0&&(0,r.jsx)("div",{className:"flex flex-col gap-2",children:e.links.map(e=>(0,r.jsxs)("a",{href:e.url,...e.external?{target:"_blank",rel:"noopener noreferrer"}:{},className:"group flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm font-semibold transition-colors "+(e.primary?"bg-accent text-white hover:bg-accent-hover":"bg-white text-ink ring-1 ring-line hover:ring-ink"),children:[(0,r.jsxs)("span",{children:[e.label,e.external&&(0,r.jsx)("span",{className:"sr-only",children:" (opens in a new tab)"})]}),(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 20 20",fill:"currentColor",className:"h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5",children:(0,r.jsx)("path",{fillRule:"evenodd",d:"M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z",clipRule:"evenodd"})})]},e.url+e.label))})]})]})}function L({message:e}){return(0,r.jsx)("div",{className:"animate-hero-in flex justify-end",children:(0,r.jsx)("p",{className:"max-w-[85%] rounded-2xl rounded-br-md bg-ink px-4 py-3 text-sm leading-relaxed text-white",children:e.text})})}function q(){return(0,r.jsxs)("div",{className:"flex items-end gap-2","aria-hidden":"true",children:[(0,r.jsx)(P,{}),(0,r.jsx)("div",{className:"flex gap-1 rounded-2xl rounded-bl-md bg-surface px-4 py-4",children:[0,150,300].map(e=>(0,r.jsx)("span",{className:"h-2 w-2 animate-bounce rounded-full bg-ink-muted",style:{animationDelay:`${e}ms`}},e))})]})}function D({className:e}){return(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"1.8",className:e,children:(0,r.jsx)("path",{strokeLinejoin:"round",d:"M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"})})}const z="mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-ink transition-colors placeholder:text-ink-muted/60 focus:border-accent focus:ring-0 focus:outline-none",F="block font-mono text-xs text-ink-muted";function I({filled:e}){return(0,r.jsx)("svg",{viewBox:"0 0 20 20",fill:"currentColor",className:"h-7 w-7 "+(e?"text-accent":"text-ink/20"),"aria-hidden":"true",children:(0,r.jsx)("path",{d:"M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.9l-5.3 2.7 1-5.8L1.5 7.7l5.9-.9L10 1.5Z"})})}const B="pcr-label block font-mono text-xs text-ink-muted",Y="pcr-field mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-ink transition-colors placeholder:text-ink-muted/60 focus:border-accent focus:ring-0 focus:outline-none";function X(e){const t=e.textContent.trim().replace(/\s+/g," ");if(!t)return[];const r=[],n=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),i=[];for(;n.nextNode();)i.push(n.currentNode);return i.forEach(e=>{const t=document.createDocumentFragment();e.textContent.split(/(\s+)/).forEach(e=>{if(!e)return;if(/^\s+$/.test(e))return t.append(" ");const n=document.createElement("span");n.className="pcr-w",n.setAttribute("aria-hidden","true");const i=document.createElement("span");i.className="pcr-w__i",i.textContent=e,n.append(i),t.append(n),r.push(i)}),e.replaceWith(t)}),e.setAttribute("aria-label",t),r.forEach((e,t)=>e.style.setProperty("--i",t)),e.classList.add("pcr-split"),e.classList.remove("animate-hero-in"),r}function W(e){if(void 0===e)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return e}function $(e,t){e.prototype=Object.create(t.prototype),e.prototype.constructor=e,e.__proto__=t}var H,U,V,Z,G,J,Q,K,ee,te,re,ne,ie,se,ae,oe,le,ce={autoSleep:120,force3D:"auto",nullTargetWarn:1,units:{lineHeight:""}},ue={duration:.5,overwrite:!1,delay:0},de=1e8,he=1e-8,pe=2*Math.PI,fe=pe/4,me=0,ge=Math.sqrt,xe=Math.cos,ve=Math.sin,ye=function(e){return"string"==typeof e},be=function(e){return"function"==typeof e},_e=function(e){return"number"==typeof e},we=function(e){return void 0===e},ke=function(e){return"object"==typeof e},je=function(e){return!1!==e},Te=function(){return"undefined"!=typeof window},Ne=function(e){return be(e)||ye(e)},Se="function"==typeof ArrayBuffer&&ArrayBuffer.isView||function(){},Ce=Array.isArray,Ee=/random\([^)]+\)/g,Me=/,\s*/g,Ae=/(?:-?\.?\d|\.)+/gi,Oe=/[-+=.]*\d+[.e\-+]*\d*[e\-+]*\d*/g,Pe=/[-+=.]*\d+[.e-]*\d*[a-z%]*/g,Re=/[-+=.]*\d+\.?\d*(?:e-|e\+)?\d*/gi,Le=/[+-]=-?[.\d]+/,qe=/[^,'"\[\]\s]+/gi,De=/^[+\-=e\s\d]*\d+[.\d]*([a-z]*|%)\s*$/i,ze={},Fe={},Ie=function(e){return(Fe=gt(e,ze))&&gn},Be=function(e,t){return console.warn("Invalid property",e,"set to",t,"Missing plugin? gsap.registerPlugin()")},Ye=function(e,t){return!t&&console.warn(e)},Xe=function(e,t){return e&&(ze[e]=t)&&Fe&&(Fe[e]=t)||ze},We=function(){return 0},$e={suppressEvents:!0,isStart:!0,kill:!1},He={suppressEvents:!0,kill:!1},Ue={suppressEvents:!0},Ve={},Ze=[],Ge={},Je={},Qe={},Ke=30,et=[],tt="",rt=function(e){var t,r,n=e[0];if(ke(n)||be(n)||(e=[e]),!(t=(n._gsap||{}).harness)){for(r=et.length;r--&&!et[r].targetTest(n););t=et[r]}for(r=e.length;r--;)e[r]&&(e[r]._gsap||(e[r]._gsap=new Er(e[r],t)))||e.splice(r,1);return e},nt=function(e){return e._gsap||rt(Ut(e))[0]._gsap},it=function(e,t,r){return(r=e[t])&&be(r)?e[t]():we(r)&&e.getAttribute&&e.getAttribute(t)||r},st=function(e,t){return(e=e.split(",")).forEach(t)||e},at=function(e){return Math.round(1e5*e)/1e5||0},ot=function(e){return Math.round(1e7*e)/1e7||0},lt=function(e,t){var r=t.charAt(0),n=parseFloat(t.substr(2));return e=parseFloat(e),"+"===r?e+n:"-"===r?e-n:"*"===r?e*n:e/n},ct=function(e,t){for(var r=t.length,n=0;e.indexOf(t[n])<0&&++n<r;);return n<r},ut=function(){var e,t,r=Ze.length,n=Ze.slice(0);for(Ge={},Ze.length=0,e=0;e<r;e++)(t=n[e])&&t._lazy&&(t.render(t._lazy[0],t._lazy[1],!0)._lazy=0)},dt=function(e){return!!(e._initted||e._startAt||e.add)},ht=function(e,t,r,n){Ze.length&&!U&&ut(),e.render(t,r,n||!!(U&&t<0&&dt(e))),Ze.length&&!U&&ut()},pt=function(e){var t=parseFloat(e);return(t||0===t)&&(e+"").match(qe).length<2?t:ye(e)?e.trim():e},ft=function(e){return e},mt=function(e,t){for(var r in t)r in e||(e[r]=t[r]);return e},gt=function(e,t){for(var r in t)e[r]=t[r];return e},xt=function e(t,r){for(var n in r)"__proto__"!==n&&"constructor"!==n&&"prototype"!==n&&(t[n]=ke(r[n])?e(t[n]||(t[n]={}),r[n]):r[n]);return t},vt=function(e,t){var r,n={};for(r in e)r in t||(n[r]=e[r]);return n},yt=function(e){var t,r=e.parent||Z,n=e.keyframes?(t=Ce(e.keyframes),function(e,r){for(var n in r)n in e||"duration"===n&&t||"ease"===n||(e[n]=r[n])}):mt;if(je(e.inherit))for(;r;)n(e,r.vars.defaults),r=r.parent||r._dp;return e},bt=function(e,t,r,n,i){void 0===r&&(r="_first"),void 0===n&&(n="_last");var s,a=e[n];if(i)for(s=t[i];a&&a[i]>s;)a=a._prev;return a?(t._next=a._next,a._next=t):(t._next=e[r],e[r]=t),t._next?t._next._prev=t:e[n]=t,t._prev=a,t.parent=t._dp=e,t},_t=function(e,t,r,n){void 0===r&&(r="_first"),void 0===n&&(n="_last");var i=t._prev,s=t._next;i?i._next=s:e[r]===t&&(e[r]=s),s?s._prev=i:e[n]===t&&(e[n]=i),t._next=t._prev=t.parent=null},wt=function(e,t){e.parent&&(!t||e.parent.autoRemoveChildren)&&e.parent.remove&&e.parent.remove(e),e._act=0},kt=function(e,t){if(e&&(!t||t._end>e._dur||t._start<0))for(var r=e;r;)r._dirty=1,r=r.parent;return e},jt=function(e,t,r,n){return e._startAt&&(U?e._startAt.revert(He):e.vars.immediateRender&&!e.vars.autoRevert||e._startAt.render(t,!0,n))},Tt=function e(t){return!t||t._ts&&e(t.parent)},Nt=function(e){return e._repeat?St(e._tTime,e=e.duration()+e._rDelay)*e:0},St=function(e,t){var r=Math.floor(e=ot(e/t));return e&&r===e?r-1:r},Ct=function(e,t){return(e-t._start)*t._ts+(t._ts>=0?0:t._dirty?t.totalDuration():t._tDur)},Et=function(e){return e._end=ot(e._start+(e._tDur/Math.abs(e._ts||e._rts||he)||0))},Mt=function(e,t){var r=e._dp;return r&&r.smoothChildTiming&&e._ts&&(e._start=ot(r._time-(e._ts>0?t/e._ts:((e._dirty?e.totalDuration():e._tDur)-t)/-e._ts)),Et(e),r._dirty||kt(r,e)),e},At=function(e,t){var r;if((t._time||!t._dur&&t._initted||t._start<e._time&&(t._dur||!t.add))&&(r=Ct(e.rawTime(),t),(!t._dur||Xt(0,t.totalDuration(),r)-t._tTime>he)&&t.render(r,!0)),kt(e,t)._dp&&e._initted&&e._time>=e._dur&&e._ts){if(e._dur<e.duration())for(r=e;r._dp;)r.rawTime()>=0&&r.totalTime(r._tTime),r=r._dp;e._zTime=-1e-8}},Ot=function(e,t,r,n){return t.parent&&wt(t),t._start=ot((_e(r)?r:!r&&qt(t)&&(!e._last||e._last._start>=e._time)?e._last?e._last._start:e._time:r||e!==Z?It(e,r,t):e._time)+t._delay),t._end=ot(t._start+(t.totalDuration()/Math.abs(t.timeScale())||0)),bt(e,t,"_first","_last",e._sort?"_start":0),qt(t)||(e._recent=t),n||At(e,t),e._ts<0&&Mt(e,e._tTime),e},Pt=function(e,t){return(ze.ScrollTrigger||Be("scrollTrigger",t))&&ze.ScrollTrigger.create(t,e)},Rt=function(e,t,r,n,i){return Dr(e,t,i),e._initted?!r&&e._pt&&!U&&(e._dur&&!1!==e.vars.lazy||!e._dur&&e.vars.lazy)&&ee!==xr.frame?(Ze.push(e),e._lazy=[i,n],1):void 0:1},Lt=function e(t){var r=t.parent;return r&&r._ts&&r._initted&&!r._lock&&(r.rawTime()<0||e(r))},qt=function(e){var t=e.data;return"isFromStart"===t||"isStart"===t},Dt=function(e,t,r,n){var i=e._repeat,s=ot(t)||0,a=e._tTime/e._tDur;return a&&!n&&(e._time*=s/e._dur),e._dur=s,e._tDur=i?i<0?1e10:ot(s*(i+1)+e._rDelay*i):s,a>0&&!n&&Mt(e,e._tTime=e._tDur*a),e.parent&&Et(e),r||kt(e.parent,e),e},zt=function(e){return e instanceof Ar?kt(e):Dt(e,e._dur)},Ft={_start:0,endTime:We,totalDuration:We},It=function e(t,r,n){var i,s,a,o=t.labels,l=t._recent||Ft,c=t.duration()>=de?l.endTime(!1):t._dur;return ye(r)&&(isNaN(r)||r in o)?(s=r.charAt(0),a="%"===r.substr(-1),i=r.indexOf("="),"<"===s||">"===s?(i>=0&&(r=r.replace(/=/,"")),("<"===s?l._start:l.endTime(l._repeat>=0))+(parseFloat(r.substr(1))||0)*(a?(i<0?l:n).totalDuration()/100:1)):i<0?(r in o||(o[r]=c),o[r]):(s=parseFloat(r.charAt(i-1)+r.substr(i+1)),a&&n&&(s=s/100*(Ce(n)?n[0]:n).totalDuration()),i>1?e(t,r.substr(0,i-1),n)+s:c+s)):null==r?c:+r},Bt=function(e,t,r){var n,i,s=_e(t[1]),a=(s?2:1)+(e<2?0:1),o=t[a];if(s&&(o.duration=t[1]),o.parent=r,e){for(n=o,i=r;i&&!("immediateRender"in n);)n=i.vars.defaults||{},i=je(i.vars.inherit)&&i.parent;o.immediateRender=je(n.immediateRender),e<2?o.runBackwards=1:o.startAt=t[a-1]}return new Yr(t[0],o,t[a+1])},Yt=function(e,t){return e||0===e?t(e):t},Xt=function(e,t,r){return r<e?e:r>t?t:r},Wt=function(e,t){return ye(e)&&(t=De.exec(e))?t[1]:""},$t=[].slice,Ht=function(e,t){return e&&ke(e)&&"length"in e&&(!t&&!e.length||e.length-1 in e&&ke(e[0]))&&!e.nodeType&&e!==G},Ut=function(e,t,r){return V&&!t&&V.selector?V.selector(e):!ye(e)||r||!J&&vr()?Ce(e)?function(e,t,r){return void 0===r&&(r=[]),e.forEach(function(e){var n;return ye(e)&&!t||Ht(e,1)?(n=r).push.apply(n,Ut(e)):r.push(e)})||r}(e,r):Ht(e)?$t.call(e,0):e?[e]:[]:$t.call((t||Q).querySelectorAll(e),0)},Vt=function(e){return e=Ut(e)[0]||Ye("Invalid scope")||{},function(t){var r=e.current||e.nativeElement||e;return Ut(t,r.querySelectorAll?r:r===e?Ye("Invalid scope")||Q.createElement("div"):e)}},Zt=function(e){return e.sort(function(){return.5-Math.random()})},Gt=function(e){if(be(e))return e;var t=ke(e)?e:{each:e},r=jr(t.ease),n=t.from||0,i=parseFloat(t.base)||0,s={},a=n>0&&n<1,o=isNaN(n)||a,l=t.axis,c=n,u=n;return ye(n)?c=u={center:.5,edges:.5,end:1}[n]||0:!a&&o&&(c=n[0],u=n[1]),function(e,a,d){var h,p,f,m,g,x,v,y,b,_=(d||t).length,w=s[_];if(!w){if(!(b="auto"===t.grid?0:(t.grid||[1,de])[1])){for(v=-de;v<(v=d[b++].getBoundingClientRect().left)&&b<_;);b<_&&b--}for(w=s[_]=[],h=o?Math.min(b,_)*c-.5:n%b,p=b===de?0:o?_*u/b-.5:n/b|0,v=0,y=de,x=0;x<_;x++)f=x%b-h,m=p-(x/b|0),w[x]=g=l?Math.abs("y"===l?m:f):ge(f*f+m*m),g>v&&(v=g),g<y&&(y=g);"random"===n&&Zt(w),w.max=v-y,w.min=y,w.v=_=(parseFloat(t.amount)||parseFloat(t.each)*(b>_?_-1:l?"y"===l?_/b:b:Math.max(b,_/b))||0)*("edges"===n?-1:1),w.b=_<0?i-_:i,w.u=Wt(t.amount||t.each)||0,r=r&&_<0?kr(r):r}return _=(w[e]-w.min)/w.max||0,ot(w.b+(r?r(_):_)*w.v)+w.u}},Jt=function(e){var t=Math.pow(10,((e+"").split(".")[1]||"").length);return function(r){var n=ot(Math.round(parseFloat(r)/e)*e*t);return(n-n%1)/t+(_e(r)?0:Wt(r))}},Qt=function(e,t){var r,n,i=Ce(e);return!i&&ke(e)&&(r=i=e.radius||de,e.values?(e=Ut(e.values),(n=!_e(e[0]))&&(r*=r)):e=Jt(e.increment)),Yt(t,i?be(e)?function(t){return n=e(t),Math.abs(n-t)<=r?n:t}:function(t){for(var i,s,a=parseFloat(n?t.x:t),o=parseFloat(n?t.y:0),l=de,c=0,u=e.length;u--;)(i=n?(i=e[u].x-a)*i+(s=e[u].y-o)*s:Math.abs(e[u]-a))<l&&(l=i,c=u);return c=!r||l<=r?e[c]:t,n||c===t||_e(t)?c:c+Wt(t)}:Jt(e))},Kt=function(e,t,r,n){return Yt(Ce(e)?!t:!0===r?!!(r=0):!n,function(){return Ce(e)?e[~~(Math.random()*e.length)]:(r=r||1e-5)&&(n=r<1?Math.pow(10,(r+"").length-2):1)&&Math.floor(Math.round((e-r/2+Math.random()*(t-e+.99*r))/r)*r*n)/n})},er=function(e,t,r){return Yt(r,function(r){return e[~~t(r)]})},tr=function(e){return e.replace(Ee,function(e){var t=e.indexOf("[")+1,r=e.substring(t||7,t?e.indexOf("]"):e.length-1).split(Me);return Kt(t?r:+r[0],t?0:+r[1],+r[2]||1e-5)})},rr=function(e,t,r,n,i){var s=t-e,a=n-r;return Yt(i,function(t){return r+((t-e)/s*a||0)})},nr=function(e,t,r){var n,i,s,a=e.labels,o=de;for(n in a)(i=a[n]-t)<0==!!r&&i&&o>(i=Math.abs(i))&&(s=n,o=i);return s},ir=function(e,t,r){var n,i,s,a=e.vars,o=a[t],l=V,c=e._ctx;if(o)return n=a[t+"Params"],i=a.callbackScope||e,r&&Ze.length&&ut(),c&&(V=c),s=n?o.apply(i,n):o.call(i),V=l,s},sr=function(e){return wt(e),e.scrollTrigger&&e.scrollTrigger.kill(!!U),e.progress()<1&&ir(e,"onInterrupt"),e},ar=[],or=function(e){if(e)if(e=!e.name&&e.default||e,Te()||e.headless){var t=e.name,r=be(e),n=t&&!r&&e.init?function(){this._props=[]}:e,i={init:We,render:Jr,add:Lr,kill:Kr,modifier:Qr,rawVars:0},s={targetTest:0,get:0,getSetter:Ur,aliases:{},register:0};if(vr(),e!==n){if(Je[t])return;mt(n,mt(vt(e,i),s)),gt(n.prototype,gt(i,vt(e,s))),Je[n.prop=t]=n,e.targetTest&&(et.push(n),Ve[t]=1),t=("css"===t?"CSS":t.charAt(0).toUpperCase()+t.substr(1))+"Plugin"}Xe(t,n),e.register&&e.register(gn,n,rn)}else ar.push(e)},lr=255,cr={aqua:[0,lr,lr],lime:[0,lr,0],silver:[192,192,192],black:[0,0,0],maroon:[128,0,0],teal:[0,128,128],blue:[0,0,lr],navy:[0,0,128],white:[lr,lr,lr],olive:[128,128,0],yellow:[lr,lr,0],orange:[lr,165,0],gray:[128,128,128],purple:[128,0,128],green:[0,128,0],red:[lr,0,0],pink:[lr,192,203],cyan:[0,lr,lr],transparent:[lr,lr,lr,0]},ur=function(e,t,r){return(6*(e+=e<0?1:e>1?-1:0)<1?t+(r-t)*e*6:e<.5?r:3*e<2?t+(r-t)*(2/3-e)*6:t)*lr+.5|0},dr=function(e,t,r){var n,i,s,a,o,l,c,u,d,h,p=e?_e(e)?[e>>16,e>>8&lr,e&lr]:0:cr.black;if(!p){if(","===e.substr(-1)&&(e=e.substr(0,e.length-1)),cr[e])p=cr[e];else if("#"===e.charAt(0)){if(e.length<6&&(n=e.charAt(1),i=e.charAt(2),s=e.charAt(3),e="#"+n+n+i+i+s+s+(5===e.length?e.charAt(4)+e.charAt(4):"")),9===e.length)return[(p=parseInt(e.substr(1,6),16))>>16,p>>8&lr,p&lr,parseInt(e.substr(7),16)/255];p=[(e=parseInt(e.substr(1),16))>>16,e>>8&lr,e&lr]}else if("hsl"===e.substr(0,3))if(p=h=e.match(Ae),t){if(~e.indexOf("="))return p=e.match(Oe),r&&p.length<4&&(p[3]=1),p}else a=+p[0]%360/360,o=+p[1]/100,n=2*(l=+p[2]/100)-(i=l<=.5?l*(o+1):l+o-l*o),p.length>3&&(p[3]*=1),p[0]=ur(a+1/3,n,i),p[1]=ur(a,n,i),p[2]=ur(a-1/3,n,i);else p=e.match(Ae)||cr.transparent;p=p.map(Number)}return t&&!h&&(n=p[0]/lr,i=p[1]/lr,s=p[2]/lr,l=((c=Math.max(n,i,s))+(u=Math.min(n,i,s)))/2,c===u?a=o=0:(d=c-u,o=l>.5?d/(2-c-u):d/(c+u),a=c===n?(i-s)/d+(i<s?6:0):c===i?(s-n)/d+2:(n-i)/d+4,a*=60),p[0]=~~(a+.5),p[1]=~~(100*o+.5),p[2]=~~(100*l+.5)),r&&p.length<4&&(p[3]=1),p},hr=function(e){var t=[],r=[],n=-1;return e.split(fr).forEach(function(e){var i=e.match(Pe)||[];t.push.apply(t,i),r.push(n+=i.length+1)}),t.c=r,t},pr=function(e,t,r){var n,i,s,a,o="",l=(e+o).match(fr),c=t?"hsla(":"rgba(",u=0;if(!l)return e;if(l=l.map(function(e){return(e=dr(e,t,1))&&c+(t?e[0]+","+e[1]+"%,"+e[2]+"%,"+e[3]:e.join(","))+")"}),r&&(s=hr(e),(n=r.c).join(o)!==s.c.join(o)))for(a=(i=e.replace(fr,"1").split(Pe)).length-1;u<a;u++)o+=i[u]+(~n.indexOf(u)?l.shift()||c+"0,0,0,0)":(s.length?s:l.length?l:r).shift());if(!i)for(a=(i=e.split(fr)).length-1;u<a;u++)o+=i[u]+l[u];return o+i[a]},fr=function(){var e,t="(?:\\b(?:(?:rgb|rgba|hsl|hsla)\\(.+?\\))|\\B#(?:[0-9a-f]{3,4}){1,2}\\b";for(e in cr)t+="|"+e+"\\b";return new RegExp(t+")","gi")}(),mr=/hsl[a]?\(/,gr=function(e){var t,r=e.join(" ");if(fr.lastIndex=0,fr.test(r))return t=mr.test(r),e[1]=pr(e[1],t),e[0]=pr(e[0],t,hr(e[1])),!0},xr=function(){var e,t,r,n,i,s,a=Date.now,o=500,l=33,c=a(),u=c,d=1e3/240,h=d,p=[],f=function r(f){var m,g,x,v,y=a()-u,b=!0===f;if((y>o||y<0)&&(c+=y-l),((m=(x=(u+=y)-c)-h)>0||b)&&(v=++n.frame,i=x-1e3*n.time,n.time=x/=1e3,h+=m+(m>=d?0:d-m),g=1),b||(e=t(r)),g)for(s=0;s<p.length;s++)p[s](x,i,v,f)};return n={time:0,frame:0,tick:function(){f(!0)},deltaRatio:function(e){return i/(1e3/(e||60))},wake:function(){K&&(!J&&Te()&&(G=J=window,Q=G.document||{},ze.gsap=gn,(G.gsapVersions||(G.gsapVersions=[])).push(gn.version),Ie(Fe||G.GreenSockGlobals||!G.gsap&&G||{}),ar.forEach(or)),r="undefined"!=typeof requestAnimationFrame&&requestAnimationFrame,e&&n.sleep(),t=r||function(e){return setTimeout(e,h-1e3*n.time+1|0)},re=1,f(2))},sleep:function(){(r?cancelAnimationFrame:clearTimeout)(e),re=0,t=We},lagSmoothing:function(e,t){o=e||1/0,l=Math.min(t||33,o)},fps:function(e){d=1e3/(e||240),h=1e3*n.time+d},add:function(e,t,r){var i=t?function(t,r,s,a){e(t,r,s,a),n.remove(i)}:e;return n.remove(e),p[r?"unshift":"push"](i),vr(),i},remove:function(e,t){~(t=p.indexOf(e))&&p.splice(t,1)&&s>=t&&s--},_listeners:p}}(),vr=function(){return!re&&xr.wake()},yr={},br=/^[\d.\-M][\d.\-,\s]/,_r=/["']/g,wr=function(e){for(var t,r,n,i={},s=e.substr(1,e.length-3).split(":"),a=s[0],o=1,l=s.length;o<l;o++)r=s[o],t=o!==l-1?r.lastIndexOf(","):r.length,n=r.substr(0,t),i[a]=isNaN(n)?n.replace(_r,"").trim():+n,a=r.substr(t+1).trim();return i},kr=function(e){return function(t){return 1-e(1-t)}},jr=function(e,t){return e&&(be(e)?e:yr[e]||function(e){var t,r,n,i,s=(e+"").split("("),a=yr[s[0]];return a&&s.length>1&&a.config?a.config.apply(null,~e.indexOf("{")?[wr(s[1])]:(t=e,r=t.indexOf("(")+1,n=t.indexOf(")"),i=t.indexOf("(",r),t.substring(r,~i&&i<n?t.indexOf(")",n+1):n)).split(",").map(pt)):yr._CE&&br.test(e)?yr._CE("",e):a}(e))||t},Tr=function(e,t,r,n){void 0===r&&(r=function(e){return 1-t(1-e)}),void 0===n&&(n=function(e){return e<.5?t(2*e)/2:1-t(2*(1-e))/2});var i,s={easeIn:t,easeOut:r,easeInOut:n};return st(e,function(e){for(var t in yr[e]=ze[e]=s,yr[i=e.toLowerCase()]=r,s)yr[i+("easeIn"===t?".in":"easeOut"===t?".out":".inOut")]=yr[e+"."+t]=s[t]}),s},Nr=function(e){return function(t){return t<.5?(1-e(1-2*t))/2:.5+e(2*(t-.5))/2}},Sr=function e(t,r,n){var i=r>=1?r:1,s=(n||(t?.3:.45))/(r<1?r:1),a=s/pe*(Math.asin(1/i)||0),o=function(e){return 1===e?1:i*Math.pow(2,-10*e)*ve((e-a)*s)+1},l="out"===t?o:"in"===t?function(e){return 1-o(1-e)}:Nr(o);return s=pe/s,l.config=function(r,n){return e(t,r,n)},l},Cr=function e(t,r){void 0===r&&(r=1.70158);var n=function(e){return e?--e*e*((r+1)*e+r)+1:0},i="out"===t?n:"in"===t?function(e){return 1-n(1-e)}:Nr(n);return i.config=function(r){return e(t,r)},i};st("Linear,Quad,Cubic,Quart,Quint,Strong",function(e,t){var r=t<5?t+1:t;Tr(e+",Power"+(r-1),t?function(e){return Math.pow(e,r)}:function(e){return e},function(e){return 1-Math.pow(1-e,r)},function(e){return e<.5?Math.pow(2*e,r)/2:1-Math.pow(2*(1-e),r)/2})}),yr.Linear.easeNone=yr.none=yr.Linear.easeIn,Tr("Elastic",Sr("in"),Sr("out"),Sr()),ne=7.5625,ae=2*(se=1/(ie=2.75)),oe=2.5*se,Tr("Bounce",function(e){return 1-le(1-e)},le=function(e){return e<se?ne*e*e:e<ae?ne*Math.pow(e-1.5/ie,2)+.75:e<oe?ne*(e-=2.25/ie)*e+.9375:ne*Math.pow(e-2.625/ie,2)+.984375}),Tr("Expo",function(e){return Math.pow(2,10*(e-1))*e+e*e*e*e*e*e*(1-e)}),Tr("Circ",function(e){return-(ge(1-e*e)-1)}),Tr("Sine",function(e){return 1===e?1:1-xe(e*fe)}),Tr("Back",Cr("in"),Cr("out"),Cr()),yr.SteppedEase=yr.steps=ze.SteppedEase={config:function(e,t){void 0===e&&(e=1);var r=1/e,n=e+(t?0:1),i=t?1:0;return function(e){return((n*Xt(0,.99999999,e)|0)+i)*r}}},ue.ease=yr["quad.out"],st("onComplete,onUpdate,onStart,onRepeat,onReverseComplete,onInterrupt",function(e){return tt+=e+","+e+"Params,"});var Er=function(e,t){this.id=me++,e._gsap=this,this.target=e,this.harness=t,this.get=t?t.get:it,this.set=t?t.getSetter:Ur},Mr=function(){function e(e){this.vars=e,this._delay=+e.delay||0,(this._repeat=e.repeat===1/0?-2:e.repeat||0)&&(this._rDelay=e.repeatDelay||0,this._yoyo=!!e.yoyo||!!e.yoyoEase),this._ts=1,Dt(this,+e.duration,1,1),this.data=e.data,V&&(this._ctx=V,V.data.push(this)),re||xr.wake()}var t=e.prototype;return t.delay=function(e){return e||0===e?(this.parent&&this.parent.smoothChildTiming&&this.startTime(this._start+e-this._delay),this._delay=e,this):this._delay},t.duration=function(e){return arguments.length?this.totalDuration(this._repeat>0?e+(e+this._rDelay)*this._repeat:e):this.totalDuration()&&this._dur},t.totalDuration=function(e){return arguments.length?(this._dirty=0,Dt(this,this._repeat<0?e:(e-this._repeat*this._rDelay)/(this._repeat+1))):this._tDur},t.totalTime=function(e,t){if(vr(),!arguments.length)return this._tTime;var r=this._dp;if(r&&r.smoothChildTiming&&this._ts){for(Mt(this,e),!r._dp||r.parent||At(r,this);r&&r.parent;)r.parent._time!==r._start+(r._ts>=0?r._tTime/r._ts:(r.totalDuration()-r._tTime)/-r._ts)&&r.totalTime(r._tTime,!0),r=r.parent;!this.parent&&this._dp.autoRemoveChildren&&(this._ts>0&&e<this._tDur||this._ts<0&&e>0||!this._tDur&&!e)&&Ot(this._dp,this,this._start-this._delay)}return(this._tTime!==e||!this._dur&&!t||this._initted&&Math.abs(this._zTime)===he||!this._initted&&this._dur&&e||!e&&!this._initted&&(this.add||this._ptLookup))&&(this._ts||(this._pTime=e),ht(this,e,t)),this},t.time=function(e,t){return arguments.length?this.totalTime(Math.min(this.totalDuration(),e+Nt(this))%(this._dur+this._rDelay)||(e?this._dur:0),t):this._time},t.totalProgress=function(e,t){return arguments.length?this.totalTime(this.totalDuration()*e,t):this.totalDuration()?Math.min(1,this._tTime/this._tDur):this.rawTime()>=0&&this._initted?1:0},t.progress=function(e,t){return arguments.length?this.totalTime(this.duration()*(!this._yoyo||1&this.iteration()?e:1-e)+Nt(this),t):this.duration()?Math.min(1,this._time/this._dur):this.rawTime()>0?1:0},t.iteration=function(e,t){var r=this.duration()+this._rDelay;return arguments.length?this.totalTime(this._time+(e-1)*r,t):this._repeat?St(this._tTime,r)+1:1},t.timeScale=function(e,t){if(!arguments.length)return-1e-8===this._rts?0:this._rts;if(this._rts===e)return this;var r=this.parent&&this._ts?Ct(this.parent._time,this):this._tTime,n=this._rts<0;this._rts=+e||0,this._ts=this._ps||-1e-8===e?0:this._rts;var i=this.totalDuration();return(n!==this._rts<0||r>0&&r<i)&&this.totalTime(Xt(-Math.abs(this._delay),i,r),!1!==t),Et(this),function(e){for(var t=e.parent;t&&t.parent;)t._dirty=1,t.totalDuration(),t=t.parent;return e}(this)},t.paused=function(e){if(!arguments.length)return this._ps;if(this._ps!==e)if(this._ps=e,e)this._pTime=this._tTime||Math.max(-this._delay,this.rawTime()),this._ts=this._act=0;else{vr(),this._ts=this._rts;var t,r=this.parent&&!this.parent.smoothChildTiming?this.rawTime():this._tTime||this._pTime,n=1===this.progress()&&Math.abs(this._zTime)!==he;if(n)for(this._tTime-=he,t=this._first;t;){if(!t._dur&&t._zTime<0&&t._ts&&t._start<=r+he){n=!1;break}t=t._next}this.totalTime(r,n)}return this},t.startTime=function(e){if(arguments.length){this._start=ot(e);var t=this.parent||this._dp;return t&&(t._sort||!this.parent)&&Ot(t,this,this._start-this._delay),this}return this._start},t.endTime=function(e){return this._start+(je(e)?this.totalDuration():this.duration())/Math.abs(this._ts||1)},t.rawTime=function(e){var t=this.parent||this._dp;return t?e&&(!this._ts||this._repeat&&this._time&&this.totalProgress()<1)?this._tTime%(this._dur+this._rDelay):this._ts?Ct(t.rawTime(e),this):this._tTime:this._tTime},t.revert=function(e){void 0===e&&(e=Ue);var t=U;return U=e,dt(this)&&(this.timeline&&this.timeline.revert(e),this.totalTime(-.01,e.suppressEvents)),"nested"!==this.data&&!1!==e.kill&&this.kill(),U=t,this},t.globalTime=function(e){for(var t=this,r=arguments.length?e:t.rawTime();t;)r=t._start+r/(Math.abs(t._ts)||1),t=t._dp;return!this.parent&&this._sat?this._sat.globalTime(e):r},t.repeat=function(e){return arguments.length?(this._repeat=e===1/0?-2:e,zt(this)):-2===this._repeat?1/0:this._repeat},t.repeatDelay=function(e){if(arguments.length){var t=this._time;return this._rDelay=e,zt(this),t?this.time(t):this}return this._rDelay},t.yoyo=function(e){return arguments.length?(this._yoyo=e,this):this._yoyo},t.seek=function(e,t){return this.totalTime(It(this,e),je(t))},t.restart=function(e,t){return this.play().totalTime(e?-this._delay:0,je(t)),this._dur||(this._zTime=-1e-8),this},t.play=function(e,t){return null!=e&&this.seek(e,t),this.reversed(!1).paused(!1)},t.reverse=function(e,t){return null!=e&&this.seek(e||this.totalDuration(),t),this.reversed(!0).paused(!1)},t.pause=function(e,t){return null!=e&&this.seek(e,t),this.paused(!0)},t.resume=function(){return this.paused(!1)},t.reversed=function(e){return arguments.length?(!!e!==this.reversed()&&this.timeScale(-this._rts||(e?-1e-8:0)),this):this._rts<0},t.invalidate=function(){return this._initted=this._act=0,this._zTime=-1e-8,this},t.isActive=function(){var e,t=this.parent||this._dp,r=this._start;return!(t&&!(this._ts&&this._initted&&t.isActive()&&(e=t.rawTime(!0))>=r&&e<this.endTime(!0)-he))},t.eventCallback=function(e,t,r){var n=this.vars;return arguments.length>1?(t?(n[e]=t,r&&(n[e+"Params"]=r),"onUpdate"===e&&(this._onUpdate=t)):delete n[e],this):n[e]},t.then=function(e){var t=this,r=t._prom;return new Promise(function(n){var i=be(e)?e:ft,s=function(){var e=t.then;t.then=null,r&&r(),be(i)&&(i=i(t))&&(i.then||i===t)&&(t.then=e),n(i),t.then=e};t._initted&&1===t.totalProgress()&&t._ts>=0||!t._tTime&&t._ts<0?s():t._prom=s})},t.kill=function(){sr(this)},e}();mt(Mr.prototype,{_time:0,_start:0,_end:0,_tTime:0,_tDur:0,_dirty:0,_repeat:0,_yoyo:!1,parent:null,_initted:!1,_rDelay:0,_ts:1,_dp:0,ratio:0,_zTime:-1e-8,_prom:0,_ps:!1,_rts:1});var Ar=function(e){function t(t,r){var n;return void 0===t&&(t={}),(n=e.call(this,t)||this).labels={},n.smoothChildTiming=!!t.smoothChildTiming,n.autoRemoveChildren=!!t.autoRemoveChildren,n._sort=je(t.sortChildren),Z&&Ot(t.parent||Z,W(n),r),t.reversed&&n.reverse(),t.paused&&n.paused(!0),t.scrollTrigger&&Pt(W(n),t.scrollTrigger),n}$(t,e);var r=t.prototype;return r.to=function(e,t,r){return Bt(0,arguments,this),this},r.from=function(e,t,r){return Bt(1,arguments,this),this},r.fromTo=function(e,t,r,n){return Bt(2,arguments,this),this},r.set=function(e,t,r){return t.duration=0,t.parent=this,yt(t).repeatDelay||(t.repeat=0),t.immediateRender=!!t.immediateRender,new Yr(e,t,It(this,r),1),this},r.call=function(e,t,r){return Ot(this,Yr.delayedCall(0,e,t),r)},r.staggerTo=function(e,t,r,n,i,s,a){return r.duration=t,r.stagger=r.stagger||n,r.onComplete=s,r.onCompleteParams=a,r.parent=this,new Yr(e,r,It(this,i)),this},r.staggerFrom=function(e,t,r,n,i,s,a){return r.runBackwards=1,yt(r).immediateRender=je(r.immediateRender),this.staggerTo(e,t,r,n,i,s,a)},r.staggerFromTo=function(e,t,r,n,i,s,a,o){return n.startAt=r,yt(n).immediateRender=je(n.immediateRender),this.staggerTo(e,t,n,i,s,a,o)},r.render=function(e,t,r){var n,i,s,a,o,l,c,u,d,h,p,f,m=this._time,g=this._dirty?this.totalDuration():this._tDur,x=this._dur,v=e<=0?0:ot(e),y=this._zTime<0!=e<0&&(this._initted||!x);if(this!==Z&&v>g&&e>=0&&(v=g),v!==this._tTime||r||y){if(m!==this._time&&x&&(v+=this._time-m,e+=this._time-m),n=v,d=this._start,l=!(u=this._ts),y&&(x||(m=this._zTime),(e||!t)&&(this._zTime=e)),this._repeat){if(p=this._yoyo,o=x+this._rDelay,this._repeat<-1&&e<0)return this.totalTime(100*o+e,t,r);if(n=ot(v%o),v===g?(a=this._repeat,n=x):((a=~~(h=ot(v/o)))&&a===h&&(n=x,a--),n>x&&(n=x)),h=St(this._tTime,o),!m&&this._tTime&&h!==a&&this._tTime-h*o-this._dur<=0&&(h=a),p&&1&a&&(n=x-n,f=1),a!==h&&!this._lock){var b=p&&1&h,_=b===(p&&1&a);if(a<h&&(b=!b),m=b?0:v%x?x:v,this._lock=1,this.render(m||(f?0:ot(a*o)),t,!x)._lock=0,this._tTime=v,!t&&this.parent&&ir(this,"onRepeat"),this.vars.repeatRefresh&&!f&&(this.invalidate()._lock=1,h=a),m&&m!==this._time||l!==!this._ts||this.vars.onRepeat&&!this.parent&&!this._act)return this;if(x=this._dur,g=this._tDur,_&&(this._lock=2,m=b?x:-1e-4,this.render(m,!0),this.vars.repeatRefresh&&!f&&this.invalidate()),this._lock=0,!this._ts&&!l)return this}}if(this._hasPause&&!this._forcing&&this._lock<2&&(c=function(e,t,r){var n;if(r>t)for(n=e._first;n&&n._start<=r;){if("isPause"===n.data&&n._start>t)return n;n=n._next}else for(n=e._last;n&&n._start>=r;){if("isPause"===n.data&&n._start<t)return n;n=n._prev}}(this,ot(m),ot(n)),c&&(v-=n-(n=c._start))),this._tTime=v,this._time=n,this._act=!!u,this._initted||(this._onUpdate=this.vars.onUpdate,this._initted=1,this._zTime=e,m=0),!m&&v&&x&&!t&&!h&&(ir(this,"onStart"),this._tTime!==v))return this;if(n>=m&&e>=0)for(i=this._first;i;){if(s=i._next,(i._act||n>=i._start)&&i._ts&&c!==i){if(i.parent!==this)return this.render(e,t,r);if(i.render(i._ts>0?(n-i._start)*i._ts:(i._dirty?i.totalDuration():i._tDur)+(n-i._start)*i._ts,t,r),n!==this._time||!this._ts&&!l){c=0,s&&(v+=this._zTime=-1e-8);break}}i=s}else{i=this._last;for(var w=e<0?e:n;i;){if(s=i._prev,(i._act||w<=i._end)&&i._ts&&c!==i){if(i.parent!==this)return this.render(e,t,r);if(i.render(i._ts>0?(w-i._start)*i._ts:(i._dirty?i.totalDuration():i._tDur)+(w-i._start)*i._ts,t,r||U&&dt(i)),n!==this._time||!this._ts&&!l){c=0,s&&(v+=this._zTime=w?-1e-8:he);break}}i=s}}if(c&&!t&&(this.pause(),c.render(n>=m?0:-1e-8)._zTime=n>=m?1:-1,this._ts))return this._start=d,Et(this),this.render(e,t,r);this._onUpdate&&!t&&ir(this,"onUpdate",!0),(v===g&&this._tTime>=this.totalDuration()||!v&&m)&&(d!==this._start&&Math.abs(u)===Math.abs(this._ts)||this._lock||((e||!x)&&(v===g&&this._ts>0||!v&&this._ts<0)&&wt(this,1),t||e<0&&!m||!v&&!m&&g||(ir(this,v===g&&e>=0?"onComplete":"onReverseComplete",!0),this._prom&&!(v<g&&this.timeScale()>0)&&this._prom())))}return this},r.add=function(e,t){var r=this;if(_e(t)||(t=It(this,t,e)),!(e instanceof Mr)){if(Ce(e))return e.forEach(function(e){return r.add(e,t)}),this;if(ye(e))return this.addLabel(e,t);if(!be(e))return this;e=Yr.delayedCall(0,e)}return this!==e?Ot(this,e,t):this},r.getChildren=function(e,t,r,n){void 0===e&&(e=!0),void 0===t&&(t=!0),void 0===r&&(r=!0),void 0===n&&(n=-de);for(var i=[],s=this._first;s;)s._start>=n&&(s instanceof Yr?t&&i.push(s):(r&&i.push(s),e&&i.push.apply(i,s.getChildren(!0,t,r)))),s=s._next;return i},r.getById=function(e){for(var t=this.getChildren(1,1,1),r=t.length;r--;)if(t[r].vars.id===e)return t[r]},r.remove=function(e){return ye(e)?this.removeLabel(e):be(e)?this.killTweensOf(e):(e.parent===this&&_t(this,e),e===this._recent&&(this._recent=this._last),kt(this))},r.totalTime=function(t,r){return arguments.length?(this._forcing=1,!this._dp&&this._ts&&(this._start=ot(xr.time-(this._ts>0?t/this._ts:(this.totalDuration()-t)/-this._ts))),e.prototype.totalTime.call(this,t,r),this._forcing=0,this):this._tTime},r.addLabel=function(e,t){return this.labels[e]=It(this,t),this},r.removeLabel=function(e){return delete this.labels[e],this},r.addPause=function(e,t,r){var n=Yr.delayedCall(0,t||We,r);return n.data="isPause",this._hasPause=1,Ot(this,n,It(this,e))},r.removePause=function(e){var t=this._first;for(e=It(this,e);t;)t._start===e&&"isPause"===t.data&&wt(t),t=t._next},r.killTweensOf=function(e,t,r){for(var n=this.getTweensOf(e,r),i=n.length;i--;)Or!==n[i]&&n[i].kill(e,t);return this},r.getTweensOf=function(e,t){for(var r,n=[],i=Ut(e),s=this._first,a=_e(t);s;)s instanceof Yr?ct(s._targets,i)&&(a?(!Or||s._initted&&s._ts)&&s.globalTime(0)<=t&&s.globalTime(s.totalDuration())>t:!t||s.isActive())&&n.push(s):(r=s.getTweensOf(i,t)).length&&n.push.apply(n,r),s=s._next;return n},r.tweenTo=function(e,t){t=t||{};var r,n=this,i=It(n,e),s=t,a=s.startAt,o=s.onStart,l=s.onStartParams,c=s.immediateRender,u=Yr.to(n,mt({ease:t.ease||"none",lazy:!1,immediateRender:!1,time:i,overwrite:"auto",duration:t.duration||Math.abs((i-(a&&"time"in a?a.time:n._time))/n.timeScale())||he,onStart:function(){if(n.pause(),!r){var e=t.duration||Math.abs((i-(a&&"time"in a?a.time:n._time))/n.timeScale());u._dur!==e&&Dt(u,e,0,1).render(u._time,!0,!0),r=1}o&&o.apply(u,l||[])}},t));return c?u.render(0):u},r.tweenFromTo=function(e,t,r){return this.tweenTo(t,mt({startAt:{time:It(this,e)}},r))},r.recent=function(){return this._recent},r.nextLabel=function(e){return void 0===e&&(e=this._time),nr(this,It(this,e))},r.previousLabel=function(e){return void 0===e&&(e=this._time),nr(this,It(this,e),1)},r.currentLabel=function(e){return arguments.length?this.seek(e,!0):this.previousLabel(this._time+he)},r.shiftChildren=function(e,t,r){void 0===r&&(r=0);var n,i=this._first,s=this.labels;for(e=ot(e);i;)i._start>=r&&(i._start+=e,i._end+=e),i=i._next;if(t)for(n in s)s[n]>=r&&(s[n]+=e);return kt(this)},r.invalidate=function(t){var r=this._first;for(this._lock=0;r;)r.invalidate(t),r=r._next;return e.prototype.invalidate.call(this,t)},r.clear=function(e){void 0===e&&(e=!0);for(var t,r=this._first;r;)t=r._next,this.remove(r),r=t;return this._dp&&(this._time=this._tTime=this._pTime=0),e&&(this.labels={}),kt(this)},r.totalDuration=function(e){var t,r,n,i=0,s=this,a=s._last,o=de;if(arguments.length)return s.timeScale((s._repeat<0?s.duration():s.totalDuration())/(s.reversed()?-e:e));if(s._dirty){for(n=s.parent;a;)t=a._prev,a._dirty&&a.totalDuration(),(r=a._start)>o&&s._sort&&a._ts&&!s._lock?(s._lock=1,Ot(s,a,r-a._delay,1)._lock=0):o=r,r<0&&a._ts&&(i-=r,(!n&&!s._dp||n&&n.smoothChildTiming)&&(s._start+=ot(r/s._ts),s._time-=r,s._tTime-=r),s.shiftChildren(-r,!1,-1/0),o=0),a._end>i&&a._ts&&(i=a._end),a=t;Dt(s,s===Z&&s._time>i?s._time:i,1,1),s._dirty=0}return s._tDur},t.updateRoot=function(e){if(Z._ts&&(ht(Z,Ct(e,Z)),ee=xr.frame),xr.frame>=Ke){Ke+=ce.autoSleep||120;var t=Z._first;if((!t||!t._ts)&&ce.autoSleep&&xr._listeners.length<2){for(;t&&!t._ts;)t=t._next;t||xr.sleep()}}},t}(Mr);mt(Ar.prototype,{_lock:0,_hasPause:0,_forcing:0});var Or,Pr,Rr=function(e,t,r,n,i,s,a){var o,l,c,u,d,h,p,f,m=new rn(this._pt,e,t,0,1,Gr,null,i),g=0,x=0;for(m.b=r,m.e=n,r+="",(p=~(n+="").indexOf("random("))&&(n=tr(n)),s&&(s(f=[r,n],e,t),r=f[0],n=f[1]),l=r.match(Re)||[];o=Re.exec(n);)u=o[0],d=n.substring(g,o.index),c?c=(c+1)%5:"rgba("===d.substr(-5)&&(c=1),u!==l[x++]&&(h=parseFloat(l[x-1])||0,m._pt={_next:m._pt,p:d||1===x?d:",",s:h,c:"="===u.charAt(1)?lt(h,u)-h:parseFloat(u)-h,m:c&&c<4?Math.round:0},g=Re.lastIndex);return m.c=g<n.length?n.substring(g,n.length):"",m.fp=a,(Le.test(n)||p)&&(m.e=0),this._pt=m,m},Lr=function(e,t,r,n,i,s,a,o,l,c){be(n)&&(n=n(i||0,e,s));var u,d=e[t],h="get"!==r?r:be(d)?l?e[t.indexOf("set")||!be(e["get"+t.substr(3)])?t:"get"+t.substr(3)](l):e[t]():d,p=be(d)?l?$r:Wr:Xr;if(ye(n)&&(~n.indexOf("random(")&&(n=tr(n)),"="===n.charAt(1)&&((u=lt(h,n)+(Wt(h)||0))||0===u)&&(n=u)),!c||h!==n||Pr)return isNaN(h*n)||""===n?(!d&&!(t in e)&&Be(t,n),Rr.call(this,e,t,h,n,p,o||ce.stringFilter,l)):(u=new rn(this._pt,e,t,+h||0,n-(h||0),"boolean"==typeof d?Zr:Vr,0,p),l&&(u.fp=l),a&&u.modifier(a,this,e),this._pt=u)},qr=function(e,t,r,n,i,s){var a,o,l,c;if(Je[e]&&!1!==(a=new Je[e]).init(i,a.rawVars?t[e]:function(e,t,r,n,i){if(be(e)&&(e=Fr(e,i,t,r,n)),!ke(e)||e.style&&e.nodeType||Ce(e)||Se(e))return ye(e)?Fr(e,i,t,r,n):e;var s,a={};for(s in e)a[s]=Fr(e[s],i,t,r,n);return a}(t[e],n,i,s,r),r,n,s)&&(r._pt=o=new rn(r._pt,i,e,0,1,a.render,a,0,a.priority),r!==te))for(l=r._ptLookup[r._targets.indexOf(i)],c=a._props.length;c--;)l[a._props[c]]=o;return a},Dr=function e(t,r,n){var i,s,a,o,l,c,u,d,h,p,f,m,g,x=t.vars,v=x.ease,y=x.startAt,b=x.immediateRender,_=x.lazy,w=x.onUpdate,k=x.runBackwards,j=x.yoyoEase,T=x.keyframes,N=x.autoRevert,S=t._dur,C=t._startAt,E=t._targets,M=t.parent,A=M&&"nested"===M.data?M.vars.targets:E,O="auto"===t._overwrite&&!H,P=t.timeline,R=x.easeReverse||j;if(P&&(!T||!v)&&(v="none"),t._ease=jr(v,ue.ease),t._rEase=R&&(jr(R)||t._ease),t._from=!P&&!!x.runBackwards,t._from&&(t.ratio=1),!P||T&&!x.stagger){if(m=(d=E[0]?nt(E[0]).harness:0)&&x[d.prop],i=vt(x,Ve),C&&(C._zTime<0&&C.progress(1),r<0&&k&&b&&!N?C.render(-1,!0):C.revert(k&&S?He:$e),C._lazy=0),y){if(wt(t._startAt=Yr.set(E,mt({data:"isStart",overwrite:!1,parent:M,immediateRender:!0,lazy:!C&&je(_),startAt:null,delay:0,onUpdate:w&&function(){return ir(t,"onUpdate")},stagger:0},y))),t._startAt._dp=0,t._startAt._sat=t,r<0&&(U||!b&&!N)&&t._startAt.revert(He),b&&S&&r<=0&&n<=0)return void(r&&(t._zTime=r))}else if(k&&S&&!C)if(r&&(b=!1),a=mt({overwrite:!1,data:"isFromStart",lazy:b&&!C&&je(_),immediateRender:b,stagger:0,parent:M},i),m&&(a[d.prop]=m),wt(t._startAt=Yr.set(E,a)),t._startAt._dp=0,t._startAt._sat=t,r<0&&(U?t._startAt.revert(He):t._startAt.render(-1,!0)),t._zTime=r,b){if(!r)return}else e(t._startAt,he,he);for(t._pt=t._ptCache=0,_=S&&je(_)||_&&!S,s=0;s<E.length;s++){if(u=(l=E[s])._gsap||rt(E)[s]._gsap,t._ptLookup[s]=p={},Ge[u.id]&&Ze.length&&ut(),f=A===E?s:A.indexOf(l),d&&!1!==(h=new d).init(l,m||i,t,f,A)&&(t._pt=o=new rn(t._pt,l,h.name,0,1,h.render,h,0,h.priority),h._props.forEach(function(e){p[e]=o}),h.priority&&(c=1)),!d||m)for(a in i)Je[a]&&(h=qr(a,i,t,f,l,A))?h.priority&&(c=1):p[a]=o=Lr.call(t,l,a,"get",i[a],f,A,0,x.stringFilter);t._op&&t._op[s]&&t.kill(l,t._op[s]),O&&t._pt&&(Or=t,Z.killTweensOf(l,p,t.globalTime(r)),g=!t.parent,Or=0),t._pt&&_&&(Ge[u.id]=1)}c&&tn(t),t._onInit&&t._onInit(t)}t._onUpdate=w,t._initted=(!t._op||t._pt)&&!g,T&&r<=0&&P.render(de,!0,!0)},zr=function(e,t,r,n){var i,s,a=t.ease||n||"power1.inOut";if(Ce(t))s=r[e]||(r[e]=[]),t.forEach(function(e,r){return s.push({t:r/(t.length-1)*100,v:e,e:a})});else for(i in t)s=r[i]||(r[i]=[]),"ease"===i||s.push({t:parseFloat(e),v:t[i],e:a})},Fr=function(e,t,r,n,i){return be(e)?e.call(t,r,n,i):ye(e)&&~e.indexOf("random(")?tr(e):e},Ir=tt+"repeat,repeatDelay,yoyo,repeatRefresh,yoyoEase,easeReverse,autoRevert",Br={};st(Ir+",id,stagger,delay,duration,paused,scrollTrigger",function(e){return Br[e]=1}),Ir=Ir.split(",");var Yr=function(e){function t(t,r,n,i){var s;"number"==typeof r&&(n.duration=r,r=n,n=null);var a,o,l,c,u,d,h,p,f=(s=e.call(this,i?r:yt(r))||this).vars,m=f.duration,g=f.delay,x=f.immediateRender,v=f.stagger,y=f.overwrite,b=f.keyframes,_=f.defaults,w=f.scrollTrigger,k=r.parent||Z,j=(Ce(t)||Se(t)?_e(t[0]):"length"in r)?[t]:Ut(t);if(s._targets=j.length?rt(j):Ye("GSAP target "+t+" not found. https://gsap.com",!ce.nullTargetWarn)||[],s._ptLookup=[],s._overwrite=y,b||v||Ne(m)||Ne(g)){var T=(r=s.vars).easeReverse||r.yoyoEase;if((a=s.timeline=new Ar({data:"nested",defaults:_||{},targets:k&&"nested"===k.data?k.vars.targets:j})).kill(),a.parent=a._dp=W(s),a._start=0,v||Ne(m)||Ne(g)){if(c=j.length,h=v&&Gt(v),ke(v))for(u in v)~Ir.indexOf(u)&&(p||(p={}),p[u]=v[u]);for(o=0;o<c;o++)(l=vt(r,Br)).stagger=0,T&&(l.easeReverse=T),p&&gt(l,p),d=j[o],l.duration=+Fr(m,W(s),o,d,j),l.delay=(+Fr(g,W(s),o,d,j)||0)-s._delay,!v&&1===c&&l.delay&&(s._delay=g=l.delay,s._start+=g,l.delay=0),a.to(d,l,h?h(o,d,j):0),a._ease=yr.none;a.duration()?m=g=0:s.timeline=0}else if(b){yt(mt(a.vars.defaults,{ease:"none"})),a._ease=jr(b.ease||r.ease||"none");var N,S,C,E=0;if(Ce(b))b.forEach(function(e){return a.to(j,e,">")}),a.duration();else{for(u in l={},b)"ease"===u||"easeEach"===u||zr(u,b[u],l,b.easeEach);for(u in l)for(N=l[u].sort(function(e,t){return e.t-t.t}),E=0,o=0;o<N.length;o++)(C={ease:(S=N[o]).e,duration:(S.t-(o?N[o-1].t:0))/100*m})[u]=S.v,a.to(j,C,E),E+=C.duration;a.duration()<m&&a.to({},{duration:m-a.duration()})}}m||s.duration(m=a.duration())}else s.timeline=0;return!0!==y||H||(Or=W(s),Z.killTweensOf(j),Or=0),Ot(k,W(s),n),r.reversed&&s.reverse(),r.paused&&s.paused(!0),(x||!m&&!b&&s._start===ot(k._time)&&je(x)&&Tt(W(s))&&"nested"!==k.data)&&(s._tTime=-1e-8,s.render(Math.max(0,-g)||0)),w&&Pt(W(s),w),s}$(t,e);var r=t.prototype;return r.render=function(e,t,r){var n,i,s,a,o,l,c,u,d=this._time,h=this._tDur,p=this._dur,f=e<0,m=e>h-he&&!f?h:e<he?0:e;if(p){if(m!==this._tTime||!e||r||!this._initted&&this._tTime||this._startAt&&this._zTime<0!==f||this._lazy){if(n=m,u=this.timeline,this._repeat){if(a=p+this._rDelay,this._repeat<-1&&f)return this.totalTime(100*a+e,t,r);if(n=ot(m%a),m===h?(s=this._repeat,n=p):(s=~~(o=ot(m/a)))&&s===o?(n=p,s--):n>p&&(n=p),(l=this._yoyo&&1&s)&&(n=p-n),o=St(this._tTime,a),n===d&&!r&&this._initted&&s===o)return this._tTime=m,this;s!==o&&this.vars.repeatRefresh&&!l&&!this._lock&&n!==a&&this._initted&&(this._lock=r=1,this.render(ot(a*s),!0).invalidate()._lock=0)}if(!this._initted){if(Rt(this,f?e:n,r,t,m))return this._tTime=0,this;if(!(d===this._time||r&&this.vars.repeatRefresh&&s!==o))return this;if(p!==this._dur)return this.render(e,t,r)}if(this._rEase){var g=n<d;if(g!==this._inv){var x=g?d:p-d;this._inv=g,this._from&&(this.ratio=1-this.ratio),this._invRatio=this.ratio,this._invTime=d,this._invRecip=x?(g?-1:1)/x:0,this._invScale=g?-this.ratio:1-this.ratio,this._invEase=g?this._rEase:this._ease}this.ratio=c=this._invRatio+this._invScale*this._invEase((n-this._invTime)*this._invRecip)}else this.ratio=c=this._ease(n/p);if(this._from&&(this.ratio=c=1-c),this._tTime=m,this._time=n,!this._act&&this._ts&&(this._act=1,this._lazy=0),!d&&m&&!t&&!o&&(ir(this,"onStart"),this._tTime!==m))return this;for(i=this._pt;i;)i.r(c,i.d),i=i._next;u&&u.render(e<0?e:u._dur*u._ease(n/this._dur),t,r)||this._startAt&&(this._zTime=e),this._onUpdate&&!t&&(f&&jt(this,e,0,r),ir(this,"onUpdate")),this._repeat&&s!==o&&this.vars.onRepeat&&!t&&this.parent&&ir(this,"onRepeat"),m!==this._tDur&&m||this._tTime!==m||(f&&!this._onUpdate&&jt(this,e,0,!0),(e||!p)&&(m===this._tDur&&this._ts>0||!m&&this._ts<0)&&wt(this,1),t||f&&!d||!(m||d||l)||(ir(this,m===h?"onComplete":"onReverseComplete",!0),this._prom&&!(m<h&&this.timeScale()>0)&&this._prom()))}}else!function(e,t,r,n){var i,s,a,o=e.ratio,l=t<0||!t&&(!e._start&&Lt(e)&&(e._initted||!qt(e))||(e._ts<0||e._dp._ts<0)&&!qt(e))?0:1,c=e._rDelay,u=0;if(c&&e._repeat&&(u=Xt(0,e._tDur,t),s=St(u,c),e._yoyo&&1&s&&(l=1-l),s!==St(e._tTime,c)&&(o=1-l,e.vars.repeatRefresh&&e._initted&&e.invalidate())),l!==o||U||n||e._zTime===he||!t&&e._zTime){if(!e._initted&&Rt(e,t,n,r,u))return;for(a=e._zTime,e._zTime=t||(r?he:0),r||(r=t&&!a),e.ratio=l,e._from&&(l=1-l),e._time=0,e._tTime=u,i=e._pt;i;)i.r(l,i.d),i=i._next;t<0&&jt(e,t,0,!0),e._onUpdate&&!r&&ir(e,"onUpdate"),u&&e._repeat&&!r&&e.parent&&ir(e,"onRepeat"),(t>=e._tDur||t<0)&&e.ratio===l&&(l&&wt(e,1),r||U||(ir(e,l?"onComplete":"onReverseComplete",!0),e._prom&&e._prom()))}else e._zTime||(e._zTime=t)}(this,e,t,r);return this},r.targets=function(){return this._targets},r.invalidate=function(t){return(!t||!this.vars.runBackwards)&&(this._startAt=0),this._pt=this._op=this._onUpdate=this._lazy=this.ratio=0,this._ptLookup=[],this.timeline&&this.timeline.invalidate(t),e.prototype.invalidate.call(this,t)},r.resetTo=function(e,t,r,n,i){re||xr.wake(),this._ts||this.play();var s=Math.min(this._dur,(this._dp._time-this._start)*this._ts);return this._initted||Dr(this,s),function(e,t,r,n,i,s,a,o){var l,c,u,d,h=(e._pt&&e._ptCache||(e._ptCache={}))[t];if(!h)for(h=e._ptCache[t]=[],u=e._ptLookup,d=e._targets.length;d--;){if((l=u[d][t])&&l.d&&l.d._pt)for(l=l.d._pt;l&&l.p!==t&&l.fp!==t;)l=l._next;if(!l)return Pr=1,e.vars[t]="+=0",Dr(e,a),Pr=0,o?Ye(t+" not eligible for reset. Try splitting into individual properties"):1;h.push(l)}for(d=h.length;d--;)(l=(c=h[d])._pt||c).s=!n&&0!==n||i?l.s+(n||0)+s*l.c:n,l.c=r-l.s,c.e&&(c.e=at(r)+Wt(c.e)),c.b&&(c.b=l.s+Wt(c.b))}(this,e,t,r,n,this._ease(s/this._dur),s,i)?this.resetTo(e,t,r,n,1):(Mt(this,0),this.parent||bt(this._dp,this,"_first","_last",this._dp._sort?"_start":0),this.render(0))},r.kill=function(e,t){if(void 0===t&&(t="all"),!(e||t&&"all"!==t))return this._lazy=this._pt=0,this.parent?sr(this):this.scrollTrigger&&this.scrollTrigger.kill(!!U),this;if(this.timeline){var r=this.timeline.totalDuration();return this.timeline.killTweensOf(e,t,Or&&!0!==Or.vars.overwrite)._first||sr(this),this.parent&&r!==this.timeline.totalDuration()&&Dt(this,this._dur*this.timeline._tDur/r,0,1),this}var n,i,s,a,o,l,c,u=this._targets,d=e?Ut(e):u,h=this._ptLookup,p=this._pt;if((!t||"all"===t)&&function(e,t){for(var r=e.length,n=r===t.length;n&&r--&&e[r]===t[r];);return r<0}(u,d))return"all"===t&&(this._pt=0),sr(this);for(n=this._op=this._op||[],"all"!==t&&(ye(t)&&(o={},st(t,function(e){return o[e]=1}),t=o),t=function(e,t){var r,n,i,s,a=e[0]?nt(e[0]).harness:0,o=a&&a.aliases;if(!o)return t;for(n in r=gt({},t),o)if(n in r)for(i=(s=o[n].split(",")).length;i--;)r[s[i]]=r[n];return r}(u,t)),c=u.length;c--;)if(~d.indexOf(u[c]))for(o in i=h[c],"all"===t?(n[c]=t,a=i,s={}):(s=n[c]=n[c]||{},a=t),a)(l=i&&i[o])&&("kill"in l.d&&!0!==l.d.kill(o)||_t(this,l,"_pt"),delete i[o]),"all"!==s&&(s[o]=1);return this._initted&&!this._pt&&p&&sr(this),this},t.to=function(e,r){return new t(e,r,arguments[2])},t.from=function(e,t){return Bt(1,arguments)},t.delayedCall=function(e,r,n,i){return new t(r,0,{immediateRender:!1,lazy:!1,overwrite:!1,delay:e,onComplete:r,onReverseComplete:r,onCompleteParams:n,onReverseCompleteParams:n,callbackScope:i})},t.fromTo=function(e,t,r){return Bt(2,arguments)},t.set=function(e,r){return r.duration=0,r.repeatDelay||(r.repeat=0),new t(e,r)},t.killTweensOf=function(e,t,r){return Z.killTweensOf(e,t,r)},t}(Mr);mt(Yr.prototype,{_targets:[],_lazy:0,_startAt:0,_op:0,_onInit:0}),st("staggerTo,staggerFrom,staggerFromTo",function(e){Yr[e]=function(){var t=new Ar,r=$t.call(arguments,0);return r.splice("staggerFromTo"===e?5:4,0,0),t[e].apply(t,r)}});var Xr=function(e,t,r){return e[t]=r},Wr=function(e,t,r){return e[t](r)},$r=function(e,t,r,n){return e[t](n.fp,r)},Hr=function(e,t,r){return e.setAttribute(t,r)},Ur=function(e,t){return be(e[t])?Wr:we(e[t])&&e.setAttribute?Hr:Xr},Vr=function(e,t){return t.set(t.t,t.p,Math.round(1e6*(t.s+t.c*e))/1e6,t)},Zr=function(e,t){return t.set(t.t,t.p,!!(t.s+t.c*e),t)},Gr=function(e,t){var r=t._pt,n="";if(!e&&t.b)n=t.b;else if(1===e&&t.e)n=t.e;else{for(;r;)n=r.p+(r.m?r.m(r.s+r.c*e):Math.round(1e4*(r.s+r.c*e))/1e4)+n,r=r._next;n+=t.c}t.set(t.t,t.p,n,t)},Jr=function(e,t){for(var r=t._pt;r;)r.r(e,r.d),r=r._next},Qr=function(e,t,r,n){for(var i,s=this._pt;s;)i=s._next,s.p===n&&s.modifier(e,t,r),s=i},Kr=function(e){for(var t,r,n=this._pt;n;)r=n._next,n.p===e&&!n.op||n.op===e?_t(this,n,"_pt"):n.dep||(t=1),n=r;return!t},en=function(e,t,r,n){n.mSet(e,t,n.m.call(n.tween,r,n.mt),n)},tn=function(e){for(var t,r,n,i,s=e._pt;s;){for(t=s._next,r=n;r&&r.pr>s.pr;)r=r._next;(s._prev=r?r._prev:i)?s._prev._next=s:n=s,(s._next=r)?r._prev=s:i=s,s=t}e._pt=n},rn=function(){function e(e,t,r,n,i,s,a,o,l){this.t=t,this.s=n,this.c=i,this.p=r,this.r=s||Vr,this.d=a||this,this.set=o||Xr,this.pr=l||0,this._next=e,e&&(e._prev=this)}return e.prototype.modifier=function(e,t,r){this.mSet=this.mSet||this.set,this.set=en,this.m=e,this.mt=r,this.tween=t},e}();st(tt+"parent,duration,ease,delay,overwrite,runBackwards,startAt,yoyo,immediateRender,repeat,repeatDelay,data,paused,reversed,lazy,callbackScope,stringFilter,id,yoyoEase,stagger,inherit,repeatRefresh,keyframes,autoRevert,scrollTrigger,easeReverse",function(e){return Ve[e]=1}),ze.TweenMax=ze.TweenLite=Yr,ze.TimelineLite=ze.TimelineMax=Ar,Z=new Ar({sortChildren:!1,defaults:ue,autoRemoveChildren:!0,id:"root",smoothChildTiming:!0}),ce.stringFilter=gr;var nn=[],sn={},an=[],on=0,ln=0,cn=function(e){return(sn[e]||an).map(function(e){return e()})},un=function(){var e=Date.now(),t=[];e-on>2&&(cn("matchMediaInit"),nn.forEach(function(e){var r,n,i,s,a=e.queries,o=e.conditions;for(n in a)(r=G.matchMedia(a[n]).matches)&&(i=1),r!==o[n]&&(o[n]=r,s=1);s&&(e.revert(),i&&t.push(e))}),cn("matchMediaRevert"),t.forEach(function(e){return e.onMatch(e,function(t){return e.add(null,t)})}),on=e,cn("matchMedia"))},dn=function(){function e(e,t){this.selector=t&&Vt(t),this.data=[],this._r=[],this.isReverted=!1,this.id=ln++,e&&this.add(e)}var t=e.prototype;return t.add=function(e,t,r){be(e)&&(r=t,t=e,e=be);var n=this,i=function(){var e,i=V,s=n.selector;return i&&i!==n&&i.data.push(n),r&&(n.selector=Vt(r)),V=n,e=t.apply(n,arguments),be(e)&&n._r.push(e),V=i,n.selector=s,n.isReverted=!1,e};return n.last=i,e===be?i(n,function(e){return n.add(null,e)}):e?n[e]=i:i},t.ignore=function(e){var t=V;V=null,e(this),V=t},t.getTweens=function(){var t=[];return this.data.forEach(function(r){return r instanceof e?t.push.apply(t,r.getTweens()):r instanceof Yr&&!(r.parent&&"nested"===r.parent.data)&&t.push(r)}),t},t.clear=function(){this._r.length=this.data.length=0},t.kill=function(e,t){var r=this;if(e?function(){for(var t,n=r.getTweens(),i=r.data.length;i--;)"isFlip"===(t=r.data[i]).data&&(t.revert(),t.getChildren(!0,!0,!1).forEach(function(e){return n.splice(n.indexOf(e),1)}));for(n.map(function(e){return{g:e._dur||e._delay||e._sat&&!e._sat.vars.immediateRender?e.globalTime(0):-1/0,t:e}}).sort(function(e,t){return t.g-e.g||-1/0}).forEach(function(t){return t.t.revert(e)}),i=r.data.length;i--;)(t=r.data[i])instanceof Ar?"nested"!==t.data&&(t.scrollTrigger&&t.scrollTrigger.revert(),t.kill()):!(t instanceof Yr)&&t.revert&&t.revert(e);r._r.forEach(function(t){return t(e,r)}),r.isReverted=!0}():this.data.forEach(function(e){return e.kill&&e.kill()}),this.clear(),t){for(var n=nn.length;n--;)nn[n].id===this.id&&nn.splice(n,1);this._mqs&&this._mqs.forEach(function(e){return e.removeListener?e.removeListener(un):e.removeEventListener("change",un)}),this._mqs=null}},t.revert=function(e){this.kill(e||{})},e}(),hn=function(){function e(e){this.contexts=[],this.scope=e,V&&V.data.push(this)}var t=e.prototype;return t.add=function(e,t,r){ke(e)||(e={matches:e});var n,i,s,a=new dn(0,r||this.scope),o=a.conditions={};for(i in V&&!a.selector&&(a.selector=V.selector),this.contexts.push(a),t=a.add("onMatch",t),a.queries=e,e)"all"===i?s=1:(n=G.matchMedia(e[i]))&&(nn.indexOf(a)<0&&nn.push(a),(o[i]=n.matches)&&(s=1),n.addListener?n.addListener(un):n.addEventListener("change",un),(a._mqs||(a._mqs=[])).push(n));return s&&t(a,function(e){return a.add(null,e)}),this},t.revert=function(e){this.kill(e||{})},t.kill=function(e){this.contexts.forEach(function(t){return t.kill(e,!0)})},e}(),pn={registerPlugin:function(){for(var e=arguments.length,t=new Array(e),r=0;r<e;r++)t[r]=arguments[r];t.forEach(function(e){return or(e)})},timeline:function(e){return new Ar(e)},getTweensOf:function(e,t){return Z.getTweensOf(e,t)},getProperty:function(e,t,r,n){ye(e)&&(e=Ut(e)[0]);var i=nt(e||{}).get,s=r?ft:pt;return"native"===r&&(r=""),e?t?s((Je[t]&&Je[t].get||i)(e,t,r,n)):function(t,r,n){return s((Je[t]&&Je[t].get||i)(e,t,r,n))}:e},quickSetter:function(e,t,r){if((e=Ut(e)).length>1){var n=e.map(function(e){return gn.quickSetter(e,t,r)}),i=n.length;return function(e){for(var t=i;t--;)n[t](e)}}e=e[0]||{};var s=Je[t],a=nt(e),o=a.harness&&(a.harness.aliases||{})[t]||t,l=s?function(t){var n=new s;te._pt=0,n.init(e,r?t+r:t,te,0,[e]),n.render(1,n),te._pt&&Jr(1,te)}:a.set(e,o);return s?l:function(t){return l(e,o,r?t+r:t,a,1)}},quickTo:function(e,t,r){var n,i=gn.to(e,mt(((n={})[t]="+=0.1",n.paused=!0,n.stagger=0,n),r||{})),s=function(e,r,n){return i.resetTo(t,e,r,n)};return s.tween=i,s},isTweening:function(e){return Z.getTweensOf(e,!0).length>0},defaults:function(e){return e&&e.ease&&(e.ease=jr(e.ease,ue.ease)),xt(ue,e||{})},config:function(e){return xt(ce,e||{})},registerEffect:function(e){var t=e.name,r=e.effect,n=e.plugins,i=e.defaults,s=e.extendTimeline;(n||"").split(",").forEach(function(e){return e&&!Je[e]&&!ze[e]&&Ye(t+" effect requires "+e+" plugin.")}),Qe[t]=function(e,t,n){return r(Ut(e),mt(t||{},i),n)},s&&(Ar.prototype[t]=function(e,r,n){return this.add(Qe[t](e,ke(r)?r:(n=r)&&{},this),n)})},registerEase:function(e,t){yr[e]=jr(t)},parseEase:function(e,t){return arguments.length?jr(e,t):yr},getById:function(e){return Z.getById(e)},exportRoot:function(e,t){void 0===e&&(e={});var r,n,i=new Ar(e);for(i.smoothChildTiming=je(e.smoothChildTiming),Z.remove(i),i._dp=0,i._time=i._tTime=Z._time,r=Z._first;r;)n=r._next,!t&&!r._dur&&r instanceof Yr&&r.vars.onComplete===r._targets[0]||Ot(i,r,r._start-r._delay),r=n;return Ot(Z,i,0),i},context:function(e,t){return e?new dn(e,t):V},matchMedia:function(e){return new hn(e)},matchMediaRefresh:function(){return nn.forEach(function(e){var t,r,n=e.conditions;for(r in n)n[r]&&(n[r]=!1,t=1);t&&e.revert()})||un()},addEventListener:function(e,t){var r=sn[e]||(sn[e]=[]);~r.indexOf(t)||r.push(t)},removeEventListener:function(e,t){var r=sn[e],n=r&&r.indexOf(t);n>=0&&r.splice(n,1)},utils:{wrap:function e(t,r,n){var i=r-t;return Ce(t)?er(t,e(0,t.length),r):Yt(n,function(e){return(i+(e-t)%i)%i+t})},wrapYoyo:function e(t,r,n){var i=r-t,s=2*i;return Ce(t)?er(t,e(0,t.length-1),r):Yt(n,function(e){return t+((e=(s+(e-t)%s)%s||0)>i?s-e:e)})},distribute:Gt,random:Kt,snap:Qt,normalize:function(e,t,r){return rr(e,t,0,1,r)},getUnit:Wt,clamp:function(e,t,r){return Yt(r,function(r){return Xt(e,t,r)})},splitColor:dr,toArray:Ut,selector:Vt,mapRange:rr,pipe:function(){for(var e=arguments.length,t=new Array(e),r=0;r<e;r++)t[r]=arguments[r];return function(e){return t.reduce(function(e,t){return t(e)},e)}},unitize:function(e,t){return function(r){return e(parseFloat(r))+(t||Wt(r))}},interpolate:function e(t,r,n,i){var s=isNaN(t+r)?0:function(e){return(1-e)*t+e*r};if(!s){var a,o,l,c,u,d=ye(t),h={};if(!0===n&&(i=1)&&(n=null),d)t={p:t},r={p:r};else if(Ce(t)&&!Ce(r)){for(l=[],c=t.length,u=c-2,o=1;o<c;o++)l.push(e(t[o-1],t[o]));c--,s=function(e){e*=c;var t=Math.min(u,~~e);return l[t](e-t)},n=r}else i||(t=gt(Ce(t)?[]:{},t));if(!l){for(a in r)Lr.call(h,t,a,"get",r[a]);s=function(e){return Jr(e,h)||(d?t.p:t)}}}return Yt(n,s)},shuffle:Zt},install:Ie,effects:Qe,ticker:xr,updateRoot:Ar.updateRoot,plugins:Je,globalTimeline:Z,core:{PropTween:rn,globals:Xe,Tween:Yr,Timeline:Ar,Animation:Mr,getCache:nt,_removeLinkedListItem:_t,reverting:function(){return U},context:function(e){return e&&V&&(V.data.push(e),e._ctx=V),V},suppressOverwrites:function(e){return H=e}}};st("to,from,fromTo,delayedCall,set,killTweensOf",function(e){return pn[e]=Yr[e]}),xr.add(Ar.updateRoot),te=pn.to({},{duration:0});var fn=function(e,t){for(var r=e._pt;r&&r.p!==t&&r.op!==t&&r.fp!==t;)r=r._next;return r},mn=function(e,t){return{name:e,headless:1,rawVars:1,init:function(e,r,n){n._onInit=function(e){var n,i;if(ye(r)&&(n={},st(r,function(e){return n[e]=1}),r=n),t){for(i in n={},r)n[i]=t(r[i]);r=n}!function(e,t){var r,n,i,s=e._targets;for(r in t)for(n=s.length;n--;)(i=e._ptLookup[n][r])&&(i=i.d)&&(i._pt&&(i=fn(i,r)),i&&i.modifier&&i.modifier(t[r],e,s[n],r))}(e,r)}}}},gn=pn.registerPlugin({name:"attr",init:function(e,t,r,n,i){var s,a,o;for(s in this.tween=r,t)o=e.getAttribute(s)||"",(a=this.add(e,"setAttribute",(o||0)+"",t[s],n,i,0,0,s)).op=s,a.b=o,this._props.push(s)},render:function(e,t){for(var r=t._pt;r;)U?r.set(r.t,r.p,r.b,r):r.r(e,r.d),r=r._next}},{name:"endArray",headless:1,init:function(e,t){for(var r=t.length;r--;)this.add(e,r,e[r]||0,t[r],0,0,0,0,0,1)}},mn("roundProps",Jt),mn("modifiers"),mn("snap",Qt))||pn;Yr.version=Ar.version=gn.version="3.15.1",K=1,Te()&&vr(),yr.Power0,yr.Power1,yr.Power2,yr.Power3,yr.Power4,yr.Linear,yr.Quad,yr.Cubic,yr.Quart,yr.Quint,yr.Strong,yr.Elastic,yr.Back,yr.SteppedEase,yr.Bounce,yr.Sine,yr.Expo,yr.Circ;var xn,vn,yn,bn,wn,kn,jn,Tn,Nn={},Sn=180/Math.PI,Cn=Math.PI/180,En=Math.atan2,Mn=/([A-Z])/g,An=/(left|right|width|margin|padding|x)/i,On=/[\s,\(]\S/,Pn={autoAlpha:"opacity,visibility",scale:"scaleX,scaleY",alpha:"opacity"},Rn=function(e,t){return t.set(t.t,t.p,Math.round(1e4*(t.s+t.c*e))/1e4+t.u,t)},Ln=function(e,t){return t.set(t.t,t.p,1===e?t.e:Math.round(1e4*(t.s+t.c*e))/1e4+t.u,t)},qn=function(e,t){return t.set(t.t,t.p,e?Math.round(1e4*(t.s+t.c*e))/1e4+t.u:t.b,t)},Dn=function(e,t){return t.set(t.t,t.p,1===e?t.e:e?Math.round(1e4*(t.s+t.c*e))/1e4+t.u:t.b,t)},zn=function(e,t){var r=t.s+t.c*e;t.set(t.t,t.p,~~(r+(r<0?-.5:.5))+t.u,t)},Fn=function(e,t){return t.set(t.t,t.p,e?t.e:t.b,t)},In=function(e,t){return t.set(t.t,t.p,1!==e?t.b:t.e,t)},Bn=function(e,t,r){return e.style[t]=r},Yn=function(e,t,r){return e.style.setProperty(t,r)},Xn=function(e,t,r){return e._gsap[t]=r},Wn=function(e,t,r){return e._gsap.scaleX=e._gsap.scaleY=r},$n=function(e,t,r,n,i){var s=e._gsap;s.scaleX=s.scaleY=r,s.renderTransform(i,s)},Hn=function(e,t,r,n,i){var s=e._gsap;s[t]=r,s.renderTransform(i,s)},Un="transform",Vn=Un+"Origin",Zn=function e(t,r){var n=this,i=this.target,s=i.style,a=i._gsap;if(t in Nn&&s){if(this.tfm=this.tfm||{},"transform"===t)return Pn.transform.split(",").forEach(function(t){return e.call(n,t,r)});if(~(t=Pn[t]||t).indexOf(",")?t.split(",").forEach(function(e){return n.tfm[e]=pi(i,e)}):this.tfm[t]=a.x?a[t]:pi(i,t),t===Vn&&(this.tfm.zOrigin=a.zOrigin),this.props.indexOf(Un)>=0)return;a.svg&&(this.svgo=i.getAttribute("data-svg-origin"),this.props.push(Vn,r,"")),t=Un}(s||r)&&this.props.push(t,r,s[t])},Gn=function(e){e.translate&&(e.removeProperty("translate"),e.removeProperty("scale"),e.removeProperty("rotate"))},Jn=function(){var e,t,r=this.props,n=this.target,i=n.style,s=n._gsap;for(e=0;e<r.length;e+=3)r[e+1]?2===r[e+1]?n[r[e]](r[e+2]):n[r[e]]=r[e+2]:r[e+2]?i[r[e]]=r[e+2]:i.removeProperty("--"===r[e].substr(0,2)?r[e]:r[e].replace(Mn,"-$1").toLowerCase());if(this.tfm){for(t in this.tfm)s[t]=this.tfm[t];s.svg&&(s.renderTransform(),n.setAttribute("data-svg-origin",this.svgo||"")),(e=jn())&&e.isStart||i[Un]||(Gn(i),s.zOrigin&&i[Vn]&&(i[Vn]+=" "+s.zOrigin+"px",s.zOrigin=0,s.renderTransform()),s.uncache=1)}},Qn=function(e,t){var r={target:e,props:[],revert:Jn,save:Zn};return e._gsap||gn.core.getCache(e),t&&e.style&&e.nodeType&&t.split(",").forEach(function(e){return r.save(e)}),r},Kn=function(e,t){var r=vn.createElementNS?vn.createElementNS((t||"http://www.w3.org/1999/xhtml").replace(/^https/,"http"),e):vn.createElement(e);return r&&r.style?r:vn.createElement(e)},ei=function e(t,r,n){var i=getComputedStyle(t);return i[r]||i.getPropertyValue(r.replace(Mn,"-$1").toLowerCase())||i.getPropertyValue(r)||!n&&e(t,ri(r)||r,1)||""},ti="O,Moz,ms,Ms,Webkit".split(","),ri=function(e,t,r){var n=(t||wn).style,i=5;if(e in n&&!r)return e;for(e=e.charAt(0).toUpperCase()+e.substr(1);i--&&!(ti[i]+e in n););return i<0?null:(3===i?"ms":i>=0?ti[i]:"")+e},ni=function(){"undefined"!=typeof window&&window.document&&(xn=window,vn=xn.document,yn=vn.documentElement,wn=Kn("div")||{style:{}},Kn("div"),Un=ri(Un),Vn=Un+"Origin",wn.style.cssText="border-width:0;line-height:0;position:absolute;padding:0",Tn=!!ri("perspective"),jn=gn.core.reverting,bn=1)},ii=function(e){var t,r=e.ownerSVGElement,n=Kn("svg",r&&r.getAttribute("xmlns")||"http://www.w3.org/2000/svg"),i=e.cloneNode(!0);i.style.display="block",n.appendChild(i),yn.appendChild(n);try{t=i.getBBox()}catch(e){}return n.removeChild(i),yn.removeChild(n),t},si=function(e,t){for(var r=t.length;r--;)if(e.hasAttribute(t[r]))return e.getAttribute(t[r])},ai=function(e){var t,r;try{t=e.getBBox()}catch(n){t=ii(e),r=1}return t&&(t.width||t.height)||r||(t=ii(e)),!t||t.width||t.x||t.y?t:{x:+si(e,["x","cx","x1"])||0,y:+si(e,["y","cy","y1"])||0,width:0,height:0}},oi=function(e){return!(!e.getCTM||e.parentNode&&!e.ownerSVGElement||!ai(e))},li=function(e,t){if(t){var r,n=e.style;t in Nn&&t!==Vn&&(t=Un),n.removeProperty?("ms"!==(r=t.substr(0,2))&&"webkit"!==t.substr(0,6)||(t="-"+t),n.removeProperty("--"===r?t:t.replace(Mn,"-$1").toLowerCase())):n.removeAttribute(t)}},ci=function(e,t,r,n,i,s){var a=new rn(e._pt,t,r,0,1,s?In:Fn);return e._pt=a,a.b=n,a.e=i,e._props.push(r),a},ui={deg:1,rad:1,turn:1},di={grid:1,flex:1},hi=function e(t,r,n,i){var s,a,o,l,c=parseFloat(n)||0,u=(n+"").trim().substr((c+"").length)||"px",d=wn.style,h=An.test(r),p="svg"===t.tagName.toLowerCase(),f=(p?"client":"offset")+(h?"Width":"Height"),m=100,g="px"===i,x="%"===i;if(i===u||!c||ui[i]||ui[u])return c;if("px"!==u&&!g&&(c=e(t,r,n,"px")),l=t.getCTM&&oi(t),(x||"%"===u)&&(Nn[r]||~r.indexOf("adius")))return s=l?t.getBBox()[h?"width":"height"]:t[f],at(x?c/s*m:c/100*s);if(d[h?"width":"height"]=m+(g?u:i),a="rem"!==i&&~r.indexOf("adius")||"em"===i&&t.appendChild&&!p?t:t.parentNode,l&&(a=(t.ownerSVGElement||{}).parentNode),a&&a!==vn&&a.appendChild||(a=vn.body),(o=a._gsap)&&x&&o.width&&h&&o.time===xr.time&&!o.uncache)return at(c/o.width*m);if(!x||"height"!==r&&"width"!==r)(x||"%"===u)&&!di[ei(a,"display")]&&(d.position=ei(t,"position")),a===t&&(d.position="static"),a.appendChild(wn),s=wn[f],a.removeChild(wn),d.position="absolute";else{var v=t.style[r];t.style[r]=m+i,s=t[f],v?t.style[r]=v:li(t,r)}return h&&x&&((o=nt(a)).time=xr.time,o.width=a[f]),at(g?s*c/m:s&&c?m/s*c:0)},pi=function(e,t,r,n){var i;return bn||ni(),t in Pn&&"transform"!==t&&~(t=Pn[t]).indexOf(",")&&(t=t.split(",")[0]),Nn[t]&&"transform"!==t?(i=Ti(e,n),i="transformOrigin"!==t?i[t]:i.svg?i.origin:Ni(ei(e,Vn))+" "+i.zOrigin+"px"):(!(i=e.style[t])||"auto"===i||n||~(i+"").indexOf("calc("))&&(i=vi[t]&&vi[t](e,t,r)||ei(e,t)||it(e,t)||("opacity"===t?1:0)),r&&!~(i+"").trim().indexOf(" ")?hi(e,t,i,r)+r:i},fi=function(e,t,r,n){if(!r||"none"===r){var i=ri(t,e,1),s=i&&ei(e,i,1);s&&s!==r?(t=i,r=s):"borderColor"===t&&(r=ei(e,"borderTopColor"))}var a,o,l,c,u,d,h,p,f,m,g,x=new rn(this._pt,e.style,t,0,1,Gr),v=0,y=0;if(x.b=r,x.e=n,r+="","var(--"===(n+="").substring(0,6)&&(n=ei(e,n.substring(4,n.indexOf(")")))),"auto"===n&&(d=e.style[t],e.style[t]=n,n=ei(e,t)||n,d?e.style[t]=d:li(e,t)),gr(a=[r,n]),n=a[1],l=(r=a[0]).match(Pe)||[],(n.match(Pe)||[]).length){for(;o=Pe.exec(n);)h=o[0],f=n.substring(v,o.index),u?u=(u+1)%5:"rgba("!==f.substr(-5)&&"hsla("!==f.substr(-5)||(u=1),h!==(d=l[y++]||"")&&(c=parseFloat(d)||0,g=d.substr((c+"").length),"="===h.charAt(1)&&(h=lt(c,h)+g),p=parseFloat(h),m=h.substr((p+"").length),v=Pe.lastIndex-m.length,m||(m=m||ce.units[t]||g,v===n.length&&(n+=m,x.e+=m)),g!==m&&(c=hi(e,t,d,m)||0),x._pt={_next:x._pt,p:f||1===y?f:",",s:c,c:p-c,m:u&&u<4||"zIndex"===t?Math.round:0});x.c=v<n.length?n.substring(v,n.length):""}else x.r="display"===t&&"none"===n?In:Fn;return Le.test(n)&&(x.e=0),this._pt=x,x},mi={top:"0%",bottom:"100%",left:"0%",right:"100%",center:"50%"},gi=function(e){var t=e.split(" "),r=t[0],n=t[1]||"50%";return"top"!==r&&"bottom"!==r&&"left"!==n&&"right"!==n||(e=r,r=n,n=e),t[0]=mi[r]||r,t[1]=mi[n]||n,t.join(" ")},xi=function(e,t){if(t.tween&&t.tween._time===t.tween._dur){var r,n,i,s=t.t,a=s.style,o=t.u,l=s._gsap;if("all"===o||!0===o)a.cssText="",n=1;else for(i=(o=o.split(",")).length;--i>-1;)r=o[i],Nn[r]&&(n=1,r="transformOrigin"===r?Vn:Un),li(s,r);n&&(li(s,Un),l&&(l.svg&&s.removeAttribute("transform"),a.scale=a.rotate=a.translate="none",Ti(s,1),l.uncache=1,Gn(a)))}},vi={clearProps:function(e,t,r,n,i){if("isFromStart"!==i.data){var s=e._pt=new rn(e._pt,t,r,0,0,xi);return s.u=n,s.pr=-10,s.tween=i,e._props.push(r),1}}},yi=[1,0,0,1,0,0],bi={},_i=function(e){return"matrix(1, 0, 0, 1, 0, 0)"===e||"none"===e||!e},wi=function(e){var t=ei(e,Un);return _i(t)?yi:t.substr(7).match(Oe).map(at)},ki=function(e,t){var r,n,i,s,a=e._gsap||nt(e),o=e.style,l=wi(e);return a.svg&&e.getAttribute("transform")?"1,0,0,1,0,0"===(l=[(i=e.transform.baseVal.consolidate().matrix).a,i.b,i.c,i.d,i.e,i.f]).join(",")?yi:l:(l!==yi||e.offsetParent||e===yn||a.svg||(i=o.display,o.display="block",(r=e.parentNode)&&(e.offsetParent||e.getBoundingClientRect().width)||(s=1,n=e.nextElementSibling,yn.appendChild(e)),l=wi(e),i?o.display=i:li(e,"display"),s&&(n?r.insertBefore(e,n):r?r.appendChild(e):yn.removeChild(e))),t&&l.length>6?[l[0],l[1],l[4],l[5],l[12],l[13]]:l)},ji=function(e,t,r,n,i,s){var a,o,l,c=e._gsap,u=i||ki(e,!0),d=c.xOrigin||0,h=c.yOrigin||0,p=c.xOffset||0,f=c.yOffset||0,m=u[0],g=u[1],x=u[2],v=u[3],y=u[4],b=u[5],_=t.split(" "),w=parseFloat(_[0])||0,k=parseFloat(_[1])||0;r?u!==yi&&(o=m*v-g*x)&&(l=w*(-g/o)+k*(m/o)-(m*b-g*y)/o,w=w*(v/o)+k*(-x/o)+(x*b-v*y)/o,k=l):(w=(a=ai(e)).x+(~_[0].indexOf("%")?w/100*a.width:w),k=a.y+(~(_[1]||_[0]).indexOf("%")?k/100*a.height:k)),n||!1!==n&&c.smooth?(y=w-d,b=k-h,c.xOffset=p+(y*m+b*x)-y,c.yOffset=f+(y*g+b*v)-b):c.xOffset=c.yOffset=0,c.xOrigin=w,c.yOrigin=k,c.smooth=!!n,c.origin=t,c.originIsAbsolute=!!r,e.style[Vn]="0px 0px",s&&(ci(s,c,"xOrigin",d,w),ci(s,c,"yOrigin",h,k),ci(s,c,"xOffset",p,c.xOffset),ci(s,c,"yOffset",f,c.yOffset)),e.setAttribute("data-svg-origin",w+" "+k)},Ti=function(e,t){var r=e._gsap||new Er(e);if("x"in r&&!t&&!r.uncache)return r;var n,i,s,a,o,l,c,u,d,h,p,f,m,g,x,v,y,b,_,w,k,j,T,N,S,C,E,M,A,O,P,R,L=e.style,q=r.scaleX<0,D="px",z="deg",F=getComputedStyle(e),I=ei(e,Vn)||"0";return n=i=s=l=c=u=d=h=p=0,a=o=1,r.svg=!(!e.getCTM||!oi(e)),F.translate&&("none"===F.translate&&"none"===F.scale&&"none"===F.rotate||(L[Un]=("none"!==F.translate?"translate3d("+(F.translate+" 0 0").split(" ").slice(0,3).join(", ")+") ":"")+("none"!==F.rotate?"rotate("+F.rotate+") ":"")+("none"!==F.scale?"scale("+F.scale.split(" ").join(",")+") ":"")+("none"!==F[Un]?F[Un]:"")),L.scale=L.rotate=L.translate="none"),g=ki(e,r.svg),r.svg&&(r.uncache?(S=e.getBBox(),I=r.xOrigin-S.x+"px "+(r.yOrigin-S.y)+"px",N=""):N=!t&&e.getAttribute("data-svg-origin"),ji(e,N||I,!!N||r.originIsAbsolute,!1!==r.smooth,g)),f=r.xOrigin||0,m=r.yOrigin||0,g!==yi&&(b=g[0],_=g[1],w=g[2],k=g[3],n=j=g[4],i=T=g[5],6===g.length?(a=Math.sqrt(b*b+_*_),o=Math.sqrt(k*k+w*w),l=b||_?En(_,b)*Sn:0,(d=w||k?En(w,k)*Sn+l:0)&&(o*=Math.abs(Math.cos(d*Cn))),r.svg&&(n-=f-(f*b+m*w),i-=m-(f*_+m*k))):(R=g[6],O=g[7],E=g[8],M=g[9],A=g[10],P=g[11],n=g[12],i=g[13],s=g[14],c=(x=En(R,A))*Sn,x&&(N=j*(v=Math.cos(-x))+E*(y=Math.sin(-x)),S=T*v+M*y,C=R*v+A*y,E=j*-y+E*v,M=T*-y+M*v,A=R*-y+A*v,P=O*-y+P*v,j=N,T=S,R=C),u=(x=En(-w,A))*Sn,x&&(v=Math.cos(-x),P=k*(y=Math.sin(-x))+P*v,b=N=b*v-E*y,_=S=_*v-M*y,w=C=w*v-A*y),l=(x=En(_,b))*Sn,x&&(N=b*(v=Math.cos(x))+_*(y=Math.sin(x)),S=j*v+T*y,_=_*v-b*y,T=T*v-j*y,b=N,j=S),c&&Math.abs(c)+Math.abs(l)>359.9&&(c=l=0,u=180-u),a=at(Math.sqrt(b*b+_*_+w*w)),o=at(Math.sqrt(T*T+R*R)),x=En(j,T),d=Math.abs(x)>2e-4?x*Sn:0,p=P?1/(P<0?-P:P):0),r.svg&&(N=e.getAttribute("transform"),r.forceCSS=e.setAttribute("transform","")||!_i(ei(e,Un)),N&&e.setAttribute("transform",N))),Math.abs(d)>90&&Math.abs(d)<270&&(q?(a*=-1,d+=l<=0?180:-180,l+=l<=0?180:-180):(o*=-1,d+=d<=0?180:-180)),t=t||r.uncache,r.x=n-((r.xPercent=n&&(!t&&r.xPercent||(Math.round(e.offsetWidth/2)===Math.round(-n)?-50:0)))?e.offsetWidth*r.xPercent/100:0)+D,r.y=i-((r.yPercent=i&&(!t&&r.yPercent||(Math.round(e.offsetHeight/2)===Math.round(-i)?-50:0)))?e.offsetHeight*r.yPercent/100:0)+D,r.z=s+D,r.scaleX=at(a),r.scaleY=at(o),r.rotation=at(l)+z,r.rotationX=at(c)+z,r.rotationY=at(u)+z,r.skewX=d+z,r.skewY=h+z,r.transformPerspective=p+D,(r.zOrigin=parseFloat(I.split(" ")[2])||!t&&r.zOrigin||0)&&(L[Vn]=Ni(I)),r.xOffset=r.yOffset=0,r.force3D=ce.force3D,r.renderTransform=r.svg?Pi:Tn?Oi:Ci,r.uncache=0,r},Ni=function(e){return(e=e.split(" "))[0]+" "+e[1]},Si=function(e,t,r){var n=Wt(t);return at(parseFloat(t)+parseFloat(hi(e,"x",r+"px",n)))+n},Ci=function(e,t){t.z="0px",t.rotationY=t.rotationX="0deg",t.force3D=0,Oi(e,t)},Ei="0deg",Mi="0px",Ai=") ",Oi=function(e,t){var r=t||this,n=r.xPercent,i=r.yPercent,s=r.x,a=r.y,o=r.z,l=r.rotation,c=r.rotationY,u=r.rotationX,d=r.skewX,h=r.skewY,p=r.scaleX,f=r.scaleY,m=r.transformPerspective,g=r.force3D,x=r.target,v=r.zOrigin,y="",b="auto"===g&&e&&1!==e||!0===g;if(v&&(u!==Ei||c!==Ei)){var _,w=parseFloat(c)*Cn,k=Math.sin(w),j=Math.cos(w);w=parseFloat(u)*Cn,_=Math.cos(w),s=Si(x,s,k*_*-v),a=Si(x,a,-Math.sin(w)*-v),o=Si(x,o,j*_*-v+v)}m!==Mi&&(y+="perspective("+m+Ai),(n||i)&&(y+="translate("+n+"%, "+i+"%) "),(b||s!==Mi||a!==Mi||o!==Mi)&&(y+=o!==Mi||b?"translate3d("+s+", "+a+", "+o+") ":"translate("+s+", "+a+Ai),l!==Ei&&(y+="rotate("+l+Ai),c!==Ei&&(y+="rotateY("+c+Ai),u!==Ei&&(y+="rotateX("+u+Ai),d===Ei&&h===Ei||(y+="skew("+d+", "+h+Ai),1===p&&1===f||(y+="scale("+p+", "+f+Ai),x.style[Un]=y||"translate(0, 0)"},Pi=function(e,t){var r,n,i,s,a,o=t||this,l=o.xPercent,c=o.yPercent,u=o.x,d=o.y,h=o.rotation,p=o.skewX,f=o.skewY,m=o.scaleX,g=o.scaleY,x=o.target,v=o.xOrigin,y=o.yOrigin,b=o.xOffset,_=o.yOffset,w=o.forceCSS,k=parseFloat(u),j=parseFloat(d);h=parseFloat(h),p=parseFloat(p),(f=parseFloat(f))&&(p+=f=parseFloat(f),h+=f),h||p?(h*=Cn,p*=Cn,r=Math.cos(h)*m,n=Math.sin(h)*m,i=Math.sin(h-p)*-g,s=Math.cos(h-p)*g,p&&(f*=Cn,a=Math.tan(p-f),i*=a=Math.sqrt(1+a*a),s*=a,f&&(a=Math.tan(f),r*=a=Math.sqrt(1+a*a),n*=a)),r=at(r),n=at(n),i=at(i),s=at(s)):(r=m,s=g,n=i=0),(k&&!~(u+"").indexOf("px")||j&&!~(d+"").indexOf("px"))&&(k=hi(x,"x",u,"px"),j=hi(x,"y",d,"px")),(v||y||b||_)&&(k=at(k+v-(v*r+y*i)+b),j=at(j+y-(v*n+y*s)+_)),(l||c)&&(a=x.getBBox(),k=at(k+l/100*a.width),j=at(j+c/100*a.height)),a="matrix("+r+","+n+","+i+","+s+","+k+","+j+")",x.setAttribute("transform",a),w&&(x.style[Un]=a)},Ri=function(e,t,r,n,i){var s,a,o=360,l=ye(i),c=parseFloat(i)*(l&&~i.indexOf("rad")?Sn:1)-n,u=n+c+"deg";return l&&("short"===(s=i.split("_")[1])&&(c%=o)!==c%180&&(c+=c<0?o:-360),"cw"===s&&c<0?c=(c+36e9)%o-~~(c/o)*o:"ccw"===s&&c>0&&(c=(c-36e9)%o-~~(c/o)*o)),e._pt=a=new rn(e._pt,t,r,n,c,Ln),a.e=u,a.u="deg",e._props.push(r),a},Li=function(e,t){for(var r in t)e[r]=t[r];return e},qi=function(e,t,r){var n,i,s,a,o,l,c,u=Li({},r._gsap),d=r.style;for(i in u.svg?(s=r.getAttribute("transform"),r.setAttribute("transform",""),d[Un]=t,n=Ti(r,1),li(r,Un),r.setAttribute("transform",s)):(s=getComputedStyle(r)[Un],d[Un]=t,n=Ti(r,1),d[Un]=s),Nn)(s=u[i])!==(a=n[i])&&"perspective,force3D,transformOrigin,svgOrigin".indexOf(i)<0&&(o=Wt(s)!==(c=Wt(a))?hi(r,i,s,c):parseFloat(s),l=parseFloat(a),e._pt=new rn(e._pt,n,i,o,l-o,Rn),e._pt.u=c||0,e._props.push(i));Li(n,u)};st("padding,margin,Width,Radius",function(e,t){var r="Top",n="Right",i="Bottom",s="Left",a=(t<3?[r,n,i,s]:[r+s,r+n,i+n,i+s]).map(function(r){return t<2?e+r:"border"+r+e});vi[t>1?"border"+e:e]=function(e,t,r,n,i){var s,o;if(arguments.length<4)return s=a.map(function(t){return pi(e,t,r)}),5===(o=s.join(" ")).split(s[0]).length?s[0]:o;s=(n+"").split(" "),o={},a.forEach(function(e,t){return o[e]=s[t]=s[t]||s[(t-1)/2|0]}),e.init(t,o,i)}});var Di,zi,Fi={name:"css",register:ni,targetTest:function(e){return e.style&&e.nodeType},init:function(e,t,r,n,i){var s,a,o,l,c,u,d,h,p,f,m,g,x,v,y,b,_,w=this._props,k=e.style,j=r.vars.startAt;for(d in bn||ni(),this.styles=this.styles||Qn(e),b=this.styles.props,this.tween=r,t)if("autoRound"!==d&&(a=t[d],!Je[d]||!qr(d,t,r,n,e,i)))if(c=typeof a,u=vi[d],"function"===c&&(c=typeof(a=a.call(r,n,e,i))),"string"===c&&~a.indexOf("random(")&&(a=tr(a)),u)u(this,e,d,a,r)&&(y=1);else if("--"===d.substr(0,2))s=(getComputedStyle(e).getPropertyValue(d)+"").trim(),a+="",fr.lastIndex=0,fr.test(s)||(h=Wt(s),(p=Wt(a))?h!==p&&(s=hi(e,d,s,p)+p):h&&(a+=h)),this.add(k,"setProperty",s,a,n,i,0,0,d),w.push(d),b.push(d,0,k[d]);else if("undefined"!==c){if(j&&d in j?(s="function"==typeof j[d]?j[d].call(r,n,e,i):j[d],ye(s)&&~s.indexOf("random(")&&(s=tr(s)),Wt(s+"")||"auto"===s||(s+=ce.units[d]||Wt(pi(e,d))||""),"="===(s+"").charAt(1)&&(s=pi(e,d))):s=pi(e,d),l=parseFloat(s),(f="string"===c&&"="===a.charAt(1)&&a.substr(0,2))&&(a=a.substr(2)),o=parseFloat(a),d in Pn&&("autoAlpha"===d&&(1===l&&"hidden"===pi(e,"visibility")&&o&&(l=0),b.push("visibility",0,k.visibility),ci(this,k,"visibility",l?"inherit":"hidden",o?"inherit":"hidden",!o)),"scale"!==d&&"transform"!==d&&~(d=Pn[d]).indexOf(",")&&(d=d.split(",")[0])),m=d in Nn){if(this.styles.save(d),_=a,"string"===c&&"var(--"===a.substring(0,6)){if("calc("===(a=ei(e,a.substring(4,a.indexOf(")")))).substring(0,5)){var T=e.style.perspective;e.style.perspective=a,a=ei(e,"perspective"),T?e.style.perspective=T:li(e,"perspective")}o=parseFloat(a)}if(g||((x=e._gsap).renderTransform&&!t.parseTransform||Ti(e,t.parseTransform),v=!1!==t.smoothOrigin&&x.smooth,(g=this._pt=new rn(this._pt,k,Un,0,1,x.renderTransform,x,0,-1)).dep=1),"scale"===d)this._pt=new rn(this._pt,x,"scaleY",x.scaleY,(f?lt(x.scaleY,f+o):o)-x.scaleY||0,Rn),this._pt.u=0,w.push("scaleY",d),d+="X";else{if("transformOrigin"===d){b.push(Vn,0,k[Vn]),a=gi(a),x.svg?ji(e,a,0,v,0,this):((p=parseFloat(a.split(" ")[2])||0)!==x.zOrigin&&ci(this,x,"zOrigin",x.zOrigin,p),ci(this,k,d,Ni(s),Ni(a)));continue}if("svgOrigin"===d){ji(e,a,1,v,0,this);continue}if(d in bi){Ri(this,x,d,l,f?lt(l,f+a):a);continue}if("smoothOrigin"===d){ci(this,x,"smooth",x.smooth,a);continue}if("force3D"===d){x[d]=a;continue}if("transform"===d){qi(this,a,e);continue}}}else d in k||(d=ri(d)||d);if(m||(o||0===o)&&(l||0===l)&&!On.test(a)&&d in k)o||(o=0),(h=(s+"").substr((l+"").length))!==(p=Wt(a)||(d in ce.units?ce.units[d]:h))&&(l=hi(e,d,s,p)),this._pt=new rn(this._pt,m?x:k,d,l,(f?lt(l,f+o):o)-l,m||"px"!==p&&"zIndex"!==d||!1===t.autoRound?Rn:zn),this._pt.u=p||0,m&&_!==a?(this._pt.b=s,this._pt.e=_,this._pt.r=Dn):h!==p&&"%"!==p&&(this._pt.b=s,this._pt.r=qn);else if(d in k)fi.call(this,e,d,s,f?f+a:a);else if(d in e)this.add(e,d,s||e[d],f?f+a:a,n,i);else if("parseTransform"!==d){Be(d,a);continue}m||(d in k?b.push(d,0,k[d]):"function"==typeof e[d]?b.push(d,2,e[d]()):b.push(d,1,s||e[d])),w.push(d)}y&&tn(this)},render:function(e,t){if(t.tween._time||!jn())for(var r=t._pt;r;)r.r(e,r.d),r=r._next;else t.styles.revert()},get:pi,aliases:Pn,getSetter:function(e,t,r){var n=Pn[t];return n&&n.indexOf(",")<0&&(t=n),t in Nn&&t!==Vn&&(e._gsap.x||pi(e,"x"))?r&&kn===r?"scale"===t?Wn:Xn:(kn=r||{})&&("scale"===t?$n:Hn):e.style&&!we(e.style[t])?Bn:~t.indexOf("-")?Yn:Ur(e,t)},core:{_removeProperty:li,_getMatrix:ki}};gn.utils.checkPrefix=ri,gn.core.getStyleSaver=Qn,zi=st("x,y,z,scale,scaleX,scaleY,xPercent,yPercent"+","+(Di="rotation,rotationX,rotationY,skewX,skewY")+",transform,transformOrigin,svgOrigin,force3D,smoothOrigin,transformPerspective",function(e){Nn[e]=1}),st(Di,function(e){ce.units[e]="deg",bi[e]=1}),Pn[zi[13]]="x,y,z,scale,scaleX,scaleY,xPercent,yPercent,"+Di,st("0:translateX,1:translateY,2:translateZ,8:rotate,8:rotationZ,8:rotateZ,9:rotateX,10:rotateY",function(e){var t=e.split(":");Pn[t[1]]=zi[t[0]]}),st("x,y,z,top,right,bottom,left,width,height,fontSize,padding,margin,perspective",function(e){ce.units[e]="px"}),gn.registerPlugin(Fi);var Ii=gn.registerPlugin(Fi)||gn;function Bi(e,t){for(var r=0;r<t.length;r++){var n=t[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(e,n.key,n)}}Ii.core.Tween;var Yi,Xi,Wi,$i,Hi,Ui,Vi,Zi,Gi,Ji,Qi,Ki,es,ts=function(){return Yi||"undefined"!=typeof window&&(Yi=window.gsap)&&Yi.registerPlugin&&Yi},rs=1,ns=[],is=[],ss=[],as=Date.now,os=function(e,t){return t},ls=function(e,t){return~ss.indexOf(e)&&ss[ss.indexOf(e)+1][t]},cs=function(e){return!!~Ji.indexOf(e)},us=function(e,t,r,n,i){return e.addEventListener(t,r,{passive:!1!==n,capture:!!i})},ds=function(e,t,r,n){return e.removeEventListener(t,r,!!n)},hs="scrollLeft",ps="scrollTop",fs=function(){return Qi&&Qi.isPressed||is.cache++},ms=function(e,t){var r=function r(n){if(n||0===n){rs&&"manual"!==Wi.history.scrollRestoration&&(Wi.history.scrollRestoration="manual");var i=Qi&&Qi.isPressed;n=r.v=Math.round(n)||(Qi&&Qi.iOS?1:0),e(n),r.cacheID=is.cache,i&&os("ss",n)}else(t||is.cache!==r.cacheID||os("ref"))&&(r.cacheID=is.cache,r.v=e());return r.v+r.offset};return r.offset=0,e&&r},gs={s:hs,p:"left",p2:"Left",os:"right",os2:"Right",d:"width",d2:"Width",a:"x",sc:ms(function(e){return arguments.length?Wi.scrollTo(e,xs.sc()):Wi.pageXOffset||$i[hs]||Hi[hs]||Ui[hs]||0})},xs={s:ps,p:"top",p2:"Top",os:"bottom",os2:"Bottom",d:"height",d2:"Height",a:"y",op:gs,sc:ms(function(e){return arguments.length?Wi.scrollTo(gs.sc(),e):Wi.pageYOffset||$i[ps]||Hi[ps]||Ui[ps]||0})},vs=function(e,t){return(t&&t._ctx&&t._ctx.selector||Yi.utils.toArray)(e)[0]||("string"==typeof e&&!1!==Yi.config().nullTargetWarn?console.warn("Element not found:",e):null)},ys=function(e,t){var r=t.s,n=t.sc;cs(e)&&(e=$i.scrollingElement||Hi);var i=is.indexOf(e),s=n===xs.sc?1:2;!~i&&(i=is.push(e)-1),is[i+s]||us(e,"scroll",fs);var a=is[i+s],o=a||(is[i+s]=ms(ls(e,r),!0)||(cs(e)?n:ms(function(t){return arguments.length?e[r]=t:e[r]})));return o.target=e,a||(o.smooth="smooth"===Yi.getProperty(e,"scrollBehavior")),o},bs=function(e,t,r){var n=e,i=e,s=as(),a=s,o=t||50,l=Math.max(500,3*o),c=function(e,t){var l=as();t||l-s>o?(i=n,n=e,a=s,s=l):r?n+=e:n=i+(e-i)/(l-a)*(s-a)};return{update:c,reset:function(){i=n=r?0:n,a=s=0},getVelocity:function(e){var t=a,o=i,u=as();return(e||0===e)&&e!==n&&c(e),s===a||u-a>l?0:(n+(r?o:-o))/((r?u:s)-t)*1e3}}},_s=function(e,t){return t&&!e._gsapAllow&&!1!==e.cancelable&&e.preventDefault(),e.changedTouches?e.changedTouches[0]:e},ws=function(e){var t=Math.max.apply(Math,e),r=Math.min.apply(Math,e);return Math.abs(t)>=Math.abs(r)?t:r},ks=function(){var e,t,r,n;(Gi=Yi.core.globals().ScrollTrigger)&&Gi.core&&(e=Gi.core,t=e.bridge||{},r=e._scrollers,n=e._proxies,r.push.apply(r,is),n.push.apply(n,ss),is=r,ss=n,os=function(e,r){return t[e](r)})},js=function(e){return Yi=e||ts(),!Xi&&Yi&&"undefined"!=typeof document&&document.body&&(Wi=window,$i=document,Hi=$i.documentElement,Ui=$i.body,Ji=[Wi,$i,Hi,Ui],Yi.utils.clamp,es=Yi.core.context||function(){},Zi="onpointerenter"in Ui?"pointer":"mouse",Vi=Ts.isTouch=Wi.matchMedia&&Wi.matchMedia("(hover: none), (pointer: coarse)").matches?1:"ontouchstart"in Wi||navigator.maxTouchPoints>0||navigator.msMaxTouchPoints>0?2:0,Ki=Ts.eventTypes=("ontouchstart"in Hi?"touchstart,touchmove,touchcancel,touchend":"onpointerdown"in Hi?"pointerdown,pointermove,pointercancel,pointerup":"mousedown,mousemove,mouseup,mouseup").split(","),setTimeout(function(){return rs=0},500),Xi=1),Gi||ks(),Xi};gs.op=xs,is.cache=0;var Ts=function(){function e(e){this.init(e)}var t,r;return e.prototype.init=function(e){Xi||js(Yi)||console.warn("Please gsap.registerPlugin(Observer)"),Gi||ks();var t=e.tolerance,r=e.dragMinimum,n=e.type,i=e.target,s=e.lineHeight,a=e.debounce,o=e.preventDefault,l=e.onStop,c=e.onStopDelay,u=e.ignore,d=e.wheelSpeed,h=e.event,p=e.onDragStart,f=e.onDragEnd,m=e.onDrag,g=e.onPress,x=e.onRelease,v=e.onRight,y=e.onLeft,b=e.onUp,_=e.onDown,w=e.onChangeX,k=e.onChangeY,j=e.onChange,T=e.onToggleX,N=e.onToggleY,S=e.onHover,C=e.onHoverEnd,E=e.onMove,M=e.ignoreCheck,A=e.isNormalizer,O=e.onGestureStart,P=e.onGestureEnd,R=e.onWheel,L=e.onEnable,q=e.onDisable,D=e.onClick,z=e.scrollSpeed,F=e.capture,I=e.allowClicks,B=e.lockAxis,Y=e.onLockAxis;this.target=i=vs(i)||Hi,this.vars=e,u&&(u=Yi.utils.toArray(u)),t=t||1e-9,r=r||0,d=d||1,z=z||1,n=n||"wheel,touch,pointer",a=!1!==a,s||(s=parseFloat(Wi.getComputedStyle(Ui).lineHeight)||22);var X,W,$,H,U,V,Z,G=this,J=0,Q=0,K=e.passive||!o&&!1!==e.passive,ee=ys(i,gs),te=ys(i,xs),re=ee(),ne=te(),ie=~n.indexOf("touch")&&!~n.indexOf("pointer")&&"pointerdown"===Ki[0],se=cs(i),ae=i.ownerDocument||$i,oe=[0,0,0],le=[0,0,0],ce=0,ue=function(){return ce=as()},de=function(e,t){return(G.event=e)&&u&&function(e,t){for(var r=t.length;r--;)if(t[r]===e||t[r].contains(e))return!0;return!1}(e.target,u)||t&&ie&&"touch"!==e.pointerType||M&&M(e,t)},he=function(){var e=G.deltaX=ws(oe),r=G.deltaY=ws(le),n=Math.abs(e)>=t,i=Math.abs(r)>=t;j&&(n||i)&&j(G,e,r,oe,le),n&&(v&&G.deltaX>0&&v(G),y&&G.deltaX<0&&y(G),w&&w(G),T&&G.deltaX<0!=J<0&&T(G),J=G.deltaX,oe[0]=oe[1]=oe[2]=0),i&&(_&&G.deltaY>0&&_(G),b&&G.deltaY<0&&b(G),k&&k(G),N&&G.deltaY<0!=Q<0&&N(G),Q=G.deltaY,le[0]=le[1]=le[2]=0),(H||$)&&(E&&E(G),$&&(p&&1===$&&p(G),m&&m(G),$=0),H=!1),V&&!(V=!1)&&Y&&Y(G),U&&(R(G),U=!1),X=0},pe=function(e,t,r){oe[r]+=e,le[r]+=t,G._vx.update(e),G._vy.update(t),a?X||(X=requestAnimationFrame(he)):he()},fe=function(e,t){B&&!Z&&(G.axis=Z=Math.abs(e)>Math.abs(t)?"x":"y",V=!0),"y"!==Z&&(oe[2]+=e,G._vx.update(e,!0)),"x"!==Z&&(le[2]+=t,G._vy.update(t,!0)),a?X||(X=requestAnimationFrame(he)):he()},me=function(e){if(!de(e,1)){var t=(e=_s(e,o)).clientX,n=e.clientY,i=t-G.x,s=n-G.y,a=G.isDragging;G.x=t,G.y=n,(a||(i||s)&&(Math.abs(G.startX-t)>=r||Math.abs(G.startY-n)>=r))&&($||($=a?2:1),a||(G.isDragging=!0),fe(i,s))}},ge=G.onPress=function(e){de(e,1)||e&&e.button||(G.axis=Z=null,W.pause(),G.isPressed=!0,e=_s(e),J=Q=0,G.startX=G.x=e.clientX,G.startY=G.y=e.clientY,G._vx.reset(),G._vy.reset(),us(A?i:ae,Ki[1],me,K,!0),G.deltaX=G.deltaY=0,g&&g(G))},xe=G.onRelease=function(e){if(!de(e,1)){ds(A?i:ae,Ki[1],me,!0);var t=!isNaN(G.y-G.startY),r=G.isDragging,n=r&&(Math.abs(G.x-G.startX)>3||Math.abs(G.y-G.startY)>3),s=_s(e);!n&&t&&(G._vx.reset(),G._vy.reset(),o&&I&&Yi.delayedCall(.08,function(){if(as()-ce>300&&!e.defaultPrevented)if(e.target.click)e.target.click();else if(ae.createEvent){var t=ae.createEvent("MouseEvents");t.initMouseEvent("click",!0,!0,Wi,1,s.screenX,s.screenY,s.clientX,s.clientY,!1,!1,!1,!1,0,null),e.target.dispatchEvent(t)}})),G.isDragging=G.isGesturing=G.isPressed=!1,l&&r&&!A&&W.restart(!0),$&&he(),f&&r&&f(G),x&&x(G,n)}},ve=function(e){return e.touches&&e.touches.length>1&&(G.isGesturing=!0)&&O(e,G.isDragging)},ye=function(){return(G.isGesturing=!1)||P(G)},be=function(e){if(!de(e)){var t=ee(),r=te();pe((t-re)*z,(r-ne)*z,1),re=t,ne=r,l&&W.restart(!0)}},_e=function(e){if(!de(e)){e=_s(e,o),R&&(U=!0);var t=(1===e.deltaMode?s:2===e.deltaMode?Wi.innerHeight:1)*d;pe(e.deltaX*t,e.deltaY*t,0),l&&!A&&W.restart(!0)}},we=function(e){if(!de(e)){var t=e.clientX,r=e.clientY,n=t-G.x,i=r-G.y;G.x=t,G.y=r,H=!0,l&&W.restart(!0),(n||i)&&fe(n,i)}},ke=function(e){G.event=e,S(G)},je=function(e){G.event=e,C(G)},Te=function(e){return de(e)||_s(e,o)&&D(G)};W=G._dc=Yi.delayedCall(c||.25,function(){G._vx.reset(),G._vy.reset(),W.pause(),l&&l(G)}).pause(),G.deltaX=G.deltaY=0,G._vx=bs(0,50,!0),G._vy=bs(0,50,!0),G.scrollX=ee,G.scrollY=te,G.isDragging=G.isGesturing=G.isPressed=!1,es(this),G.enable=function(e){return G.isEnabled||(us(se?ae:i,"scroll",fs),n.indexOf("scroll")>=0&&us(se?ae:i,"scroll",be,K,F),n.indexOf("wheel")>=0&&us(i,"wheel",_e,K,F),(n.indexOf("touch")>=0&&Vi||n.indexOf("pointer")>=0)&&(us(i,Ki[0],ge,K,F),us(ae,Ki[2],xe),us(ae,Ki[3],xe),I&&us(i,"click",ue,!0,!0),D&&us(i,"click",Te),O&&us(ae,"gesturestart",ve),P&&us(ae,"gestureend",ye),S&&us(i,Zi+"enter",ke),C&&us(i,Zi+"leave",je),E&&us(i,Zi+"move",we)),G.isEnabled=!0,G.isDragging=G.isGesturing=G.isPressed=H=$=!1,G._vx.reset(),G._vy.reset(),re=ee(),ne=te(),e&&e.type&&ge(e),L&&L(G)),G},G.disable=function(){G.isEnabled&&(ns.filter(function(e){return e!==G&&cs(e.target)}).length||ds(se?ae:i,"scroll",fs),G.isPressed&&(G._vx.reset(),G._vy.reset(),ds(A?i:ae,Ki[1],me,!0)),ds(se?ae:i,"scroll",be,F),ds(i,"wheel",_e,F),ds(i,Ki[0],ge,F),ds(ae,Ki[2],xe),ds(ae,Ki[3],xe),ds(i,"click",ue,!0),ds(i,"click",Te),ds(ae,"gesturestart",ve),ds(ae,"gestureend",ye),ds(i,Zi+"enter",ke),ds(i,Zi+"leave",je),ds(i,Zi+"move",we),G.isEnabled=G.isPressed=G.isDragging=!1,q&&q(G))},G.kill=G.revert=function(){G.disable();var e=ns.indexOf(G);e>=0&&ns.splice(e,1),Qi===G&&(Qi=0)},ns.push(G),A&&cs(i)&&(Qi=G),G.enable(h)},t=e,(r=[{key:"velocityX",get:function(){return this._vx.getVelocity()}},{key:"velocityY",get:function(){return this._vy.getVelocity()}}])&&Bi(t.prototype,r),e}();Ts.version="3.15.1",Ts.create=function(e){return new Ts(e)},Ts.register=js,Ts.getAll=function(){return ns.slice()},Ts.getById=function(e){return ns.filter(function(t){return t.vars.id===e})[0]},ts()&&Yi.registerPlugin(Ts);var Ns,Ss,Cs,Es,Ms,As,Os,Ps,Rs,Ls,qs,Ds,zs,Fs,Is,Bs,Ys,Xs,Ws,$s,Hs,Us,Vs,Zs,Gs,Js,Qs,Ks,ea,ta,ra,na,ia,sa,aa,oa,la,ca,ua=1,da=Date.now,ha=da(),pa=0,fa=0,ma=function(e,t,r){var n=Ea(e)&&("clamp("===e.substr(0,6)||e.indexOf("max")>-1);return r["_"+t+"Clamp"]=n,n?e.substr(6,e.length-7):e},ga=function(e,t){return!t||Ea(e)&&"clamp("===e.substr(0,6)?e:"clamp("+e+")"},xa=function e(){return fa&&requestAnimationFrame(e)},va=function(){return Fs=1},ya=function(){return Fs=0},ba=function(e){return e},_a=function(e){return Math.round(1e5*e)/1e5||0},wa=function(){return"undefined"!=typeof window},ka=function(){return Ns||wa()&&(Ns=window.gsap)&&Ns.registerPlugin&&Ns},ja=function(e){return!!~Os.indexOf(e)},Ta=function(e){return("Height"===e?ra:Cs["inner"+e])||Ms["client"+e]||As["client"+e]},Na=function(e){return ls(e,"getBoundingClientRect")||(ja(e)?function(){return Bo.width=Cs.innerWidth,Bo.height=ra,Bo}:function(){return Qa(e)})},Sa=function(e,t){var r=t.s,n=t.d2,i=t.d,s=t.a;return Math.max(0,(r="scroll"+n)&&(s=ls(e,r))?s()-Na(e)()[i]:ja(e)?(Ms[r]||As[r])-Ta(n):e[r]-e["offset"+n])},Ca=function(e,t){for(var r=0;r<Ws.length;r+=3)(!t||~t.indexOf(Ws[r+1]))&&e(Ws[r],Ws[r+1],Ws[r+2])},Ea=function(e){return"string"==typeof e},Ma=function(e){return"function"==typeof e},Aa=function(e){return"number"==typeof e},Oa=function(e){return"object"==typeof e},Pa=function(e,t,r){return e&&e.progress(t?0:1)&&r&&e.pause()},Ra=function(e,t,r){if(e.enabled){var n=e._ctx?e._ctx.add(function(){return t(e,r)}):t(e,r);n&&n.totalTime&&(e.callbackAnimation=n)}},La=Math.abs,qa="left",Da="right",za="bottom",Fa="width",Ia="height",Ba="Right",Ya="Left",Xa="Top",Wa="Bottom",$a="padding",Ha="margin",Ua="Width",Va="Height",Za="px",Ga=function(e){return Cs.getComputedStyle(e.nodeType===Node.DOCUMENT_NODE?e.scrollingElement:e)},Ja=function(e,t){for(var r in t)r in e||(e[r]=t[r]);return e},Qa=function(e,t){var r=t&&"matrix(1, 0, 0, 1, 0, 0)"!==Ga(e)[Is]&&Ns.to(e,{x:0,y:0,xPercent:0,yPercent:0,rotation:0,rotationX:0,rotationY:0,scale:1,skewX:0,skewY:0}).progress(1),n=e.getBoundingClientRect?e.getBoundingClientRect():e.scrollingElement.getBoundingClientRect();return r&&r.progress(0).kill(),n},Ka=function(e,t){var r=t.d2;return e["offset"+r]||e["client"+r]||0},eo=function(e){var t,r=[],n=e.labels,i=e.duration();for(t in n)r.push(n[t]/i);return r},to=function(e){var t=Ns.utils.snap(e),r=Array.isArray(e)&&e.slice(0).sort(function(e,t){return e-t});return r?function(e,n,i){var s;if(void 0===i&&(i=.001),!n)return t(e);if(n>0){for(e-=i,s=0;s<r.length;s++)if(r[s]>=e)return r[s];return r[s-1]}for(s=r.length,e+=i;s--;)if(r[s]<=e)return r[s];return r[0]}:function(r,n,i){void 0===i&&(i=.001);var s=t(r);return!n||Math.abs(s-r)<i||s-r<0==n<0?s:t(n<0?r-e:r+e)}},ro=function(e,t,r,n){return r.split(",").forEach(function(r){return e(t,r,n)})},no=function(e,t,r,n,i){return e.addEventListener(t,r,{passive:!n,capture:!!i})},io=function(e,t,r,n){return e.removeEventListener(t,r,!!n)},so=function(e,t,r){(r=r&&r.wheelHandler)&&(e(t,"wheel",r),e(t,"touchmove",r))},ao={startColor:"green",endColor:"red",indent:0,fontSize:"16px",fontWeight:"normal"},oo={toggleActions:"play",anticipatePin:0},lo={top:0,left:0,center:.5,bottom:1,right:1},co=function(e,t){if(Ea(e)){var r=e.indexOf("="),n=~r?+(e.charAt(r-1)+1)*parseFloat(e.substr(r+1)):0;~r&&(e.indexOf("%")>r&&(n*=t/100),e=e.substr(0,r-1)),e=n+(e in lo?lo[e]*t:~e.indexOf("%")?parseFloat(e)*t/100:parseFloat(e)||0)}return e},uo=function(e,t,r,n,i,s,a,o){var l=i.startColor,c=i.endColor,u=i.fontSize,d=i.indent,h=i.fontWeight,p=Es.createElement("div"),f=ja(r)||"fixed"===ls(r,"pinType"),m=-1!==e.indexOf("scroller"),g=f?As:"IFRAME"===r.tagName?r.contentDocument.body:r,x=-1!==e.indexOf("start"),v=x?l:c,y="border-color:"+v+";font-size:"+u+";color:"+v+";font-weight:"+h+";pointer-events:none;white-space:nowrap;font-family:sans-serif,Arial;z-index:1000;padding:4px 8px;border-width:0;border-style:solid;";return y+="position:"+((m||o)&&f?"fixed;":"absolute;"),(m||o||!f)&&(y+=(n===xs?Da:za)+":"+(s+parseFloat(d))+"px;"),a&&(y+="box-sizing:border-box;text-align:left;width:"+a.offsetWidth+"px;"),p._isStart=x,p.setAttribute("class","gsap-marker-"+e+(t?" marker-"+t:"")),p.style.cssText=y,p.innerText=t||0===t?e+"-"+t:e,g.children[0]?g.insertBefore(p,g.children[0]):g.appendChild(p),p._offset=p["offset"+n.op.d2],ho(p,0,n,x),p},ho=function(e,t,r,n){var i={display:"block"},s=r[n?"os2":"p2"],a=r[n?"p2":"os2"];e._isFlipped=n,i[r.a+"Percent"]=n?-100:0,i[r.a]=n?"1px":0,i["border"+s+Ua]=1,i["border"+a+Ua]=0,i[r.p]=t+"px",Ns.set(e,i)},po=[],fo={},mo=function(){return da()-pa>34&&(aa||(aa=requestAnimationFrame(Ro)))},go=function(){(!Vs||!Vs.isPressed||Vs.startX>As.clientWidth)&&(is.cache++,Vs?aa||(aa=requestAnimationFrame(Ro)):Ro(),pa||wo("scrollStart"),pa=da())},xo=function(){Js=Cs.innerWidth,Gs=Cs.innerHeight},vo=function(e){is.cache++,(!0===e||!zs&&!Us&&!Es.fullscreenElement&&!Es.webkitFullscreenElement&&(!Zs||Js!==Cs.innerWidth||Math.abs(Cs.innerHeight-Gs)>.25*Cs.innerHeight))&&Ps.restart(!0)},yo={},bo=[],_o=function e(){return io(Vo,"scrollEnd",e)||Ao(!0)},wo=function(e){return yo[e]&&yo[e].map(function(e){return e()})||bo},ko=[],jo=function(e){for(var t=0;t<ko.length;t+=5)(!e||ko[t+4]&&ko[t+4].query===e)&&(ko[t].style.cssText=ko[t+1],ko[t].getBBox&&ko[t].setAttribute("transform",ko[t+2]||""),ko[t+3].uncache=1)},To=function(){is.cache++,is.forEach(function(e){return Ma(e)&&(e.rec=e())})},No=function(e,t){var r;for(Bs=0;Bs<po.length;Bs++)!(r=po[Bs])||t&&r._ctx!==t||(e?r.kill(1):r.revert(!0,!0));na=!0,t&&jo(t),t||wo("revert")},So=function(e,t){is.cache++,(t||!oa)&&is.forEach(function(e){return Ma(e)&&e.cacheID++&&(e.rec=0)}),Ea(e)&&(ea=e,Cs.history.scrollRestoration!==e&&(Cs.history.scrollRestoration=e))},Co=0,Eo=function(){As.appendChild(ta),ra=!Vs&&ta.offsetHeight||Cs.innerHeight,As.removeChild(ta)},Mo=function(e){return Rs(".gsap-marker-start, .gsap-marker-end, .gsap-marker-scroller-start, .gsap-marker-scroller-end").forEach(function(t){return t.style.display=e?"none":"block"})},Ao=function(e,t){if(Ms=Es.documentElement,As=Es.body,Os=[Cs,Es,Ms,As],!pa||e||na){Eo(),oa=Vo.isRefreshing=!0,na||To();var r=wo("refreshInit");$s&&Vo.sort(),t||No(),is.forEach(function(e){Ma(e)&&(e.smooth&&(e.target.style.scrollBehavior="auto"),e(0))}),po.slice(0).forEach(function(e){return e.refresh()}),na=!1,po.forEach(function(e){if(e._subPinOffset&&e.pin){var t=e.vars.horizontal?"offsetWidth":"offsetHeight",r=e.pin[t];e.revert(!0,1),e.adjustPinSpacing(e.pin[t]-r),e.refresh()}}),ia=1,Mo(!0),po.forEach(function(e){var t=Sa(e.scroller,e._dir),r="max"===e.vars.end||e._endClamp&&e.end>t,n=e._startClamp&&e.start>=t;(r||n)&&e.setPositions(n?t-1:e.start,r?Math.max(n?t:e.start+1,t):e.end,!0)}),Mo(!1),ia=0,r.forEach(function(e){return e&&e.render&&e.render(-1)}),is.forEach(function(e){Ma(e)&&(e.smooth&&requestAnimationFrame(function(){return e.target.style.scrollBehavior="smooth"}),e.rec&&e(e.rec))}),So(ea,1),Ps.pause(),Co++,oa=2,Ro(2),po.forEach(function(e){return Ma(e.vars.onRefresh)&&e.vars.onRefresh(e)}),oa=Vo.isRefreshing=!1,wo("refresh")}else no(Vo,"scrollEnd",_o)},Oo=0,Po=1,Ro=function(e){if(2===e||!oa&&!na){Vo.isUpdating=!0,ca&&ca.update(0);var t=po.length,r=da(),n=r-ha>=50,i=t&&po[0].scroll();if(Po=Oo>i?-1:1,oa||(Oo=i),n&&(pa&&!Fs&&r-pa>200&&(pa=0,wo("scrollEnd")),qs=ha,ha=r),Po<0){for(Bs=t;Bs-- >0;)po[Bs]&&po[Bs].update(0,n);Po=1}else for(Bs=0;Bs<t;Bs++)po[Bs]&&po[Bs].update(0,n);Vo.isUpdating=!1}aa=0},Lo=[qa,"top",za,Da,Ha+Wa,Ha+Ba,Ha+Xa,Ha+Ya,"display","flexShrink","float","zIndex","gridColumnStart","gridColumnEnd","gridRowStart","gridRowEnd","gridArea","justifySelf","alignSelf","placeSelf","order"],qo=Lo.concat([Fa,Ia,"boxSizing","max"+Ua,"max"+Va,"position",Ha,$a,$a+Xa,$a+Ba,$a+Wa,$a+Ya]),Do=function(e,t,r,n){if(!e._gsap.swappedIn){for(var i,s=Lo.length,a=t.style,o=e.style;s--;)a[i=Lo[s]]=r[i];a.position="absolute"===r.position?"absolute":"relative","inline"===r.display&&(a.display="inline-block"),o[za]=o[Da]="auto",a.flexBasis=r.flexBasis||"auto",a.overflow="visible",a.boxSizing="border-box",a[Fa]=Ka(e,gs)+Za,a[Ia]=Ka(e,xs)+Za,a[$a]=o[Ha]=o.top=o[qa]="0",Fo(n),o[Fa]=o["max"+Ua]=r[Fa],o[Ia]=o["max"+Va]=r[Ia],o[$a]=r[$a],e.parentNode!==t&&(e.parentNode.insertBefore(t,e),t.appendChild(e)),e._gsap.swappedIn=!0}},zo=/([A-Z])/g,Fo=function(e){if(e){var t,r,n=e.t.style,i=e.length,s=0;for((e.t._gsap||Ns.core.getCache(e.t)).uncache=1;s<i;s+=2)r=e[s+1],t=e[s],r?n[t]=r:n[t]&&n.removeProperty(t.replace(zo,"-$1").toLowerCase())}},Io=function(e){for(var t=qo.length,r=e.style,n=[],i=0;i<t;i++)n.push(qo[i],r[qo[i]]);return n.t=e,n},Bo={left:0,top:0},Yo=function(e,t,r,n,i,s,a,o,l,c,u,d,h,p){Ma(e)&&(e=e(o)),Ea(e)&&"max"===e.substr(0,3)&&(e=d+("="===e.charAt(4)?co("0"+e.substr(3),r):0));var f,m,g,x=h?h.time():0;if(h&&h.seek(0),isNaN(e)||(e=+e),Aa(e))h&&(e=Ns.utils.mapRange(h.scrollTrigger.start,h.scrollTrigger.end,0,d,e)),a&&ho(a,r,n,!0);else{Ma(t)&&(t=t(o));var v,y,b,_,w=(e||"0").split(" ");g=vs(t,o)||As,(v=Qa(g)||{})&&(v.left||v.top)||"none"!==Ga(g).display||(_=g.style.display,g.style.display="block",v=Qa(g),_?g.style.display=_:g.style.removeProperty("display")),y=co(w[0],v[n.d]),b=co(w[1]||"0",r),e=v[n.p]-l[n.p]-c+y+i-b,a&&ho(a,b,n,r-b<20||a._isStart&&b>20),r-=r-b}if(p&&(o[p]=e||-.001,e<0&&(e=0)),s){var k=e+r,j=s._isStart;f="scroll"+n.d2,ho(s,k,n,j&&k>20||!j&&(u?Math.max(As[f],Ms[f]):s.parentNode[f])<=k+1),u&&(l=Qa(a),u&&(s.style[n.op.p]=l[n.op.p]-n.op.m-s._offset+Za))}return h&&g&&(f=Qa(g),h.seek(d),m=Qa(g),h._caScrollDist=f[n.p]-m[n.p],e=e/h._caScrollDist*d),h&&h.seek(x),h?e:Math.round(e)},Xo=/(webkit|moz|length|cssText|inset)/i,Wo=function(e,t,r,n){if(e.parentNode!==t){var i,s,a=e.style;if(t===As){for(i in e._stOrig=a.cssText,s=Ga(e))+i||Xo.test(i)||!s[i]||"string"!=typeof a[i]||"0"===i||(a[i]=s[i]);a.top=r,a.left=n}else a.cssText=e._stOrig;Ns.core.getCache(e).uncache=1,t.appendChild(e)}},$o=function(e,t,r){var n=t,i=n;return function(t){var s=Math.round(e());return s!==n&&s!==i&&Math.abs(s-n)>3&&Math.abs(s-i)>3&&(t=s,r&&r()),i=n,n=Math.round(t)}},Ho=function(e,t,r){var n={};n[t.p]="+="+r,Ns.set(e,n)},Uo=function(e,t){var r=ys(e,t),n="_scroll"+t.p2,i=function t(i,s,a,o,l){var c=t.tween,u=s.onComplete,d={};a=a||r();var h=$o(r,a,function(){c.kill(),t.tween=0});return l=o&&l||0,o=o||i-a,c&&c.kill(),s[n]=i,s.inherit=!1,s.modifiers=d,d[n]=function(){return h(a+o*c.ratio+l*c.ratio*c.ratio)},s.onUpdate=function(){is.cache++,t.tween&&Ro()},s.onComplete=function(){t.tween=0,u&&u.call(c)},c=t.tween=Ns.to(e,s)};return e[n]=r,r.wheelHandler=function(){return i.tween&&i.tween.kill()&&(i.tween=0)},no(e,"wheel",r.wheelHandler),Vo.isTouch&&no(e,"touchmove",r.wheelHandler),i},Vo=function(){function e(t,r){Ss||e.register(Ns)||console.warn("Please gsap.registerPlugin(ScrollTrigger)"),Ks(this),this.init(t,r)}return e.prototype.init=function(t,r){if(this.progress=this.start=0,this.vars&&this.kill(!0,!0),fa){var n,i,s,a,o,l,c,u,d,h,p,f,m,g,x,v,y,b,_,w,k,j,T,N,S,C,E,M,A,O,P,R,L,q,D,z,F,I,B,Y,X,W,$=t=Ja(Ea(t)||Aa(t)||t.nodeType?{trigger:t}:t,oo),H=$.onUpdate,U=$.toggleClass,V=$.id,Z=$.onToggle,G=$.onRefresh,J=$.scrub,Q=$.trigger,K=$.pin,ee=$.pinSpacing,te=$.invalidateOnRefresh,re=$.anticipatePin,ne=$.onScrubComplete,ie=$.onSnapComplete,se=$.once,ae=$.snap,oe=$.pinReparent,le=$.pinSpacer,ce=$.containerAnimation,ue=$.fastScrollEnd,de=$.preventOverlaps,he=t.horizontal||t.containerAnimation&&!1!==t.horizontal?gs:xs,pe=!J&&0!==J,fe=vs(t.scroller||Cs),me=Ns.core.getCache(fe),ge=ja(fe),xe="fixed"===("pinType"in t?t.pinType:ls(fe,"pinType")||ge&&"fixed"),ve=[t.onEnter,t.onLeave,t.onEnterBack,t.onLeaveBack],ye=pe&&t.toggleActions.split(" "),be="markers"in t?t.markers:oo.markers,_e=ge?0:parseFloat(Ga(fe)["border"+he.p2+Ua])||0,we=this,ke=t.onRefreshInit&&function(){return t.onRefreshInit(we)},je=function(e,t,r){var n=r.d,i=r.d2,s=r.a;return(s=ls(e,"getBoundingClientRect"))?function(){return s()[n]}:function(){return(t?Ta(i):e["client"+i])||0}}(fe,ge,he),Te=function(e,t){return!t||~ss.indexOf(e)?Na(e):function(){return Bo}}(fe,ge),Ne=0,Se=0,Ce=0,Ee=ys(fe,he);if(we._startClamp=we._endClamp=!1,we._dir=he,re*=45,we.scroller=fe,we.scroll=ce?ce.time.bind(ce):Ee,a=Ee(),na&&null==Ee.rec&&(Ee.rec=a),we.vars=t,r=r||t.animation,"refreshPriority"in t&&($s=1,-9999===t.refreshPriority&&(ca=we)),me.tweenScroll=me.tweenScroll||{top:Uo(fe,xs),left:Uo(fe,gs)},we.tweenTo=n=me.tweenScroll[he.p],we.scrubDuration=function(e){(L=Aa(e)&&e)?R?R.duration(e):R=Ns.to(r,{ease:"expo",totalProgress:"+=0",inherit:!1,duration:L,paused:!0,onComplete:function(){return ne&&ne(we)}}):(R&&R.progress(1).kill(),R=0)},r&&(r.vars.lazy=!1,r._initted&&!we.isReverted||!1!==r.vars.immediateRender&&!1!==t.immediateRender&&r.duration()&&r.render(0,!0,!0),we.animation=r.pause(),r.scrollTrigger=we,we.scrubDuration(J),O=0,V||(V=r.vars.id)),ae&&(Oa(ae)&&!ae.push||(ae={snapTo:ae}),"scrollBehavior"in As.style&&Ns.set(ge?[As,Ms]:fe,{scrollBehavior:"auto"}),is.forEach(function(e){return Ma(e)&&e.target===(ge?Es.scrollingElement||Ms:fe)&&(e.smooth=!1)}),s=Ma(ae.snapTo)?ae.snapTo:"labels"===ae.snapTo?function(e){return function(t){return Ns.utils.snap(eo(e),t)}}(r):"labelsDirectional"===ae.snapTo?(Y=r,function(e,t){return to(eo(Y))(e,t.direction)}):!1!==ae.directional?function(e,t){return to(ae.snapTo)(e,da()-Se<500?0:t.direction)}:Ns.utils.snap(ae.snapTo),q=ae.duration||{min:.1,max:2},q=Oa(q)?Ls(q.min,q.max):Ls(q,q),D=Ns.delayedCall(ae.delay||L/2||.1,function(){var e=Ee(),t=da()-Se<500,i=n.tween;if(!(t||Math.abs(we.getVelocity())<10)||i||Fs||Ne===e)we.isActive&&Ne!==e&&D.restart(!0);else{var a,o,u=(e-l)/g,d=r&&!pe?r.totalProgress():u,h=t?0:(d-P)/(da()-qs)*1e3||0,p=Ns.utils.clamp(-u,1-u,La(h/2)*h/.185),f=u+(!1===ae.inertia?0:p),m=ae,x=m.onStart,v=m.onInterrupt,y=m.onComplete;if(a=s(f,we),Aa(a)||(a=f),o=Math.max(0,Math.round(l+a*g)),e<=c&&e>=l&&o!==e){if(i&&!i._initted&&i.data<=La(o-e))return;!1===ae.inertia&&(p=a-u),n(o,{duration:q(La(.185*Math.max(La(f-d),La(a-d))/h/.05||0)),ease:ae.ease||"power3",data:La(o-e),onInterrupt:function(){return D.restart(!0)&&v&&Ra(we,v)},onComplete:function(){we.update(),Ne=Ee(),r&&!pe&&(R?R.resetTo("totalProgress",a,r._tTime/r._tDur):r.progress(a)),O=P=r&&!pe?r.totalProgress():we.progress,ie&&ie(we),y&&Ra(we,y)}},e,p*g,o-e-p*g),x&&Ra(we,x,n.tween)}}}).pause()),V&&(fo[V]=we),(B=(Q=we.trigger=vs(Q||!0!==K&&K))&&Q._gsap&&Q._gsap.stRevert)&&(B=B(we)),K=!0===K?Q:vs(K),Ea(U)&&(U={targets:Q,className:U}),K&&(!1===ee||ee===Ha||(ee=!(!ee&&K.parentNode&&K.parentNode.style&&"flex"===Ga(K.parentNode).display)&&$a),we.pin=K,(i=Ns.core.getCache(K)).spacer?x=i.pinState:(le&&((le=vs(le))&&!le.nodeType&&(le=le.current||le.nativeElement),i.spacerIsNative=!!le,le&&(i.spacerState=Io(le))),i.spacer=b=le||Es.createElement("div"),b.classList.add("pin-spacer"),V&&b.classList.add("pin-spacer-"+V),i.pinState=x=Io(K)),!1!==t.force3D&&Ns.set(K,{force3D:!0}),we.spacer=b=i.spacer,A=Ga(K),N=A[ee+he.os2],w=Ns.getProperty(K),k=Ns.quickSetter(K,he.a,Za),Do(K,b,A),y=Io(K)),be){f=Oa(be)?Ja(be,ao):ao,h=uo("scroller-start",V,fe,he,f,0),p=uo("scroller-end",V,fe,he,f,0,h),_=h["offset"+he.op.d2];var Me=vs(ls(fe,"content")||fe);u=this.markerStart=uo("start",V,Me,he,f,_,0,ce),d=this.markerEnd=uo("end",V,Me,he,f,_,0,ce),ce&&(I=Ns.quickSetter([u,d],he.a,Za)),xe||ss.length&&!0===ls(fe,"fixedMarkers")||(W=Ga(X=ge?As:fe).position,X.style.position="absolute"===W||"fixed"===W?W:"relative",Ns.set([h,p],{force3D:!0}),C=Ns.quickSetter(h,he.a,Za),M=Ns.quickSetter(p,he.a,Za))}if(ce){var Ae=ce.vars.onUpdate,Oe=ce.vars.onUpdateParams;ce.eventCallback("onUpdate",function(){we.update(0,0,1),Ae&&Ae.apply(ce,Oe||[])})}if(we.previous=function(){return po[po.indexOf(we)-1]},we.next=function(){return po[po.indexOf(we)+1]},we.revert=function(e,t){if(!t)return we.kill(!0);var n=!1!==e||!we.enabled,i=zs;n!==we.isReverted&&(n&&(z=Math.max(Ee(),we.scroll.rec||0),Ce=we.progress,F=r&&r.progress()),u&&[u,d,h,p].forEach(function(e){return e.style.display=n?"none":"block"}),n&&(zs=we,we.update(n)),!K||oe&&we.isActive||(n?function(e,t,r){Fo(r);var n=e._gsap;if(n.spacerIsNative)Fo(n.spacerState);else if(e._gsap.swappedIn){var i=t.parentNode;i&&(i.insertBefore(e,t),i.removeChild(t))}e._gsap.swappedIn=!1}(K,b,x):Do(K,b,Ga(K),S)),n||we.update(n),zs=i,we.isReverted=n)},we.refresh=function(i,s,f,_){if(!zs&&we.enabled||s)if(K&&i&&pa)no(e,"scrollEnd",_o);else{!oa&&ke&&ke(we),zs=we,n.tween&&!f&&(n.tween.kill(),n.tween=0),R&&R.pause(),te&&r&&(r.revert({kill:!1}).invalidate(),r.getChildren?r.getChildren(!0,!0,!1).forEach(function(e){return e.vars.immediateRender&&e.render(0,!0,!0)}):r.vars.immediateRender&&r.render(0,!0,!0)),we.isReverted||we.revert(!0,!0),we._subPinOffset=!1;var k,N,C,M,A,O,P,L,q,I,B,Y,X,W=je(),$=Te(),H=ce?ce.duration():Sa(fe,he),U=g<=.01||!g,V=0,Z=_||0,J=Oa(f)?f.end:t.end,re=t.endTrigger||Q,ne=Oa(f)?f.start:t.start||(0!==t.start&&Q?K?"0 0":"0 100%":0),ie=we.pinnedContainer=t.pinnedContainer&&vs(t.pinnedContainer,we),se=Q&&Math.max(0,po.indexOf(we))||0,ae=se;for(be&&Oa(f)&&(Y=Ns.getProperty(h,he.p),X=Ns.getProperty(p,he.p));ae-- >0;)(O=po[ae]).end||O.refresh(0,1)||(zs=we),!(P=O.pin)||P!==Q&&P!==K&&P!==ie||O.isReverted||(I||(I=[]),I.unshift(O),O.revert(!0,!0)),O!==po[ae]&&(se--,ae--);for(Ma(ne)&&(ne=ne(we)),ne=ma(ne,"start",we),l=Yo(ne,Q,W,he,Ee(),u,h,we,$,_e,xe,H,ce,we._startClamp&&"_startClamp")||(K?-.001:0),Ma(J)&&(J=J(we)),Ea(J)&&!J.indexOf("+=")&&(~J.indexOf(" ")?J=(Ea(ne)?ne.split(" ")[0]:"")+J:(V=co(J.substr(2),W),J=Ea(ne)?ne:(ce?Ns.utils.mapRange(0,ce.duration(),ce.scrollTrigger.start,ce.scrollTrigger.end,l):l)+V,re=Q)),J=ma(J,"end",we),c=Math.max(l,Yo(J||(re?"100% 0":H),re,W,he,Ee()+V,d,p,we,$,_e,xe,H,ce,we._endClamp&&"_endClamp"))||-.001,V=0,ae=se;ae--;)(P=(O=po[ae]||{}).pin)&&O.start-O._pinPush<=l&&!ce&&O.end>0&&(k=O.end-(we._startClamp?Math.max(0,O.start):O.start),(P===Q&&O.start-O._pinPush<l||P===ie)&&isNaN(ne)&&(V+=k*(1-O.progress)),P===K&&(Z+=k));if(l+=V,c+=V,we._startClamp&&(we._startClamp+=V),we._endClamp&&!oa&&(we._endClamp=c||-.001,c=Math.min(c,Sa(fe,he))),g=c-l||(l-=.01)&&.001,U&&(Ce=Ns.utils.clamp(0,1,Ns.utils.normalize(l,c,z))),we._pinPush=Z,u&&V&&((k={})[he.a]="+="+V,ie&&(k[he.p]="-="+Ee()),Ns.set([u,d],k)),!K||ia&&we.end>=Sa(fe,he)){if(Q&&Ee()&&!ce)for(N=Q.parentNode;N&&N!==As;)N._pinOffset&&(l-=N._pinOffset,c-=N._pinOffset),N=N.parentNode}else k=Ga(K),M=he===xs,C=Ee(),j=parseFloat(w(he.a))+Z,!H&&c>1&&(B={style:B=(ge?Es.scrollingElement||Ms:fe).style,value:B["overflow"+he.a.toUpperCase()]},ge&&"scroll"!==Ga(As)["overflow"+he.a.toUpperCase()]&&(B.style["overflow"+he.a.toUpperCase()]="scroll")),Do(K,b,k),y=Io(K),N=Qa(K,!0),L=xe&&ys(fe,M?gs:xs)(),ee?((S=[ee+he.os2,g+Z+Za]).t=b,(ae=ee===$a?Ka(K,he)+g+Z:0)&&(S.push(he.d,ae+Za),"auto"!==b.style.flexBasis&&(b.style.flexBasis=ae+Za)),Fo(S),ie&&po.forEach(function(e){e.pin===ie&&!1!==e.vars.pinSpacing&&(e._subPinOffset=!0)}),xe&&Ee(z)):(ae=Ka(K,he))&&"auto"!==b.style.flexBasis&&(b.style.flexBasis=ae+Za),xe&&((A={top:N.top+(M?C-l:L)+Za,left:N.left+(M?L:C-l)+Za,boxSizing:"border-box",position:"fixed"})[Fa]=A["max"+Ua]=Math.ceil(N.width)+Za,A[Ia]=A["max"+Va]=Math.ceil(N.height)+Za,A[Ha]=A[Ha+Xa]=A[Ha+Ba]=A[Ha+Wa]=A[Ha+Ya]="0",A[$a]=k[$a],A[$a+Xa]=k[$a+Xa],A[$a+Ba]=k[$a+Ba],A[$a+Wa]=k[$a+Wa],A[$a+Ya]=k[$a+Ya],v=function(e,t,r){for(var n,i=[],s=e.length,a=r?8:0;a<s;a+=2)n=e[a],i.push(n,n in t?t[n]:e[a+1]);return i.t=e.t,i}(x,A,oe),oa&&Ee(0)),r?(q=r._initted,Hs(1),r.render(r.duration(),!0,!0),T=w(he.a)-j+g+Z,E=Math.abs(g-T)>1,xe&&E&&v.splice(v.length-2,2),r.render(0,!0,!0),q||r.invalidate(!0),r.parent||r.totalTime(r.totalTime()),Hs(0)):T=g,B&&(B.value?B.style["overflow"+he.a.toUpperCase()]=B.value:B.style.removeProperty("overflow-"+he.a));I&&I.forEach(function(e){return e.revert(!1,!0)}),we.start=l,we.end=c,a=o=oa?z:Ee(),ce||oa||na||(a<z&&Ee(z),we.scroll.rec=0),we.revert(!1,!0),Se=da(),D&&(Ne=-1,D.restart(!0)),zs=0,r&&pe&&(r._initted||F)&&r.progress()!==F&&r.progress(F||0,!0).render(r.time(),!0,!0),(U||Ce!==we.progress||ce||te||r&&!r._initted)&&(r&&!pe&&(r._initted||Ce||!1!==r.vars.immediateRender)&&r.totalProgress(ce&&l<-.001&&!Ce?Ns.utils.normalize(l,c,0):Ce,!0),we.progress=U||(a-l)/g===Ce?0:Ce),K&&ee&&(b._pinOffset=Math.round(we.progress*T)),R&&R.invalidate(),isNaN(Y)||(Y-=Ns.getProperty(h,he.p),X-=Ns.getProperty(p,he.p),Ho(h,he,Y),Ho(u,he,Y-(_||0)),Ho(p,he,X),Ho(d,he,X-(_||0))),U&&!oa&&we.update(),!G||oa||m||(m=!0,G(we),m=!1)}},we.getVelocity=function(){return(Ee()-o)/(da()-qs)*1e3||0},we.endAnimation=function(){Pa(we.callbackAnimation),r&&(R?R.progress(1):r.paused()?pe||Pa(r,we.direction<0,1):Pa(r,r.reversed()))},we.labelToScroll=function(e){return r&&r.labels&&(l||we.refresh()||l)+r.labels[e]/r.duration()*g||0},we.getTrailing=function(e){var t=po.indexOf(we),r=we.direction>0?po.slice(0,t).reverse():po.slice(t+1);return(Ea(e)?r.filter(function(t){return t.vars.preventOverlaps===e}):r).filter(function(e){return we.direction>0?e.end<=l:e.start>=c})},we.update=function(e,t,i){if(!ce||i||e){var s,u,d,p,f,m,x,_=!0===oa?z:we.scroll(),w=e?0:(_-l)/g,S=w<0?0:w>1?1:w||0,A=we.progress;if(t&&(o=a,a=ce?Ee():_,ae&&(P=O,O=r&&!pe?r.totalProgress():S)),re&&K&&!zs&&!ua&&pa&&(!S&&l<_+(_-o)/(da()-qs)*re?S=1e-4:1===S&&c>_+(_-o)/(da()-qs)*re&&(S=.9999)),S!==A&&we.enabled){if(p=(f=(s=we.isActive=!!S&&S<1)!=(!!A&&A<1))||!!S!=!!A,we.direction=S>A?1:-1,we.progress=S,p&&!zs&&(u=S&&!A?0:1===S?1:1===A?2:3,pe&&(d=!f&&"none"!==ye[u+1]&&ye[u+1]||ye[u],x=r&&("complete"===d||"reset"===d||d in r))),de&&(f||x)&&(x||J||!r)&&(Ma(de)?de(we):we.getTrailing(de).forEach(function(e){return e.endAnimation()})),pe||(!R||zs||ua?r&&r.totalProgress(S,!(!zs||!Se&&!e)):(R._dp._time-R._start!==R._time&&R.render(R._dp._time-R._start),R.resetTo?R.resetTo("totalProgress",S,r._tTime/r._tDur):(R.vars.totalProgress=S,R.invalidate().restart()))),K)if(e&&ee&&(b.style[ee+he.os2]=N),xe){if(p){if(m=!e&&S>A&&c+1>_&&_+1>=Sa(fe,he),oe)if(e||!s&&!m)Wo(K,b);else{var L=Qa(K,!0),q=_-l;Wo(K,As,L.top+(he===xs?q:0)+Za,L.left+(he===xs?0:q)+Za)}Fo(s||m?v:y),E&&S<1&&s||k(j+(1!==S||m?0:T))}}else k(_a(j+T*S));ae&&!n.tween&&!zs&&!ua&&D.restart(!0),U&&(f||se&&S&&(S<1||!sa))&&Rs(U.targets).forEach(function(e){return e.classList[s||se?"add":"remove"](U.className)}),H&&!pe&&!e&&H(we),p&&!zs?(pe&&(x&&("complete"===d?r.pause().totalProgress(1):"reset"===d?r.restart(!0).pause():"restart"===d?r.restart(!0):r[d]()),H&&H(we)),!f&&sa||(Z&&f&&Ra(we,Z),ve[u]&&Ra(we,ve[u]),se&&(1===S?we.kill(!1,1):ve[u]=0),f||ve[u=1===S?1:3]&&Ra(we,ve[u])),ue&&!s&&Math.abs(we.getVelocity())>(Aa(ue)?ue:2500)&&(Pa(we.callbackAnimation),R?R.progress(1):Pa(r,"reverse"===d?1:!S,1))):pe&&H&&!zs&&H(we)}if(M){var F=ce?_/ce.duration()*(ce._caScrollDist||0):_;C(F+(h._isFlipped?1:0)),M(F)}I&&I(-_/ce.duration()*(ce._caScrollDist||0))}},we.enable=function(t,r){we.enabled||(we.enabled=!0,no(fe,"resize",vo),ge||no(fe,"scroll",go),ke&&no(e,"refreshInit",ke),!1!==t&&(we.progress=Ce=0,a=o=Ne=Ee()),!1!==r&&we.refresh())},we.getTween=function(e){return e&&n?n.tween:R},we.setPositions=function(e,t,r,n){if(ce){var i=ce.scrollTrigger,s=ce.duration(),a=i.end-i.start;e=i.start+a*e/s,t=i.start+a*t/s}we.refresh(!1,!1,{start:ga(e,r&&!!we._startClamp),end:ga(t,r&&!!we._endClamp)},n),we.update()},we.adjustPinSpacing=function(e){if(S&&e){var t=S.indexOf(he.d)+1;S[t]=parseFloat(S[t])+e+Za,S[1]=parseFloat(S[1])+e+Za,Fo(S)}},we.disable=function(t,r){if(!1!==t&&we.revert(!0,!0),we.enabled&&(we.enabled=we.isActive=!1,r||R&&R.pause(),z=0,i&&(i.uncache=1),ke&&io(e,"refreshInit",ke),D&&(D.pause(),n.tween&&n.tween.kill()&&(n.tween=0)),!ge)){for(var s=po.length;s--;)if(po[s].scroller===fe&&po[s]!==we)return;io(fe,"resize",vo),ge||io(fe,"scroll",go)}},we.kill=function(e,n){we.disable(e,n),R&&!n&&R.kill(),V&&delete fo[V];var s=po.indexOf(we);s>=0&&po.splice(s,1),s===Bs&&Po>0&&Bs--,s=0,po.forEach(function(e){return e.scroller===we.scroller&&(s=1)}),s||oa||na||(we.scroll.rec=0),r&&(r.scrollTrigger=null,e&&r.revert({kill:!1}),n||r.kill()),u&&[u,d,h,p].forEach(function(e){return e.parentNode&&e.parentNode.removeChild(e)}),ca===we&&(ca=0),K&&(i&&(i.uncache=1),s=0,po.forEach(function(e){return e.pin===K&&s++}),s||(i.spacer=0)),t.onKill&&t.onKill(we)},po.push(we),we.enable(!1,!1),B&&B(we),r&&r.add&&!g){var Pe=we.update;we.update=function(){we.update=Pe,is.cache++,l||c||we.refresh()},Ns.delayedCall(.01,we.update),g=.01,l=c=0}else we.refresh();K&&function(){if(la!==Co){var e=la=Co;requestAnimationFrame(function(){return e===Co&&Ao(!0)})}}()}else this.update=this.refresh=this.kill=ba},e.register=function(t){return Ss||(Ns=t||ka(),wa()&&window.document&&e.enable(),Ss=fa),Ss},e.defaults=function(e){if(e)for(var t in e)oo[t]=e[t];return oo},e.disable=function(e,t){fa=0,po.forEach(function(r){return r[t?"kill":"disable"](e)}),io(Cs,"wheel",go),io(Es,"scroll",go),clearInterval(Ds),io(Es,"touchcancel",ba),io(As,"touchstart",ba),ro(io,Es,"pointerdown,touchstart,mousedown",va),ro(io,Es,"pointerup,touchend,mouseup",ya),Ps.kill(),Ca(io);for(var r=0;r<is.length;r+=3)so(io,is[r],is[r+1]),so(io,is[r],is[r+2])},e.enable=function(){if(Cs=window,Es=document,Ms=Es.documentElement,As=Es.body,Ns)if(Rs=Ns.utils.toArray,Ls=Ns.utils.clamp,Ks=Ns.core.context||ba,Hs=Ns.core.suppressOverwrites||ba,ea=Cs.history.scrollRestoration||"auto",Oo=Cs.pageYOffset||0,Ns.core.globals("ScrollTrigger",e),As){fa=1,(ta=document.createElement("div")).style.height="100vh",ta.style.position="absolute",Eo(),xa(),Ts.register(Ns),e.isTouch=Ts.isTouch,Qs=Ts.isTouch&&/(iPad|iPhone|iPod|Mac)/g.test(navigator.userAgent),Zs=1===Ts.isTouch,no(Cs,"wheel",go),Os=[Cs,Es,Ms,As],Ns.matchMedia?(e.matchMedia=function(e){var t,r=Ns.matchMedia();for(t in e)r.add(t,e[t]);return r},Ns.addEventListener("matchMediaInit",function(){To(),No()}),Ns.addEventListener("matchMediaRevert",function(){return jo()}),Ns.addEventListener("matchMedia",function(){Ao(0,1),wo("matchMedia")}),Ns.matchMedia().add("(orientation: portrait)",function(){return xo(),xo})):console.warn("Requires GSAP 3.11.0 or later"),xo(),no(Es,"scroll",go);var t,r,n=As.hasAttribute("style"),i=As.style,s=i.borderTopStyle,a=Ns.core.Animation.prototype;for(a.revert||Object.defineProperty(a,"revert",{value:function(){return this.time(-.01,!0)}}),i.borderTopStyle="solid",t=Qa(As),xs.m=Math.round(t.top+xs.sc())||0,gs.m=Math.round(t.left+gs.sc())||0,s?i.borderTopStyle=s:i.removeProperty("border-top-style"),n||(As.setAttribute("style",""),As.removeAttribute("style")),Ds=setInterval(mo,250),Ns.delayedCall(.5,function(){return ua=0}),no(Es,"touchcancel",ba),no(As,"touchstart",ba),ro(no,Es,"pointerdown,touchstart,mousedown",va),ro(no,Es,"pointerup,touchend,mouseup",ya),Is=Ns.utils.checkPrefix("transform"),qo.push(Is),Ss=da(),Ps=Ns.delayedCall(.2,Ao).pause(),Ws=[Es,"visibilitychange",function(){var e=Cs.innerWidth,t=Cs.innerHeight;Es.hidden?(Ys=e,Xs=t):Ys===e&&Xs===t||vo()},Es,"DOMContentLoaded",Ao,Cs,"load",Ao,Cs,"resize",vo],Ca(no),po.forEach(function(e){return e.enable(0,1)}),r=0;r<is.length;r+=3)so(io,is[r],is[r+1]),so(io,is[r],is[r+2])}else Es&&Es.addEventListener("DOMContentLoaded",function t(){e.enable(),Es.removeEventListener("DOMContentLoaded",t)})},e.config=function(t){"limitCallbacks"in t&&(sa=!!t.limitCallbacks);var r=t.syncInterval;r&&clearInterval(Ds)||(Ds=r)&&setInterval(mo,r),"ignoreMobileResize"in t&&(Zs=1===e.isTouch&&t.ignoreMobileResize),"autoRefreshEvents"in t&&(Ca(io)||Ca(no,t.autoRefreshEvents||"none"),Us=-1===(t.autoRefreshEvents+"").indexOf("resize"))},e.scrollerProxy=function(e,t){var r=vs(e),n=is.indexOf(r),i=ja(r);~n&&is.splice(n,i?6:2),t&&(i?ss.unshift(Cs,t,As,t,Ms,t):ss.unshift(r,t))},e.clearMatchMedia=function(e){po.forEach(function(t){return t._ctx&&t._ctx.query===e&&t._ctx.kill(!0,!0)})},e.isInViewport=function(e,t,r){var n=(Ea(e)?vs(e):e).getBoundingClientRect(),i=n[r?Fa:Ia]*t||0;return r?n.right-i>0&&n.left+i<Cs.innerWidth:n.bottom-i>0&&n.top+i<Cs.innerHeight},e.positionInViewport=function(e,t,r){Ea(e)&&(e=vs(e));var n=e.getBoundingClientRect(),i=n[r?Fa:Ia],s=null==t?i/2:t in lo?lo[t]*i:~t.indexOf("%")?parseFloat(t)*i/100:parseFloat(t)||0;return r?(n.left+s)/Cs.innerWidth:(n.top+s)/Cs.innerHeight},e.killAll=function(e){if(po.slice(0).forEach(function(e){return"ScrollSmoother"!==e.vars.id&&e.kill()}),!0!==e){var t=yo.killAll||[];yo={},t.forEach(function(e){return e()})}},e}();Vo.version="3.15.1",Vo.saveStyles=function(e){return e?Rs(e).forEach(function(e){if(e&&e.style){var t=ko.indexOf(e);t>=0&&ko.splice(t,5),ko.push(e,e.style.cssText,e.getBBox&&e.getAttribute("transform"),Ns.core.getCache(e),Ks())}}):ko},Vo.revert=function(e,t){return No(!e,t)},Vo.create=function(e,t){return new Vo(e,t)},Vo.refresh=function(e){return e?vo(!0):(Ss||Vo.register())&&Ao(!0)},Vo.update=function(e){return++is.cache&&Ro(!0===e?2:0)},Vo.clearScrollMemory=So,Vo.maxScroll=function(e,t){return Sa(e,t?gs:xs)},Vo.getScrollFunc=function(e,t){return ys(vs(e),t?gs:xs)},Vo.getById=function(e){return fo[e]},Vo.getAll=function(){return po.filter(function(e){return"ScrollSmoother"!==e.vars.id})},Vo.isScrolling=function(){return!!pa},Vo.snapDirectional=to,Vo.addEventListener=function(e,t){var r=yo[e]||(yo[e]=[]);~r.indexOf(t)||r.push(t)},Vo.removeEventListener=function(e,t){var r=yo[e],n=r&&r.indexOf(t);n>=0&&r.splice(n,1)},Vo.batch=function(e,t){var r,n=[],i={},s=t.interval||.016,a=t.batchMax||1e9,o=function(e,t){var r=[],n=[],i=Ns.delayedCall(s,function(){t(r,n),r=[],n=[]}).pause();return function(e){r.length||i.restart(!0),r.push(e.trigger),n.push(e),a<=r.length&&i.progress(1)}};for(r in t)i[r]="on"===r.substr(0,2)&&Ma(t[r])&&"onRefreshInit"!==r?o(0,t[r]):t[r];return Ma(a)&&(a=a(),no(Vo,"refresh",function(){return a=t.batchMax()})),Rs(e).forEach(function(e){var t={};for(r in i)t[r]=i[r];t.trigger=e,n.push(Vo.create(t))}),n};var Zo,Go=function(e,t,r,n){return t>n?e(n):t<0&&e(0),r>n?(n-t)/(r-t):r<0?t/(t-r):1},Jo=function e(t,r){!0===r?t.style.removeProperty("touch-action"):t.style.touchAction=!0===r?"auto":r?"pan-"+r+(Ts.isTouch?" pinch-zoom":""):"none",t===Ms&&e(As,r)},Qo={auto:1,scroll:1},Ko=function(e){var t,r=e.event,n=e.target,i=e.axis,s=(r.changedTouches?r.changedTouches[0]:r).target,a=s._gsap||Ns.core.getCache(s),o=da();if(!a._isScrollT||o-a._isScrollT>2e3){for(;s&&s!==As&&(s.scrollHeight<=s.clientHeight&&s.scrollWidth<=s.clientWidth||!Qo[(t=Ga(s)).overflowY]&&!Qo[t.overflowX]);)s=s.parentNode;a._isScroll=s&&s!==n&&!ja(s)&&(Qo[(t=Ga(s)).overflowY]||Qo[t.overflowX]),a._isScrollT=o}(a._isScroll||"x"===i)&&(r.stopPropagation(),r._gsapAllow=!0)},el=function(e,t,r,n){return Ts.create({target:e,capture:!0,debounce:!1,lockAxis:!0,type:t,onWheel:n=n&&Ko,onPress:n,onDrag:n,onScroll:n,onEnable:function(){return r&&no(Es,Ts.eventTypes[0],rl,!1,!0)},onDisable:function(){return io(Es,Ts.eventTypes[0],rl,!0)}})},tl=/(input|label|select|textarea)/i,rl=function(e){var t=tl.test(e.target.tagName);(t||Zo)&&(e._gsapAllow=!0,Zo=t)};Vo.sort=function(e){if(Ma(e))return po.sort(e);var t=Cs.pageYOffset||0;return Vo.getAll().forEach(function(e){return e._sortY=e.trigger?t+e.trigger.getBoundingClientRect().top:e.start+Cs.innerHeight}),po.sort(e||function(e,t){return-1e6*(e.vars.refreshPriority||0)+(e.vars.containerAnimation?1e6:e._sortY)-((t.vars.containerAnimation?1e6:t._sortY)+-1e6*(t.vars.refreshPriority||0))})},Vo.observe=function(e){return new Ts(e)},Vo.normalizeScroll=function(e){if(void 0===e)return Vs;if(!0===e&&Vs)return Vs.enable();if(!1===e)return Vs&&Vs.kill(),void(Vs=e);var t=e instanceof Ts?e:function(e){Oa(e)||(e={}),e.preventDefault=e.isNormalizer=e.allowClicks=!0,e.type||(e.type="wheel,touch"),e.debounce=!!e.debounce,e.id=e.id||"normalizer";var t,r,n,i,s,a,o,l,c=e,u=c.normalizeScrollX,d=c.momentum,h=c.allowNestedScroll,p=c.onRelease,f=vs(e.target)||Ms,m=Ns.core.globals().ScrollSmoother,g=m&&m.get(),x=Qs&&(e.content&&vs(e.content)||g&&!1!==e.content&&!g.smooth()&&g.content()),v=ys(f,xs),y=ys(f,gs),b=1,_=(Ts.isTouch&&Cs.visualViewport?Cs.visualViewport.scale*Cs.visualViewport.width:Cs.outerWidth)/Cs.innerWidth,w=0,k=Ma(d)?function(){return d(t)}:function(){return d||2.8},j=el(f,e.type,!0,h),T=function(){return i=!1},N=ba,S=ba,C=function(){r=Sa(f,xs),S=Ls(Qs?1:0,r),u&&(N=Ls(0,Sa(f,gs))),n=Co},E=function(){x._gsap.y=_a(parseFloat(x._gsap.y)+v.offset)+"px",x.style.transform="matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, "+parseFloat(x._gsap.y)+", 0, 1)",v.offset=v.cacheID=0},M=function(){C(),s.isActive()&&s.vars.scrollY>r&&(v()>r?s.progress(1)&&v(r):s.resetTo("scrollY",r))};return x&&Ns.set(x,{y:"+=0"}),e.ignoreCheck=function(e){return Qs&&"touchmove"===e.type&&function(){if(i){requestAnimationFrame(T);var e=_a(t.deltaY/2),r=S(v.v-e);if(x&&r!==v.v+v.offset){v.offset=r-v.v;var n=_a((parseFloat(x&&x._gsap.y)||0)-v.offset);x.style.transform="matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, "+n+", 0, 1)",x._gsap.y=n+"px",v.cacheID=is.cache,Ro()}return!0}v.offset&&E(),i=!0}()||b>1.05&&"touchstart"!==e.type||t.isGesturing||e.touches&&e.touches.length>1},e.onPress=function(){i=!1;var e=b;b=_a((Cs.visualViewport&&Cs.visualViewport.scale||1)/_),s.pause(),e!==b&&Jo(f,b>1.01||!u&&"x"),a=y(),o=v(),C(),n=Co},e.onRelease=e.onGestureStart=function(e,t){if(v.offset&&E(),t){is.cache++;var n,i,a=k();u&&(i=(n=y())+.05*a*-e.velocityX/.227,a*=Go(y,n,i,Sa(f,gs)),s.vars.scrollX=N(i)),i=(n=v())+.05*a*-e.velocityY/.227,a*=Go(v,n,i,Sa(f,xs)),s.vars.scrollY=S(i),s.invalidate().duration(a).play(.01),(Qs&&s.vars.scrollY>=r||n>=r-1)&&Ns.to({},{onUpdate:M,duration:a})}else l.restart(!0);p&&p(e)},e.onWheel=function(){s._ts&&s.pause(),da()-w>1e3&&(n=0,w=da())},e.onChange=function(e,t,r,i,s){if(Co!==n&&C(),t&&u&&y(N(i[2]===t?a+(e.startX-e.x):y()+t-i[1])),r){v.offset&&E();var l=s[2]===r,c=l?o+e.startY-e.y:v()+r-s[1],d=S(c);l&&c!==d&&(o+=d-c),v(d)}(r||t)&&Ro()},e.onEnable=function(){Jo(f,!u&&"x"),Vo.addEventListener("refresh",M),no(Cs,"resize",M),v.smooth&&(v.target.style.scrollBehavior="auto",v.smooth=y.smooth=!1),j.enable()},e.onDisable=function(){Jo(f,!0),io(Cs,"resize",M),Vo.removeEventListener("refresh",M),j.kill()},e.lockAxis=!1!==e.lockAxis,(t=new Ts(e)).iOS=Qs,Qs&&!v()&&v(1),Qs&&Ns.ticker.add(ba),l=t._dc,s=Ns.to(t,{ease:"power4",paused:!0,inherit:!1,scrollX:u?"+=0.1":"+=0",scrollY:"+=0.1",modifiers:{scrollY:$o(v,v(),function(){return s.pause()})},onUpdate:Ro,onComplete:l.vars.onComplete}),t}(e);return Vs&&Vs.target===t.target&&Vs.kill(),ja(t.target)&&(Vs=t),t},Vo.core={_getVelocityProp:bs,_inputObserver:el,_scrollers:is,_proxies:ss,bridge:{ss:function(){pa||wo("scrollStart"),pa=da()},ref:function(){return zs}}},ka()&&Ns.registerPlugin(Vo);let nl,il,sl,al="function"==typeof Symbol?Symbol():"_split",ol="undefined"!=typeof Intl&&"Segmenter"in Intl?new Intl.Segmenter:0,ll=e=>e?"string"==typeof e?ll(document.querySelectorAll(e)):"length"in e?Array.from(e).reduce((e,t)=>("string"==typeof t?e.push(...ll(t)):e.push(t),e),[]):[e]:[],cl=e=>ll(e).filter(e=>e&&1===e.nodeType),ul=[],dl=function(){},hl={add:e=>e()},pl=/\s+/g,fl=new RegExp("\\p{RI}\\p{RI}|\\p{Emoji}(\\p{EMod}|\\u{FE0F}\\u{20E3}?|[\\u{E0020}-\\u{E007E}]+\\u{E007F})?(\\u{200D}\\p{Emoji}(\\p{EMod}|\\u{FE0F}\\u{20E3}?|[\\u{E0020}-\\u{E007E}]+\\u{E007F})?)*|.","gu"),ml={left:0,top:0,width:0,height:0},gl=(e,t)=>{for(;++t<e.length&&e[t]===ml;);return e[t]||ml},xl=({element:e,html:t,ariaL:r,ariaH:n})=>{e.innerHTML=t,r?e.setAttribute("aria-label",r):e.removeAttribute("aria-label"),n?e.setAttribute("aria-hidden",n):e.removeAttribute("aria-hidden")},vl=(e,t)=>{if(t){let r,n,i,s,a=new Set(e.join("").match(t)||ul),o=e.length;if(a.size)for(;--o>-1;)for(i of(n=e[o],a))if(i.startsWith(n)&&i.length>n.length){for(r=0,s=n;i.startsWith(s+=e[o+ ++r])&&s.length<i.length;);if(r&&s.length===i.length){e[o]=i,e.splice(o+1,r);break}}}return e},yl=e=>"inline"===window.getComputedStyle(e).display&&(e.style.display="inline-block"),bl=(e,t,r)=>t.insertBefore("string"==typeof e?document.createTextNode(e):e,r),_l=(e,t,r)=>{let n=t[e+"sClass"]||"",{tag:i="div",aria:s="auto",propIndex:a=!1}=t,o="line"===e?"block":"inline-block",l=n.indexOf("++")>-1,c=t=>{let c=document.createElement(i),u=r.length+1;return n&&(c.className=n+(l?" "+n+u:"")),a&&c.style.setProperty("--"+e,u+""),"none"!==s&&c.setAttribute("aria-hidden","true"),"span"!==i&&(c.style.position="relative",c.style.display=o),c.textContent=t,r.push(c),c};return l&&(n=n.replace("++","")),c.collection=r,c},wl=(e,t,r,n,i,s,a,o,l,c)=>{var u;let d,h,p,f,m,g,x,v,y,b,_,w,k,j,T,N,S,C,E=Array.from(e.childNodes),M=0,{wordDelimiter:A,reduceWhiteSpace:O=!0,prepareText:P}=t,R=e.getBoundingClientRect(),L=R,q=!O&&"pre"===window.getComputedStyle(e).whiteSpace.substring(0,3),D=s&&c&&"rtl"===window.getComputedStyle(e).direction,z=0,F=r.collection;for("object"==typeof A?(p=A.delimiter||A,h=A.replaceWith||""):h=""===A?"":A||" ",d=" "!==h;M<E.length;M++)if(f=E[M],3===f.nodeType){for(T=f.textContent||"",O?T=T.replace(pl," "):q&&(T=T.replace(/\n/g,h+"\n")),P&&(T=P(T,e)),f.textContent=T,m=h||p?T.split(p||h):T.match(o)||ul,S=m[m.length-1],v=d?" "===S.slice(-1):!S,S||m.pop(),L=R,x=d?" "===m[0].charAt(0):!m[0],x&&bl(" ",e,f),m[0]||m.shift(),vl(m,l),s&&c||(f.textContent=""),y=1;y<=m.length;y++)if(N=m[y-1],!O&&q&&"\n"===N.charAt(0)&&(null==(u=f.previousSibling)||u.remove(),bl(document.createElement("br"),e,f),N=N.slice(1)),O||""!==N)if(" "===N)e.insertBefore(document.createTextNode(" "),f);else{if(d&&" "===N.charAt(0)&&bl(" ",e,f),z&&1===y&&!x&&F.indexOf(z.parentNode)>-1?(g=F[F.length-1],g.appendChild(document.createTextNode(n?"":N))):(g=r(n?"":N),bl(g,e,f),z&&1===y&&!x&&g.insertBefore(z,g.firstChild)),n){if(_=ol?vl([...ol.segment(N)].map(e=>e.segment),l):N.match(o)||ul,l){let e=N.match(l);e&&e.some(e=>_.indexOf(e)<0)&&(_=N.match(o)||ul)}for(C=0;C<_.length;C++)g.appendChild(" "===_[C]?document.createTextNode(" "):n(_[C]))}if(s&&c){if(T=f.textContent=T.substring(N.length+1,T.length),b=g.getBoundingClientRect(),b.top>L.top&&(D?b.left>=L.left:b.left<=L.left)){for(w=e.cloneNode(),k=e.childNodes[0];k&&k!==g;)j=k,k=k.nextSibling,w.appendChild(j);e.parentNode.insertBefore(w,e),i&&yl(w)}L=b}(y<m.length||v)&&bl(y>=m.length?" ":d&&" "===N.slice(-1)?" "+h:h,e,f)}else bl(h,e,f);e.removeChild(f),z=0}else 1===f.nodeType&&(a&&a.indexOf(f)>-1?(F.indexOf(f.previousSibling)>-1&&F[F.length-1].appendChild(f),z=f):(wl(f,t,r,n,i,s,a,o,l,!0),z=0),i&&yl(f))};const kl=class e{constructor(e,t){this.isSplit=!1,sl||jl.register(window.gsap),this.elements=cl(e),this.chars=[],this.words=[],this.lines=[],this.masks=[],this.vars=t,this.elements.forEach(e=>{var r;!1!==t.overwrite&&(null==(r=e[al])||r._data.orig.filter(({element:t})=>t===e).forEach(xl)),e[al]=this}),this._split=()=>this.isSplit&&this.split(this.vars);let r=[],n=()=>{let e,t=r.length;for(;t--;){e=r[t];let n=e.element.offsetWidth;if(n!==e.width)return e.width=n,void this._split()}};this._data={orig:r,obs:"undefined"!=typeof ResizeObserver&&new ResizeObserver(()=>{clearTimeout(this._data.t),this._data.t=setTimeout(n,200)})},dl(this),this.split(t)}split(e){return(this._ctx||hl).add(()=>{this.isSplit&&this.revert(),this.vars=e=e||this.vars||{};let t,{type:r="chars,words,lines",aria:n="auto",deepSlice:i=!0,smartWrap:s,onSplit:a,autoSplit:o=!1,specialChars:l,mask:c}=this.vars,u=r.indexOf("lines")>-1,d=r.indexOf("chars")>-1,h=r.indexOf("words")>-1,p=d&&!h&&!u,f=l&&("push"in l?new RegExp("(?:"+l.join("|")+")","gu"):l),m=f?new RegExp(f.source+"|"+fl.source,"gu"):fl,g=!!e.ignore&&cl(e.ignore),{orig:x,animTime:v,obs:y}=this._data;(d||h||u)&&(this.elements.forEach((t,r)=>{x[r]={element:t,html:t.innerHTML,ariaL:t.getAttribute("aria-label"),ariaH:t.getAttribute("aria-hidden")},"auto"===n?t.setAttribute("aria-label",(t.textContent||"").trim()):"hidden"===n&&t.setAttribute("aria-hidden","true");let a,o,l,c,v=[],y=[],b=[],_=d?_l("char",e,v):null,w=_l("word",e,y);if(wl(t,e,w,_,p,i&&(u||p),g,m,f,!1),u){let r,n,i=ll(t.childNodes),s=((e,t,r,n)=>{let i=_l("line",r,n),s=window.getComputedStyle(e).textAlign||"left";return(r,n)=>{let a=i("");for(a.style.textAlign=s,e.insertBefore(a,t[r]);r<n;r++)a.appendChild(t[r]);a.normalize()}})(t,i,e,b),o=[],l=0,c="rtl"===window.getComputedStyle(t).direction,u=i.map(e=>1===e.nodeType?e.getBoundingClientRect():ml),d=ml;for(a=0;a<i.length;a++)r=i[a],1===r.nodeType&&("BR"===r.nodeName?(a&&"BR"===i[a-1].nodeName||(o.push(r),s(l,a+1)),l=a+1,d=gl(u,a)):(n=u[a],a&&n.top>d.top&&(c?n.left+n.width>d.left+1:n.left<d.left+d.width-1)&&(s(l,a),l=a),d=n));l<a&&s(l,a),o.forEach(e=>{var t;return null==(t=e.parentNode)?void 0:t.removeChild(e)})}if(!h){for(a=0;a<y.length;a++)if(o=y[a],d||!o.nextSibling||3!==o.nextSibling.nodeType)if(s&&!u){for(l=document.createElement("span"),l.style.whiteSpace="nowrap";o.firstChild;)l.appendChild(o.firstChild);o.replaceWith(l)}else o.replaceWith(...o.childNodes);else c=o.nextSibling,c&&3===c.nodeType&&(c.textContent=(o.textContent||"")+(c.textContent||""),o.remove());y.length=0,t.normalize()}this.lines.push(...b),this.words.push(...y),this.chars.push(...v)}),c&&this[c]&&this.masks.push(...this[c].map(e=>{let t=e.cloneNode();return e.replaceWith(t),t.appendChild(e),e.className&&(t.className=e.className.trim().split(" ").map(e=>e+"-mask").join(" ")),t.style.overflow="clip",t.style.verticalAlign="top",t}))),this.isSplit=!0,il&&u&&o&&il.addEventListener("loadingdone",this._split),(t=a&&a(this))&&t.totalTime&&(this._data.anim=v?t.totalTime(v):t),u&&o&&this.elements.forEach((e,t)=>{x[t].width=e.offsetWidth,y&&y.observe(e)})}),this}kill(){let{obs:e,t}=this._data;e&&e.disconnect(),clearTimeout(t),null==il||il.removeEventListener("loadingdone",this._split)}revert(){var e,t;if(this.isSplit){let{orig:r,anim:n}=this._data;this.kill(),r.forEach(xl),this.chars.length=this.words.length=this.lines.length=r.length=this.masks.length=0,this.isSplit=!1,n&&(this._data.animTime=n.totalTime(),n.revert()),null==(t=(e=this.vars).onRevert)||t.call(e,this)}return this}static create(t,r){return new e(t,r)}static register(e){nl=nl||e||window.gsap,nl&&(ll=nl.utils.toArray,dl=nl.core.context||dl),!sl&&window.innerWidth>0&&(il=document.fonts,sl=!0)}};kl.version="3.15.1";let jl=kl;var Tl,Nl,Sl,Cl,El,Ml,Al,Ol,Pl=function(){return"undefined"!=typeof window},Rl=function(){return Tl||Pl()&&(Tl=window.gsap)&&Tl.registerPlugin&&Tl},Ll=/[-+=\.]*\d+[\.e\-\+]*\d*[e\-\+]*\d*/gi,ql={rect:["width","height"],circle:["r","r"],ellipse:["rx","ry"],line:["x2","y2"]},Dl=function(e){return Math.round(1e4*e)/1e4},zl=function(e){return parseFloat(e)||0},Fl=function(e,t){var r=zl(e);return~e.indexOf("%")?r/100*t:r},Il=function(e,t){return zl(e.getAttribute(t))},Bl=Math.sqrt,Yl=function(e,t,r,n,i,s){return Bl(Math.pow((zl(r)-zl(e))*i,2)+Math.pow((zl(n)-zl(t))*s,2))},Xl=function(e){return console.warn(e)},Wl=function(e){return"non-scaling-stroke"===e.getAttribute("vector-effect")},$l=function(e){if(!(e=Nl(e)[0]))return 0;var t,r,n,i,s,a,o,l=e.tagName.toLowerCase(),c=e.style,u=1,d=1;Wl(e)&&(d=e.getScreenCTM(),u=Bl(d.a*d.a+d.b*d.b),d=Bl(d.d*d.d+d.c*d.c));try{r=e.getBBox()}catch(e){Xl("Some browsers won't measure invisible elements (like display:none or masks inside defs).")}var h=r||{x:0,y:0,width:0,height:0},p=h.x,f=h.y,m=h.width,g=h.height;if(r&&(m||g)||!ql[l]||(m=Il(e,ql[l][0]),g=Il(e,ql[l][1]),"rect"!==l&&"line"!==l&&(m*=2,g*=2),"line"===l&&(p=Il(e,"x1"),f=Il(e,"y1"),m=Math.abs(m-p),g=Math.abs(g-f))),"path"===l)i=c.strokeDasharray,c.strokeDasharray="none",t=e.getTotalLength()||0,Dl(u)!==Dl(d)&&!Ml&&(Ml=1)&&Xl("Warning: <path> length cannot be measured when vector-effect is non-scaling-stroke and the element isn't proportionally scaled."),t*=(u+d)/2,c.strokeDasharray=i;else if("rect"===l)t=2*m*u+2*g*d;else if("line"===l)t=Yl(p,f,p+m,f+g,u,d);else if("polyline"===l||"polygon"===l)for(n=e.getAttribute("points").match(Ll)||[],"polygon"===l&&n.push(n[0],n[1]),t=0,s=2;s<n.length;s+=2)t+=Yl(n[s-2],n[s-1],n[s],n[s+1],u,d)||0;else"circle"!==l&&"ellipse"!==l||(a=m/2*u,o=g/2*d,t=Math.PI*(3*(a+o)-Bl((3*a+o)*(a+3*o))));return t||0},Hl=function(e,t){if(!(e=Nl(e)[0]))return[0,0];t||(t=$l(e)+1);var r=Sl.getComputedStyle(e),n=r.strokeDasharray||"",i=zl(r.strokeDashoffset),s=n.indexOf(",");return s<0&&(s=n.indexOf(" ")),(n=s<0?t:zl(n.substr(0,s)))>t&&(n=t),[-i||0,n-i||0]},Ul=function(){Pl()&&(document,Sl=window,El=Tl=Rl(),Nl=Tl.utils.toArray,Al=Tl.core.getStyleSaver,Ol=Tl.core.reverting||function(){},Cl=-1!==((Sl.navigator||{}).userAgent||"").indexOf("Edge"))},Vl={version:"3.15.1",name:"drawSVG",register:function(e){Tl=e,Ul()},init:function(e,t,r,n,i){if(!e.getBBox)return!1;El||Ul();var s,a,o,l=$l(e);return this.styles=Al&&Al(e,"strokeDashoffset,strokeDasharray,strokeMiterlimit"),this.tween=r,this._style=e.style,this._target=e,t+""=="true"?t="0 100%":t?-1===(t+"").indexOf(" ")&&(t="0 "+t):t="0 0",a=function(e,t,r){var n,i,s=e.indexOf(" ");return s<0?(n=void 0!==r?r+"":e,i=e):(n=e.substr(0,s),i=e.substr(s+1)),(n=Fl(n,t))>(i=Fl(i,t))?[i,n]:[n,i]}(t,l,(s=Hl(e,l))[0]),this._length=Dl(l),this._dash=Dl(s[1]-s[0]),this._offset=Dl(-s[0]),this._dashPT=this.add(this,"_dash",this._dash,Dl(a[1]-a[0]),0,0,0,0,0,1),this._offsetPT=this.add(this,"_offset",this._offset,Dl(-a[0]),0,0,0,0,0,1),Cl&&(o=Sl.getComputedStyle(e)).strokeLinecap!==o.strokeLinejoin&&(a=zl(o.strokeMiterlimit),this.add(e.style,"strokeMiterlimit",a,a+.01)),this._live=Wl(e)||~(t+"").indexOf("live"),this._nowrap=~(t+"").indexOf("nowrap"),this._props.push("drawSVG"),1},render:function(e,t){if(t.tween._time||!Ol()){var r,n,i,s,a=t._pt,o=t._style;if(a){for(t._live&&(r=$l(t._target))!==t._length&&(n=r/t._length,t._length=r,t._offsetPT&&(t._offsetPT.s*=n,t._offsetPT.c*=n),t._dashPT?(t._dashPT.s*=n,t._dashPT.c*=n):t._dash*=n);a;)a.r(e,a.d),a=a._next;i=t._dash||e&&1!==e&&1e-4||0,r=t._length-i+.1,s=t._offset,i&&s&&i+Math.abs(s%t._length)>t._length-.05&&(s+=s<0?.005:-.005)&&(r+=.005),o.strokeDashoffset=i?s:s+.001,o.strokeDasharray=r<.1?"none":i?i+"px,"+(t._nowrap?999999:r)+"px":"0px, 999999px"}}else t.styles.revert()},getLength:$l,getPosition:Hl};Rl()&&Tl.registerPlugin(Vl),Ii.registerPlugin(Vo,jl,Vl);const Zl="(prefers-reduced-motion: no-preference)",Gl="pcr-welcome";function Jl(){try{localStorage.setItem(Gl,"1")}catch(e){}}const Ql=window.pcrSite||{},Kl={"pcr-navbar":function({site:e}){const n=e.primaryNav||[],i=e.cta,o=e.contact&&e.contact.phone,[p,f]=(0,t.useState)(!1),[m,g]=(0,t.useState)(null),[x,v]=(0,t.useState)(!1),[y,b]=(0,t.useState)(!1),[_,w]=(0,t.useState)(!1);(0,t.useEffect)(()=>{const e=e=>w(!(!e.detail||!e.detail.open));return window.addEventListener("pcr:chat-state",e),()=>window.removeEventListener("pcr:chat-state",e)},[]);const k=(0,t.useRef)(null),j=(0,t.useRef)(0),T=()=>{clearTimeout(j.current),j.current=setTimeout(()=>g(null),160)};(0,t.useEffect)(()=>{const e=document.querySelector("#main > :first-child");function t(e){"Escape"===e.key&&(g(null),f(!1))}function r(e){k.current&&!k.current.contains(e.target)&&g(null)}function n(){v(window.scrollY>24)}return b(!(!e||!e.classList.contains("is-dark"))),n(),document.addEventListener("keydown",t),document.addEventListener("click",r),window.addEventListener("scroll",n,{passive:!0}),()=>{document.removeEventListener("keydown",t),document.removeEventListener("click",r),window.removeEventListener("scroll",n)}},[]),(0,t.useEffect)(()=>{document.body.style.overflow=p?"hidden":"",document.documentElement.classList.toggle("pcr-menu-open",p)},[p]);const N=s(e)&&!x&&!p;(0,t.useEffect)(()=>{document.documentElement.classList.toggle("pcr-topbar-visible",N)},[N]),(0,t.useEffect)(()=>{document.documentElement.classList.toggle("pcr-mega-open",!!m)},[m]);const S=x||p||!y||!!m,C=i&&l(i.url),E="relative px-3 py-2 font-mono text-sm lowercase text-fog/85 transition-colors hover:text-white";return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(a,{site:e,hidden:!N}),(0,r.jsxs)("header",{className:"is-dark relative text-fog transition-[background-color,box-shadow] duration-300 "+(S?"bg-ink shadow-[0_1px_0_rgb(255_255_255/0.08)]":"bg-transparent"),children:[(0,r.jsxs)("nav",{ref:k,"aria-label":"Main",className:"mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 transition-[height] duration-300 "+(x?"h-16":"h-20 md:h-24"),children:[(0,r.jsx)("a",{href:e.homeUrl,"aria-label":`${e.name} home`,className:"shrink-0",children:e.logoHeader?(0,r.jsxs)(r.Fragment,{children:[e.logoHeaderMobile&&(0,r.jsx)("span",{className:"block sm:hidden",children:(0,r.jsx)("span",{className:"pcr-mask aspect-[1000/123] text-fog transition-[width] duration-300 "+(x?"w-52":"w-60"),style:{"--src":`url("${e.logoHeaderMobile}")`},"aria-hidden":"true"})}),(0,r.jsx)("span",{className:e.logoHeaderMobile?"hidden sm:block":"block",children:(0,r.jsx)("span",{className:"pcr-mask aspect-[8/1] text-fog transition-[width] duration-300 "+(x?"w-52 md:w-60":"w-56 md:w-72"),style:{"--src":`url("${e.logoHeader}")`},"aria-hidden":"true"})})]}):(0,r.jsx)(c,{descriptor:e.descriptor,dark:!0})}),(0,r.jsx)("ul",{className:"hidden items-center gap-1 lg:flex",children:n.map(e=>e.children?(0,r.jsxs)("li",{onMouseEnter:()=>{return t=e.label,clearTimeout(j.current),void g(t);var t},onMouseLeave:T,children:[(0,r.jsxs)("button",{type:"button","aria-expanded":m===e.label,"aria-controls":`menu-${e.label}`,onClick:()=>g(m===e.label?null:e.label),className:`${E} inline-flex items-center gap-1 ${m===e.label?"text-white":""}`,children:[e.label,(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 20 20",className:"h-4 w-4 transition-transform duration-300 "+(m===e.label?"rotate-180":""),fill:"currentColor",children:(0,r.jsx)("path",{d:"M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"})})]}),m===e.label&&(0,r.jsx)("div",{id:`menu-${e.label}`,className:"pcr-mega absolute inset-x-0 top-full border-t border-ink/10 bg-fog text-ink shadow-2xl shadow-black/30",children:(0,r.jsxs)("div",{className:"mx-auto max-w-7xl px-6 pb-6 pt-8",children:[(0,r.jsx)("ul",{className:"grid grid-cols-6 gap-4",children:e.children.map((e,t)=>(0,r.jsx)("li",{className:"pcr-mega-item",style:{"--i":t},children:(0,r.jsxs)("a",{href:e.url,"aria-current":l(e.url)?"page":void 0,className:"group flex h-full flex-col bg-white ring-1 ring-ink/10 transition-[box-shadow,transform] duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/10 hover:ring-ink/20 aria-[current=page]:ring-2 aria-[current=page]:ring-accent",children:[(0,r.jsxs)("span",{className:"relative block aspect-[4/3] overflow-hidden bg-ink",children:[e.image&&(0,r.jsx)("img",{src:e.image,alt:"",width:"800",height:"533",loading:"lazy",className:"absolute inset-0 h-full w-full object-cover grayscale-[0.4] transition-[transform,filter] duration-700 ease-out group-hover:scale-[1.05] group-hover:grayscale-0"}),(0,r.jsx)("span",{className:"absolute left-0 top-0 bg-ink/80 px-2 py-1 font-mono text-xs text-bridge",children:String(t+1).padStart(2,"0")})]}),(0,r.jsxs)("span",{className:"flex flex-1 flex-col p-4",children:[(0,r.jsxs)("span",{className:"flex items-center justify-between gap-2 text-[0.95rem] font-semibold text-ink transition-colors group-hover:text-accent",children:[e.label,(0,r.jsx)(u,{className:"h-4 w-4 -translate-x-1 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"})]}),e.desc&&(0,r.jsx)("span",{className:"mt-1.5 text-sm leading-snug text-ink-muted",children:e.desc}),(0,r.jsx)("span",{className:"mt-auto block h-px origin-left scale-x-0 bg-accent pt-0 transition-transform duration-500 group-hover:scale-x-100","aria-hidden":"true"})]})]})},e.label))}),(0,r.jsxs)("div",{className:"mt-6 flex items-center justify-between gap-6 border-t border-ink/15 pt-5 font-mono text-sm",children:[(0,r.jsxs)("a",{href:e.url,className:"group inline-flex items-center gap-3 font-medium text-ink transition-colors hover:text-accent",children:["all services",(0,r.jsx)(u,{})]}),(0,r.jsxs)("span",{className:"text-ink-muted",children:["residential and commercial ",(0,r.jsx)("span",{className:"text-accent",children:"/"})," san francisco bay area"]}),o&&(0,r.jsxs)("a",{href:h(o),className:"inline-flex items-center gap-2 text-ink transition-colors hover:text-accent",children:[(0,r.jsx)(d,{className:"h-4 w-4 text-accent"}),o]})]})]})})]},e.label):(0,r.jsx)("li",{children:(0,r.jsx)("a",{href:e.url,"aria-current":l(e.url)?"page":void 0,className:`${E} aria-[current=page]:text-white after:absolute after:inset-x-3 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-bridge after:transition-transform after:duration-300 hover:after:scale-x-100 aria-[current=page]:after:scale-x-100`,children:e.label})},e.label))}),(0,r.jsxs)("div",{className:"flex items-center gap-4",children:[o&&(0,r.jsx)("a",{href:h(o),className:"hidden font-mono text-sm text-fog/85 hover:text-white xl:inline",children:o}),i&&(0,r.jsxs)("a",{href:i.url,className:"group hidden items-center gap-2 bg-accent px-5 py-3 font-mono text-sm font-medium text-fog transition-colors duration-300 hover:bg-accent-hover sm:inline-flex",children:[i.label,(0,r.jsx)(u,{})]}),(0,r.jsxs)("button",{type:"button","aria-expanded":p,"aria-controls":"mobile-menu",onClick:()=>f(!p),className:"relative inline-flex h-11 w-11 items-center justify-center text-fog ring-1 ring-fog/30 hover:bg-white/10 lg:hidden",children:[(0,r.jsx)("span",{className:"sr-only",children:p?"Close menu":"Open menu"}),(0,r.jsxs)("span",{"aria-hidden":"true",className:"relative block h-3.5 w-5",children:[(0,r.jsx)("span",{className:"absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 "+(p?"top-1.5 rotate-45":"top-0")}),(0,r.jsx)("span",{className:"absolute left-0 top-1.5 block h-0.5 w-5 bg-current transition-opacity duration-300 "+(p?"opacity-0":"")}),(0,r.jsx)("span",{className:"absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 "+(p?"top-1.5 -rotate-45":"top-3")})]})]})]})]}),(0,r.jsxs)("div",{id:"mobile-menu",hidden:!p,className:`fixed inset-x-0 bottom-0 overflow-y-auto ${x?"top-16":"top-20 md:top-24"} border-t border-white/10 bg-ink lg:hidden`,children:[(0,r.jsx)("ul",{className:"mx-auto max-w-7xl space-y-1 px-6 py-6",children:n.map((e,t)=>(0,r.jsxs)("li",{className:"animate-hero-in",style:{"--d":50*t+"ms"},children:[(0,r.jsxs)("a",{href:e.url,"aria-current":l(e.url)?"page":void 0,className:"flex gap-3 border-b border-white/10 py-4 font-display text-xl font-bold uppercase text-fog aria-[current=page]:text-bridge",children:[(0,r.jsx)("span",{className:"font-mono text-sm font-medium text-bridge",children:String(t+1).padStart(2,"0")}),e.label]}),e.children&&(0,r.jsx)("ul",{className:"grid grid-cols-2 gap-x-4 py-3 pl-8",children:e.children.map(e=>(0,r.jsx)("li",{children:(0,r.jsx)("a",{href:e.url,"aria-current":l(e.url)?"page":void 0,className:"block py-2 font-mono text-sm lowercase text-fog/80 hover:text-white aria-[current=page]:text-bridge",children:e.label})},e.label))})]},e.label))}),(0,r.jsxs)("div",{className:"mx-auto max-w-7xl space-y-4 px-6 pb-10",children:[i&&!C&&(0,r.jsxs)("a",{href:i.url,className:"flex items-center justify-center gap-2 bg-accent px-5 py-4 font-mono text-sm font-medium text-fog transition-colors hover:bg-accent-hover",children:[i.label,(0,r.jsx)(u,{})]}),o&&(0,r.jsxs)("a",{href:h(o),className:"flex items-center justify-center gap-3 px-5 py-4 font-mono text-sm text-fog ring-1 ring-inset ring-fog/30",children:[(0,r.jsx)(d,{})," ",o]}),e.descriptor&&(0,r.jsx)("p",{className:"pt-2 text-center font-mono text-xs text-fog/55",children:e.descriptor})]})]})]}),!p&&(o||i&&!C)&&(0,r.jsxs)("div",{className:"fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-white/10 bg-ink p-3 sm:hidden",children:[o&&(0,r.jsxs)("a",{href:h(o),className:"flex flex-1 items-center justify-center gap-2 px-4 py-3.5 font-mono text-sm font-medium text-fog ring-1 ring-inset ring-fog/30",children:[(0,r.jsx)(d,{})," Call"]}),i&&!C&&(0,r.jsx)("a",{href:i.url,className:"flex flex-[2] items-center justify-center gap-2 bg-accent px-4 py-3.5 font-mono text-sm font-medium text-fog",children:i.label}),(0,r.jsxs)("button",{type:"button","aria-expanded":_,onClick:()=>window.dispatchEvent(new CustomEvent("pcr:toggle-chat")),className:"flex w-12 items-center justify-center text-fog ring-1 ring-inset ring-fog/30",children:[(0,r.jsx)("span",{className:"sr-only",children:_?"Close chat":"Open chat assistant"}),(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:"1.8",className:"h-5 w-5",children:_?(0,r.jsx)("path",{strokeLinecap:"round",d:"M6 6l12 12M18 6 6 18"}):(0,r.jsx)("path",{strokeLinecap:"round",strokeLinejoin:"round",d:"M8 10h8M8 14h5m-9 6 3-3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13Z"})})]})]})]})},"pcr-footer":function({site:e}){const t=e.contact||{},i=Object.entries(e.social||{}).filter(([e,t])=>t&&n[e]),s=e.footerColumns||[],a=(new Date).getFullYear(),o=[t.phone&&{label:"phone",value:(0,r.jsx)("a",{href:(l=t.phone,`tel:+1${l.replace(/\D/g,"")}`),className:"inline-block py-1 hover:text-white",children:t.phone})},t.email&&{label:"email",value:(0,r.jsx)("a",{href:`mailto:${t.email}`,className:"inline-block break-all py-1 hover:text-white",children:t.email})},t.address&&{label:"office",value:t.address},t.hours&&{label:"hours",value:t.hours},t.license&&{label:"license",value:t.bonded?`${t.license} · ${t.bonded}`:t.license}].filter(Boolean);var l;return(0,r.jsxs)("footer",{className:"is-dark relative overflow-hidden bg-ink text-fog",children:[(0,r.jsxs)("div",{className:"mx-auto max-w-7xl px-6 pt-16 md:pt-20",children:[(0,r.jsx)("a",{href:e.homeUrl,"aria-label":`${e.name} home`,className:"block",children:e.logoExtended?(0,r.jsxs)(r.Fragment,{children:[e.logoStacked&&(0,r.jsx)("span",{className:"block sm:hidden",children:(0,r.jsx)("span",{className:"pcr-mask aspect-[90/34] w-52",style:{"--src":`url("${e.logoStacked}")`},"aria-hidden":"true"})}),(0,r.jsx)("span",{className:e.logoStacked?"hidden sm:block":"block",children:(0,r.jsx)("span",{className:"pcr-mask aspect-[2400/146] w-full",style:{"--src":`url("${e.logoExtended}")`},"aria-hidden":"true"})})]}):(0,r.jsx)("span",{className:"font-display text-2xl font-bold uppercase",children:e.name})}),(0,r.jsx)("div",{className:"mt-8 flex flex-col gap-6 sm:mt-10 md:flex-row md:items-end md:justify-between",children:(0,r.jsxs)("div",{children:[(0,r.jsx)("p",{className:"font-display text-2xl font-bold uppercase md:text-3xl",children:"Holding the line."}),e.descriptor&&(0,r.jsx)("p",{className:"mt-2 font-mono text-sm text-fog/60",children:e.descriptor})]})})]}),(0,r.jsx)("div",{className:"mx-auto mt-10 max-w-7xl px-6 sm:mt-12",children:(0,r.jsxs)("div",{className:"grid gap-12 border-t border-fog/10 pb-20 pt-10 sm:pb-16 sm:pt-12 lg:grid-cols-12 lg:gap-10",children:[(0,r.jsxs)("div",{className:"lg:col-span-5",children:[(0,r.jsx)("table",{className:"log-table pcr-footer-log text-fog/90",children:(0,r.jsx)("tbody",{children:o.map(e=>(0,r.jsxs)("tr",{children:[(0,r.jsx)("th",{scope:"row",children:e.label}),(0,r.jsx)("td",{children:e.value})]},e.label))})}),i.length>0&&(0,r.jsx)("ul",{className:"mt-8 flex flex-wrap gap-1.5 sm:gap-2","aria-label":"Social media",children:i.map(([e,t])=>(0,r.jsx)("li",{children:(0,r.jsxs)("a",{href:t,target:"_blank",rel:"noopener noreferrer",className:"flex h-9 w-9 items-center justify-center text-fog/75 ring-1 ring-fog/20 transition-colors hover:bg-bridge hover:text-ink hover:ring-bridge",children:[(0,r.jsxs)("span",{className:"sr-only",children:[n[e].label," (opens in a new tab)"]}),(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 24 24",fill:"currentColor",className:"h-4 w-4",children:(0,r.jsx)("path",{d:n[e].path})})]})},e))})]}),(0,r.jsx)("nav",{"aria-label":"Footer",className:"grid grid-cols-2 gap-10 sm:grid-cols-4 lg:col-span-7 lg:pl-6",children:s.map(e=>(0,r.jsxs)("div",{children:[(0,r.jsx)("h2",{className:"font-mono text-sm font-medium normal-case text-bridge",style:{fontStretch:"100%"},children:e.title.toLowerCase()}),(0,r.jsx)("ul",{className:"mt-4 space-y-1 text-sm",children:e.links.map(e=>(0,r.jsx)("li",{children:"cookie-settings"===e.action?(0,r.jsx)("button",{type:"button","data-cookie-settings":!0,className:"inline-block py-1 text-left text-fog/75 transition-colors hover:text-white",children:e.label}):(0,r.jsxs)("a",{href:e.url,...e.external?{target:"_blank",rel:"noopener noreferrer"}:{},className:"inline-block py-1 text-fog/75 transition-colors hover:text-white",children:[e.label,e.external&&(0,r.jsx)("span",{className:"sr-only",children:" (opens in a new tab)"})]})},e.label))})]},e.title))})]})}),(0,r.jsx)("div",{"data-pcr-dock":!0,className:"border-t border-fog/10",children:(0,r.jsxs)("div",{className:"mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 font-mono text-xs text-fog/55 md:flex-row md:items-center md:justify-between",children:[(0,r.jsxs)("p",{children:["© ",a," ",e.name]}),(0,r.jsx)("p",{children:"residential and commercial roofing / san francisco bay area"}),(0,r.jsxs)("p",{children:["Crafted by"," ",(0,r.jsxs)("a",{href:"https://828marketingsolutions.com",target:"_blank",rel:"noopener",className:"text-fog/80 underline decoration-fog/30 underline-offset-4 transition-colors hover:text-bridge hover:decoration-bridge",children:["828 Marketing Solutions",(0,r.jsx)("span",{className:"sr-only",children:" (opens in a new tab)"})]})]})]})}),(0,r.jsx)("div",{className:"h-[4.75rem] sm:hidden","aria-hidden":"true"})]})},"pcr-contact-form":function({site:e}){const n="commercial"===new URLSearchParams(window.location.search).get("type")?"commercial":"residential",[i,s]=(0,t.useState)(n),[a,o]=(0,t.useState)("idle"),[l,c]=(0,t.useState)(""),u="commercial"===i;return"success"===a?(0,r.jsxs)("div",{role:"status",className:"animate-hero-in space-y-4 py-6 text-center",children:[(0,r.jsx)("span",{className:"mx-auto flex h-14 w-14 items-center justify-center rounded-sm bg-accent-soft text-accent","aria-hidden":"true",children:(0,r.jsx)("svg",{viewBox:"0 0 20 20",fill:"currentColor",className:"h-7 w-7",children:(0,r.jsx)("path",{fillRule:"evenodd",d:"M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0Z",clipRule:"evenodd"})})}),(0,r.jsx)("h2",{className:"text-2xl font-semibold text-ink",children:"Thank you for contacting Pacific Coastline Roofing."}),(0,r.jsx)("p",{className:"text-lg text-ink-muted",children:"Your request has been received. Our team will review your information and follow up using the contact details provided."})]}):(0,r.jsxs)("form",{onSubmit:async function(t){t.preventDefault(),o("sending");const r=new FormData(t.target);r.append("projectType",i);try{const t=await fetch(`${e.restUrl}estimate`,{method:"POST",headers:{"X-WP-Nonce":e.nonce},body:r});if(!t.ok)throw new Error(t.statusText);o("success"),y("generate_lead",{form_name:"estimate",project_type:i})}catch{o("error")}},className:"space-y-6",children:[(0,r.jsxs)("div",{className:"hidden","aria-hidden":"true",children:[(0,r.jsx)("label",{htmlFor:"website",children:"Website"}),(0,r.jsx)("input",{id:"website",name:"website",type:"text",tabIndex:-1,autoComplete:"off"})]}),(0,r.jsxs)("fieldset",{children:[(0,r.jsx)("legend",{className:k,children:"Project type"}),(0,r.jsx)("div",{className:"mt-2 grid grid-cols-2 gap-1 rounded-sm bg-surface p-1 ring-1 ring-line",children:[["residential","Residential Project"],["commercial","Commercial Project"]].map(([e,t])=>(0,r.jsxs)("label",{className:"cursor-pointer rounded-sm px-4 py-3 text-center text-sm font-semibold transition-all duration-300 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent "+(i===e?"bg-ink text-white shadow-md":"text-ink-muted hover:text-ink"),children:[(0,r.jsx)("input",{type:"radio",name:"type",value:e,checked:i===e,onChange:()=>s(e),className:"sr-only"}),t]},e))})]}),(0,r.jsxs)("div",{className:"grid gap-6 md:grid-cols-2",children:[(0,r.jsx)(j,{id:"fullName",label:"Full Name",children:(0,r.jsx)("input",{id:"fullName",name:"fullName",type:"text",autoComplete:"name",required:!0,className:w})}),(0,r.jsx)(j,{id:"email",label:"Email",children:(0,r.jsx)("input",{id:"email",name:"email",type:"email",autoComplete:"email",required:!0,className:w})}),(0,r.jsx)(j,{id:"phone",label:"Phone",children:(0,r.jsx)("input",{id:"phone",name:"phone",type:"tel",autoComplete:"tel",required:!0,className:w})}),(0,r.jsx)(j,{id:"location",label:"City / ZIP Code",children:(0,r.jsx)("input",{id:"location",name:"location",type:"text",autoComplete:"postal-code",required:!0,className:w})})]}),u&&(0,r.jsxs)("div",{className:"animate-hero-in grid gap-6 md:grid-cols-2",children:[(0,r.jsx)(j,{id:"company",label:"Company Name",children:(0,r.jsx)("input",{id:"company",name:"company",type:"text",autoComplete:"organization",required:!0,className:w})}),(0,r.jsx)(j,{id:"role",label:"Your Role",children:(0,r.jsx)("input",{id:"role",name:"role",type:"text",autoComplete:"organization-title",required:!0,className:w})}),(0,r.jsx)(j,{id:"propertyType",label:"Property Type",children:(0,r.jsx)("input",{id:"propertyType",name:"propertyType",type:"text",required:!0,className:w})}),(0,r.jsx)(j,{id:"timeline",label:"Project Timeline",optional:!0,children:(0,r.jsx)("input",{id:"timeline",name:"timeline",type:"text",className:w})})]}),(0,r.jsx)(j,{id:"service",label:"Service Needed",children:(0,r.jsxs)("select",{id:"service",name:"service",required:!0,defaultValue:"",className:w,children:[(0,r.jsx)("option",{value:"",disabled:!0,children:"Select a service"}),_.map(e=>(0,r.jsx)("option",{children:e},e))]})}),(0,r.jsx)(j,{id:"details",label:"Project Details",children:(0,r.jsx)("textarea",{id:"details",name:"details",rows:"5",required:!0,className:w})}),u&&(0,r.jsxs)(j,{id:"specs",label:"Project Specifications",optional:!0,children:[(0,r.jsx)("input",{id:"specs",name:"specs",type:"file",accept:".pdf,.jpg,.jpeg,.png",onChange:function(e){const t=e.target.files[0];t&&t.size>10485760?(c("The file must be smaller than 10 MB."),e.target.value=""):c("")},"aria-describedby":"specs-help",className:"mt-2 block w-full rounded-xl border-2 border-dashed border-line p-4 text-sm text-ink-muted file:mr-4 file:rounded-sm file:border-0 file:bg-ink file:px-4 file:py-2 file:font-semibold file:text-white"}),(0,r.jsxs)("p",{id:"specs-help",className:"mt-2 text-sm text-ink-muted",children:["PDF, JPG or PNG, up to ",10," MB."]}),l&&(0,r.jsx)("p",{role:"alert",className:"mt-2 text-sm font-semibold text-red-700",children:l})]}),(0,r.jsxs)("label",{className:"flex items-start gap-3 text-sm text-ink-muted",children:[(0,r.jsx)("input",{type:"checkbox",name:"consent",required:!0,className:"h-6 w-6 shrink-0 border-line accent-accent"}),(0,r.jsxs)("span",{children:["I agree to be contacted about my request and have read the ",(0,r.jsx)("a",{href:e.privacyUrl,className:"font-semibold text-ink underline underline-offset-4",children:"Privacy Policy"}),"."]})]}),"error"===a&&(0,r.jsx)("p",{role:"alert",className:"rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800",children:"We couldn’t submit your request. Please try again or contact our team by phone."}),(0,r.jsxs)("button",{type:"submit",disabled:"sending"===a,className:"group inline-flex w-full items-center justify-center gap-2 rounded-sm bg-accent px-8 py-4 font-mono text-sm font-medium text-white transition-all duration-300 hover:bg-accent-hover disabled:translate-y-0 disabled:opacity-60 md:w-auto",children:["sending"===a?"Submitting…":"Submit Project Request","sending"!==a&&(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 20 20",fill:"currentColor",className:"h-4 w-4 transition-transform duration-300 group-hover:translate-x-1",children:(0,r.jsx)("path",{fillRule:"evenodd",d:"M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z",clipRule:"evenodd"})})]})]})},"pcr-chatbot":function({site:e}){const n=(0,t.useMemo)(()=>function(e){const t=(t,r="")=>`${(e.homeUrl||"/").replace(/\/$/,"")}/${t}/${r}`,r=e.contact||{},n=r.phone,i=r.phones&&r.phones.length?r.phones:n?[{label:"",number:n}]:[],s=i.map(e=>({label:`Call ${e.number}${e.label?` (${e.label.toLowerCase()})`:""}`,url:`tel:+1${e.number.replace(/\D/g,"")}`})),a=r.whatsapp?[{label:"Message us on WhatsApp",url:`https://wa.me/${r.whatsapp}`,external:!0}]:[];return[{id:"greeting",keywords:["hi","hello","hey","hola","good morning","good afternoon"],text:"Hi. I can help you find the right information about our commercial and residential roofing services. What can I help you with?",options:T},{id:"commercial",keywords:["commercial","business","building","multifamily","property manager","developer","contractor","warehouse","office","apartment"],text:"Commercial roofing requires a clear understanding of the building, the roof system, and the people responsible for the property. We help clients evaluate their roofing needs and plan the work with clear expectations.",links:[{label:"Commercial Roofing",url:t("commercial-roofing")},{label:"Discuss Your Commercial Project",url:t("contact","?type=commercial"),primary:!0}],options:["systems","process","menu"]},{id:"residential",keywords:["residential","home","house","homeowner","my home","my house"],text:"Your home deserves informed decisions and careful work. We help homeowners understand roofing options, the proposed scope, and what to expect throughout the project.",links:[{label:"Residential Roofing",url:t("residential-roofing")},{label:"Schedule an inspection",url:t("contact","?type=residential"),primary:!0}],options:["systems","process","menu"]},{id:"services",keywords:["service","services","what do you do","what services"],text:"Different roofing needs call for different solutions. Here are our services:",links:[{label:"Roof Installation",url:t("roof-installation")},{label:"Roof Replacement",url:t("roof-replacement")},{label:"Roof Repair",url:t("roof-repair")},{label:"Roof Maintenance",url:t("roof-maintenance")},{label:"Gutter Services",url:t("gutters")}],options:["estimate","menu"]},{id:"systems",keywords:["material","materials","system","systems","shingle","shingles","metal","tile","tpo","membrane","flat","low-slope","low slope"],text:"The right roofing system depends on more than appearance. Roof configuration, building requirements, existing conditions and project goals all influence material selection.",links:[{label:"Asphalt Shingles",url:t("asphalt-shingle-roofing")},{label:"Metal Roofing",url:t("metal-roofing")},{label:"Tile Roofing",url:t("tile-roofing")},{label:"TPO Roofing",url:t("tpo-roofing")},{label:"Flat Roofing",url:t("flat-roofing")}],options:["tpo-flat","estimate","menu"]},{id:"tpo-flat",keywords:["tpo vs flat","tpo the same as flat","same as flat roofing","difference between tpo","tpo and flat"],text:"No. TPO is a type of membrane; flat roofing describes a roof configuration.",links:[{label:"TPO Roofing",url:t("tpo-roofing")},{label:"Flat Roofing",url:t("flat-roofing")}],options:["systems","menu"]},{id:"repair",keywords:["leak","leaking","repair","damage","damaged","broken","fix","water"],text:"A visible roof concern may have more than one cause. Not every leak can be fixed with a small repair. The source and extent of the problem need to be evaluated before defining a repair.",links:[{label:"Roof Repair",url:t("roof-repair")},{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["faq-repair-replace","menu"]},{id:"faq-repair-replace",keywords:["replace","replacement","new roof","reroof","repair or replace","entire roof"],text:"The roof condition and extent of the issue help determine which options should be considered. An assessment helps establish whether replacement should be considered.",links:[{label:"Roof Replacement",url:t("roof-replacement")},{label:"Roof Repair",url:t("roof-repair")}],options:["estimate","menu"]},{id:"maintenance",keywords:["maintenance","maintain","inspection","inspect","how often"],text:"Maintenance needs vary by roof system, condition and exposure. We discuss a suitable approach according to the system and property.",links:[{label:"Roof Maintenance",url:t("roof-maintenance")}],options:["estimate","menu"]},{id:"gutters",keywords:["gutter","gutters","drainage","downspout"],text:"Gutters help direct water away from the roof and surrounding areas. Tell us about your gutter concerns when requesting an estimate so we can discuss the relevant scope.",links:[{label:"Gutter Services",url:t("gutters")}],options:["estimate","menu"]},{id:"areas",keywords:["area","areas","location","where","city","zip","bay area","serve","near me","san francisco","san jose","oakland","marin","sonoma","napa"],text:"We work with residential and commercial clients across the Bay Area. Share your city or ZIP code when requesting an estimate so we can confirm availability for your property.",links:[{label:"Service Areas",url:t("service-areas")},{label:"Check Project Availability",url:t("contact"),primary:!0}],options:["menu"]},{id:"process",keywords:["process","steps","what to expect","how does it work","timeline","schedule","cleanup","clean up"],text:"Our process: 1) Listen & Assess, 2) Explain the Options, 3) Coordinate the Work, 4) Protect & Execute, 5) Complete & Clean Up. We believe you should understand what is happening on your property and what comes next.",links:[{label:"Our Process",url:t("our-process")}],options:["estimate","menu"]},{id:"faq",keywords:["question","questions","faq","faqs"],text:"Here are some common questions. Pick one:",options:["faq-both","faq-estimate","faq-repair-replace","faq-materials","faq-permits","menu"]},{id:"faq-both",keywords:["both","commercial and residential"],text:"Yes. We discuss roofing needs for both property types. Contact us with the details of your project.",options:["commercial","residential","faq"]},{id:"faq-materials",keywords:["explain","choose material","which material","know which material"],text:"Yes. Our approach includes discussing material options and the proposed scope so you understand the work. You don’t need to know which material you want. Start by telling us about your property and roofing concerns.",options:["systems","faq"]},{id:"faq-permits",keywords:["permit","permits","city approval"],text:"Applicable permit requirements and responsibilities are discussed as part of project coordination.",options:["process","faq"]},{id:"faq-estimate",keywords:["estimate","quote","bid","proposal"],text:"Share your contact information, property location and roofing concerns through our inspection form. Our team will review your request and discuss the next steps with you.",links:[{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["menu"]},{id:"price",keywords:["price","prices","cost","costs","how much","expensive","cheap","budget","pricing","financing"],text:"Every roof is different: cost depends on the roof condition, the materials and the scope of work, so we don’t provide prices online. Share your project details and our team will review your request.",links:[{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["process","menu"]},{id:"warranty",keywords:["warranty","warranties","guarantee","guaranteed","certified","certification"],text:"Those details depend on the project and should come directly from our team. Ask about them when you request an estimate and we’ll discuss them with you.",links:[{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["menu"]},{id:"urgent",keywords:["emergency","urgent","asap","today","right now","24/7","storm"],text:n?`Please describe the issue in our estimate form so our team can review it, or call us at ${n}.`:"Please describe the issue in our estimate form so our team can review it and follow up with you.",links:[...s.slice(0,1),{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["faq-repair-replace","menu"]},{id:"contact",keywords:["contact","talk","human","person","call","phone","email","someone","agent","representative","whatsapp","text","message"],text:i.length?`You can call our team${r.hours?` (${r.hours})`:""}, message us${r.email?` or email ${r.email}`:""}, or send your project details through the estimate form.`:"You can reach our team through the inspection form. We’ll review your request and follow up using the contact details you provide.",links:[...s,...a,{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["hours","menu"]},{id:"hours",keywords:["hours","open","opening","office hours","business hours","when are you open","saturday","sunday","weekend","closed"],text:r.hours?`Our office hours are ${r.hours}. You can send your project details through the estimate form at any time and our team will follow up.`:"You can send your project details through the estimate form at any time and our team will follow up.",links:[...s.slice(0,1),{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["contact","menu"]},{id:"license",keywords:["license","licensed","licence","cslb","bonded","insured","insurance"],text:r.license?`Yes. Our license: ${r.license}. Insurance details depend on the project and should come directly from our team — ask about them when you request an estimate.`:"License and insurance details should come directly from our team. Ask about them when you request an estimate.",links:[{label:"Schedule an Inspection",url:t("contact"),primary:!0}],options:["contact","menu"]},{id:"estimate",keywords:[],text:"Tell us about your property and roofing needs in our estimate form. Is this a residential or commercial project?",links:[{label:"Residential Project",url:t("contact","?type=residential"),primary:!0},{label:"Commercial Project",url:t("contact","?type=commercial"),primary:!0}],options:["menu"]},{id:"about",keywords:["about","who are you","company","story","owner","founder","experience"],text:"Pacific Coastline Roofing is built on experience and defined by integrity. Our story began with years of roofing work and a business that grew one project and one relationship at a time.",links:[{label:"About PCR",url:t("about")}],options:["process","menu"]},{id:"thanks",keywords:["thanks","thank you","great","perfect","ok","okay","bye"],text:"You’re welcome. If you have another question, I’m here.",options:T}]}(e),[e]),i=(0,t.useMemo)(()=>Object.fromEntries(n.map(e=>[e.id,e])),[n]),[s,a]=(0,t.useState)(!1),[o,l]=(0,t.useState)([]),[c,u]=(0,t.useState)([]),[d,h]=(0,t.useState)(!1),[p,f]=(0,t.useState)(""),[m,g]=(0,t.useState)(!1),x=(0,t.useRef)(null),v=(0,t.useRef)(null),y=(0,t.useRef)(null),b=(0,t.useRef)(null),[_,w]=(0,t.useState)(0),[k,j]=(0,t.useState)(!1);(0,t.useEffect)(()=>{const e=[...document.querySelectorAll("[data-pcr-dock]")],t=document.querySelector("#main > :first-child");let r=0;const n=()=>{r=0;const n=window.innerHeight,i=window.innerWidth>=640?24:96;w(e.reduce((e,t)=>{const r=t.getBoundingClientRect();return r.bottom>n-110&&r.top<n?Math.max(e,Math.round(Math.max(0,Math.min(n-r.top-i+16,.4*n)))):e},0)),t&&j(t.getBoundingClientRect().bottom<80)},i=()=>{r||(r=requestAnimationFrame(n))};return n(),window.addEventListener("scroll",i,{passive:!0}),window.addEventListener("resize",i),()=>{window.removeEventListener("scroll",i),window.removeEventListener("resize",i),cancelAnimationFrame(r)}},[]);const C=e&&e.contact&&e.contact.phone;function E(e){u([]),h(!0),clearTimeout(b.current),b.current=setTimeout(()=>{h(!1),l(t=>[...t,{from:"bot",text:e.text,links:e.links}]),u(e.options||[])},window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches?0:650)}return(0,t.useEffect)(()=>{s&&0===o.length&&E(i.greeting),s&&(g(!1),setTimeout(()=>v.current&&v.current.focus(),50))},[s]),(0,t.useEffect)(()=>{if(sessionStorage.getItem("pcr-chat-teaser"))return;let e;const t=()=>{document.documentElement.classList.contains("pcr-welcome-open")?window.addEventListener("pcr:welcome-closed",()=>{e=setTimeout(t,2500)},{once:!0}):(g(!0),sessionStorage.setItem("pcr-chat-teaser","1"))};return e=setTimeout(t,6e3),()=>clearTimeout(e)},[]),(0,t.useEffect)(()=>{const e=()=>a(e=>!e);return window.addEventListener("pcr:toggle-chat",e),()=>window.removeEventListener("pcr:toggle-chat",e)},[]),(0,t.useEffect)(()=>{window.dispatchEvent(new CustomEvent("pcr:chat-state",{detail:{open:s}}))},[s]),(0,t.useEffect)(()=>{function e(e){"Escape"===e.key&&s&&(a(!1),y.current&&y.current.focus())}return document.addEventListener("keydown",e),()=>document.removeEventListener("keydown",e)},[s]),(0,t.useEffect)(()=>{x.current&&(x.current.scrollTop=x.current.scrollHeight)},[o,d]),(0,t.useEffect)(()=>()=>clearTimeout(b.current),[]),(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(M,{site:e}),(0,r.jsxs)("div",{className:"fixed bottom-24 right-4 z-[60] flex flex-col items-end gap-3 transition-transform duration-300 ease-out sm:bottom-6 sm:right-6",style:{transform:_?`translateY(-${_}px)`:void 0},children:[s&&(0,r.jsxs)("div",{role:"dialog","aria-modal":"false","aria-labelledby":"pcr-chat-title",className:"animate-dropdown flex h-[min(36rem,calc(100vh-9rem))] w-[calc(100vw-2rem)] origin-bottom-right flex-col overflow-hidden rounded-3xl bg-white shadow-2xl shadow-ink/25 ring-1 ring-line sm:w-[24rem]",children:[(0,r.jsxs)("div",{className:"flex items-center gap-3 bg-ink px-5 py-4 text-white",children:[(0,r.jsx)("span",{className:"relative flex h-10 w-10 items-center justify-center rounded-sm bg-accent","aria-hidden":"true",children:(0,r.jsx)(A,{className:"h-5 w-5"})}),(0,r.jsxs)("div",{className:"flex-1",children:[(0,r.jsx)("h2",{id:"pcr-chat-title",className:"font-display font-bold leading-tight",children:"PCR Assistant"}),(0,r.jsx)("p",{className:"text-xs text-white/60",children:"Automated answers · No personal data stored"})]}),(0,r.jsxs)("button",{type:"button",onClick:()=>{a(!1),y.current&&y.current.focus()},className:"flex h-9 w-9 items-center justify-center rounded-sm text-white/80 hover:bg-white/10 hover:text-white",children:[(0,r.jsx)("span",{className:"sr-only",children:"Close chat"}),(0,r.jsx)(O,{className:"h-5 w-5"})]})]}),(0,r.jsxs)("div",{ref:x,role:"log","aria-live":"polite",className:"flex-1 space-y-4 overflow-y-auto px-4 py-5",children:[o.map((e,t)=>"bot"===e.from?(0,r.jsx)(R,{message:e},t):(0,r.jsx)(L,{message:e},t)),d&&(0,r.jsx)(q,{}),!d&&c.length>0&&(0,r.jsx)("div",{className:"animate-hero-in flex flex-wrap gap-2 pl-10",children:c.map(e=>(0,r.jsx)("button",{type:"button",onClick:()=>function(e){const t="menu"===e?{...i.greeting,text:"What else can I help you with?"}:i[e];t&&(l(t=>[...t,{from:"user",text:N[e]||e}]),E(t))}(e),className:"rounded-sm bg-white px-3.5 py-2 text-xs font-semibold text-ink ring-1 ring-line transition-colors hover:bg-accent-soft hover:text-accent hover:ring-accent",children:N[e]||e},e))})]}),(0,r.jsxs)("form",{onSubmit:function(e){e.preventDefault();const t=p.trim();t&&(f(""),l(e=>[...e,{from:"user",text:t}]),E(function(e,t){const r=` ${e.toLowerCase().replace(/[^\w\s/'-]/g," ").replace(/\s+/g," ")} `;let n=null,i=0;return t.forEach(e=>{const t=e.keywords.reduce((e,t)=>r.includes(` ${t} `)||t.includes(" ")&&r.includes(t)?e+t.split(" ").length:e,0);t>i&&(n=e,i=t)}),n||S}(t,n)))},className:"flex items-center gap-2 border-t border-line p-3",children:[(0,r.jsx)("label",{htmlFor:"pcr-chat-input",className:"sr-only",children:"Type your question"}),(0,r.jsx)("input",{ref:v,id:"pcr-chat-input",type:"text",autoComplete:"off",maxLength:200,value:p,onChange:e=>f(e.target.value),placeholder:"Type your question…",className:"flex-1 rounded-sm bg-surface px-4 py-2.5 text-sm text-ink ring-1 ring-inset ring-line placeholder:text-ink-muted/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-accent"}),(0,r.jsxs)("button",{type:"submit",disabled:!p.trim(),className:"flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-accent text-white transition-colors hover:bg-accent-hover disabled:opacity-40",children:[(0,r.jsx)("span",{className:"sr-only",children:"Send"}),(0,r.jsx)("svg",{"aria-hidden":"true",viewBox:"0 0 20 20",fill:"currentColor",className:"h-4 w-4",children:(0,r.jsx)("path",{d:"M3.1 2.3a.75.75 0 0 0-.98.95l2.04 6H11a.75.75 0 0 1 0 1.5H4.16l-2.04 6a.75.75 0 0 0 .98.95l15-7a.75.75 0 0 0 0-1.36l-15-7Z"})})]})]})]}),m&&!s&&(0,r.jsx)("button",{type:"button",onClick:()=>a(!0),className:"animate-hero-in hidden max-w-60 rounded-2xl rounded-br-md bg-white px-4 py-3 text-left text-sm font-medium text-ink shadow-xl shadow-ink/15 ring-1 ring-line sm:block",children:"Have a question about your roof? I can help you find the right page."}),(0,r.jsxs)("div",{className:"flex items-center gap-3",children:[C&&!s&&(0,r.jsxs)("a",{href:`tel:+1${C.replace(/\D/g,"")}`,"aria-hidden":!k,tabIndex:k?void 0:-1,className:"hidden h-14 items-center gap-3 bg-ink px-5 font-mono text-sm text-fog shadow-lg shadow-ink/20 ring-1 ring-fog/20 transition-all duration-300 hover:bg-ink/90 sm:flex "+(k?"translate-y-0 opacity-100":"pointer-events-none translate-y-3 opacity-0"),children:[(0,r.jsx)(D,{className:"h-5 w-5 text-bridge"}),(0,r.jsx)("span",{className:"sr-only",children:"Call "}),(0,r.jsx)("span",{children:C})]}),(0,r.jsxs)("button",{ref:y,type:"button","aria-expanded":s,onClick:()=>a(!s),className:"group relative hidden h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover sm:flex",children:[(0,r.jsx)("span",{className:"sr-only",children:s?"Close chat":"Open chat assistant"}),!s&&m&&(0,r.jsx)("span",{className:"absolute inset-0 animate-ping rounded-sm bg-accent opacity-20 motion-reduce:hidden","aria-hidden":"true"}),s?(0,r.jsx)(O,{className:"h-6 w-6"}):(0,r.jsx)(A,{className:"h-6 w-6"})]})]})]})]})},"pcr-review-form":function({site:e}){const[n,i]=(0,t.useState)(5),[s,a]=(0,t.useState)(0),[o,l]=(0,t.useState)("idle");if("success"===o)return(0,r.jsxs)("div",{role:"status",className:"py-6",children:[(0,r.jsx)("p",{className:"font-display text-xl font-bold uppercase text-ink",children:"Thank you for sharing your experience."}),(0,r.jsx)("p",{className:"mt-3 text-ink-muted",children:"Our team reviews every submission before it appears on the site."})]});const c=s||n;return(0,r.jsxs)("form",{onSubmit:async function(t){t.preventDefault(),l("sending");const r=new FormData(t.target);r.set("rating",n);try{const t=await fetch(`${e.restUrl}review`,{method:"POST",headers:{"X-WP-Nonce":e.nonce},body:r});if(!t.ok)throw new Error(t.statusText);l("success")}catch{l("error")}},className:"space-y-5",children:[(0,r.jsxs)("div",{className:"hidden","aria-hidden":"true",children:[(0,r.jsx)("label",{htmlFor:"review-website",children:"Website"}),(0,r.jsx)("input",{id:"review-website",name:"website",type:"text",tabIndex:-1,autoComplete:"off"})]}),(0,r.jsxs)("fieldset",{children:[(0,r.jsx)("legend",{className:F,children:"your rating"}),(0,r.jsx)("div",{className:"mt-2 flex gap-1",onMouseLeave:()=>a(0),children:[1,2,3,4,5].map(e=>(0,r.jsxs)("label",{className:"cursor-pointer",onMouseEnter:()=>a(e),children:[(0,r.jsx)("input",{type:"radio",name:"rating-choice",value:e,checked:n===e,onChange:()=>i(e),className:"peer sr-only"}),(0,r.jsxs)("span",{className:"sr-only",children:[e," out of 5"]}),(0,r.jsx)("span",{className:"block rounded-sm peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent",children:(0,r.jsx)(I,{filled:e<=c})})]},e))})]}),(0,r.jsxs)("div",{className:"grid gap-5 sm:grid-cols-2",children:[(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"review-name",className:F,children:"name"}),(0,r.jsx)("input",{id:"review-name",name:"name",type:"text",autoComplete:"name",required:!0,className:z})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"review-location",className:F,children:"city (optional)"}),(0,r.jsx)("input",{id:"review-location",name:"location",type:"text",autoComplete:"address-level2",className:z})]})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"review-type",className:F,children:"project (optional)"}),(0,r.jsx)("input",{id:"review-type",name:"projectType",type:"text",placeholder:"e.g. Residential roof replacement",className:z})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"review-text",className:F,children:"your review"}),(0,r.jsx)("textarea",{id:"review-text",name:"review",rows:"4",required:!0,minLength:10,maxLength:1500,className:z})]}),(0,r.jsxs)("label",{className:"flex items-start gap-3 pt-1 text-xs text-ink-muted",children:[(0,r.jsx)("input",{type:"checkbox",name:"consent",value:"1",required:!0,className:"h-6 w-6 shrink-0 accent-accent"}),(0,r.jsxs)("span",{children:["I allow ",e.name," to publish my review and first name on this website."]})]}),"error"===o&&(0,r.jsx)("p",{role:"alert",className:"border-l-2 border-accent bg-accent-soft px-3 py-2 text-sm font-medium text-accent-hover",children:"We couldn’t submit your review. Please try again later."}),(0,r.jsx)("button",{type:"submit",disabled:"sending"===o,className:"inline-flex w-full items-center justify-center gap-2 bg-ink px-6 py-4 font-mono text-sm font-medium uppercase tracking-[0.12em] text-fog transition-colors hover:bg-accent disabled:opacity-60",children:"sending"===o?"Submitting…":"Submit review"})]})},"pcr-project-gallery":function({el:e}){const n=(0,t.useMemo)(()=>{try{return JSON.parse(e.dataset.gallery||"{}")}catch{return{}}},[e]),i=n.categories||[],s=n.photos||[],[a,o]=(0,t.useState)("all"),[l,c]=(0,t.useState)(24),[u,d]=(0,t.useState)(null),h=(0,t.useRef)(null),p=(0,t.useRef)(null),f=(0,t.useMemo)(()=>"all"===a?s:s.filter(e=>e.cats.includes(a)),[s,a]),m=f.slice(0,l),g=(0,t.useCallback)(()=>{d(null),p.current&&p.current.focus()},[]),x=(0,t.useCallback)(e=>d(t=>null===t?t:(t+e+f.length)%f.length),[f.length]);if((0,t.useEffect)(()=>{const e=h.current;e&&(null===u||e.open||e.showModal(),null===u&&e.open&&e.close())},[u]),(0,t.useEffect)(()=>{if(null!==u)return document.addEventListener("keydown",e),()=>document.removeEventListener("keydown",e);function e(e){"ArrowRight"===e.key&&x(1),"ArrowLeft"===e.key&&x(-1)}},[u,x]),!s.length)return null;const v=null!==u?f[u]:null;return(0,r.jsxs)("div",{children:[i.length>0&&(0,r.jsx)("div",{className:"flex flex-wrap gap-2",role:"group","aria-label":"Filter photos",children:[{slug:"all",name:"All"},...i].map(e=>{return(0,r.jsxs)("button",{type:"button","aria-pressed":a===e.slug,onClick:()=>{o(e.slug),c(24)},className:(t=a===e.slug,"rounded-sm px-4 py-2 font-mono text-sm font-medium transition-colors "+(t?"bg-ink text-white":"text-ink ring-1 ring-inset ring-line hover:bg-surface")),children:[e.name,(0,r.jsx)("span",{className:"ml-2 opacity-60",children:"all"===e.slug?s.length:s.filter(t=>t.cats.includes(e.slug)).length})]},e.slug);var t})}),(0,r.jsx)("ul",{className:"mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4",children:m.map((e,t)=>(0,r.jsx)("li",{children:(0,r.jsxs)("button",{type:"button",onClick:e=>{p.current=e.currentTarget,d(t)},className:"group relative block aspect-[4/3] w-full overflow-hidden rounded-sm bg-surface",children:[(0,r.jsx)("img",{src:e.thumb,alt:e.alt,loading:"lazy",decoding:"async",className:"h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"}),(0,r.jsx)("span",{className:"sr-only",children:"Open larger photo"})]})},e.id))}),(0,r.jsxs)("div",{className:"mt-10 flex flex-wrap items-center gap-4",children:[(0,r.jsxs)("p",{className:"font-mono text-sm text-ink-muted","aria-live":"polite",children:["Showing ",m.length," of ",f.length," photos"]}),l<f.length&&(0,r.jsx)("button",{type:"button",onClick:()=>c(e=>e+24),className:"rounded-sm px-6 py-3.5 font-mono text-sm font-medium text-ink ring-1 ring-inset ring-ink/20 transition-colors hover:bg-ink hover:text-white",children:"Load more photos"})]}),(0,r.jsx)("dialog",{ref:h,onClose:g,onClick:e=>e.target===h.current&&g(),"aria-label":"Project photo",className:"m-auto max-h-none max-w-none bg-transparent p-0 backdrop:bg-ink/90",children:v&&(0,r.jsxs)("figure",{className:"relative flex max-h-[92vh] w-[min(92vw,80rem)] flex-col items-center",children:[(0,r.jsx)("img",{src:v.full,alt:v.alt,className:"max-h-[80vh] w-auto rounded-sm object-contain"}),(0,r.jsxs)("figcaption",{className:"mt-4 flex w-full items-center justify-between gap-4 font-mono text-sm text-fog",children:[(0,r.jsxs)("span",{children:[u+1," / ",f.length]}),(0,r.jsxs)("span",{className:"flex gap-2",children:[(0,r.jsx)("button",{type:"button",onClick:()=>x(-1),className:"rounded-sm px-3 py-2 ring-1 ring-fog/30 hover:bg-fog hover:text-ink",children:"← Prev"}),(0,r.jsx)("button",{type:"button",onClick:()=>x(1),className:"rounded-sm px-3 py-2 ring-1 ring-fog/30 hover:bg-fog hover:text-ink",children:"Next →"}),(0,r.jsx)("button",{type:"button",onClick:g,className:"rounded-sm bg-fog px-3 py-2 text-ink hover:bg-white",children:"Close"})]})]})]})})]})},"pcr-inspection-form":function({site:e}){const[n,i]=(0,t.useState)("idle");return"success"===n?(0,r.jsxs)("div",{role:"status",className:"py-8",children:[(0,r.jsx)("p",{className:"font-display text-xl font-bold uppercase text-ink",children:"Thank you."}),(0,r.jsx)("p",{className:"mt-3 text-ink-muted",children:"We received your request. Juan’s team will review it and call you to schedule."})]}):(0,r.jsxs)("form",{onSubmit:async function(t){t.preventDefault(),i("sending");const r=new FormData(t.target);r.append("form","inspection");try{const t=await fetch(`${e.restUrl}estimate`,{method:"POST",headers:{"X-WP-Nonce":e.nonce},body:r});if(!t.ok)throw new Error(t.statusText);i("success"),y("generate_lead",{form_name:"inspection",project_type:r.get("projectType")})}catch{i("error")}},className:"space-y-4",children:[(0,r.jsxs)("div",{className:"hidden","aria-hidden":"true",children:[(0,r.jsx)("label",{htmlFor:"insp-website",children:"Website"}),(0,r.jsx)("input",{id:"insp-website",name:"website",type:"text",tabIndex:-1,autoComplete:"off"})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"insp-name",className:B,children:"full name"}),(0,r.jsx)("input",{id:"insp-name",name:"fullName",type:"text",autoComplete:"name",required:!0,className:Y})]}),(0,r.jsxs)("div",{className:"grid gap-4 sm:grid-cols-2",children:[(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"insp-email",className:B,children:"email"}),(0,r.jsx)("input",{id:"insp-email",name:"email",type:"email",autoComplete:"email",required:!0,className:Y})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"insp-phone",className:B,children:"phone"}),(0,r.jsx)("input",{id:"insp-phone",name:"phone",type:"tel",autoComplete:"tel",required:!0,className:Y})]})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"insp-address",className:B,children:"property address"}),(0,r.jsx)("input",{id:"insp-address",name:"location",type:"text",autoComplete:"street-address",required:!0,className:Y})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"insp-type",className:B,children:"project type"}),(0,r.jsxs)("select",{id:"insp-type",name:"projectType",className:Y,defaultValue:"residential",children:[(0,r.jsx)("option",{value:"residential",children:"Residential"}),(0,r.jsx)("option",{value:"commercial",children:"Commercial"}),(0,r.jsx)("option",{value:"not-sure",children:"Not sure"})]})]}),(0,r.jsxs)("div",{children:[(0,r.jsx)("label",{htmlFor:"insp-details",className:B,children:"tell us about your roof"}),(0,r.jsx)("textarea",{id:"insp-details",name:"details",rows:"2",required:!0,className:Y})]}),(0,r.jsxs)("label",{className:"pcr-consent flex items-start gap-3 pt-1 text-xs text-ink-muted",children:[(0,r.jsx)("input",{type:"checkbox",name:"consent",value:"1",required:!0,className:"h-6 w-6 shrink-0 accent-accent"}),(0,r.jsxs)("span",{children:["I agree to be contacted about my request. ",(0,r.jsx)("a",{href:e.privacyUrl,className:"underline hover:text-accent",children:"Privacy Policy"})]})]}),"error"===n&&(0,r.jsxs)("p",{role:"alert",className:"pcr-alert border-l-2 border-accent bg-accent-soft px-3 py-2 text-sm font-medium text-accent-hover",children:["We couldn’t send your request. Please try again or call ",e.contact&&e.contact.phone?e.contact.phone:"us","."]}),(0,r.jsx)("button",{type:"submit",disabled:"sending"===n,className:"pcr-submit w-full bg-ink px-6 py-4 font-mono text-sm font-medium uppercase tracking-[0.12em] text-fog transition-colors hover:bg-accent disabled:opacity-60",children:"sending"===n?"Sending…":"Request inspection"})]})}};Object.entries(Kl).forEach(([t,n])=>{const i=document.getElementById(t);i&&(0,e.createRoot)(i).render((0,r.jsx)(n,{site:Ql,el:i}))}),function(){window.pcrRevealReady=!0;const e=document.querySelectorAll("[data-reveal]");if(!("IntersectionObserver"in window))return void e.forEach(e=>e.classList.add("is-visible"));const t=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add("is-visible"),t.unobserve(e.target))})},{rootMargin:"0px 0px -24px 0px",threshold:.05});e.forEach(e=>t.observe(e))}(),function(){const e=[...document.querySelectorAll("[data-parallax]")];if(!e.length||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;let t=!1;function r(){const r=window.innerHeight;e.forEach(e=>{const t=e.getBoundingClientRect(),n=Math.max(-1,Math.min(1,(t.top+t.height/2-r/2)/r));e.style.transform=`translate3d(0, ${(20*n).toFixed(1)}px, 0)`}),t=!1}window.addEventListener("scroll",()=>{t||(t=!0,requestAnimationFrame(r))},{passive:!0}),r()}(),function(){const e=document.querySelector("[data-roof-layers]");if(!e||!("IntersectionObserver"in window))return;const t=window.matchMedia("(min-width: 1024px)"),r=window.matchMedia("(prefers-reduced-motion: reduce)"),n=[...e.querySelectorAll("[data-layer-step]")],i=e.querySelector("[data-layer-status]"),s=e.querySelector("[data-layer-status-card]");let a=null;function o(t){e.dataset.step=t,n.forEach(e=>e.classList.toggle("is-current",Number(e.dataset.layerStep)===t));const r=n.find(e=>Number(e.dataset.layerStep)===t);i&&r&&(i.textContent=r.dataset.layerLabel),s&&(s.textContent=`layer ${t} of ${n.length}`)}function l(){if(a&&a.disconnect(),!t.matches||r.matches)return e.classList.remove("is-scrolly"),s&&(s.textContent=`${n.length} layers`),void delete e.dataset.step;e.classList.add("is-scrolly"),o(1),a=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&o(Number(e.target.dataset.layerStep))})},{rootMargin:"-45% 0px -45% 0px"}),n.forEach(e=>a.observe(e))}l(),t.addEventListener("change",l),r.addEventListener("change",l)}(),document.addEventListener("click",e=>{if(!e.target.closest)return;const t=e.target.closest('a[href^="tel:"]');if(t)return void y("click_to_call",{phone_number:t.getAttribute("href").slice(4),link_location:b(t)});const r=e.target.closest('a[href*="wa.me/"], a[href*="whatsapp.com"]');r&&y("click_whatsapp",{link_location:b(r)})}),window.matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("pcr-motion"),function(){const e=[...document.querySelectorAll("main > section:first-child h1:not([data-hero-title])")],t=[...document.querySelectorAll("main h2")].filter(e=>!e.closest("[data-pcr-pop], form, [data-no-split]")&&!e.querySelector("a, button, img, svg"));if(e.forEach(e=>{X(e),requestAnimationFrame(()=>setTimeout(()=>e.classList.add("is-split-in"),150))}),!("IntersectionObserver"in window))return;const r=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add("is-split-in"),r.unobserve(e.target))})},{rootMargin:"0px 0px -12% 0px"});t.forEach(e=>{X(e),r.observe(e)})}(),function(){const e=document.querySelector("main > section:first-child"),t=[...document.querySelectorAll("main img.object-cover")].filter(t=>!(e&&e.contains(t))&&!t.closest("[data-stage-photo], [data-no-motion]")&&function(e){for(let t=e.parentElement,r=0;t&&r<3;t=t.parentElement,r++){const e=getComputedStyle(t);if(/(hidden|clip)/.test(e.overflow+e.overflowX+e.overflowY))return!0}return!1}(t));if(!t.length||!("IntersectionObserver"in window))return;const r=new Set,n=new Map,i=new IntersectionObserver(e=>{e.forEach(e=>{const t=n.get(e.target);e.isIntersecting?(t.classList.add("is-in"),r.add(t)):r.delete(t)}),o()},{rootMargin:"0px 0px -8% 0px"});t.forEach(e=>{e.classList.add("pcr-pz");const t=e.parentElement||e;n.set(t,e),i.observe(t)});let s=!1;function a(){s=!1;const e=window.innerHeight;r.forEach(t=>{const r=(t.parentElement||t).getBoundingClientRect(),n=Math.min(1,Math.max(0,(e-r.top)/(r.height+.7*e)));t.style.setProperty("--pz",(1.12-.12*n).toFixed(4))})}function o(){s||(s=!0,requestAnimationFrame(a))}window.addEventListener("scroll",o,{passive:!0}),window.addEventListener("resize",o)}(),window.matchMedia("(hover: hover) and (pointer: fine)").matches&&(document.querySelectorAll("[data-tilt]").forEach(e=>{let t=0;e.addEventListener("pointermove",r=>{t||(t=requestAnimationFrame(()=>{t=0;const n=e.getBoundingClientRect(),i=(r.clientX-n.left)/n.width-.5,s=(r.clientY-n.top)/n.height-.5;e.style.transition="transform .6s cubic-bezier(.16,1,.3,1)",e.style.transform=`perspective(900px) rotateY(${(6*i).toFixed(2)}deg) rotateX(${(6*-s).toFixed(2)}deg) translateY(-6px)`}))}),e.addEventListener("pointerleave",()=>{e.style.transition="transform .9s cubic-bezier(.34,1.56,.64,1)",e.style.transform=""})}),document.querySelectorAll("[data-spot]").forEach(e=>{e.addEventListener("pointermove",t=>{const r=e.getBoundingClientRect();e.style.setProperty("--mx",t.clientX-r.left+"px"),e.style.setProperty("--my",t.clientY-r.top+"px"),e.classList.add("is-spot")}),e.addEventListener("pointerleave",()=>e.classList.remove("is-spot"))}),document.querySelectorAll("[data-hero-pointer]").forEach(e=>{const t=e.querySelector("[data-hero-bg]"),r={x:.72,y:.4},n={...r};let i=0;function s(){n.x+=.06*(r.x-n.x),n.y+=.06*(r.y-n.y),e.style.setProperty("--gx",`${(100*n.x).toFixed(2)}%`),e.style.setProperty("--gy",`${(100*n.y).toFixed(2)}%`),t&&(t.style.translate=`${(20*(.5-n.x)).toFixed(2)}px ${(12*(.5-n.y)).toFixed(2)}px`),i=Math.abs(r.x-n.x)+Math.abs(r.y-n.y)>.001?requestAnimationFrame(s):0}const a=()=>{i||(i=requestAnimationFrame(s))};e.addEventListener("pointermove",t=>{const n=e.getBoundingClientRect();r.x=(t.clientX-n.left)/n.width,r.y=(t.clientY-n.top)/n.height,e.classList.add("is-glow"),a()}),e.addEventListener("pointerleave",()=>{r.x=.72,r.y=.4,e.classList.remove("is-glow"),a()})}))),function(){const e=Ii.matchMedia();if(function(e){const t=document.querySelector("[data-hero-gsap]");t&&e.add(Zl,()=>{const e=t.querySelector(".pcr-hero-photo"),r=t.querySelector("[data-hero-title]"),[n,i]=t.querySelectorAll("p[data-hero-in]"),s=t.querySelector("[data-hero-ctas]"),a=t.querySelector("[data-hero-promises]"),o=[...t.querySelectorAll("p[data-hero-in]")].pop(),l=t.querySelector("[data-hero-marquee]"),c=r&&r.parentElement,u=t.querySelector("[data-pcr-pop]");u&&u.removeAttribute("data-pcr-pop"),t.querySelectorAll(".animate-hero-in, .animate-hero-zoom").forEach(e=>e.classList.remove("animate-hero-in","animate-hero-zoom")),t.classList.add("is-gsap");const d=r&&jl.create(r,{type:"words",mask:"words",aria:"auto"}),h=a?a.querySelectorAll(".pcr-hero-rule"):[],p=a?a.querySelectorAll("li > span:not(.pcr-hero-rule)"):[],f=Ii.timeline({defaults:{ease:"expo.out"}});if(e&&f.fromTo(e,{scale:1.18,filter:"brightness(.55)"},{scale:1,filter:"brightness(1)",duration:2.6,ease:"power2.out"},0),n&&f.fromTo(n,{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1,ease:"power3.inOut",clearProps:"clipPath"},.15),d&&f.from(d.words,{yPercent:115,duration:1.15,stagger:.06},.3),i&&f.from(i,{y:28,autoAlpha:0,duration:1.1},.75),s&&f.from(s.querySelectorAll("a"),{y:22,autoAlpha:0,duration:.9,stagger:.1},.9),h.length&&f.from(h,{scaleX:0,transformOrigin:"0% 50%",duration:1,ease:"power3.inOut",stagger:.14},1.05),p.length&&f.from(p,{y:14,autoAlpha:0,duration:.8,stagger:.07},1.3),o&&f.from(o,{autoAlpha:0,duration:.8},1.55),l&&f.from(l,{yPercent:100,duration:1,ease:"power3.out"},1.2),u){const e=u.querySelectorAll(":scope > span, :scope > h2, :scope > p"),t=u.querySelector("#pcr-inspection-form"),r=document.createElement("div");r.className="pcr-pop-fx",r.setAttribute("aria-hidden","true");const n=document.createElement("span");n.className="pcr-pop-poof",r.appendChild(n),u.parentElement.appendChild(r),Ii.set(u,{transformOrigin:"50% 100%"}),f.from(u,{y:180,scaleX:.08,scaleY:.25,rotation:-8,filter:"blur(8px)",autoAlpha:0,duration:1.4,ease:"elastic.out(1, 0.55)",clearProps:"filter"},.45),f.fromTo(n,{xPercent:-50,yPercent:-50,scale:0,autoAlpha:.7},{scale:1.8,autoAlpha:0,duration:.9,ease:"power2.out",onComplete:()=>r.remove()},.5),f.from(e,{y:18,autoAlpha:0,duration:.7,stagger:.06},1.05),t&&(f.set(t,{autoAlpha:0},0),f.add(()=>{Ii.set(t,{autoAlpha:1});const e=t.querySelectorAll("form > *");e.length&&Ii.from(e,{y:18,autoAlpha:0,duration:.7,stagger:.05,ease:"expo.out"})},1.2))}const m=Ii.timeline({scrollTrigger:{trigger:t,start:"top top",end:"bottom top",scrub:.6}});return e&&m.to(e,{yPercent:8,ease:"none"},0),c&&m.to(c,{y:-40,autoAlpha:.35,ease:"none"},0),()=>d&&d.revert()})}(e),function(e){const t=document.querySelector("[data-roof-layers]");t&&e.add(`(min-width: 1024px) and ${Zl}`,()=>{const e=t.querySelector("[data-layer-step]")?.parentElement,r=t.querySelector("svg g[transform]"),n=e=>t.querySelector(`[data-layer="${e}"]`),i=[...t.querySelectorAll("[data-stage-photo]")],s=t.querySelector("[data-layer-progress]");if(!e||!r)return;t.classList.add("is-gsap");const a=[1,2,3,4,5].map(e=>{const t=n(e).cloneNode(!0);return t.removeAttribute("data-layer"),t.setAttribute("class","pcr-layer-ghost"),t.setAttribute("aria-hidden","true"),n(1).parentNode.insertBefore(t,n(1)),t}),o=Ii.timeline({defaults:{ease:"power2.out",duration:1}});o.from(n(1).querySelectorAll("rect"),{scaleY:0,transformOrigin:"50% 100%",stagger:.1,duration:.6},0),o.from(n(2).querySelector("rect"),{scaleX:0,transformOrigin:"0% 50%"},1),o.from(n(3).querySelector("rect"),{scaleX:0,transformOrigin:"0% 50%",ease:"power1.inOut"},2),o.from(n(4).querySelectorAll("path"),{drawSVG:0,stagger:.25,duration:.75,ease:"power1.inOut"},3);const l=n(5).querySelectorAll(":scope > rect");return o.from(l,{scaleX:0,transformOrigin:"0% 50%",stagger:.25,duration:.6},4),o.from(n(5).querySelectorAll("g rect"),{autoAlpha:0,y:-6,stagger:.015,duration:.3},4.5),i.forEach((e,t)=>{const r=e.querySelector("img");t>0&&o.fromTo(e,{clipPath:"inset(100% 0 0 0)"},{clipPath:"inset(0% 0 0 0)",duration:.7,ease:"power3.inOut"},t-.15),r&&o.fromTo(r,{scale:1.15},{scale:1,duration:1.3,ease:"none"},Math.max(0,t-.15))}),s&&o.fromTo(s,{scaleX:0},{scaleX:1,ease:"none",duration:o.duration()},0),Vo.create({trigger:e,start:"top 65%",end:"bottom 65%",scrub:.8,animation:o}),()=>{a.forEach(e=>e.remove()),t.classList.remove("is-gsap")}})}(e),function(e){const t=document.querySelectorAll("[data-faq]");t.length&&e.add(`(min-width: 768px) and ${Zl}`,()=>{const e=[];return t.forEach(t=>{const r=t.querySelector("[data-faq-list]"),n=[...t.querySelectorAll("[data-faq-item]")],i=t.querySelector("[data-faq-current]"),s=t.querySelector("[data-faq-bar]");if(!r||n.length<2)return;t.classList.add("is-gsap");const a=e=>{n.forEach((t,r)=>t.classList.toggle("is-active",r===e)),i&&(i.textContent=String(e+1).padStart(2,"0"))};a(0),n.forEach((t,r)=>{e.push(Vo.create({trigger:t,start:"top 55%",end:"bottom 55%",onToggle:e=>{e.isActive&&a(r)}}))}),s&&e.push(Vo.create({trigger:r,start:"top 55%",end:"bottom 55%",scrub:.4,animation:Ii.fromTo(s,{scaleX:0},{scaleX:1,ease:"none"})}))}),()=>{e.forEach(e=>e.kill()),t.forEach(e=>{e.classList.remove("is-gsap"),e.querySelectorAll("[data-faq-item]").forEach(e=>e.classList.remove("is-active"))})}})}(e),function(e){const t=document.querySelectorAll("[data-statement]");t.length&&e.add(Zl,()=>{const e=[];return t.forEach(t=>{const r=t.querySelectorAll("[data-word]");r.length&&e.push(Ii.fromTo(r,{opacity:.16},{opacity:1,ease:"none",stagger:.08,scrollTrigger:{trigger:t,start:"top 85%",end:"bottom 50%",scrub:.6}}))}),()=>e.forEach(e=>{e.scrollTrigger&&e.scrollTrigger.kill(),e.kill()})})}(e),window.addEventListener("load",()=>Vo.refresh()),document.fonts&&document.fonts.ready&&document.fonts.ready.then(()=>Vo.refresh()),"ResizeObserver"in window){let e=0,t=document.body.scrollHeight;new ResizeObserver(()=>{const r=document.body.scrollHeight;Math.abs(r-t)<2||(t=r,clearTimeout(e),e=setTimeout(()=>Vo.refresh(),200))}).observe(document.body)}}(),function(){let e=m();x(e),v(e);const t=document.getElementById("pcr-cookie-settings");if(document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-consent-load]");t&&g(t.closest("[data-consent-embed]"))}),!t||"function"!=typeof t.showModal)return;const r=t.querySelector("[data-consent-form]"),n=t.querySelector("[data-consent-status]"),i=e=>r.elements.namedItem(e);let s=null;const a=()=>{["embeds","analytics"].forEach(t=>{i(t)&&(i(t).checked=!!e[t])}),n&&(n.textContent="")},o=()=>{if(!t.open||t.classList.contains("is-closing"))return;const e=window.matchMedia("(prefers-reduced-motion: reduce)").matches;t.classList.add("is-closing"),setTimeout(()=>{t.close(),t.classList.remove("is-closing")},e?0:320)},l=e=>{s=e||document.activeElement,a();const r=document.getElementById("pcr-welcome");r&&r.open&&r.close(),t.showModal()},c=t=>{const r=e.embeds&&!t.embeds||e.analytics&&!t.analytics;e={...e,...t},function(e){try{localStorage.setItem(p,JSON.stringify({embeds:!!e.embeds,analytics:!!e.analytics,t:Date.now()}))}catch(e){}}(e),v(e),n&&(n.textContent="Settings saved."),r&&document.querySelector("[data-consent-embed][data-consent-active]")?setTimeout(()=>window.location.reload(),600):(x(e),setTimeout(o,600))};document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest('[data-cookie-settings], a[href$="#cookie-settings"]');t&&(e.preventDefault(),l(t))}),"#cookie-settings"===window.location.hash&&l(),t.querySelector("[data-consent-close]").addEventListener("click",o),t.querySelector("[data-consent-save]").addEventListener("click",()=>c({embeds:i("embeds")?i("embeds").checked:e.embeds,analytics:i("analytics")?i("analytics").checked:e.analytics})),t.querySelector("[data-consent-all]").addEventListener("click",()=>{c({embeds:!0,analytics:!0}),a()}),t.querySelector("[data-consent-necessary]").addEventListener("click",()=>{c({embeds:!1,analytics:!1}),a()}),t.addEventListener("cancel",e=>{e.preventDefault(),o()}),t.addEventListener("click",e=>{if(e.target!==t)return;const r=t.getBoundingClientRect();(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)&&o()}),t.addEventListener("close",()=>{s&&s.focus&&s.focus({preventScroll:!0})})}(),function(){const e=document.querySelectorAll("[data-pcr-pop]");if(!e.length)return;const t=window.matchMedia("(prefers-reduced-motion: reduce)").matches;e.forEach(e=>{if(t||!e.animate)return void(e.style.opacity="1");const r=new IntersectionObserver(t=>{t.some(e=>e.isIntersecting)&&(r.disconnect(),function(e){const t=e.parentElement,r=document.createElement("div");r.className="pcr-pop-fx",r.setAttribute("aria-hidden","true");const n=document.createElement("span");n.className="pcr-pop-poof",r.appendChild(n),t.appendChild(r),e.style.opacity="1",e.animate([{opacity:0,transform:"translateY(180px) scale(.08,.25) rotate(-8deg)",filter:"blur(8px)"},{opacity:1,transform:"translateY(-14px) scale(.32,1.08) rotate(3deg)",filter:"blur(2px)",offset:.3},{transform:"translateY(4px) scale(1.04,.97) rotate(-1deg)",filter:"blur(0)",offset:.55},{transform:"translateY(-2px) scale(.99,1.01) rotate(.3deg)",offset:.75},{transform:"translateY(0) scale(1.005,.998)",offset:.9},{opacity:1,transform:"none",filter:"blur(0)"}],{duration:1500,delay:350,easing:"cubic-bezier(.2,.7,.2,1)",fill:"both"}),n.animate([{transform:"translate(-50%,-50%) scale(0)",opacity:.7},{transform:"translate(-50%,-50%) scale(1.8)",opacity:0}],{duration:900,delay:400,easing:"ease-out",fill:"both"}),setTimeout(()=>{e.querySelectorAll(":scope > span, :scope > h2, :scope > p, form > *").forEach((e,t)=>{e.animate([{opacity:0,transform:"translateY(18px)"},{opacity:1,transform:"none"}],{duration:600,delay:50*t,easing:"cubic-bezier(.2,.7,.2,1)",fill:"backwards"})})},1300),setTimeout(()=>r.remove(),3200)}(e))},{rootMargin:"0px 0px -5% 0px"});r.observe(e)})}(),function(){const e=document.getElementById("pcr-welcome");if(!e||"function"!=typeof e.showModal||function(){try{return"1"===localStorage.getItem(Gl)}catch(e){return!0}}())return;const t=()=>{if(!e.open||e.classList.contains("is-closing"))return;const t=window.matchMedia("(prefers-reduced-motion: reduce)").matches;e.classList.add("is-closing"),setTimeout(()=>{e.close(),e.classList.remove("is-closing")},t?0:320)};e.querySelectorAll("[data-welcome-close]").forEach(e=>e.addEventListener("click",t)),e.addEventListener("click",r=>{if(r.target!==e)return;const n=e.getBoundingClientRect();(r.clientX<n.left||r.clientX>n.right||r.clientY<n.top||r.clientY>n.bottom)&&t()}),e.addEventListener("cancel",e=>{e.preventDefault(),t()}),e.addEventListener("close",()=>{document.documentElement.classList.remove("pcr-welcome-open"),window.dispatchEvent(new CustomEvent("pcr:welcome-closed"))}),setTimeout(()=>{const t=document.activeElement;if(t&&t.matches("input, textarea, select"))return void Jl();Jl(),document.documentElement.classList.add("pcr-welcome-open"),e.showModal();const r=e.querySelector("#pcr-welcome-title");r&&(r.setAttribute("tabindex","-1"),r.focus({preventScroll:!0}))},1800)}()})();
+/******/ (() => { // webpackBootstrap
+/******/ 	"use strict";
+/******/ 	var __webpack_modules__ = ({
+
+/***/ "./src/components/Chatbot.js"
+/*!***********************************!*\
+  !*** ./src/components/Chatbot.js ***!
+  \***********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ Chatbot)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var _chatbot_intents__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chatbot/intents */ "./src/components/chatbot/intents.js");
+/* harmony import */ var _SocialDock__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./SocialDock */ "./src/components/SocialDock.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+
+
+// Asistente guiado (sin IA): responde solo con copy aprobado del brief y enlaza a las páginas del sitio.
+// No guarda conversaciones ni datos personales.
+
+const prefersReducedMotion = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function ChatIcon({
+  className
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    className: className,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("path", {
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      d: "M8 10h8M8 14h5m-9 6 3-3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13Z"
+    })
+  });
+}
+function CloseIcon({
+  className
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    className: className,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("path", {
+      strokeLinecap: "round",
+      d: "M6 6l12 12M18 6L6 18"
+    })
+  });
+}
+
+// Avatar del asistente: monograma PCR oficial (window.pcrSite.logoMonogram) sobre Deep Pacific.
+function Avatar() {
+  const src = window.pcrSite && window.pcrSite.logoMonogram;
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+    className: "flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-ink text-xs font-bold text-fog",
+    "aria-hidden": "true",
+    children: src ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+      className: "pcr-mask aspect-[300/119] w-6",
+      style: {
+        "--src": `url("${src}")`
+      }
+    }) : "PCR"
+  });
+}
+function BotMessage({
+  message
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+    className: "animate-hero-in flex items-end gap-2",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(Avatar, {}), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+      className: "max-w-[85%] space-y-3 rounded-2xl rounded-bl-md bg-surface px-4 py-3 text-sm leading-relaxed text-ink",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("p", {
+        children: message.text
+      }), message.links && message.links.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("div", {
+        className: "flex flex-col gap-2",
+        children: message.links.map(link => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("a", {
+          href: link.url,
+          ...(link.external ? {
+            target: "_blank",
+            rel: "noopener noreferrer"
+          } : {}),
+          className: `group flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm font-semibold transition-colors ${link.primary ? "bg-accent text-white hover:bg-accent-hover" : "bg-white text-ink ring-1 ring-line hover:ring-ink"}`,
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("span", {
+            children: [link.label, link.external && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+              className: "sr-only",
+              children: " (opens in a new tab)"
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("svg", {
+            "aria-hidden": "true",
+            viewBox: "0 0 20 20",
+            fill: "currentColor",
+            className: "h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("path", {
+              fillRule: "evenodd",
+              d: "M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z",
+              clipRule: "evenodd"
+            })
+          })]
+        }, link.url + link.label))
+      })]
+    })]
+  });
+}
+function UserMessage({
+  message
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("div", {
+    className: "animate-hero-in flex justify-end",
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("p", {
+      className: "max-w-[85%] rounded-2xl rounded-br-md bg-ink px-4 py-3 text-sm leading-relaxed text-white",
+      children: message.text
+    })
+  });
+}
+function Typing() {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+    className: "flex items-end gap-2",
+    "aria-hidden": "true",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(Avatar, {}), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("div", {
+      className: "flex gap-1 rounded-2xl rounded-bl-md bg-surface px-4 py-4",
+      children: [0, 150, 300].map(delay => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+        className: "h-2 w-2 animate-bounce rounded-full bg-ink-muted",
+        style: {
+          animationDelay: `${delay}ms`
+        }
+      }, delay))
+    })]
+  });
+}
+function PhoneIcon({
+  className
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    className: className,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("path", {
+      strokeLinejoin: "round",
+      d: "M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"
+    })
+  });
+}
+function Chatbot({
+  site
+}) {
+  const intents = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(() => (0,_chatbot_intents__WEBPACK_IMPORTED_MODULE_1__.buildIntents)(site), [site]);
+  const byId = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(() => Object.fromEntries(intents.map(i => [i.id, i])), [intents]);
+  const [open, setOpen] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  const [messages, setMessages] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]);
+  const [options, setOptions] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]);
+  const [typing, setTyping] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  const [input, setInput] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("");
+  const [showTeaser, setShowTeaser] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  const logRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const inputRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const launcherRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const timerRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+
+  // Posición de los botones flotantes:
+  // - lift: px que suben para no tapar la cinta de credenciales del hero, la franja de cierre de las capas… ([data-pcr-dock]) mientras está en pantalla.
+  // - pastHero: el botón de llamada aparece cuando el primer bloque de la página ya salió del viewport.
+  const [lift, setLift] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(0);
+  const [pastHero, setPastHero] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    const docks = [...document.querySelectorAll("[data-pcr-dock]")];
+    const hero = document.querySelector("#main > :first-child");
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const vh = window.innerHeight;
+      // Distancia base de los botones al borde inferior (bottom-24 en móvil por la barra fija, bottom-6 desde sm).
+      const base = window.innerWidth >= 640 ? 24 : 96;
+      setLift(docks.reduce((max, dock) => {
+        const r = dock.getBoundingClientRect();
+        // Solo cuenta si la franja llega a la zona inferior donde están los botones (últimos ~110 px).
+        return r.bottom > vh - 110 && r.top < vh ? Math.max(max, Math.round(Math.max(0, Math.min(vh - r.top - base + 16, vh * 0.4)))) : max;
+      }, 0));
+      if (hero) setPastHero(hero.getBoundingClientRect().bottom < 80);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, {
+      passive: true
+    });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+  const phone = site && site.contact && site.contact.phone;
+
+  // Mensaje de bienvenida al abrir por primera vez
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    if (open && messages.length === 0) reply(byId.greeting);
+    if (open) {
+      setShowTeaser(false);
+      setTimeout(() => inputRef.current && inputRef.current.focus(), 50);
+    }
+  }, [open]);
+
+  // Burbuja de invitación tras unos segundos (una vez por sesión)
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    if (sessionStorage.getItem("pcr-chat-teaser")) return;
+    let t;
+    const show = () => {
+      // Si el modal de bienvenida está abierto, la burbuja espera a que se cierre (src/scripts/welcome.js)
+      if (document.documentElement.classList.contains("pcr-welcome-open")) {
+        window.addEventListener("pcr:welcome-closed", () => {
+          t = setTimeout(show, 2500);
+        }, {
+          once: true
+        });
+        return;
+      }
+      setShowTeaser(true);
+      sessionStorage.setItem("pcr-chat-teaser", "1");
+    };
+    t = setTimeout(show, 6000);
+    return () => clearTimeout(t);
+  }, []);
+
+  // Móvil (auditoría de Eunice 2026-12-07, punto 21): el botón del chat vive en la barra fija de Navbar.js,
+  // que abre y cierra con "pcr:toggle-chat"; aquí se avisa el estado para su aria-expanded.
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    const toggle = () => setOpen(o => !o);
+    window.addEventListener("pcr:toggle-chat", toggle);
+    return () => window.removeEventListener("pcr:toggle-chat", toggle);
+  }, []);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    window.dispatchEvent(new CustomEvent("pcr:chat-state", {
+      detail: {
+        open
+      }
+    }));
+  }, [open]);
+
+  // Escape cierra y devuelve el foco al botón
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    function onKey(e) {
+      if (e.key === "Escape" && open) {
+        setOpen(false);
+        launcherRef.current && launcherRef.current.focus();
+      }
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  // Scroll al último mensaje
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    if (logRef.current) logRef.current.scrollTop = logRef.current.scrollHeight;
+  }, [messages, typing]);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => () => clearTimeout(timerRef.current), []);
+  function reply(intent) {
+    setOptions([]);
+    setTyping(true);
+    clearTimeout(timerRef.current);
+    timerRef.current = setTimeout(() => {
+      setTyping(false);
+      setMessages(prev => [...prev, {
+        from: "bot",
+        text: intent.text,
+        links: intent.links
+      }]);
+      setOptions(intent.options || []);
+    }, prefersReducedMotion() ? 0 : 650);
+  }
+  function choose(optionId) {
+    const intent = optionId === "menu" ? {
+      ...byId.greeting,
+      text: "What else can I help you with?"
+    } : byId[optionId];
+    if (!intent) return;
+    setMessages(prev => [...prev, {
+      from: "user",
+      text: _chatbot_intents__WEBPACK_IMPORTED_MODULE_1__.OPTION_LABELS[optionId] || optionId
+    }]);
+    reply(intent);
+  }
+  function onSubmit(e) {
+    e.preventDefault();
+    const text = input.trim();
+    if (!text) return;
+    setInput("");
+    setMessages(prev => [...prev, {
+      from: "user",
+      text
+    }]);
+    reply((0,_chatbot_intents__WEBPACK_IMPORTED_MODULE_1__.matchIntent)(text, intents));
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.Fragment, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_SocialDock__WEBPACK_IMPORTED_MODULE_2__["default"], {
+      site: site
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+      className: "fixed bottom-24 right-4 z-[60] flex flex-col items-end gap-3 transition-transform duration-300 ease-out sm:bottom-6 sm:right-6",
+      style: {
+        transform: lift ? `translateY(-${lift}px)` : undefined
+      },
+      children: [open && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+        role: "dialog",
+        "aria-modal": "false",
+        "aria-labelledby": "pcr-chat-title",
+        className: "animate-dropdown flex h-[min(36rem,calc(100vh-9rem))] w-[calc(100vw-2rem)] origin-bottom-right flex-col overflow-hidden rounded-3xl bg-white shadow-2xl shadow-ink/25 ring-1 ring-line sm:w-[24rem]",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+          className: "flex items-center gap-3 bg-ink px-5 py-4 text-white",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+            className: "relative flex h-10 w-10 items-center justify-center rounded-sm bg-accent",
+            "aria-hidden": "true",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(ChatIcon, {
+              className: "h-5 w-5"
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+            className: "flex-1",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("h2", {
+              id: "pcr-chat-title",
+              className: "font-display font-bold leading-tight",
+              children: "PCR Assistant"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("p", {
+              className: "text-xs text-white/60",
+              children: "Automated answers \xB7 No personal data stored"
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("button", {
+            type: "button",
+            onClick: () => {
+              setOpen(false);
+              launcherRef.current && launcherRef.current.focus();
+            },
+            className: "flex h-9 w-9 items-center justify-center rounded-sm text-white/80 hover:bg-white/10 hover:text-white",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+              className: "sr-only",
+              children: "Close chat"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(CloseIcon, {
+              className: "h-5 w-5"
+            })]
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+          ref: logRef,
+          role: "log",
+          "aria-live": "polite",
+          className: "flex-1 space-y-4 overflow-y-auto px-4 py-5",
+          children: [messages.map((m, i) => m.from === "bot" ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(BotMessage, {
+            message: m
+          }, i) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(UserMessage, {
+            message: m
+          }, i)), typing && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(Typing, {}), !typing && options.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("div", {
+            className: "animate-hero-in flex flex-wrap gap-2 pl-10",
+            children: options.map(id => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("button", {
+              type: "button",
+              onClick: () => choose(id),
+              className: "rounded-sm bg-white px-3.5 py-2 text-xs font-semibold text-ink ring-1 ring-line transition-colors hover:bg-accent-soft hover:text-accent hover:ring-accent",
+              children: _chatbot_intents__WEBPACK_IMPORTED_MODULE_1__.OPTION_LABELS[id] || id
+            }, id))
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("form", {
+          onSubmit: onSubmit,
+          className: "flex items-center gap-2 border-t border-line p-3",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
+            htmlFor: "pcr-chat-input",
+            className: "sr-only",
+            children: "Type your question"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
+            ref: inputRef,
+            id: "pcr-chat-input",
+            type: "text",
+            autoComplete: "off",
+            maxLength: 200,
+            value: input,
+            onChange: e => setInput(e.target.value),
+            placeholder: "Type your question\u2026",
+            className: "flex-1 rounded-sm bg-surface px-4 py-2.5 text-sm text-ink ring-1 ring-inset ring-line placeholder:text-ink-muted/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-accent"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("button", {
+            type: "submit",
+            disabled: !input.trim(),
+            className: "flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-accent text-white transition-colors hover:bg-accent-hover disabled:opacity-40",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+              className: "sr-only",
+              children: "Send"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("svg", {
+              "aria-hidden": "true",
+              viewBox: "0 0 20 20",
+              fill: "currentColor",
+              className: "h-4 w-4",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("path", {
+                d: "M3.1 2.3a.75.75 0 0 0-.98.95l2.04 6H11a.75.75 0 0 1 0 1.5H4.16l-2.04 6a.75.75 0 0 0 .98.95l15-7a.75.75 0 0 0 0-1.36l-15-7Z"
+              })
+            })]
+          })]
+        })]
+      }), showTeaser && !open && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("button", {
+        type: "button",
+        onClick: () => setOpen(true),
+        className: "animate-hero-in hidden max-w-60 rounded-2xl rounded-br-md bg-white px-4 py-3 text-left text-sm font-medium text-ink shadow-xl shadow-ink/15 ring-1 ring-line sm:block",
+        children: "Have a question about your roof? I can help you find the right page."
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+        className: "flex items-center gap-3",
+        children: [phone && !open && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("a", {
+          href: `tel:+1${phone.replace(/\D/g, "")}`,
+          "aria-hidden": !pastHero,
+          tabIndex: pastHero ? undefined : -1,
+          className: `hidden h-14 items-center gap-3 bg-ink px-5 font-mono text-sm text-fog shadow-lg shadow-ink/20 ring-1 ring-fog/20 transition-all duration-300 hover:bg-ink/90 sm:flex ${pastHero ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`,
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(PhoneIcon, {
+            className: "h-5 w-5 text-bridge"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+            className: "sr-only",
+            children: "Call "
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+            children: phone
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("button", {
+          ref: launcherRef,
+          type: "button",
+          "aria-expanded": open,
+          onClick: () => setOpen(!open),
+          className: "group relative hidden h-14 w-14 items-center justify-center rounded-sm bg-accent text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 hover:bg-accent-hover sm:flex",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+            className: "sr-only",
+            children: open ? "Close chat" : "Open chat assistant"
+          }), !open && showTeaser && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("span", {
+            className: "absolute inset-0 animate-ping rounded-sm bg-accent opacity-20 motion-reduce:hidden",
+            "aria-hidden": "true"
+          }), open ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(CloseIcon, {
+            className: "h-6 w-6"
+          }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(ChatIcon, {
+            className: "h-6 w-6"
+          })]
+        })]
+      })]
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/ContactForm.js"
+/*!***************************************!*\
+  !*** ./src/components/ContactForm.js ***!
+  \***************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ContactForm)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var _scripts_analytics__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../scripts/analytics */ "./src/scripts/analytics.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+
+// Brief p. 27. Envía a la ruta REST pcr/v1/estimate (inc/forms.php): el lead se guarda en
+// WordPress (Leads) y se envía por correo al equipo. El CRM final se conecta en 'pcr_lead_created'.
+
+const SERVICES = ["Roof Installation", "Roof Replacement", "Roof Repair", "Roof Maintenance", "Gutter Services", "Not Sure Yet"];
+const MAX_FILE_MB = 10;
+const ACCEPTED_FILES = ".pdf,.jpg,.jpeg,.png";
+const inputClass = "mt-2 block w-full rounded-xl border-0 bg-surface px-4 py-3 text-ink ring-1 ring-inset ring-line transition placeholder:text-ink-muted/70 focus:bg-white focus:ring-2 focus:ring-accent focus:outline-none";
+const labelClass = "block text-sm font-semibold text-ink";
+function Field({
+  id,
+  label,
+  optional,
+  children
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+      htmlFor: id,
+      className: labelClass,
+      children: [label, " ", optional && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+        className: "font-normal text-ink-muted",
+        children: "(optional)"
+      })]
+    }), children]
+  });
+}
+function ContactForm({
+  site
+}) {
+  const initialType = new URLSearchParams(window.location.search).get("type") === "commercial" ? "commercial" : "residential";
+  const [type, setType] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialType);
+  const [status, setStatus] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("idle"); // idle | sending | success | error
+  const [fileError, setFileError] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("");
+  const isCommercial = type === "commercial";
+  function onFileChange(e) {
+    const file = e.target.files[0];
+    if (file && file.size > MAX_FILE_MB * 1024 * 1024) {
+      setFileError(`The file must be smaller than ${MAX_FILE_MB} MB.`);
+      e.target.value = "";
+    } else {
+      setFileError("");
+    }
+  }
+  async function onSubmit(e) {
+    e.preventDefault();
+    setStatus("sending");
+    const data = new FormData(e.target);
+    data.append("projectType", type);
+    try {
+      const res = await fetch(`${site.restUrl}estimate`, {
+        method: "POST",
+        headers: {
+          "X-WP-Nonce": site.nonce
+        },
+        body: data
+      });
+      if (!res.ok) throw new Error(res.statusText);
+      setStatus("success");
+      (0,_scripts_analytics__WEBPACK_IMPORTED_MODULE_1__.track)("generate_lead", {
+        form_name: "estimate",
+        project_type: type
+      });
+    } catch {
+      setStatus("error");
+    }
+  }
+  if (status === "success") {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      role: "status",
+      className: "animate-hero-in space-y-4 py-6 text-center",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+        className: "mx-auto flex h-14 w-14 items-center justify-center rounded-sm bg-accent-soft text-accent",
+        "aria-hidden": "true",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("svg", {
+          viewBox: "0 0 20 20",
+          fill: "currentColor",
+          className: "h-7 w-7",
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("path", {
+            fillRule: "evenodd",
+            d: "M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0Z",
+            clipRule: "evenodd"
+          })
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("h2", {
+        className: "text-2xl font-semibold text-ink",
+        children: "Thank you for contacting Pacific Coastline Roofing."
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+        className: "text-lg text-ink-muted",
+        children: "Your request has been received. Our team will review your information and follow up using the contact details provided."
+      })]
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("form", {
+    onSubmit: onSubmit,
+    className: "space-y-6",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "hidden",
+      "aria-hidden": "true",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+        htmlFor: "website",
+        children: "Website"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        id: "website",
+        name: "website",
+        type: "text",
+        tabIndex: -1,
+        autoComplete: "off"
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("fieldset", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("legend", {
+        className: labelClass,
+        children: "Project type"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+        className: "mt-2 grid grid-cols-2 gap-1 rounded-sm bg-surface p-1 ring-1 ring-line",
+        children: [["residential", "Residential Project"], ["commercial", "Commercial Project"]].map(([value, label]) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+          className: `cursor-pointer rounded-sm px-4 py-3 text-center text-sm font-semibold transition-all duration-300 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent ${type === value ? "bg-ink text-white shadow-md" : "text-ink-muted hover:text-ink"}`,
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+            type: "radio",
+            name: "type",
+            value: value,
+            checked: type === value,
+            onChange: () => setType(value),
+            className: "sr-only"
+          }), label]
+        }, value))
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "grid gap-6 md:grid-cols-2",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "fullName",
+        label: "Full Name",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "fullName",
+          name: "fullName",
+          type: "text",
+          autoComplete: "name",
+          required: true,
+          className: inputClass
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "email",
+        label: "Email",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "email",
+          name: "email",
+          type: "email",
+          autoComplete: "email",
+          required: true,
+          className: inputClass
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "phone",
+        label: "Phone",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "phone",
+          name: "phone",
+          type: "tel",
+          autoComplete: "tel",
+          required: true,
+          className: inputClass
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "location",
+        label: "City / ZIP Code",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "location",
+          name: "location",
+          type: "text",
+          autoComplete: "postal-code",
+          required: true,
+          className: inputClass
+        })
+      })]
+    }), isCommercial && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "animate-hero-in grid gap-6 md:grid-cols-2",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "company",
+        label: "Company Name",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "company",
+          name: "company",
+          type: "text",
+          autoComplete: "organization",
+          required: true,
+          className: inputClass
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "role",
+        label: "Your Role",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "role",
+          name: "role",
+          type: "text",
+          autoComplete: "organization-title",
+          required: true,
+          className: inputClass
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "propertyType",
+        label: "Property Type",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "propertyType",
+          name: "propertyType",
+          type: "text",
+          required: true,
+          className: inputClass
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+        id: "timeline",
+        label: "Project Timeline",
+        optional: true,
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "timeline",
+          name: "timeline",
+          type: "text",
+          className: inputClass
+        })
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+      id: "service",
+      label: "Service Needed",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("select", {
+        id: "service",
+        name: "service",
+        required: true,
+        defaultValue: "",
+        className: inputClass,
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("option", {
+          value: "",
+          disabled: true,
+          children: "Select a service"
+        }), SERVICES.map(s => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("option", {
+          children: s
+        }, s))]
+      })
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(Field, {
+      id: "details",
+      label: "Project Details",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("textarea", {
+        id: "details",
+        name: "details",
+        rows: "5",
+        required: true,
+        className: inputClass
+      })
+    }), isCommercial && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)(Field, {
+      id: "specs",
+      label: "Project Specifications",
+      optional: true,
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        id: "specs",
+        name: "specs",
+        type: "file",
+        accept: ACCEPTED_FILES,
+        onChange: onFileChange,
+        "aria-describedby": "specs-help",
+        className: "mt-2 block w-full rounded-xl border-2 border-dashed border-line p-4 text-sm text-ink-muted file:mr-4 file:rounded-sm file:border-0 file:bg-ink file:px-4 file:py-2 file:font-semibold file:text-white"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("p", {
+        id: "specs-help",
+        className: "mt-2 text-sm text-ink-muted",
+        children: ["PDF, JPG or PNG, up to ", MAX_FILE_MB, " MB."]
+      }), fileError && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+        role: "alert",
+        className: "mt-2 text-sm font-semibold text-red-700",
+        children: fileError
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+      className: "flex items-start gap-3 text-sm text-ink-muted",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        type: "checkbox",
+        name: "consent",
+        required: true,
+        className: "h-6 w-6 shrink-0 border-line accent-accent"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("span", {
+        children: ["I agree to be contacted about my request and have read the ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("a", {
+          href: site.privacyUrl,
+          className: "font-semibold text-ink underline underline-offset-4",
+          children: "Privacy Policy"
+        }), "."]
+      })]
+    }), status === "error" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+      role: "alert",
+      className: "rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800",
+      children: "We couldn\u2019t submit your request. Please try again or contact our team by phone."
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("button", {
+      type: "submit",
+      disabled: status === "sending",
+      className: "group inline-flex w-full items-center justify-center gap-2 rounded-sm bg-accent px-8 py-4 font-mono text-sm font-medium text-white transition-all duration-300 hover:bg-accent-hover disabled:translate-y-0 disabled:opacity-60 md:w-auto",
+      children: [status === "sending" ? "Submitting…" : "Submit Project Request", status !== "sending" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("svg", {
+        "aria-hidden": "true",
+        viewBox: "0 0 20 20",
+        fill: "currentColor",
+        className: "h-4 w-4 transition-transform duration-300 group-hover:translate-x-1",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("path", {
+          fillRule: "evenodd",
+          d: "M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z",
+          clipRule: "evenodd"
+        })
+      })]
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/Footer.js"
+/*!**********************************!*\
+  !*** ./src/components/Footer.js ***!
+  \**********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ Footer)
+/* harmony export */ });
+/* harmony import */ var _Topbar__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./Topbar */ "./src/components/Topbar.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+// Footer (CLAUDE_PCR.md §5.11): Deep Pacific en tres franjas para no dejar espacio muerto:
+// 1) logo extended a todo el ancho + "Holding the line." (sin botón: cada página ya cierra con su CTA o formulario), 2) datos/redes y columnas de links, 3) © y créditos.
+// Solo muestra los datos con valor en inc/site-config.php.
+
+function Footer({
+  site
+}) {
+  const contact = site.contact || {};
+  const social = Object.entries(site.social || {}).filter(([key, url]) => url && _Topbar__WEBPACK_IMPORTED_MODULE_0__.SOCIAL_ICONS[key]);
+  const columns = site.footerColumns || [];
+  const year = new Date().getFullYear();
+  const tel = phone => `tel:+1${phone.replace(/\D/g, "")}`;
+  const rows = [contact.phone && {
+    label: "phone",
+    value: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("a", {
+      href: tel(contact.phone),
+      className: "inline-block py-1 hover:text-white",
+      children: contact.phone
+    })
+  }, contact.email && {
+    label: "email",
+    value: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("a", {
+      href: `mailto:${contact.email}`,
+      className: "inline-block break-all py-1 hover:text-white",
+      children: contact.email
+    })
+  }, contact.address && {
+    label: "office",
+    value: contact.address
+  }, contact.hours && {
+    label: "hours",
+    value: contact.hours
+  }, contact.license && {
+    label: "license",
+    value: contact.bonded ? `${contact.license} · ${contact.bonded}` : contact.license
+  }].filter(Boolean);
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("footer", {
+    className: "is-dark relative overflow-hidden bg-ink text-fog",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      className: "mx-auto max-w-7xl px-6 pt-16 md:pt-20",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("a", {
+        href: site.homeUrl,
+        "aria-label": `${site.name} home`,
+        className: "block",
+        children: site.logoExtended ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.Fragment, {
+          children: [site.logoStacked && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+            className: "block sm:hidden",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+              className: "pcr-mask aspect-[90/34] w-52",
+              style: {
+                "--src": `url("${site.logoStacked}")`
+              },
+              "aria-hidden": "true"
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+            className: site.logoStacked ? "hidden sm:block" : "block",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+              className: "pcr-mask aspect-[2400/146] w-full",
+              style: {
+                "--src": `url("${site.logoExtended}")`
+              },
+              "aria-hidden": "true"
+            })
+          })]
+        }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+          className: "font-display text-2xl font-bold uppercase",
+          children: site.name
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("div", {
+        className: "mt-8 flex flex-col gap-6 sm:mt-10 md:flex-row md:items-end md:justify-between",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("p", {
+            className: "font-display text-2xl font-bold uppercase md:text-3xl",
+            children: "Holding the line."
+          }), site.descriptor && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("p", {
+            className: "mt-2 font-mono text-sm text-fog/60",
+            children: site.descriptor
+          })]
+        })
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("div", {
+      className: "mx-auto mt-10 max-w-7xl px-6 sm:mt-12",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+        className: "grid gap-12 border-t border-fog/10 pb-20 pt-10 sm:pb-16 sm:pt-12 lg:grid-cols-12 lg:gap-10",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+          className: "lg:col-span-5",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("table", {
+            className: "log-table pcr-footer-log text-fog/90",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("tbody", {
+              children: rows.map(row => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("tr", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("th", {
+                  scope: "row",
+                  children: row.label
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("td", {
+                  children: row.value
+                })]
+              }, row.label))
+            })
+          }), social.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("ul", {
+            className: "mt-8 flex flex-wrap gap-1.5 sm:gap-2",
+            "aria-label": "Social media",
+            children: social.map(([key, url]) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("li", {
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("a", {
+                href: url,
+                target: "_blank",
+                rel: "noopener noreferrer",
+                className: "flex h-9 w-9 items-center justify-center text-fog/75 ring-1 ring-fog/20 transition-colors hover:bg-bridge hover:text-ink hover:ring-bridge",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("span", {
+                  className: "sr-only",
+                  children: [_Topbar__WEBPACK_IMPORTED_MODULE_0__.SOCIAL_ICONS[key].label, " (opens in a new tab)"]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("svg", {
+                  "aria-hidden": "true",
+                  viewBox: "0 0 24 24",
+                  fill: "currentColor",
+                  className: "h-4 w-4",
+                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("path", {
+                    d: _Topbar__WEBPACK_IMPORTED_MODULE_0__.SOCIAL_ICONS[key].path
+                  })
+                })]
+              })
+            }, key))
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("nav", {
+          "aria-label": "Footer",
+          className: "grid grid-cols-2 gap-10 sm:grid-cols-4 lg:col-span-7 lg:pl-6",
+          children: columns.map(col => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("h2", {
+              className: "font-mono text-sm font-medium normal-case text-bridge",
+              style: {
+                fontStretch: "100%"
+              },
+              children: col.title.toLowerCase()
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("ul", {
+              className: "mt-4 space-y-1 text-sm",
+              children: col.links.map(link => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("li", {
+                children: link.action === "cookie-settings" ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("button", {
+                  type: "button",
+                  "data-cookie-settings": true,
+                  className: "inline-block py-1 text-left text-fog/75 transition-colors hover:text-white",
+                  children: link.label
+                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("a", {
+                  href: link.url,
+                  ...(link.external ? {
+                    target: "_blank",
+                    rel: "noopener noreferrer"
+                  } : {}),
+                  className: "inline-block py-1 text-fog/75 transition-colors hover:text-white",
+                  children: [link.label, link.external && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+                    className: "sr-only",
+                    children: " (opens in a new tab)"
+                  })]
+                })
+              }, link.label))
+            })]
+          }, col.title))
+        })]
+      })
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("div", {
+      "data-pcr-dock": true,
+      className: "border-t border-fog/10",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+        className: "mx-auto flex max-w-7xl flex-col gap-2 px-6 py-6 font-mono text-xs text-fog/55 md:flex-row md:items-center md:justify-between",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("p", {
+          children: ["\xA9 ", year, " ", site.name]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("p", {
+          children: "residential and commercial roofing / san francisco bay area"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("p", {
+          children: ["Crafted by", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("a", {
+            href: "https://828marketingsolutions.com",
+            target: "_blank",
+            rel: "noopener",
+            className: "text-fog/80 underline decoration-fog/30 underline-offset-4 transition-colors hover:text-bridge hover:decoration-bridge",
+            children: ["828 Marketing Solutions", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+              className: "sr-only",
+              children: " (opens in a new tab)"
+            })]
+          })]
+        })]
+      })
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("div", {
+      className: "h-[4.75rem] sm:hidden",
+      "aria-hidden": "true"
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/InspectionForm.js"
+/*!******************************************!*\
+  !*** ./src/components/InspectionForm.js ***!
+  \******************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ InspectionForm)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var _scripts_analytics__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../scripts/analytics */ "./src/scripts/analytics.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+
+// Tarjeta-formulario del hero del home ("SCHEDULE AN INSPECTION", prompt de 828).
+// Campos con línea inferior y etiquetas en IBM Plex Mono. Envía a pcr/v1/estimate con form=inspection
+// (inc/forms.php): se guarda como Lead y se avisa al equipo.
+
+const labelClass = "pcr-label block font-mono text-xs text-ink-muted";
+const inputClass = "pcr-field mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-ink transition-colors placeholder:text-ink-muted/60 focus:border-accent focus:ring-0 focus:outline-none";
+function InspectionForm({
+  site
+}) {
+  const [status, setStatus] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("idle"); // idle | sending | success | error
+
+  async function onSubmit(e) {
+    e.preventDefault();
+    setStatus("sending");
+    const data = new FormData(e.target);
+    data.append("form", "inspection");
+    try {
+      const res = await fetch(`${site.restUrl}estimate`, {
+        method: "POST",
+        headers: {
+          "X-WP-Nonce": site.nonce
+        },
+        body: data
+      });
+      if (!res.ok) throw new Error(res.statusText);
+      setStatus("success");
+      (0,_scripts_analytics__WEBPACK_IMPORTED_MODULE_1__.track)("generate_lead", {
+        form_name: "inspection",
+        project_type: data.get("projectType")
+      });
+    } catch {
+      setStatus("error");
+    }
+  }
+  if (status === "success") {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      role: "status",
+      className: "py-8",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+        className: "font-display text-xl font-bold uppercase text-ink",
+        children: "Thank you."
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+        className: "mt-3 text-ink-muted",
+        children: "We received your request. Juan\u2019s team will review it and call you to schedule."
+      })]
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("form", {
+    onSubmit: onSubmit,
+    className: "space-y-4",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "hidden",
+      "aria-hidden": "true",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+        htmlFor: "insp-website",
+        children: "Website"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        id: "insp-website",
+        name: "website",
+        type: "text",
+        tabIndex: -1,
+        autoComplete: "off"
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+        htmlFor: "insp-name",
+        className: labelClass,
+        children: "full name"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        id: "insp-name",
+        name: "fullName",
+        type: "text",
+        autoComplete: "name",
+        required: true,
+        className: inputClass
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "grid gap-4 sm:grid-cols-2",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+          htmlFor: "insp-email",
+          className: labelClass,
+          children: "email"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "insp-email",
+          name: "email",
+          type: "email",
+          autoComplete: "email",
+          required: true,
+          className: inputClass
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+          htmlFor: "insp-phone",
+          className: labelClass,
+          children: "phone"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+          id: "insp-phone",
+          name: "phone",
+          type: "tel",
+          autoComplete: "tel",
+          required: true,
+          className: inputClass
+        })]
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+        htmlFor: "insp-address",
+        className: labelClass,
+        children: "property address"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        id: "insp-address",
+        name: "location",
+        type: "text",
+        autoComplete: "street-address",
+        required: true,
+        className: inputClass
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+        htmlFor: "insp-type",
+        className: labelClass,
+        children: "project type"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("select", {
+        id: "insp-type",
+        name: "projectType",
+        className: inputClass,
+        defaultValue: "residential",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("option", {
+          value: "residential",
+          children: "Residential"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("option", {
+          value: "commercial",
+          children: "Commercial"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("option", {
+          value: "not-sure",
+          children: "Not sure"
+        })]
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+        htmlFor: "insp-details",
+        className: labelClass,
+        children: "tell us about your roof"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("textarea", {
+        id: "insp-details",
+        name: "details",
+        rows: "2",
+        required: true,
+        className: inputClass
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+      className: "pcr-consent flex items-start gap-3 pt-1 text-xs text-ink-muted",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+        type: "checkbox",
+        name: "consent",
+        value: "1",
+        required: true,
+        className: "h-6 w-6 shrink-0 accent-accent"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("span", {
+        children: ["I agree to be contacted about my request. ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("a", {
+          href: site.privacyUrl,
+          className: "underline hover:text-accent",
+          children: "Privacy Policy"
+        })]
+      })]
+    }), status === "error" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("p", {
+      role: "alert",
+      className: "pcr-alert border-l-2 border-accent bg-accent-soft px-3 py-2 text-sm font-medium text-accent-hover",
+      children: ["We couldn\u2019t send your request. Please try again or call ", site.contact && site.contact.phone ? site.contact.phone : "us", "."]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("button", {
+      type: "submit",
+      disabled: status === "sending",
+      className: "pcr-submit w-full bg-ink px-6 py-4 font-mono text-sm font-medium uppercase tracking-[0.12em] text-fog transition-colors hover:bg-accent disabled:opacity-60",
+      children: status === "sending" ? "Sending…" : "Request inspection"
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/Navbar.js"
+/*!**********************************!*\
+  !*** ./src/components/Navbar.js ***!
+  \**********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ Navbar)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var _Topbar__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./Topbar */ "./src/components/Topbar.js");
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./utils */ "./src/components/utils.js");
+/* harmony import */ var _Wordmark__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./Wordmark */ "./src/components/Wordmark.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+
+
+
+// Header (CLAUDE_PCR.md §5.0 y mockup 19_MOCKUP_WEB_HERO.png):
+// logo de un renglón con "Formerly J.O. Roofing", navegación en Plex Mono minúsculas, teléfono y "Schedule an inspection".
+// Transparente sobre el hero oscuro; Deep Pacific sólido al hacer scroll (o siempre, si la página no abre con hero oscuro).
+
+function Arrow({
+  className = "h-4 w-4"
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 20 20",
+    fill: "currentColor",
+    className: `${className} shrink-0 transition-transform duration-300 group-hover:translate-x-1`,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("path", {
+      fillRule: "evenodd",
+      d: "M3 10a.75.75 0 0 1 .75-.75h10.64l-3.72-3.72a.75.75 0 1 1 1.06-1.06l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06l3.72-3.72H3.75A.75.75 0 0 1 3 10Z",
+      clipRule: "evenodd"
+    })
+  });
+}
+function PhoneIcon({
+  className = "h-4 w-4"
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 20 20",
+    fill: "currentColor",
+    className: className,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("path", {
+      fillRule: "evenodd",
+      d: "M2 3.5A1.5 1.5 0 0 1 3.5 2h1.15a1.5 1.5 0 0 1 1.46 1.14l.66 2.65a1.5 1.5 0 0 1-.5 1.52l-.88.7a11.03 11.03 0 0 0 6.6 6.6l.7-.88a1.5 1.5 0 0 1 1.52-.5l2.65.66A1.5 1.5 0 0 1 18 15.35v1.15a1.5 1.5 0 0 1-1.5 1.5h-1C8.04 18 2 11.96 2 4.5v-1Z",
+      clipRule: "evenodd"
+    })
+  });
+}
+const tel = phone => `tel:+1${phone.replace(/\D/g, "")}`;
+function Navbar({
+  site
+}) {
+  const nav = site.primaryNav || [];
+  const cta = site.cta;
+  const phone = site.contact && site.contact.phone;
+  const [mobileOpen, setMobileOpen] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  const [openDropdown, setOpenDropdown] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null);
+  const [scrolled, setScrolled] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  const [overHero, setOverHero] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  // Estado del chat (Chatbot.js) para el botón de la barra fija en móvil
+  const [chatOpen, setChatOpen] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    const onState = e => setChatOpen(!!(e.detail && e.detail.open));
+    window.addEventListener("pcr:chat-state", onState);
+    return () => window.removeEventListener("pcr:chat-state", onState);
+  }, []);
+  const navRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const hoverTimer = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(0);
+  // Mega menú: se abre al pasar el cursor (con una pausa corta al salir) y también con clic o teclado.
+  const hoverOpen = label => {
+    clearTimeout(hoverTimer.current);
+    setOpenDropdown(label);
+  };
+  const hoverClose = () => {
+    clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => setOpenDropdown(null), 160);
+  };
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    // ¿La página abre con un bloque oscuro (hero)? Entonces el header puede ir transparente arriba.
+    const first = document.querySelector("#main > :first-child");
+    setOverHero(!!(first && first.classList.contains("is-dark")));
+    function onKey(e) {
+      if (e.key === "Escape") {
+        setOpenDropdown(null);
+        setMobileOpen(false);
+      }
+    }
+    function onClick(e) {
+      if (navRef.current && !navRef.current.contains(e.target)) setOpenDropdown(null);
+    }
+    function onScroll() {
+      setScrolled(window.scrollY > 24);
+    }
+    onScroll();
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("click", onClick);
+    window.addEventListener("scroll", onScroll, {
+      passive: true
+    });
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("click", onClick);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, []);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    // Oculta los botones flotantes (chat, llamada, redes) mientras el menú móvil está abierto.
+    document.documentElement.classList.toggle("pcr-menu-open", mobileOpen);
+  }, [mobileOpen]);
+
+  // Mientras la barra superior está visible (arriba del todo, menú cerrado) sus redes reemplazan a las flotantes:
+  // la barra lateral y el botón de redes en móvil se ocultan (src/index.css, .pcr-topbar-visible) y vuelven al hacer scroll.
+  const topbarVisible = (0,_Topbar__WEBPACK_IMPORTED_MODULE_1__.hasTopbar)(site) && !scrolled && !mobileOpen;
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    document.documentElement.classList.toggle("pcr-topbar-visible", topbarVisible);
+  }, [topbarVisible]);
+
+  // Con el mega menú abierto se oculta la barra lateral de redes (quedaría encima del panel).
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    document.documentElement.classList.toggle("pcr-mega-open", !!openDropdown);
+  }, [openDropdown]);
+  const solid = scrolled || mobileOpen || !overHero || !!openDropdown;
+  const onContactPage = cta && (0,_utils__WEBPACK_IMPORTED_MODULE_2__.isCurrent)(cta.url);
+  const linkBase = "relative px-3 py-2 font-mono text-sm lowercase text-fog/85 transition-colors hover:text-white";
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.Fragment, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(_Topbar__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      site: site,
+      hidden: !topbarVisible
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("header", {
+      className: `is-dark relative text-fog transition-[background-color,box-shadow] duration-300 ${solid ? "bg-ink shadow-[0_1px_0_rgb(255_255_255/0.08)]" : "bg-transparent"}`,
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("nav", {
+        ref: navRef,
+        "aria-label": "Main",
+        className: `mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 transition-[height] duration-300 ${scrolled ? "h-16" : "h-20 md:h-24"}`,
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("a", {
+          href: site.homeUrl,
+          "aria-label": `${site.name} home`,
+          className: "shrink-0",
+          children: site.logoHeader ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.Fragment, {
+            children: [site.logoHeaderMobile && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+              className: "block sm:hidden",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                className: `pcr-mask aspect-[1000/123] text-fog transition-[width] duration-300 ${scrolled ? "w-52" : "w-60"}`,
+                style: {
+                  "--src": `url("${site.logoHeaderMobile}")`
+                },
+                "aria-hidden": "true"
+              })
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+              className: site.logoHeaderMobile ? "hidden sm:block" : "block",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                className: `pcr-mask aspect-[8/1] text-fog transition-[width] duration-300 ${scrolled ? "w-52 md:w-60" : "w-56 md:w-72"}`,
+                style: {
+                  "--src": `url("${site.logoHeader}")`
+                },
+                "aria-hidden": "true"
+              })
+            })]
+          }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(_Wordmark__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            descriptor: site.descriptor,
+            dark: true
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("ul", {
+          className: "hidden items-center gap-1 lg:flex",
+          children: nav.map(item => item.children ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("li", {
+            onMouseEnter: () => hoverOpen(item.label),
+            onMouseLeave: hoverClose,
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("button", {
+              type: "button",
+              "aria-expanded": openDropdown === item.label,
+              "aria-controls": `menu-${item.label}`,
+              onClick: () => setOpenDropdown(openDropdown === item.label ? null : item.label),
+              className: `${linkBase} inline-flex items-center gap-1 ${openDropdown === item.label ? "text-white" : ""}`,
+              children: [item.label, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("svg", {
+                "aria-hidden": "true",
+                viewBox: "0 0 20 20",
+                className: `h-4 w-4 transition-transform duration-300 ${openDropdown === item.label ? "rotate-180" : ""}`,
+                fill: "currentColor",
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("path", {
+                  d: "M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"
+                })
+              })]
+            }), openDropdown === item.label &&
+            /*#__PURE__*/
+            // Panel a todo el ancho bajo el header (referencia: cliconstructions.com): tarjetas con foto, título y una línea,
+            // y una franja inferior con "all services", cobertura y teléfono.
+            (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("div", {
+              id: `menu-${item.label}`,
+              className: "pcr-mega absolute inset-x-0 top-full border-t border-ink/10 bg-fog text-ink shadow-2xl shadow-black/30",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("div", {
+                className: "mx-auto max-w-7xl px-6 pb-6 pt-8",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("ul", {
+                  className: "grid grid-cols-6 gap-4",
+                  children: item.children.map((child, i) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("li", {
+                    className: "pcr-mega-item",
+                    style: {
+                      "--i": i
+                    },
+                    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+                      href: child.url,
+                      "aria-current": (0,_utils__WEBPACK_IMPORTED_MODULE_2__.isCurrent)(child.url) ? "page" : undefined,
+                      className: "group flex h-full flex-col bg-white ring-1 ring-ink/10 transition-[box-shadow,transform] duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/10 hover:ring-ink/20 aria-[current=page]:ring-2 aria-[current=page]:ring-accent",
+                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("span", {
+                        className: "relative block aspect-[4/3] overflow-hidden bg-ink",
+                        children: [child.image && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("img", {
+                          src: child.image,
+                          alt: "",
+                          width: "800",
+                          height: "533",
+                          loading: "lazy",
+                          className: "absolute inset-0 h-full w-full object-cover grayscale-[0.4] transition-[transform,filter] duration-700 ease-out group-hover:scale-[1.05] group-hover:grayscale-0"
+                        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                          className: "absolute left-0 top-0 bg-ink/80 px-2 py-1 font-mono text-xs text-bridge",
+                          children: String(i + 1).padStart(2, "0")
+                        })]
+                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("span", {
+                        className: "flex flex-1 flex-col p-4",
+                        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("span", {
+                          className: "flex items-center justify-between gap-2 text-[0.95rem] font-semibold text-ink transition-colors group-hover:text-accent",
+                          children: [child.label, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(Arrow, {
+                            className: "h-4 w-4 -translate-x-1 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+                          })]
+                        }), child.desc && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                          className: "mt-1.5 text-sm leading-snug text-ink-muted",
+                          children: child.desc
+                        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                          className: "mt-auto block h-px origin-left scale-x-0 bg-accent pt-0 transition-transform duration-500 group-hover:scale-x-100",
+                          "aria-hidden": "true"
+                        })]
+                      })]
+                    })
+                  }, child.label))
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("div", {
+                  className: "mt-6 flex items-center justify-between gap-6 border-t border-ink/15 pt-5 font-mono text-sm",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+                    href: item.url,
+                    className: "group inline-flex items-center gap-3 font-medium text-ink transition-colors hover:text-accent",
+                    children: ["all services", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(Arrow, {})]
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("span", {
+                    className: "text-ink-muted",
+                    children: ["residential and commercial ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                      className: "text-accent",
+                      children: "/"
+                    }), " san francisco bay area"]
+                  }), phone && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+                    href: tel(phone),
+                    className: "inline-flex items-center gap-2 text-ink transition-colors hover:text-accent",
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(PhoneIcon, {
+                      className: "h-4 w-4 text-accent"
+                    }), phone]
+                  })]
+                })]
+              })
+            })]
+          }, item.label) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("li", {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("a", {
+              href: item.url,
+              "aria-current": (0,_utils__WEBPACK_IMPORTED_MODULE_2__.isCurrent)(item.url) ? "page" : undefined,
+              className: `${linkBase} aria-[current=page]:text-white after:absolute after:inset-x-3 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-bridge after:transition-transform after:duration-300 hover:after:scale-x-100 aria-[current=page]:after:scale-x-100`,
+              children: item.label
+            })
+          }, item.label))
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("div", {
+          className: "flex items-center gap-4",
+          children: [phone && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("a", {
+            href: tel(phone),
+            className: "hidden font-mono text-sm text-fog/85 hover:text-white xl:inline",
+            children: phone
+          }), cta && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+            href: cta.url,
+            className: "group hidden items-center gap-2 bg-accent px-5 py-3 font-mono text-sm font-medium text-fog transition-colors duration-300 hover:bg-accent-hover sm:inline-flex",
+            children: [cta.label, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(Arrow, {})]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("button", {
+            type: "button",
+            "aria-expanded": mobileOpen,
+            "aria-controls": "mobile-menu",
+            onClick: () => setMobileOpen(!mobileOpen),
+            className: "relative inline-flex h-11 w-11 items-center justify-center text-fog ring-1 ring-fog/30 hover:bg-white/10 lg:hidden",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+              className: "sr-only",
+              children: mobileOpen ? "Close menu" : "Open menu"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("span", {
+              "aria-hidden": "true",
+              className: "relative block h-3.5 w-5",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                className: `absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 ${mobileOpen ? "top-1.5 rotate-45" : "top-0"}`
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                className: `absolute left-0 top-1.5 block h-0.5 w-5 bg-current transition-opacity duration-300 ${mobileOpen ? "opacity-0" : ""}`
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                className: `absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 ${mobileOpen ? "top-1.5 -rotate-45" : "top-3"}`
+              })]
+            })]
+          })]
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("div", {
+        id: "mobile-menu",
+        hidden: !mobileOpen,
+        className: `fixed inset-x-0 bottom-0 overflow-y-auto ${scrolled ? "top-16" : "top-20 md:top-24"} border-t border-white/10 bg-ink lg:hidden`,
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("ul", {
+          className: "mx-auto max-w-7xl space-y-1 px-6 py-6",
+          children: nav.map((item, i) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("li", {
+            className: "animate-hero-in",
+            style: {
+              "--d": `${i * 50}ms`
+            },
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+              href: item.url,
+              "aria-current": (0,_utils__WEBPACK_IMPORTED_MODULE_2__.isCurrent)(item.url) ? "page" : undefined,
+              className: "flex gap-3 border-b border-white/10 py-4 font-display text-xl font-bold uppercase text-fog aria-[current=page]:text-bridge",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+                className: "font-mono text-sm font-medium text-bridge",
+                children: String(i + 1).padStart(2, "0")
+              }), item.label]
+            }), item.children && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("ul", {
+              className: "grid grid-cols-2 gap-x-4 py-3 pl-8",
+              children: item.children.map(child => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("li", {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("a", {
+                  href: child.url,
+                  "aria-current": (0,_utils__WEBPACK_IMPORTED_MODULE_2__.isCurrent)(child.url) ? "page" : undefined,
+                  className: "block py-2 font-mono text-sm lowercase text-fog/80 hover:text-white aria-[current=page]:text-bridge",
+                  children: child.label
+                })
+              }, child.label))
+            })]
+          }, item.label))
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("div", {
+          className: "mx-auto max-w-7xl space-y-4 px-6 pb-10",
+          children: [cta && !onContactPage && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+            href: cta.url,
+            className: "flex items-center justify-center gap-2 bg-accent px-5 py-4 font-mono text-sm font-medium text-fog transition-colors hover:bg-accent-hover",
+            children: [cta.label, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(Arrow, {})]
+          }), phone && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+            href: tel(phone),
+            className: "flex items-center justify-center gap-3 px-5 py-4 font-mono text-sm text-fog ring-1 ring-inset ring-fog/30",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(PhoneIcon, {}), " ", phone]
+          }), site.descriptor && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("p", {
+            className: "pt-2 text-center font-mono text-xs text-fog/55",
+            children: site.descriptor
+          })]
+        })]
+      })]
+    }), !mobileOpen && (phone || cta && !onContactPage) && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("div", {
+      className: "fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-white/10 bg-ink p-3 sm:hidden",
+      children: [phone && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("a", {
+        href: tel(phone),
+        className: "flex flex-1 items-center justify-center gap-2 px-4 py-3.5 font-mono text-sm font-medium text-fog ring-1 ring-inset ring-fog/30",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(PhoneIcon, {}), " Call"]
+      }), cta && !onContactPage && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("a", {
+        href: cta.url,
+        className: "flex flex-[2] items-center justify-center gap-2 bg-accent px-4 py-3.5 font-mono text-sm font-medium text-fog",
+        children: cta.label
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxs)("button", {
+        type: "button",
+        "aria-expanded": chatOpen,
+        onClick: () => window.dispatchEvent(new CustomEvent("pcr:toggle-chat")),
+        className: "flex w-12 items-center justify-center text-fog ring-1 ring-inset ring-fog/30",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("span", {
+          className: "sr-only",
+          children: chatOpen ? "Close chat" : "Open chat assistant"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("svg", {
+          "aria-hidden": "true",
+          viewBox: "0 0 24 24",
+          fill: "none",
+          stroke: "currentColor",
+          strokeWidth: "1.8",
+          className: "h-5 w-5",
+          children: chatOpen ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("path", {
+            strokeLinecap: "round",
+            d: "M6 6l12 12M18 6 6 18"
+          }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)("path", {
+            strokeLinecap: "round",
+            strokeLinejoin: "round",
+            d: "M8 10h8M8 14h5m-9 6 3-3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13Z"
+          })
+        })]
+      })]
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/ProjectGallery.js"
+/*!******************************************!*\
+  !*** ./src/components/ProjectGallery.js ***!
+  \******************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ProjectGallery)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+// Galería de obra con filtros por categoría y visor ampliado (integra la galería del sitio actual).
+// Los datos llegan como JSON en data-gallery (inc/post-types.php → pcr_gallery_photos()).
+
+const PAGE = 24;
+function ProjectGallery({
+  el
+}) {
+  const data = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(() => {
+    try {
+      return JSON.parse(el.dataset.gallery || "{}");
+    } catch {
+      return {};
+    }
+  }, [el]);
+  const categories = data.categories || [];
+  const photos = data.photos || [];
+  const [filter, setFilter] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all");
+  const [visible, setVisible] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(PAGE);
+  const [open, setOpen] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null); // índice dentro de "filtered"
+  const dialogRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const lastFocus = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const filtered = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(() => filter === "all" ? photos : photos.filter(p => p.cats.includes(filter)), [photos, filter]);
+  const shown = filtered.slice(0, visible);
+  const close = (0,react__WEBPACK_IMPORTED_MODULE_0__.useCallback)(() => {
+    setOpen(null);
+    if (lastFocus.current) lastFocus.current.focus();
+  }, []);
+  const step = (0,react__WEBPACK_IMPORTED_MODULE_0__.useCallback)(dir => setOpen(i => i === null ? i : (i + dir + filtered.length) % filtered.length), [filtered.length]);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (open !== null && !dialog.open) dialog.showModal();
+    if (open === null && dialog.open) dialog.close();
+  }, [open]);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    if (open === null) return;
+    function onKey(e) {
+      if (e.key === "ArrowRight") step(1);
+      if (e.key === "ArrowLeft") step(-1);
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open, step]);
+  if (!photos.length) return null;
+  const tabClass = active => `rounded-sm px-4 py-2 font-mono text-sm font-medium transition-colors ${active ? "bg-ink text-white" : "text-ink ring-1 ring-inset ring-line hover:bg-surface"}`;
+  const current = open !== null ? filtered[open] : null;
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+    children: [categories.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("div", {
+      className: "flex flex-wrap gap-2",
+      role: "group",
+      "aria-label": "Filter photos",
+      children: [{
+        slug: "all",
+        name: "All"
+      }, ...categories].map(cat => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("button", {
+        type: "button",
+        "aria-pressed": filter === cat.slug,
+        onClick: () => {
+          setFilter(cat.slug);
+          setVisible(PAGE);
+        },
+        className: tabClass(filter === cat.slug),
+        children: [cat.name, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+          className: "ml-2 opacity-60",
+          children: cat.slug === "all" ? photos.length : photos.filter(p => p.cats.includes(cat.slug)).length
+        })]
+      }, cat.slug))
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("ul", {
+      className: "mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4",
+      children: shown.map((photo, i) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("li", {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("button", {
+          type: "button",
+          onClick: e => {
+            lastFocus.current = e.currentTarget;
+            setOpen(i);
+          },
+          className: "group relative block aspect-[4/3] w-full overflow-hidden rounded-sm bg-surface",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("img", {
+            src: photo.thumb,
+            alt: photo.alt,
+            loading: "lazy",
+            decoding: "async",
+            className: "h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+            className: "sr-only",
+            children: "Open larger photo"
+          })]
+        })
+      }, photo.id))
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      className: "mt-10 flex flex-wrap items-center gap-4",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("p", {
+        className: "font-mono text-sm text-ink-muted",
+        "aria-live": "polite",
+        children: ["Showing ", shown.length, " of ", filtered.length, " photos"]
+      }), visible < filtered.length && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("button", {
+        type: "button",
+        onClick: () => setVisible(v => v + PAGE),
+        className: "rounded-sm px-6 py-3.5 font-mono text-sm font-medium text-ink ring-1 ring-inset ring-ink/20 transition-colors hover:bg-ink hover:text-white",
+        children: "Load more photos"
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("dialog", {
+      ref: dialogRef,
+      onClose: close,
+      onClick: e => e.target === dialogRef.current && close(),
+      "aria-label": "Project photo",
+      className: "m-auto max-h-none max-w-none bg-transparent p-0 backdrop:bg-ink/90",
+      children: current && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("figure", {
+        className: "relative flex max-h-[92vh] w-[min(92vw,80rem)] flex-col items-center",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("img", {
+          src: current.full,
+          alt: current.alt,
+          className: "max-h-[80vh] w-auto rounded-sm object-contain"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("figcaption", {
+          className: "mt-4 flex w-full items-center justify-between gap-4 font-mono text-sm text-fog",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("span", {
+            children: [open + 1, " / ", filtered.length]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("span", {
+            className: "flex gap-2",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("button", {
+              type: "button",
+              onClick: () => step(-1),
+              className: "rounded-sm px-3 py-2 ring-1 ring-fog/30 hover:bg-fog hover:text-ink",
+              children: "\u2190 Prev"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("button", {
+              type: "button",
+              onClick: () => step(1),
+              className: "rounded-sm px-3 py-2 ring-1 ring-fog/30 hover:bg-fog hover:text-ink",
+              children: "Next \u2192"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("button", {
+              type: "button",
+              onClick: close,
+              className: "rounded-sm bg-fog px-3 py-2 text-ink hover:bg-white",
+              children: "Close"
+            })]
+          })]
+        })]
+      })
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/ReviewForm.js"
+/*!**************************************!*\
+  !*** ./src/components/ReviewForm.js ***!
+  \**************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ReviewForm)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+// Formulario de reseñas (el sitio actual permite que los clientes dejen reseñas).
+// Envía a pcr/v1/review (inc/forms.php): la reseña queda PENDIENTE hasta que el equipo la aprueba.
+
+const inputClass = "mt-1 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-2 text-ink transition-colors placeholder:text-ink-muted/60 focus:border-accent focus:ring-0 focus:outline-none";
+const labelClass = "block font-mono text-xs text-ink-muted";
+function Star({
+  filled
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("svg", {
+    viewBox: "0 0 20 20",
+    fill: "currentColor",
+    className: `h-7 w-7 ${filled ? "text-accent" : "text-ink/20"}`,
+    "aria-hidden": "true",
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("path", {
+      d: "M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.9l-5.3 2.7 1-5.8L1.5 7.7l5.9-.9L10 1.5Z"
+    })
+  });
+}
+function ReviewForm({
+  site
+}) {
+  const [rating, setRating] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(5);
+  const [hover, setHover] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(0);
+  const [status, setStatus] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("idle"); // idle | sending | success | error
+
+  async function onSubmit(e) {
+    e.preventDefault();
+    setStatus("sending");
+    const data = new FormData(e.target);
+    data.set("rating", rating);
+    try {
+      const res = await fetch(`${site.restUrl}review`, {
+        method: "POST",
+        headers: {
+          "X-WP-Nonce": site.nonce
+        },
+        body: data
+      });
+      if (!res.ok) throw new Error(res.statusText);
+      setStatus("success");
+    } catch {
+      setStatus("error");
+    }
+  }
+  if (status === "success") {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      role: "status",
+      className: "py-6",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("p", {
+        className: "font-display text-xl font-bold uppercase text-ink",
+        children: "Thank you for sharing your experience."
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("p", {
+        className: "mt-3 text-ink-muted",
+        children: "Our team reviews every submission before it appears on the site."
+      })]
+    });
+  }
+  const shown = hover || rating;
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("form", {
+    onSubmit: onSubmit,
+    className: "space-y-5",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      className: "hidden",
+      "aria-hidden": "true",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("label", {
+        htmlFor: "review-website",
+        children: "Website"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("input", {
+        id: "review-website",
+        name: "website",
+        type: "text",
+        tabIndex: -1,
+        autoComplete: "off"
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("fieldset", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("legend", {
+        className: labelClass,
+        children: "your rating"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("div", {
+        className: "mt-2 flex gap-1",
+        onMouseLeave: () => setHover(0),
+        children: [1, 2, 3, 4, 5].map(n => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("label", {
+          className: "cursor-pointer",
+          onMouseEnter: () => setHover(n),
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("input", {
+            type: "radio",
+            name: "rating-choice",
+            value: n,
+            checked: rating === n,
+            onChange: () => setRating(n),
+            className: "peer sr-only"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("span", {
+            className: "sr-only",
+            children: [n, " out of 5"]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("span", {
+            className: "block rounded-sm peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)(Star, {
+              filled: n <= shown
+            })
+          })]
+        }, n))
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      className: "grid gap-5 sm:grid-cols-2",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("label", {
+          htmlFor: "review-name",
+          className: labelClass,
+          children: "name"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("input", {
+          id: "review-name",
+          name: "name",
+          type: "text",
+          autoComplete: "name",
+          required: true,
+          className: inputClass
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("label", {
+          htmlFor: "review-location",
+          className: labelClass,
+          children: "city (optional)"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("input", {
+          id: "review-location",
+          name: "location",
+          type: "text",
+          autoComplete: "address-level2",
+          className: inputClass
+        })]
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("label", {
+        htmlFor: "review-type",
+        className: labelClass,
+        children: "project (optional)"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("input", {
+        id: "review-type",
+        name: "projectType",
+        type: "text",
+        placeholder: "e.g. Residential roof replacement",
+        className: inputClass
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("label", {
+        htmlFor: "review-text",
+        className: labelClass,
+        children: "your review"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("textarea", {
+        id: "review-text",
+        name: "review",
+        rows: "4",
+        required: true,
+        minLength: 10,
+        maxLength: 1500,
+        className: inputClass
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("label", {
+      className: "flex items-start gap-3 pt-1 text-xs text-ink-muted",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("input", {
+        type: "checkbox",
+        name: "consent",
+        value: "1",
+        required: true,
+        className: "h-6 w-6 shrink-0 accent-accent"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxs)("span", {
+        children: ["I allow ", site.name, " to publish my review and first name on this website."]
+      })]
+    }), status === "error" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("p", {
+      role: "alert",
+      className: "border-l-2 border-accent bg-accent-soft px-3 py-2 text-sm font-medium text-accent-hover",
+      children: "We couldn\u2019t submit your review. Please try again later."
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_1__.jsx)("button", {
+      type: "submit",
+      disabled: status === "sending",
+      className: "inline-flex w-full items-center justify-center gap-2 bg-ink px-6 py-4 font-mono text-sm font-medium uppercase tracking-[0.12em] text-fog transition-colors hover:bg-accent disabled:opacity-60",
+      children: status === "sending" ? "Submitting…" : "Submit review"
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/SocialDock.js"
+/*!**************************************!*\
+  !*** ./src/components/SocialDock.js ***!
+  \**************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   SocialToggle: () => (/* binding */ SocialToggle),
+/* harmony export */   "default": () => (/* binding */ SocialDock)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "react");
+/* harmony import */ var _Topbar__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./Topbar */ "./src/components/Topbar.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+
+// Ubicación de la oficina en Google Maps (geotag) y las redes elegidas, en dos formatos:
+// - SocialDock (default): barra fija en el borde izquierdo, siempre visible desde md.
+// - SocialToggle: en móvil, botón en la columna flotante (Chatbot.js) que al tocarlo despliega los iconos hacia arriba.
+
+// Solo estas redes en la barra (el footer sigue mostrando todas las de site.social).
+
+const RAIL_NETWORKS = ["facebook", "x", "tiktok"];
+function PinIcon({
+  className
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    className: className,
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("path", {
+      strokeLinejoin: "round",
+      d: "M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("circle", {
+      cx: "12",
+      cy: "9.5",
+      r: "2.5"
+    })]
+  });
+}
+function buildItems(site) {
+  const contact = site && site.contact || {};
+  const social = site && site.social || {};
+  const items = [];
+  if (contact.addressUrl) {
+    items.push({
+      key: "map",
+      url: contact.addressUrl,
+      label: `Find us: ${contact.address || "office location"}`,
+      tip: "find us",
+      icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(PinIcon, {
+        className: "h-5 w-5"
+      }),
+      pin: true
+    });
+  }
+  RAIL_NETWORKS.forEach(key => {
+    const url = social[key];
+    if (!url || url === "#" || !_Topbar__WEBPACK_IMPORTED_MODULE_1__.SOCIAL_ICONS[key]) return;
+    items.push({
+      key,
+      url,
+      label: _Topbar__WEBPACK_IMPORTED_MODULE_1__.SOCIAL_ICONS[key].label,
+      tip: _Topbar__WEBPACK_IMPORTED_MODULE_1__.SOCIAL_ICONS[key].label.toLowerCase(),
+      icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("svg", {
+        "aria-hidden": "true",
+        viewBox: "0 0 24 24",
+        fill: "currentColor",
+        className: "h-4 w-4",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("path", {
+          d: _Topbar__WEBPACK_IMPORTED_MODULE_1__.SOCIAL_ICONS[key].path
+        })
+      })
+    });
+  });
+  return items;
+}
+function SocialDock({
+  site
+}) {
+  const items = buildItems(site);
+  if (!items.length) return null;
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("nav", {
+    "aria-label": "Location and social media",
+    className: "pcr-rail fixed left-0 top-1/2 z-[55] hidden -translate-y-1/2 md:block",
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("ul", {
+      className: "flex flex-col shadow-lg shadow-ink/20",
+      children: items.map((item, i) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("li", {
+        className: "pcr-rail-item",
+        style: {
+          "--i": i
+        },
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("a", {
+          href: item.url,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          className: `group relative flex h-11 w-11 items-center justify-center transition-colors duration-200 ${item.pin ? "bg-bridge text-ink hover:bg-fog" : "border-t border-fog/10 bg-ink text-fog hover:bg-bridge hover:text-ink"}`,
+          children: [item.icon, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("span", {
+            className: "sr-only",
+            children: [item.label, " (opens in a new tab)"]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+            "aria-hidden": "true",
+            className: "pointer-events-none absolute left-full ml-2 -translate-x-1 whitespace-nowrap bg-ink px-3 py-1.5 font-mono text-xs text-fog opacity-0 ring-1 ring-fog/15 transition-all duration-200 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100",
+            children: item.tip
+          })]
+        })
+      }, item.key))
+    })
+  });
+}
+function ShareIcon({
+  className
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    className: className,
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("circle", {
+      cx: "18",
+      cy: "5",
+      r: "2.5"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("circle", {
+      cx: "6",
+      cy: "12",
+      r: "2.5"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("circle", {
+      cx: "18",
+      cy: "19",
+      r: "2.5"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("path", {
+      strokeLinecap: "round",
+      d: "m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"
+    })]
+  });
+}
+function CloseIcon({
+  className
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    className: className,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("path", {
+      strokeLinecap: "round",
+      d: "M6 6l12 12M18 6L6 18"
+    })
+  });
+}
+
+// Móvil (< md): botón que despliega hacia arriba la ubicación y las redes. Se cierra al tocar fuera o con Escape.
+function SocialToggle({
+  site
+}) {
+  const [open, setOpen] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false);
+  const ref = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
+  const items = buildItems(site);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
+    if (!open) return;
+    const onDown = e => {
+      if (ref.current && !ref.current.contains(e.target)) setOpen(false);
+    };
+    const onKey = e => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  if (!items.length) return null;
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+    ref: ref,
+    className: "pcr-social-toggle relative md:hidden",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("ul", {
+      id: "pcr-social-toggle",
+      "aria-label": "Location and social media",
+      className: `absolute bottom-full left-1/2 flex -translate-x-1/2 flex-col-reverse items-center gap-2 pb-3 ${open ? "" : "pointer-events-none"}`,
+      children: items.map((item, i) => /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("li", {
+        className: `transition-all duration-300 ease-out motion-reduce:transition-none ${open ? "translate-y-0 scale-100 opacity-100" : "translate-y-3 scale-75 opacity-0"}`,
+        style: {
+          transitionDelay: open ? `${i * 40}ms` : "0ms"
+        },
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("a", {
+          href: item.url,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          tabIndex: open ? undefined : -1,
+          "aria-hidden": !open,
+          className: `flex h-11 w-11 items-center justify-center shadow-lg shadow-ink/20 ring-1 transition-colors duration-200 ${item.pin ? "bg-bridge text-ink ring-bridge" : "bg-ink text-fog ring-fog/20"}`,
+          children: [item.icon, /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("span", {
+            className: "sr-only",
+            children: [item.label, " (opens in a new tab)"]
+          })]
+        })
+      }, item.key))
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("button", {
+      type: "button",
+      "aria-expanded": open,
+      "aria-controls": "pcr-social-toggle",
+      onClick: () => setOpen(v => !v),
+      className: `flex h-14 w-14 items-center justify-center shadow-lg shadow-ink/20 ring-1 transition-colors duration-300 ${open ? "bg-fog text-ink ring-fog" : "bg-ink text-fog ring-fog/20"}`,
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+        className: "sr-only",
+        children: open ? "Hide location and social links" : "Show location and social links"
+      }), open ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(CloseIcon, {
+        className: "h-6 w-6"
+      }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(ShareIcon, {
+        className: "h-6 w-6"
+      })]
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/Topbar.js"
+/*!**********************************!*\
+  !*** ./src/components/Topbar.js ***!
+  \**********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   SOCIAL_ICONS: () => (/* binding */ SOCIAL_ICONS),
+/* harmony export */   "default": () => (/* binding */ Topbar),
+/* harmony export */   hasTopbar: () => (/* binding */ hasTopbar)
+/* harmony export */ });
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+// Barra superior (pedido de Juan Osorio, revisión del 2026-12-07): teléfono y correo a la izquierda, todas las redes
+// de site.social a la derecha y, al centro, el pin con la calle de la oficina (enlace a Google Maps, pedido de Danny 2026-12-07).
+// Mientras está visible, la barra lateral de redes se oculta (Navbar.js).
+// Íconos de TikTok, Pinterest, Yelp y Houzz: Simple Icons (CC0).
+// Solo muestra los datos configurados en inc/site-config.php; si no hay ninguno, no se renderiza.
+
+const SOCIAL_ICONS = {
+  facebook: {
+    label: "Facebook",
+    path: "M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9Z"
+  },
+  instagram: {
+    label: "Instagram",
+    path: "M12 7.4A4.6 4.6 0 1 0 12 16.6 4.6 4.6 0 0 0 12 7.4Zm0 7.6a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm4.8-8.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2ZM21 8.3c-.1-1.4-.4-2.7-1.4-3.7S17.3 3.1 15.9 3c-1.5-.1-5.9-.1-7.4 0-1.4.1-2.7.4-3.7 1.4S3.1 6.9 3 8.3c-.1 1.5-.1 5.9 0 7.4.1 1.4.4 2.7 1.4 3.7s2.3 1.3 3.7 1.4c1.5.1 5.9.1 7.4 0 1.4-.1 2.7-.4 3.7-1.4s1.3-2.3 1.4-3.7c.1-1.5.1-5.9 0-7.4Zm-1.9 9a3 3 0 0 1-1.7 1.7c-1.2.5-3.9.4-5.2.4s-4 .1-5.2-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-3.9-.4-5.2s-.1-4 .4-5.2a3 3 0 0 1 1.7-1.7c1.2-.5 3.9-.4 5.2-.4s4-.1 5.2.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 3.9.4 5.2s.1 4-.4 5.2Z"
+  },
+  linkedin: {
+    label: "LinkedIn",
+    path: "M7 9H4v11h3V9Zm-1.5-1.4a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM20 13.6c0-3-1.6-4.8-4.1-4.8-1.4 0-2.4.8-2.8 1.5V9h-3v11h3v-6c0-1.4.7-2.4 2-2.4s1.9 1 1.9 2.4v6h3v-6.4Z"
+  },
+  youtube: {
+    label: "YouTube",
+    path: "M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3-5.2 3Z"
+  },
+  x: {
+    label: "X",
+    path: "M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.3 5.7L17.8 3Zm-1 16.2h1.7L7.3 4.7H5.5l11.3 14.5Z"
+  },
+  google: {
+    label: "Google Business Profile",
+    path: "M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3ZM12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Zm-5.6-8a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9l3.3-2.5ZM12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6Z"
+  },
+  tiktok: {
+    label: "TikTok",
+    path: "M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"
+  },
+  pinterest: {
+    label: "Pinterest",
+    path: "M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"
+  },
+  yelp: {
+    label: "Yelp",
+    path: "m7.6885 15.1415-3.6715.8483c-.3769.0871-.755.183-1.1452.155-.2611-.0188-.5122-.0414-.7606-.213a1.179 1.179 0 0 1-.331-.3594c-.3486-.5519-.3656-1.3661-.3697-2.0004a6.2874 6.2874 0 0 1 .3314-2.0642 1.857 1.857 0 0 1 .1073-.2474 2.3426 2.3426 0 0 1 .1255-.2165 2.4572 2.4572 0 0 1 .1563-.1975 1.1736 1.1736 0 0 1 .399-.2831 1.082 1.082 0 0 1 .4592-.0837c.2355.0016.5139.052.91.1734.0555.0191.1237.0382.1856.0572.3277.1013.7048.2404 1.1499.3987.6863.2404 1.3663.487 2.0463.7397l1.2117.4423c.2217.0807.4363.18.6412.297.174.0984.3273.2298.4512.387a1.217 1.217 0 0 1 .192.4309 1.2205 1.2205 0 0 1-.872 1.4522c-.0468.0151-.0852.0239-.1085.0293l-1.105.2553-.0031-.001zM18.8208 7.565a1.8506 1.8506 0 0 0-.2042-.1754 2.4082 2.4082 0 0 0-.2077-.1394 2.3607 2.3607 0 0 0-.2269-.109 1.1705 1.1705 0 0 0-.482-.0796 1.0862 1.0862 0 0 0-.4498.1263c-.2107.1048-.4388.2732-.742.5551-.042.0417-.0947.0886-.142.133-.2502.2351-.5286.5252-.8599.863a114.6363 114.6363 0 0 0-1.5166 1.5629l-.8962.9293a4.1897 4.1897 0 0 0-.4466.5483 1.541 1.541 0 0 0-.2364.5459 1.2199 1.2199 0 0 0 .0107.4518l.0046.02a1.218 1.218 0 0 0 1.4184.923 1.162 1.162 0 0 0 .1105-.0213l4.7781-1.104c.3766-.087.7587-.1667 1.097-.3631.2269-.1316.4428-.262.5909-.5252a1.1793 1.1793 0 0 0 .1405-.4683c.0733-.6512-.2668-1.3908-.5403-1.963a6.2792 6.2792 0 0 0-1.2001-1.7103zM8.9703.0754a8.6724 8.6724 0 0 0-.83.1564c-.2754.066-.548.1383-.8146.2236-.868.2844-2.0884.8063-2.295 1.8065-.1165.5655.1595 1.1439.3737 1.66.2595.6254.614 1.1889.9373 1.7777.8543 1.5545 1.7245 3.0993 2.5922 4.6457.259.4617.5416 1.0464 1.043 1.2856a1.058 1.058 0 0 0 .1013.0383c.2248.0851.4699.1016.7041.0471a4.3015 4.3015 0 0 0 .0418-.0097 1.2136 1.2136 0 0 0 .5658-.3397 1.1033 1.1033 0 0 0 .079-.0822c.3463-.435.3454-1.0833.3764-1.6134.1042-1.771.2139-3.5423.3009-5.3142.0332-.6712.1055-1.3333.0655-2.0096-.0328-.5579-.0368-1.1984-.3891-1.6563-.6218-.8073-1.9476-.741-2.8523-.6158zm2.084 15.9505a1.1053 1.1053 0 0 0-1.2306-.4145 1.1398 1.1398 0 0 0-.1526.0633 1.4806 1.4806 0 0 0-.2171.1354c-.1992.1475-.3668.3392-.5196.5315-.0386.049-.074.1143-.12.1562l-.7686 1.0573a113.9168 113.9168 0 0 0-1.2913 1.789c-.278.3895-.5184.7184-.7083 1.0094-.036.0547-.0734.116-.1075.1647-.2277.3522-.3566.6092-.4228.8381a1.0945 1.0945 0 0 0-.046.4721c.0211.1655.0768.3246.1635.467.046.0715.0957.1406.1487.207a2.334 2.334 0 0 0 .1754.1825 1.843 1.843 0 0 0 .2108.1732c.5304.369 1.1112.6342 1.722.8391a6.0958 6.0958 0 0 0 1.5716.3004c.091.0046.1821.0025.2728-.006a2.3878 2.3878 0 0 0 .2506-.0351 2.3862 2.3862 0 0 0 .2447-.071 1.1927 1.1927 0 0 0 .4175-.2658c.1127-.113.1994-.249.2541-.3989.0889-.2214.1473-.5026.1857-.92.0034-.0593.0118-.1305.0177-.1958.0304-.3463.0443-.7531.0666-1.2315.0375-.7357.067-1.4681.0903-2.2026 0 0 .0495-1.3053.0494-1.306.0113-.3008.002-.6342-.0814-.9336a1.396 1.396 0 0 0-.1756-.4054zm8.6754 2.0439c-.1605-.176-.3878-.3514-.7462-.5682-.0518-.0288-.1124-.0674-.1684-.1009-.2985-.1795-.658-.3684-1.078-.5965a120.7615 120.7615 0 0 0-1.9427-1.042l-1.1515-.6107c-.0597-.0175-.1203-.0607-.1766-.0878-.2212-.1058-.4558-.2045-.6992-.2498a1.4915 1.4915 0 0 0-.2545-.0265 1.1527 1.1527 0 0 0-.1648.01 1.1077 1.1077 0 0 0-.9227.9133 1.4186 1.4186 0 0 0 .0159.439c.0563.3065.1932.6096.3346.875l.615 1.1526c.3422.65.6884 1.2963 1.0435 1.9406.229.4202.4196.7799.5982 1.078.0338.056.0721.1163.1011.1682.2173.3584.392.584.569.7458.1146.1107.252.195.4026.247.1583.0525.326.071.4919.0546a2.368 2.368 0 0 0 .251-.0435c.0817-.022.1622-.048.241-.0784a1.863 1.863 0 0 0 .2475-.1143 6.1018 6.1018 0 0 0 1.2818-.9597c.4596-.4522.8659-.9454 1.182-1.51.044-.08.0819-.163.1138-.2483a2.49 2.49 0 0 0 .0773-.2411c.0186-.083.033-.1669.0429-.2513a1.188 1.188 0 0 0-.0565-.491 1.0933 1.0933 0 0 0-.248-.4041zm2.86 3.742a.8523.8523 0 0 1-.111.4236c-.074.132-.178.2377-.3115.3172a.8428.8428 0 0 1-.4385.119.847.847 0 0 1-.4373-.1179.8526.8526 0 0 1-.3125-.3171.8548.8548 0 0 1-.111-.4248c0-.1526.038-.2958.1143-.4294a.8405.8405 0 0 1 .315-.3159.849.849 0 0 1 .4315-.1156.8514.8514 0 0 1 .4294.1144.84.84 0 0 1 .316.3148.8494.8494 0 0 1 .1156.4317zm-.1202 0c0-.1328-.0332-.256-.0996-.3698s-.1564-.2038-.2702-.2702a.7125.7125 0 0 0-.371-.1007.7204.7204 0 0 0-.3698.0996.7487.7487 0 0 0-.2713.2702.7181.7181 0 0 0-.0996.3709c0 .132.0332.2557.0996.371a.7355.7355 0 0 0 .2713.2713.7354.7354 0 0 0 .3698.0985.7205.7205 0 0 0 .3698-.0996.7423.7423 0 0 0 .2702-.2691.7186.7186 0 0 0 .1008-.3721zm-.577.0584.2724.4522h-.1922l-.237-.4052h-.1546v.4052h-.1695v-1.02h.2988c.1268 0 .2195.0247.2783.0744.0595.0496.0892.1252.0892.2267a.2785.2785 0 0 1-.0492.1625c-.032.0466-.0775.0813-.1362.1042zm-.0412-.1408a.1532.1532 0 0 0 .056-.1214c0-.0573-.0164-.0981-.0491-.1225-.0329-.0251-.0847-.0377-.1557-.0377h-.1214v.3285h.1237c.061 0 .1098-.0157.1465-.047z"
+  },
+  houzz: {
+    label: "Houzz",
+    path: "M1.27 0V24H9.32V16.44H14.68V24H22.73V10.37L6.61 5.75V0H1.27Z"
+  }
+};
+function Icon({
+  d,
+  className = "h-4 w-4"
+}) {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    className: `${className} shrink-0 text-bridge`,
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("path", {
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      d: d
+    })
+  });
+}
+const PHONE = "M3 5.5A2.5 2.5 0 0 1 5.5 3h1.2c.6 0 1.1.4 1.3 1l1 3.2c.2.6 0 1.2-.5 1.5l-1.4 1a12 12 0 0 0 6.2 6.2l1-1.4c.4-.5 1-.7 1.5-.5l3.2 1c.6.2 1 .7 1 1.3v1.2a2.5 2.5 0 0 1-2.5 2.5h-1C9.5 21 3 14.5 3 6.5v-1Z";
+const MAIL = "M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6 9-6";
+const PIN = "M12 21s7-6 7-11.5a7 7 0 1 0-14 0C5 15 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z";
+
+function hasTopbar(site) {
+  const c = site.contact || {};
+  return Boolean(c.phone || c.email);
+}
+function Topbar({
+  site,
+  hidden
+}) {
+  const contact = site.contact || {};
+  const social = Object.entries(site.social || {}).filter(([key, url]) => url && SOCIAL_ICONS[key]);
+  if (!hasTopbar(site)) return null;
+
+  // Solo la calle (lo que va antes de la primera coma de la dirección)
+  const street = (contact.address || "").split(",")[0].trim();
+  const linkClass = "inline-flex min-h-6 min-w-6 items-center justify-center gap-2 text-fog/80 transition-colors hover:text-white";
+  return (
+    /*#__PURE__*/
+    // Se colapsa al hacer scroll para no ocupar espacio en la barra fija
+    (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", {
+      className: `grid border-b border-fog/10 bg-ink font-mono text-xs text-fog transition-[grid-template-rows] duration-300 ${hidden ? "grid-rows-[0fr]" : "grid-rows-[1fr]"}`,
+      "aria-hidden": hidden || undefined,
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", {
+        className: "overflow-hidden",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+          className: "mx-auto grid h-10 max-w-7xl grid-cols-[1fr_auto_1fr] items-center gap-4 px-6 md:gap-6",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+            className: "flex items-center gap-5",
+            children: [contact.phone && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("a", {
+              href: `tel:+1${contact.phone.replace(/\D/g, "")}`,
+              className: linkClass,
+              tabIndex: hidden ? -1 : undefined,
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Icon, {
+                d: PHONE
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+                className: "whitespace-nowrap font-medium",
+                children: contact.phone
+              })]
+            }), contact.email && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("a", {
+              href: `mailto:${contact.email}`,
+              className: linkClass,
+              tabIndex: hidden ? -1 : undefined,
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Icon, {
+                d: MAIL
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+                className: "sr-only sm:not-sr-only",
+                children: contact.email
+              })]
+            })]
+          }), contact.addressUrl ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("a", {
+            href: contact.addressUrl,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            className: `${linkClass} justify-self-center`,
+            tabIndex: hidden ? -1 : undefined,
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Icon, {
+              d: PIN
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+              className: "sr-only whitespace-nowrap md:not-sr-only",
+              children: street || "find us"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", {
+              className: "sr-only",
+              children: [contact.address ? `, ${contact.address}` : "", ", Google Maps (opens in a new tab)"]
+            })]
+          }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+            "aria-hidden": "true"
+          }), social.length > 0 ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("ul", {
+            className: "flex items-center justify-end gap-1",
+            "aria-label": "Social media",
+            children: social.map(([key, url], i) =>
+            /*#__PURE__*/
+            // En móvil solo caben los primeros perfiles junto al teléfono
+            (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("li", {
+              className: i >= 4 ? "hidden sm:block" : undefined,
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("a", {
+                href: url
+                // Enlace demo ('#'): no abre pestaña ni salta al inicio de la página
+                ,
+                ...(url === "#" ? {
+                  onClick: e => e.preventDefault()
+                } : {
+                  target: "_blank",
+                  rel: "noopener noreferrer"
+                }),
+                tabIndex: hidden ? -1 : undefined,
+                className: "flex h-7 w-7 items-center justify-center text-fog/70 transition-colors hover:bg-bridge hover:text-ink",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", {
+                  className: "sr-only",
+                  children: [SOCIAL_ICONS[key].label, url === "#" ? "" : " (opens in a new tab)"]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("svg", {
+                  "aria-hidden": "true",
+                  viewBox: "0 0 24 24",
+                  fill: "currentColor",
+                  className: "h-4 w-4",
+                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("path", {
+                    d: SOCIAL_ICONS[key].path
+                  })
+                })]
+              })
+            }, key))
+          }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+            "aria-hidden": "true"
+          })]
+        })
+      })
+    })
+  );
+}
+
+/***/ },
+
+/***/ "./src/components/Wordmark.js"
+/*!************************************!*\
+  !*** ./src/components/Wordmark.js ***!
+  \************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ Wordmark)
+/* harmony export */ });
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+// Logotipo tipográfico según la propuesta de marca de 828 (p. 29-33).
+// ⚠ Recreación con las fuentes de la marca hasta recibir los vectores finales aprobados (p. 58):
+//   cuando lleguen, sustituir este componente por el SVG oficial.
+//
+// - "inline": versión de un renglón, para la cabecera web (p. 32). ROOFING va alineado a la derecha bajo la línea.
+// - "stacked": versión principal de tres renglones (p. 30), para el footer.
+// La línea con muescas (.pcr-line en src/index.css) mide lo mismo que el texto y sus muescas se repiten, no se estiran.
+
+function Wordmark({
+  variant = "inline",
+  dark = false,
+  descriptor = ""
+}) {
+  const color = dark ? "text-fog" : "text-ink";
+  if (variant === "stacked") {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", {
+      className: `inline-flex flex-col font-display text-[1.6rem] font-bold uppercase leading-none ${color}`,
+      "aria-hidden": "true",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        children: "Pacific"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        className: "pcr-line mt-[0.14em] mb-[0.18em]"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        children: "Coastline"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        className: "pcr-line mt-[0.14em]"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        className: "mt-[0.45em] font-mono text-[0.42em] font-medium tracking-[0.55em]",
+        children: "Roofing"
+      })]
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", {
+    className: `inline-flex flex-col font-display text-[1.05rem] font-bold uppercase leading-none md:text-[1.2rem] ${color}`,
+    "aria-hidden": "true",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+      className: "whitespace-nowrap",
+      children: "Pacific Coastline"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+      className: "pcr-line mt-[0.16em]"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", {
+      className: "mt-[0.4em] flex items-baseline justify-between gap-4 font-mono text-[0.45em] font-medium normal-case",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        className: "tracking-[0.04em]",
+        children: descriptor
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {
+        className: "-mr-[0.5em] uppercase tracking-[0.5em]",
+        children: "Roofing"
+      })]
+    })]
+  });
+}
+
+/***/ },
+
+/***/ "./src/components/chatbot/intents.js"
+/*!*******************************************!*\
+  !*** ./src/components/chatbot/intents.js ***!
+  \*******************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   FALLBACK: () => (/* binding */ FALLBACK),
+/* harmony export */   MAIN_OPTIONS: () => (/* binding */ MAIN_OPTIONS),
+/* harmony export */   OPTION_LABELS: () => (/* binding */ OPTION_LABELS),
+/* harmony export */   buildIntents: () => (/* binding */ buildIntents),
+/* harmony export */   matchIntent: () => (/* binding */ matchIntent)
+/* harmony export */ });
+// Base de conocimiento del asistente.
+// Regla del brief: solo copy aprobado. No precios, plazos, garantías, 24/7 ni cifras.
+// Cada intent: id, keywords (para texto libre), text (respuesta), links, options (siguientes botones).
+
+const MAIN_OPTIONS = ["commercial", "residential", "services", "systems", "faq", "contact", "estimate"];
+const OPTION_LABELS = {
+  commercial: "Commercial roofing",
+  residential: "Residential roofing",
+  services: "Roofing services",
+  systems: "Roofing materials",
+  faq: "Common questions",
+  estimate: "Schedule an inspection",
+  areas: "Service areas",
+  process: "Our process",
+  "faq-both": "Commercial and residential?",
+  "faq-estimate": "How do I request an estimate?",
+  "faq-repair-replace": "Repair or replacement?",
+  "faq-materials": "Will you explain the materials?",
+  "faq-permits": "Who handles permits?",
+  "tpo-flat": "Is TPO the same as flat roofing?",
+  contact: "Talk to our team",
+  hours: "Office hours",
+  license: "Are you licensed?",
+  menu: "Main menu"
+};
+function buildIntents(site) {
+  const url = (slug, query = "") => `${(site.homeUrl || "/").replace(/\/$/, "")}/${slug}/${query}`;
+  const contact = site.contact || {};
+  const phone = contact.phone;
+  // Enlaces de contacto directo: llamadas y WhatsApp (el sitio actual ofrece ambos)
+  const phones = contact.phones && contact.phones.length ? contact.phones : phone ? [{
+    label: "",
+    number: phone
+  }] : [];
+  const callLinks = phones.map(p => ({
+    label: `Call ${p.number}${p.label ? ` (${p.label.toLowerCase()})` : ""}`,
+    url: `tel:+1${p.number.replace(/\D/g, "")}`
+  }));
+  const whatsappLink = contact.whatsapp ? [{
+    label: "Message us on WhatsApp",
+    url: `https://wa.me/${contact.whatsapp}`,
+    external: true
+  }] : [];
+  return [{
+    id: "greeting",
+    keywords: ["hi", "hello", "hey", "hola", "good morning", "good afternoon"],
+    text: "Hi. I can help you find the right information about our commercial and residential roofing services. What can I help you with?",
+    options: MAIN_OPTIONS
+  }, {
+    id: "commercial",
+    keywords: ["commercial", "business", "building", "multifamily", "property manager", "developer", "contractor", "warehouse", "office", "apartment"],
+    text: "Commercial roofing requires a clear understanding of the building, the roof system, and the people responsible for the property. We help clients evaluate their roofing needs and plan the work with clear expectations.",
+    links: [{
+      label: "Commercial Roofing",
+      url: url("commercial-roofing")
+    }, {
+      label: "Discuss Your Commercial Project",
+      url: url("contact", "?type=commercial"),
+      primary: true
+    }],
+    options: ["systems", "process", "menu"]
+  }, {
+    id: "residential",
+    keywords: ["residential", "home", "house", "homeowner", "my home", "my house"],
+    text: "Your home deserves informed decisions and careful work. We help homeowners understand roofing options, the proposed scope, and what to expect throughout the project.",
+    links: [{
+      label: "Residential Roofing",
+      url: url("residential-roofing")
+    }, {
+      label: "Schedule an inspection",
+      url: url("contact", "?type=residential"),
+      primary: true
+    }],
+    options: ["systems", "process", "menu"]
+  }, {
+    id: "services",
+    keywords: ["service", "services", "what do you do", "what services"],
+    text: "Different roofing needs call for different solutions. Here are our services:",
+    links: [{
+      label: "Roof Installation",
+      url: url("roof-installation")
+    }, {
+      label: "Roof Replacement",
+      url: url("roof-replacement")
+    }, {
+      label: "Roof Repair",
+      url: url("roof-repair")
+    }, {
+      label: "Roof Maintenance",
+      url: url("roof-maintenance")
+    }, {
+      label: "Gutter Services",
+      url: url("gutters")
+    }],
+    options: ["estimate", "menu"]
+  }, {
+    id: "systems",
+    keywords: ["material", "materials", "system", "systems", "shingle", "shingles", "metal", "tile", "tpo", "membrane", "flat", "low-slope", "low slope"],
+    text: "The right roofing system depends on more than appearance. Roof configuration, building requirements, existing conditions and project goals all influence material selection.",
+    links: [{
+      label: "Asphalt Shingles",
+      url: url("asphalt-shingle-roofing")
+    }, {
+      label: "Metal Roofing",
+      url: url("metal-roofing")
+    }, {
+      label: "Tile Roofing",
+      url: url("tile-roofing")
+    }, {
+      label: "TPO Roofing",
+      url: url("tpo-roofing")
+    }, {
+      label: "Flat Roofing",
+      url: url("flat-roofing")
+    }],
+    options: ["tpo-flat", "estimate", "menu"]
+  }, {
+    id: "tpo-flat",
+    keywords: ["tpo vs flat", "tpo the same as flat", "same as flat roofing", "difference between tpo", "tpo and flat"],
+    text: "No. TPO is a type of membrane; flat roofing describes a roof configuration.",
+    links: [{
+      label: "TPO Roofing",
+      url: url("tpo-roofing")
+    }, {
+      label: "Flat Roofing",
+      url: url("flat-roofing")
+    }],
+    options: ["systems", "menu"]
+  }, {
+    id: "repair",
+    keywords: ["leak", "leaking", "repair", "damage", "damaged", "broken", "fix", "water"],
+    text: "A visible roof concern may have more than one cause. Not every leak can be fixed with a small repair. The source and extent of the problem need to be evaluated before defining a repair.",
+    links: [{
+      label: "Roof Repair",
+      url: url("roof-repair")
+    }, {
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["faq-repair-replace", "menu"]
+  }, {
+    id: "faq-repair-replace",
+    keywords: ["replace", "replacement", "new roof", "reroof", "repair or replace", "entire roof"],
+    text: "The roof condition and extent of the issue help determine which options should be considered. An assessment helps establish whether replacement should be considered.",
+    links: [{
+      label: "Roof Replacement",
+      url: url("roof-replacement")
+    }, {
+      label: "Roof Repair",
+      url: url("roof-repair")
+    }],
+    options: ["estimate", "menu"]
+  }, {
+    id: "maintenance",
+    keywords: ["maintenance", "maintain", "inspection", "inspect", "how often"],
+    text: "Maintenance needs vary by roof system, condition and exposure. We discuss a suitable approach according to the system and property.",
+    links: [{
+      label: "Roof Maintenance",
+      url: url("roof-maintenance")
+    }],
+    options: ["estimate", "menu"]
+  }, {
+    id: "gutters",
+    keywords: ["gutter", "gutters", "drainage", "downspout"],
+    text: "Gutters help direct water away from the roof and surrounding areas. Tell us about your gutter concerns when requesting an estimate so we can discuss the relevant scope.",
+    links: [{
+      label: "Gutter Services",
+      url: url("gutters")
+    }],
+    options: ["estimate", "menu"]
+  }, {
+    id: "areas",
+    keywords: ["area", "areas", "location", "where", "city", "zip", "bay area", "serve", "near me", "san francisco", "san jose", "oakland", "marin", "sonoma", "napa"],
+    text: "We work with residential and commercial clients across the Bay Area. Share your city or ZIP code when requesting an estimate so we can confirm availability for your property.",
+    links: [{
+      label: "Service Areas",
+      url: url("service-areas")
+    }, {
+      label: "Check Project Availability",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["menu"]
+  }, {
+    id: "process",
+    keywords: ["process", "steps", "what to expect", "how does it work", "timeline", "schedule", "cleanup", "clean up"],
+    text: "Our process: 1) Listen & Assess, 2) Explain the Options, 3) Coordinate the Work, 4) Protect & Execute, 5) Complete & Clean Up. We believe you should understand what is happening on your property and what comes next.",
+    links: [{
+      label: "Our Process",
+      url: url("our-process")
+    }],
+    options: ["estimate", "menu"]
+  }, {
+    id: "faq",
+    keywords: ["question", "questions", "faq", "faqs"],
+    text: "Here are some common questions. Pick one:",
+    options: ["faq-both", "faq-estimate", "faq-repair-replace", "faq-materials", "faq-permits", "menu"]
+  }, {
+    id: "faq-both",
+    keywords: ["both", "commercial and residential"],
+    text: "Yes. We discuss roofing needs for both property types. Contact us with the details of your project.",
+    options: ["commercial", "residential", "faq"]
+  }, {
+    id: "faq-materials",
+    keywords: ["explain", "choose material", "which material", "know which material"],
+    text: "Yes. Our approach includes discussing material options and the proposed scope so you understand the work. You don’t need to know which material you want. Start by telling us about your property and roofing concerns.",
+    options: ["systems", "faq"]
+  }, {
+    id: "faq-permits",
+    keywords: ["permit", "permits", "city approval"],
+    text: "Applicable permit requirements and responsibilities are discussed as part of project coordination.",
+    options: ["process", "faq"]
+  }, {
+    id: "faq-estimate",
+    keywords: ["estimate", "quote", "bid", "proposal"],
+    text: "Share your contact information, property location and roofing concerns through our inspection form. Our team will review your request and discuss the next steps with you.",
+    links: [{
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["menu"]
+  }, {
+    // Precios: el brief prohíbe publicar precios o rangos.
+    id: "price",
+    keywords: ["price", "prices", "cost", "costs", "how much", "expensive", "cheap", "budget", "pricing", "financing"],
+    text: "Every roof is different: cost depends on the roof condition, the materials and the scope of work, so we don’t provide prices online. Share your project details and our team will review your request.",
+    links: [{
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["process", "menu"]
+  }, {
+    // Garantías y urgencias: no prometer nada no documentado.
+    id: "warranty",
+    keywords: ["warranty", "warranties", "guarantee", "guaranteed", "certified", "certification"],
+    text: "Those details depend on the project and should come directly from our team. Ask about them when you request an estimate and we’ll discuss them with you.",
+    links: [{
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["menu"]
+  }, {
+    id: "urgent",
+    keywords: ["emergency", "urgent", "asap", "today", "right now", "24/7", "storm"],
+    text: phone ? `Please describe the issue in our estimate form so our team can review it, or call us at ${phone}.` : "Please describe the issue in our estimate form so our team can review it and follow up with you.",
+    links: [...callLinks.slice(0, 1), {
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["faq-repair-replace", "menu"]
+  }, {
+    id: "contact",
+    keywords: ["contact", "talk", "human", "person", "call", "phone", "email", "someone", "agent", "representative", "whatsapp", "text", "message"],
+    text: phones.length ? `You can call our team${contact.hours ? ` (${contact.hours})` : ""}, message us${contact.email ? ` or email ${contact.email}` : ""}, or send your project details through the estimate form.` : "You can reach our team through the inspection form. We’ll review your request and follow up using the contact details you provide.",
+    links: [...callLinks, ...whatsappLink, {
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["hours", "menu"]
+  }, {
+    id: "hours",
+    keywords: ["hours", "open", "opening", "office hours", "business hours", "when are you open", "saturday", "sunday", "weekend", "closed"],
+    text: contact.hours ? `Our office hours are ${contact.hours}. You can send your project details through the estimate form at any time and our team will follow up.` : "You can send your project details through the estimate form at any time and our team will follow up.",
+    links: [...callLinks.slice(0, 1), {
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["contact", "menu"]
+  }, {
+    // Solo el número de licencia publicado; seguros y garantías se confirman con el equipo (brief).
+    id: "license",
+    keywords: ["license", "licensed", "licence", "cslb", "bonded", "insured", "insurance"],
+    text: contact.license ? `Yes. Our license: ${contact.license}. Insurance details depend on the project and should come directly from our team — ask about them when you request an estimate.` : "License and insurance details should come directly from our team. Ask about them when you request an estimate.",
+    links: [{
+      label: "Schedule an Inspection",
+      url: url("contact"),
+      primary: true
+    }],
+    options: ["contact", "menu"]
+  }, {
+    id: "estimate",
+    keywords: [],
+    text: "Tell us about your property and roofing needs in our estimate form. Is this a residential or commercial project?",
+    links: [{
+      label: "Residential Project",
+      url: url("contact", "?type=residential"),
+      primary: true
+    }, {
+      label: "Commercial Project",
+      url: url("contact", "?type=commercial"),
+      primary: true
+    }],
+    options: ["menu"]
+  }, {
+    id: "about",
+    keywords: ["about", "who are you", "company", "story", "owner", "founder", "experience"],
+    text: "Pacific Coastline Roofing is built on experience and defined by integrity. Our story began with years of roofing work and a business that grew one project and one relationship at a time.",
+    links: [{
+      label: "About PCR",
+      url: url("about")
+    }],
+    options: ["process", "menu"]
+  }, {
+    id: "thanks",
+    keywords: ["thanks", "thank you", "great", "perfect", "ok", "okay", "bye"],
+    text: "You’re welcome. If you have another question, I’m here.",
+    options: MAIN_OPTIONS
+  }];
+}
+
+// Respuesta cuando no se entiende el texto
+const FALLBACK = {
+  id: "fallback",
+  text: "I’m not sure I understood. I can help with our services, roofing materials, common questions, or requesting an estimate. For anything specific to your project, our team can help through the estimate form.",
+  options: MAIN_OPTIONS
+};
+
+// Elige el intent con más coincidencias de palabras clave
+function matchIntent(input, intents) {
+  const text = ` ${input.toLowerCase().replace(/[^\w\s/'-]/g, " ").replace(/\s+/g, " ")} `;
+  let best = null;
+  let bestScore = 0;
+  intents.forEach(intent => {
+    const score = intent.keywords.reduce((sum, kw) => {
+      if (!text.includes(` ${kw} `) && !(kw.includes(" ") && text.includes(kw))) return sum;
+      return sum + kw.split(" ").length; // las frases pesan más que palabras sueltas
+    }, 0);
+    if (score > bestScore) {
+      best = intent;
+      bestScore = score;
+    }
+  });
+  return best || FALLBACK;
+}
+
+/***/ },
+
+/***/ "./src/components/utils.js"
+/*!*********************************!*\
+  !*** ./src/components/utils.js ***!
+  \*********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   isCurrent: () => (/* binding */ isCurrent),
+/* harmony export */   pathOf: () => (/* binding */ pathOf)
+/* harmony export */ });
+// Normaliza una URL a su pathname para comparar con la página actual.
+function pathOf(url) {
+  try {
+    return new URL(url, window.location.origin).pathname.replace(/\/+$/, "") || "/";
+  } catch {
+    return url;
+  }
+}
+function isCurrent(url) {
+  return pathOf(url) === pathOf(window.location.href);
+}
+
+/***/ },
+
+/***/ "./src/scripts/analytics.js"
+/*!**********************************!*\
+  !*** ./src/scripts/analytics.js ***!
+  \**********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initAnalytics),
+/* harmony export */   track: () => (/* binding */ track)
+/* harmony export */ });
+/* harmony import */ var _consent__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./consent */ "./src/scripts/consent.js");
+// Eventos de GA4 (prompt de 828, "SEO y técnico"; auditoría de Eunice 2026-12-07, punto 4):
+// - generate_lead: solo cuando un formulario se envía con éxito (ContactForm / InspectionForm).
+// - click_to_call: cualquier enlace tel: del sitio.
+// - click_whatsapp: cualquier enlace a WhatsApp (wa.me / whatsapp.com), incluido el del chatbot.
+// Funciona con gtag.js o con Google Tag Manager (dataLayer, inc/analytics.php). Si no hay ninguno instalado, no hace nada.
+
+
+function track(name, params = {}) {
+  if (!(0,_consent__WEBPACK_IMPORTED_MODULE_0__.getConsent)().analytics) return; // Cookie settings (src/scripts/consent.js)
+  if (typeof window.gtag === "function") {
+    window.gtag("event", name, params);
+  } else if (Array.isArray(window.dataLayer)) {
+    window.dataLayer.push({
+      event: name,
+      ...params
+    });
+  }
+}
+
+// Zona de la página donde está el enlace (header, footer, main, aside)
+function where(el) {
+  const zone = el.closest("header, footer, main, aside");
+  return zone ? zone.tagName.toLowerCase() : "page";
+}
+function initAnalytics() {
+  document.addEventListener("click", e => {
+    if (!e.target.closest) return;
+    const tel = e.target.closest('a[href^="tel:"]');
+    if (tel) {
+      track("click_to_call", {
+        phone_number: tel.getAttribute("href").slice(4),
+        link_location: where(tel)
+      });
+      return;
+    }
+    const wa = e.target.closest('a[href*="wa.me/"], a[href*="whatsapp.com"]');
+    if (wa) track("click_whatsapp", {
+      link_location: where(wa)
+    });
+  });
+}
+
+/***/ },
+
+/***/ "./src/scripts/consent.js"
+/*!********************************!*\
+  !*** ./src/scripts/consent.js ***!
+  \********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initConsent),
+/* harmony export */   getConsent: () => (/* binding */ getConsent)
+/* harmony export */ });
+/*
+  Cookie settings (template-parts/cookie-settings.php) y contenido de terceros (pcr_consent_embed en inc/helpers.php).
+  - Preferencias en localStorage "pcr-consent": { embeds, analytics, t }. Sin datos personales.
+  - Por defecto lo opcional está permitido (modelo opt-out de California). Si el navegador envía
+    Global Privacy Control, analytics arranca apagado.
+  - Los mapas y el widget de reseñas viven en un <template> inerte hasta que "embeds" está permitido.
+    Si se apagan, se muestra un aviso con "Load once" (solo esa vez) y el enlace al panel.
+  - Apagar algo que ya cargó recarga la página para quitarlo de verdad.
+*/
+const KEY = "pcr-consent";
+function defaults() {
+  return {
+    embeds: true,
+    analytics: !navigator.globalPrivacyControl
+  };
+}
+function getConsent() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved && typeof saved === "object") return {
+      ...defaults(),
+      ...saved
+    };
+  } catch (e) {/* storage bloqueado o JSON roto */}
+  return defaults();
+}
+function saveConsent(c) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify({
+      embeds: !!c.embeds,
+      analytics: !!c.analytics,
+      t: Date.now()
+    }));
+  } catch (e) {/* modo privado */}
+}
+
+// Mete el contenido del <template> en la página (los <script> clonados sí se ejecutan)
+function activate(box) {
+  const tpl = box.querySelector(":scope > template");
+  if (!tpl) return;
+  box.querySelector(":scope > .pcr-consent-ph")?.setAttribute("hidden", "");
+  box.append(document.importNode(tpl.content, true));
+  tpl.remove();
+  box.dataset.consentActive = "1";
+}
+function applyEmbeds(consent) {
+  document.querySelectorAll("[data-consent-embed]").forEach(box => {
+    if (box.dataset.consentActive) return;
+    if (consent.embeds) activate(box);else box.querySelector(":scope > .pcr-consent-ph")?.removeAttribute("hidden");
+  });
+}
+function applyAnalytics(consent) {
+  // Google Consent Mode, si hay gtag instalado
+  if (typeof window.gtag === "function") {
+    window.gtag("consent", "update", {
+      analytics_storage: consent.analytics ? "granted" : "denied"
+    });
+  }
+}
+function initConsent() {
+  let consent = getConsent();
+  applyEmbeds(consent);
+  applyAnalytics(consent);
+  const dlg = document.getElementById("pcr-cookie-settings");
+
+  // "Load once": solo ese bloque, sin cambiar la preferencia guardada
+  document.addEventListener("click", e => {
+    const btn = e.target.closest && e.target.closest("[data-consent-load]");
+    if (btn) activate(btn.closest("[data-consent-embed]"));
+  });
+  if (!dlg || typeof dlg.showModal !== "function") return;
+  const form = dlg.querySelector("[data-consent-form]");
+  const status = dlg.querySelector("[data-consent-status]");
+  const field = name => form.elements.namedItem(name);
+  let opener = null;
+  const sync = () => {
+    ;
+    ["embeds", "analytics"].forEach(k => {
+      if (field(k)) field(k).checked = !!consent[k];
+    });
+    if (status) status.textContent = "";
+  };
+  const close = () => {
+    if (!dlg.open || dlg.classList.contains("is-closing")) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    dlg.classList.add("is-closing");
+    setTimeout(() => {
+      dlg.close();
+      dlg.classList.remove("is-closing");
+    }, reduced ? 0 : 320);
+  };
+  const open = trigger => {
+    opener = trigger || document.activeElement;
+    sync();
+    // Si el modal de bienvenida está abierto, se cierra primero (un solo diálogo a la vez)
+    const welcome = document.getElementById("pcr-welcome");
+    if (welcome && welcome.open) welcome.close();
+    dlg.showModal();
+  };
+  const commit = next => {
+    const revoked = consent.embeds && !next.embeds || consent.analytics && !next.analytics;
+    consent = {
+      ...consent,
+      ...next
+    };
+    saveConsent(consent);
+    applyAnalytics(consent);
+    if (status) status.textContent = "Settings saved.";
+    if (revoked && document.querySelector("[data-consent-embed][data-consent-active]")) {
+      setTimeout(() => window.location.reload(), 600); // quitar lo que ya cargó
+      return;
+    }
+    applyEmbeds(consent);
+    setTimeout(close, 600);
+  };
+
+  // Abrir: enlace del footer, avisos de mapas / reseñas, o #cookie-settings en la URL
+  document.addEventListener("click", e => {
+    const t = e.target.closest && e.target.closest('[data-cookie-settings], a[href$="#cookie-settings"]');
+    if (!t) return;
+    e.preventDefault();
+    open(t);
+  });
+  if (window.location.hash === "#cookie-settings") open();
+  dlg.querySelector("[data-consent-close]").addEventListener("click", close);
+  dlg.querySelector("[data-consent-save]").addEventListener("click", () => commit({
+    embeds: field("embeds") ? field("embeds").checked : consent.embeds,
+    analytics: field("analytics") ? field("analytics").checked : consent.analytics
+  }));
+  dlg.querySelector("[data-consent-all]").addEventListener("click", () => {
+    commit({
+      embeds: true,
+      analytics: true
+    });
+    sync();
+  });
+  dlg.querySelector("[data-consent-necessary]").addEventListener("click", () => {
+    commit({
+      embeds: false,
+      analytics: false
+    });
+    sync();
+  });
+  dlg.addEventListener("cancel", e => {
+    e.preventDefault();
+    close();
+  });
+  dlg.addEventListener("click", e => {
+    if (e.target !== dlg) return;
+    const r = dlg.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close();
+  });
+  dlg.addEventListener("close", () => {
+    if (opener && opener.focus) opener.focus({
+      preventScroll: true
+    });
+  });
+}
+
+/***/ },
+
+/***/ "./src/scripts/gsap-motion.js"
+/*!************************************!*\
+  !*** ./src/scripts/gsap-motion.js ***!
+  \************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initGsapMotion)
+/* harmony export */ });
+/* harmony import */ var gsap__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! gsap */ "./node_modules/gsap/index.js");
+/* harmony import */ var gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! gsap/ScrollTrigger */ "./node_modules/gsap/ScrollTrigger.js");
+/* harmony import */ var gsap_SplitText__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! gsap/SplitText */ "./node_modules/gsap/SplitText.js");
+/* harmony import */ var gsap_DrawSVGPlugin__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! gsap/DrawSVGPlugin */ "./node_modules/gsap/DrawSVGPlugin.js");
+/*
+  Animaciones con GSAP (ScrollTrigger, SplitText, DrawSVG).
+  Brief (CLAUDE_PCR.md): movimiento sereno; el corte del techo es la única animación protagonista.
+  - initHeroGsap: entrada coordinada del hero del home y salida suave al hacer scroll.
+  - initLayersGsap: el corte del techo se construye pieza a pieza ligado al scroll (escritorio).
+  - initFaqGsap / initStatementGsap: FAQ con pregunta activa y párrafos grandes que se encienden al bajar.
+  Con prefers-reduced-motion no corre nada: quedan los estados finales del CSS.
+*/
+
+
+
+
+gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.registerPlugin(gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger, gsap_SplitText__WEBPACK_IMPORTED_MODULE_2__.SplitText, gsap_DrawSVGPlugin__WEBPACK_IMPORTED_MODULE_3__.DrawSVGPlugin);
+const MOTION = "(prefers-reduced-motion: no-preference)";
+
+// ---------------------------------------------------------------------------
+// Hero del home (template-parts/home-hero.php)
+// ---------------------------------------------------------------------------
+function initHeroGsap(mm) {
+  const hero = document.querySelector("[data-hero-gsap]");
+  if (!hero) return;
+  mm.add(MOTION, () => {
+    const photo = hero.querySelector(".pcr-hero-photo");
+    const title = hero.querySelector("[data-hero-title]");
+    const [eyebrow, body] = hero.querySelectorAll("p[data-hero-in]");
+    const ctas = hero.querySelector("[data-hero-ctas]");
+    const promises = hero.querySelector("[data-hero-promises]");
+    const license = [...hero.querySelectorAll("p[data-hero-in]")].pop();
+    const marquee = hero.querySelector("[data-hero-marquee]");
+    const column = title && title.parentElement;
+    // Tarjeta-formulario: GSAP la toma de pop.js (quita data-pcr-pop antes de que pop.js la busque).
+    const card = hero.querySelector("[data-pcr-pop]");
+    if (card) card.removeAttribute("data-pcr-pop");
+
+    // GSAP toma el control: fuera las animaciones CSS de entrada (si no, el CSS pisa los estilos en línea).
+    hero.querySelectorAll(".animate-hero-in, .animate-hero-zoom").forEach(el => el.classList.remove("animate-hero-in", "animate-hero-zoom"));
+    hero.classList.add("is-gsap");
+    const split = title && gsap_SplitText__WEBPACK_IMPORTED_MODULE_2__.SplitText.create(title, {
+      type: "words",
+      mask: "words",
+      aria: "auto"
+    });
+    const rules = promises ? promises.querySelectorAll(".pcr-hero-rule") : [];
+    const promiseText = promises ? promises.querySelectorAll("li > span:not(.pcr-hero-rule)") : [];
+    const tl = gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.timeline({
+      defaults: {
+        ease: "expo.out"
+      }
+    });
+    if (photo) tl.fromTo(photo, {
+      scale: 1.18,
+      filter: "brightness(.55)"
+    }, {
+      scale: 1,
+      filter: "brightness(1)",
+      duration: 2.6,
+      ease: "power2.out"
+    }, 0);
+    if (eyebrow) tl.fromTo(eyebrow, {
+      clipPath: "inset(0 100% 0 0)"
+    }, {
+      clipPath: "inset(0 0% 0 0)",
+      duration: 1,
+      ease: "power3.inOut",
+      clearProps: "clipPath"
+    }, 0.15);
+    if (split) tl.from(split.words, {
+      yPercent: 115,
+      duration: 1.15,
+      stagger: 0.06
+    }, 0.3);
+    if (body) tl.from(body, {
+      y: 28,
+      autoAlpha: 0,
+      duration: 1.1
+    }, 0.75);
+    if (ctas) tl.from(ctas.querySelectorAll("a"), {
+      y: 22,
+      autoAlpha: 0,
+      duration: 0.9,
+      stagger: 0.1
+    }, 0.9);
+    if (rules.length) tl.from(rules, {
+      scaleX: 0,
+      transformOrigin: "0% 50%",
+      duration: 1,
+      ease: "power3.inOut",
+      stagger: 0.14
+    }, 1.05);
+    if (promiseText.length) tl.from(promiseText, {
+      y: 14,
+      autoAlpha: 0,
+      duration: 0.8,
+      stagger: 0.07
+    }, 1.3);
+    if (license) tl.from(license, {
+      autoAlpha: 0,
+      duration: 0.8
+    }, 1.55);
+    if (marquee) tl.from(marquee, {
+      yPercent: 100,
+      duration: 1,
+      ease: "power3.out"
+    }, 1.2);
+
+    // Tarjeta "pop": brota desde abajo comprimida y desenfocada, rebota con un elástico y suelta un destello.
+    if (card) {
+      const intro = card.querySelectorAll(":scope > span, :scope > h2, :scope > p");
+      const mount = card.querySelector("#pcr-inspection-form");
+      const fx = document.createElement("div");
+      fx.className = "pcr-pop-fx";
+      fx.setAttribute("aria-hidden", "true");
+      const poof = document.createElement("span");
+      poof.className = "pcr-pop-poof";
+      fx.appendChild(poof);
+      card.parentElement.appendChild(fx);
+      gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.set(card, {
+        transformOrigin: "50% 100%"
+      });
+      tl.from(card, {
+        y: 180,
+        scaleX: 0.08,
+        scaleY: 0.25,
+        rotation: -8,
+        filter: "blur(8px)",
+        autoAlpha: 0,
+        duration: 1.4,
+        ease: "elastic.out(1, 0.55)",
+        clearProps: "filter"
+      }, 0.45);
+      tl.fromTo(poof, {
+        xPercent: -50,
+        yPercent: -50,
+        scale: 0,
+        autoAlpha: 0.7
+      }, {
+        scale: 1.8,
+        autoAlpha: 0,
+        duration: 0.9,
+        ease: "power2.out",
+        onComplete: () => fx.remove()
+      }, 0.5);
+      tl.from(intro, {
+        y: 18,
+        autoAlpha: 0,
+        duration: 0.7,
+        stagger: 0.06
+      }, 1.05);
+      if (mount) {
+        // El formulario lo monta React: los campos se consultan en el momento de animarlos.
+        tl.set(mount, {
+          autoAlpha: 0
+        }, 0);
+        tl.add(() => {
+          gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.set(mount, {
+            autoAlpha: 1
+          });
+          const fields = mount.querySelectorAll("form > *");
+          if (fields.length) gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.from(fields, {
+            y: 18,
+            autoAlpha: 0,
+            duration: 0.7,
+            stagger: 0.05,
+            ease: "expo.out"
+          });
+        }, 1.2);
+      }
+    }
+
+    // Salida al hacer scroll: la foto se queda atrás y el texto se aleja (sutil).
+    const out = gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.timeline({
+      scrollTrigger: {
+        trigger: hero,
+        start: "top top",
+        end: "bottom top",
+        scrub: 0.6
+      }
+    });
+    if (photo) out.to(photo, {
+      yPercent: 8,
+      ease: "none"
+    }, 0);
+    if (column) out.to(column, {
+      y: -40,
+      autoAlpha: 0.35,
+      ease: "none"
+    }, 0);
+    return () => split && split.revert();
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Corte del techo (template-parts/roof-layers.php): construcción pieza a pieza ligada al scroll.
+// layers.js sigue marcando el paso actual (tarjeta activa y etiquetas); aquí se dibuja el corte y cambian las fotos.
+// ---------------------------------------------------------------------------
+function initLayersGsap(mm) {
+  const section = document.querySelector("[data-roof-layers]");
+  if (!section) return;
+  mm.add(`(min-width: 1024px) and ${MOTION}`, () => {
+    const steps = section.querySelector("[data-layer-step]")?.parentElement;
+    const svgRoot = section.querySelector("svg g[transform]");
+    const layer = n => section.querySelector(`[data-layer="${n}"]`);
+    const photos = [...section.querySelectorAll("[data-stage-photo]")];
+    const progress = section.querySelector("[data-layer-progress]");
+    if (!steps || !svgRoot) return;
+    section.classList.add("is-gsap");
+
+    // Fantasma: copia tenue de cada capa en su sitio, así el dibujo nunca queda vacío mientras se construye.
+    const ghosts = [1, 2, 3, 4, 5].map(n => {
+      const g = layer(n).cloneNode(true);
+      g.removeAttribute("data-layer");
+      g.setAttribute("class", "pcr-layer-ghost");
+      g.setAttribute("aria-hidden", "true");
+      layer(1).parentNode.insertBefore(g, layer(1));
+      return g;
+    });
+    const tl = gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.timeline({
+      defaults: {
+        ease: "power2.out",
+        duration: 1
+      }
+    });
+
+    // 01 rafters: las vigas suben desde la base, una tras otra.
+    tl.from(layer(1).querySelectorAll("rect"), {
+      scaleY: 0,
+      transformOrigin: "50% 100%",
+      stagger: 0.1,
+      duration: 0.6
+    }, 0);
+    // 02 decking: el tablero se extiende sobre las vigas.
+    tl.from(layer(2).querySelector("rect"), {
+      scaleX: 0,
+      transformOrigin: "0% 50%"
+    }, 1);
+    // 03 underlayment: la membrana se desenrolla.
+    tl.from(layer(3).querySelector("rect"), {
+      scaleX: 0,
+      transformOrigin: "0% 50%",
+      ease: "power1.inOut"
+    }, 2);
+    // 04 flashing: las piezas metálicas se trazan como una línea.
+    tl.from(layer(4).querySelectorAll("path"), {
+      drawSVG: 0,
+      stagger: 0.25,
+      duration: 0.75,
+      ease: "power1.inOut"
+    }, 3);
+    // 05 roofing: hiladas de teja y luego los clavos.
+    const roofRects = layer(5).querySelectorAll(":scope > rect");
+    tl.from(roofRects, {
+      scaleX: 0,
+      transformOrigin: "0% 50%",
+      stagger: 0.25,
+      duration: 0.6
+    }, 4);
+    tl.from(layer(5).querySelectorAll("g rect"), {
+      autoAlpha: 0,
+      y: -6,
+      stagger: 0.015,
+      duration: 0.3
+    }, 4.5);
+
+    // Fotos: cada capa entra con una cortina de abajo hacia arriba y un des-zoom lento.
+    photos.forEach((ph, i) => {
+      const img = ph.querySelector("img");
+      if (i > 0) tl.fromTo(ph, {
+        clipPath: "inset(100% 0 0 0)"
+      }, {
+        clipPath: "inset(0% 0 0 0)",
+        duration: 0.7,
+        ease: "power3.inOut"
+      }, i - 0.15);
+      if (img) tl.fromTo(img, {
+        scale: 1.15
+      }, {
+        scale: 1,
+        duration: 1.3,
+        ease: "none"
+      }, Math.max(0, i - 0.15));
+    });
+    if (progress) tl.fromTo(progress, {
+      scaleX: 0
+    }, {
+      scaleX: 1,
+      ease: "none",
+      duration: tl.duration()
+    }, 0);
+    gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger.create({
+      trigger: steps,
+      start: "top 65%",
+      end: "bottom 65%",
+      scrub: 0.8,
+      animation: tl
+    });
+    return () => {
+      ghosts.forEach(g => g.remove());
+      section.classList.remove("is-gsap");
+    };
+  });
+}
+
+// ---------------------------------------------------------------------------
+// FAQ (template-parts/faq.php): el título queda fijo (CSS sticky) y, al bajar, se marca la pregunta en curso,
+// avanza el contador "01 / 06" y se llena la barra. Solo escritorio y sin reduced motion.
+// ---------------------------------------------------------------------------
+function initFaqGsap(mm) {
+  const sections = document.querySelectorAll("[data-faq]");
+  if (!sections.length) return;
+  mm.add(`(min-width: 768px) and ${MOTION}`, () => {
+    const triggers = [];
+    sections.forEach(section => {
+      const list = section.querySelector("[data-faq-list]");
+      const items = [...section.querySelectorAll("[data-faq-item]")];
+      const current = section.querySelector("[data-faq-current]");
+      const bar = section.querySelector("[data-faq-bar]");
+      if (!list || items.length < 2) return;
+      section.classList.add("is-gsap");
+      const setActive = i => {
+        items.forEach((el, k) => el.classList.toggle("is-active", k === i));
+        if (current) current.textContent = String(i + 1).padStart(2, "0");
+      };
+      setActive(0);
+
+      // Cada pregunta se activa cuando su línea superior cruza el 55 % del viewport.
+      items.forEach((el, i) => {
+        triggers.push(gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger.create({
+          trigger: el,
+          start: "top 55%",
+          end: "bottom 55%",
+          onToggle: self => {
+            if (self.isActive) setActive(i);
+          }
+        }));
+      });
+      if (bar) {
+        triggers.push(gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger.create({
+          trigger: list,
+          start: "top 55%",
+          end: "bottom 55%",
+          scrub: 0.4,
+          animation: gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.fromTo(bar, {
+            scaleX: 0
+          }, {
+            scaleX: 1,
+            ease: "none"
+          })
+        }));
+      }
+    });
+    return () => {
+      triggers.forEach(t => t.kill());
+      sections.forEach(s => {
+        s.classList.remove("is-gsap");
+        s.querySelectorAll("[data-faq-item]").forEach(el => el.classList.remove("is-active"));
+      });
+    };
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Secciones "declaración" (template-parts/section.php sin foto): las palabras del párrafo grande pasan
+// de tenues a tinta completa ligadas al scroll, como si se fueran escribiendo. Sin reduced motion.
+// ---------------------------------------------------------------------------
+function initStatementGsap(mm) {
+  const blocks = document.querySelectorAll("[data-statement]");
+  if (!blocks.length) return;
+  mm.add(MOTION, () => {
+    const tweens = [];
+    blocks.forEach(el => {
+      const words = el.querySelectorAll("[data-word]");
+      if (!words.length) return;
+      tweens.push(gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.fromTo(words, {
+        opacity: 0.16
+      }, {
+        opacity: 1,
+        ease: "none",
+        stagger: 0.08,
+        scrollTrigger: {
+          trigger: el,
+          start: "top 85%",
+          end: "bottom 50%",
+          scrub: 0.6
+        }
+      }));
+    });
+    return () => tweens.forEach(t => {
+      t.scrollTrigger && t.scrollTrigger.kill();
+      t.kill();
+    });
+  });
+}
+function initGsapMotion() {
+  const mm = gsap__WEBPACK_IMPORTED_MODULE_0__.gsap.matchMedia();
+  initHeroGsap(mm);
+  initLayersGsap(mm);
+  initFaqGsap(mm);
+  initStatementGsap(mm);
+  // Las fuentes y las imágenes cambian alturas: recalcula los puntos de inicio y fin.
+  window.addEventListener("load", () => gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger.refresh());
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger.refresh());
+  // Contenido que llega tarde (widget de Trustindex, formularios React, mapas) cambia el alto de la página:
+  // al cambiar, se recalculan los puntos de los ScrollTrigger (con espera para no hacerlo en cada píxel).
+  if ("ResizeObserver" in window) {
+    let t = 0;
+    let lastH = document.body.scrollHeight;
+    new ResizeObserver(() => {
+      const h = document.body.scrollHeight;
+      if (Math.abs(h - lastH) < 2) return;
+      lastH = h;
+      clearTimeout(t);
+      t = setTimeout(() => gsap_ScrollTrigger__WEBPACK_IMPORTED_MODULE_1__.ScrollTrigger.refresh(), 200);
+    }).observe(document.body);
+  }
+}
+
+/***/ },
+
+/***/ "./src/scripts/layers.js"
+/*!*******************************!*\
+  !*** ./src/scripts/layers.js ***!
+  \*******************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initLayers)
+/* harmony export */ });
+// Elemento firma "What's really up there?" (template-parts/roof-layers.php).
+// En escritorio, el corte del techo se arma capa por capa según el paso que está en pantalla.
+// Sin JS, en móvil o con prefers-reduced-motion se ven todas las capas a la vez.
+function initLayers() {
+  const section = document.querySelector("[data-roof-layers]");
+  if (!section || !("IntersectionObserver" in window)) return;
+  const desktop = window.matchMedia("(min-width: 1024px)");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const steps = [...section.querySelectorAll("[data-layer-step]")];
+  const status = section.querySelector("[data-layer-status]");
+  const statusCard = section.querySelector("[data-layer-status-card]");
+  let observer = null;
+  function setStep(n) {
+    section.dataset.step = n;
+    steps.forEach(step => step.classList.toggle("is-current", Number(step.dataset.layerStep) === n));
+    const current = steps.find(step => Number(step.dataset.layerStep) === n);
+    if (status && current) status.textContent = current.dataset.layerLabel;
+    if (statusCard) statusCard.textContent = `layer ${n} of ${steps.length}`;
+  }
+  function setup() {
+    if (observer) observer.disconnect();
+    if (!desktop.matches || reduced.matches) {
+      section.classList.remove("is-scrolly");
+      if (statusCard) statusCard.textContent = `${steps.length} layers`;
+      delete section.dataset.step;
+      return;
+    }
+    section.classList.add("is-scrolly");
+    setStep(1);
+    observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) setStep(Number(entry.target.dataset.layerStep));
+      });
+    }, {
+      rootMargin: "-45% 0px -45% 0px"
+    });
+    steps.forEach(step => observer.observe(step));
+  }
+  setup();
+  desktop.addEventListener("change", setup);
+  reduced.addEventListener("change", setup);
+}
+
+/***/ },
+
+/***/ "./src/scripts/motion.js"
+/*!*******************************!*\
+  !*** ./src/scripts/motion.js ***!
+  \*******************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initMotion)
+/* harmony export */ });
+/*
+  Movimiento inspirado en lauraelenamartinez.com, reescrito sin GSAP:
+  1. Titulares que suben palabra por palabra desde una máscara (H1 de los heroes y H2 de main).
+  2. Fotos que entran con cortina (clip-path) y se des-zoomean 1.12 → 1 mientras se hace scroll.
+  3. Inclinación 3D leve al pasar el cursor sobre tarjetas [data-tilt].
+  4. Foco de luz que sigue al cursor dentro de tarjetas [data-spot].
+  5. Fondo del hero que se desplaza con el cursor y un brillo que lo sigue.
+  Nada de esto corre con prefers-reduced-motion. Los efectos de cursor solo con ratón (hover + pointer fine).
+  Descartados a propósito: contadores animados (prohibidos en CLAUDE_PCR §8) y smooth scroll (Lenis).
+*/
+const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const finePointer = () => window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+// 1. Titulares por palabras ---------------------------------------------------
+function splitHeading(h) {
+  const text = h.textContent.trim().replace(/\s+/g, " ");
+  if (!text) return [];
+  const words = [];
+  const walker = document.createTreeWalker(h, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(node => {
+    const frag = document.createDocumentFragment();
+    node.textContent.split(/(\s+)/).forEach(part => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) return frag.append(" ");
+      const outer = document.createElement("span");
+      outer.className = "pcr-w";
+      outer.setAttribute("aria-hidden", "true");
+      const inner = document.createElement("span");
+      inner.className = "pcr-w__i";
+      inner.textContent = part;
+      outer.append(inner);
+      frag.append(outer);
+      words.push(inner);
+    });
+    node.replaceWith(frag);
+  });
+  // El texto completo queda en aria-label (las palabras visuales van aria-hidden) sin duplicar el contenido.
+  h.setAttribute("aria-label", text);
+  words.forEach((w, i) => w.style.setProperty("--i", i));
+  h.classList.add("pcr-split");
+  h.classList.remove("animate-hero-in");
+  return words;
+}
+function initSplitHeadings() {
+  const heroTitles = [...document.querySelectorAll("main > section:first-child h1:not([data-hero-title])")]; // el del home lo anima GSAP
+  const titles = [...document.querySelectorAll("main h2")].filter(h => !h.closest("[data-pcr-pop], form, [data-no-split]") && !h.querySelector("a, button, img, svg"));
+  heroTitles.forEach(h => {
+    splitHeading(h);
+    requestAnimationFrame(() => setTimeout(() => h.classList.add("is-split-in"), 150));
+  });
+  if (!("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add("is-split-in");
+      io.unobserve(e.target);
+    });
+  }, {
+    rootMargin: "0px 0px -12% 0px"
+  });
+  titles.forEach(h => {
+    splitHeading(h);
+    io.observe(h);
+  });
+}
+
+// 2. Fotos: cortina + des-zoom con scroll -------------------------------------
+function clipsOverflow(el) {
+  for (let n = el.parentElement, i = 0; n && i < 3; n = n.parentElement, i++) {
+    const s = getComputedStyle(n);
+    if (/(hidden|clip)/.test(s.overflow + s.overflowX + s.overflowY)) return true;
+  }
+  return false;
+}
+function initPhotos() {
+  const first = document.querySelector("main > section:first-child");
+  const imgs = [...document.querySelectorAll("main img.object-cover")].filter(img => !(first && first.contains(img)) && !img.closest("[data-stage-photo], [data-no-motion]") && clipsOverflow(img));
+  if (!imgs.length || !("IntersectionObserver" in window)) return;
+
+  // Se observa el contenedor: la foto oculta por clip-path no cuenta como visible para IntersectionObserver.
+  const active = new Set();
+  const byBox = new Map();
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      const img = byBox.get(e.target);
+      if (e.isIntersecting) {
+        img.classList.add("is-in");
+        active.add(img);
+      } else active.delete(img);
+    });
+    schedule();
+  }, {
+    rootMargin: "0px 0px -8% 0px"
+  });
+  imgs.forEach(img => {
+    img.classList.add("pcr-pz");
+    const box = img.parentElement || img;
+    byBox.set(box, img);
+    io.observe(box);
+  });
+  let ticking = false;
+  function update() {
+    ticking = false;
+    const vh = window.innerHeight;
+    active.forEach(img => {
+      const r = (img.parentElement || img).getBoundingClientRect();
+      // De "arriba de la foto toca el fondo" a "abajo de la foto al 30 % del viewport".
+      const p = Math.min(1, Math.max(0, (vh - r.top) / (r.height + vh * 0.7)));
+      img.style.setProperty("--pz", (1.12 - 0.12 * p).toFixed(4));
+    });
+  }
+  function schedule() {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+  }
+  window.addEventListener("scroll", schedule, {
+    passive: true
+  });
+  window.addEventListener("resize", schedule);
+}
+
+// 3. Inclinación 3D -----------------------------------------------------------
+function initTilt() {
+  document.querySelectorAll("[data-tilt]").forEach(card => {
+    let raf = 0;
+    card.addEventListener("pointermove", ev => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        const r = card.getBoundingClientRect();
+        const x = (ev.clientX - r.left) / r.width - 0.5;
+        const y = (ev.clientY - r.top) / r.height - 0.5;
+        card.style.transition = "transform .6s cubic-bezier(.16,1,.3,1)";
+        card.style.transform = `perspective(900px) rotateY(${(x * 6).toFixed(2)}deg) rotateX(${(-y * 6).toFixed(2)}deg) translateY(-6px)`;
+      });
+    });
+    card.addEventListener("pointerleave", () => {
+      card.style.transition = "transform .9s cubic-bezier(.34,1.56,.64,1)";
+      card.style.transform = "";
+    });
+  });
+}
+
+// 4. Foco de luz que sigue al cursor -------------------------------------------
+function initSpot() {
+  document.querySelectorAll("[data-spot]").forEach(card => {
+    card.addEventListener("pointermove", ev => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${ev.clientX - r.left}px`);
+      card.style.setProperty("--my", `${ev.clientY - r.top}px`);
+      card.classList.add("is-spot");
+    });
+    card.addEventListener("pointerleave", () => card.classList.remove("is-spot"));
+  });
+}
+
+// 5. Hero: fondo con desplazamiento y brillo que siguen al cursor ----------------
+function initHeroPointer() {
+  document.querySelectorAll("[data-hero-pointer]").forEach(hero => {
+    const bg = hero.querySelector("[data-hero-bg]");
+    const target = {
+      x: 0.72,
+      y: 0.4
+    };
+    const cur = {
+      ...target
+    };
+    let raf = 0;
+    function tick() {
+      cur.x += (target.x - cur.x) * 0.06;
+      cur.y += (target.y - cur.y) * 0.06;
+      hero.style.setProperty("--gx", `${(cur.x * 100).toFixed(2)}%`);
+      hero.style.setProperty("--gy", `${(cur.y * 100).toFixed(2)}%`);
+      if (bg) bg.style.translate = `${((0.5 - cur.x) * 20).toFixed(2)}px ${((0.5 - cur.y) * 12).toFixed(2)}px`;
+      raf = Math.abs(target.x - cur.x) + Math.abs(target.y - cur.y) > 0.001 ? requestAnimationFrame(tick) : 0;
+    }
+    const kick = () => {
+      if (!raf) raf = requestAnimationFrame(tick);
+    };
+    hero.addEventListener("pointermove", ev => {
+      const r = hero.getBoundingClientRect();
+      target.x = (ev.clientX - r.left) / r.width;
+      target.y = (ev.clientY - r.top) / r.height;
+      hero.classList.add("is-glow");
+      kick();
+    });
+    hero.addEventListener("pointerleave", () => {
+      target.x = 0.72;
+      target.y = 0.4;
+      hero.classList.remove("is-glow");
+      kick();
+    });
+  });
+}
+function initMotion() {
+  if (reduced()) return;
+  document.documentElement.classList.add("pcr-motion");
+  initSplitHeadings();
+  initPhotos();
+  if (finePointer()) {
+    initTilt();
+    initSpot();
+    initHeroPointer();
+  }
+}
+
+/***/ },
+
+/***/ "./src/scripts/pop.js"
+/*!****************************!*\
+  !*** ./src/scripts/pop.js ***!
+  \****************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initPop)
+/* harmony export */ });
+// Entrada "pop" de la tarjeta del hero ([data-pcr-pop]), inspirada en el efecto de referencia:
+// la tarjeta brota desde abajo comprimida y desenfocada, rebota con un elástico corto,
+// suelta un destello suave y su contenido entra en cascada.
+// Web Animations API, sin librerías. Con prefers-reduced-motion solo aparece.
+
+function pop(card) {
+  const host = card.parentElement;
+  const fx = document.createElement("div");
+  fx.className = "pcr-pop-fx";
+  fx.setAttribute("aria-hidden", "true");
+  const poof = document.createElement("span");
+  poof.className = "pcr-pop-poof";
+  fx.appendChild(poof);
+  host.appendChild(fx);
+  card.style.opacity = "1";
+  card.animate([{
+    opacity: 0,
+    transform: "translateY(180px) scale(.08,.25) rotate(-8deg)",
+    filter: "blur(8px)"
+  }, {
+    opacity: 1,
+    transform: "translateY(-14px) scale(.32,1.08) rotate(3deg)",
+    filter: "blur(2px)",
+    offset: 0.3
+  }, {
+    transform: "translateY(4px) scale(1.04,.97) rotate(-1deg)",
+    filter: "blur(0)",
+    offset: 0.55
+  }, {
+    transform: "translateY(-2px) scale(.99,1.01) rotate(.3deg)",
+    offset: 0.75
+  }, {
+    transform: "translateY(0) scale(1.005,.998)",
+    offset: 0.9
+  }, {
+    opacity: 1,
+    transform: "none",
+    filter: "blur(0)"
+  }], {
+    duration: 1500,
+    delay: 350,
+    easing: "cubic-bezier(.2,.7,.2,1)",
+    fill: "both"
+  });
+  poof.animate([{
+    transform: "translate(-50%,-50%) scale(0)",
+    opacity: 0.7
+  }, {
+    transform: "translate(-50%,-50%) scale(1.8)",
+    opacity: 0
+  }], {
+    duration: 900,
+    delay: 400,
+    easing: "ease-out",
+    fill: "both"
+  });
+
+  // Contenido en cascada (el formulario lo monta React: se consulta justo antes de animar)
+  setTimeout(() => {
+    const items = card.querySelectorAll(":scope > span, :scope > h2, :scope > p, form > *");
+    items.forEach((el, i) => {
+      el.animate([{
+        opacity: 0,
+        transform: "translateY(18px)"
+      }, {
+        opacity: 1,
+        transform: "none"
+      }], {
+        duration: 600,
+        delay: i * 50,
+        easing: "cubic-bezier(.2,.7,.2,1)",
+        fill: "backwards"
+      });
+    });
+  }, 1300);
+  setTimeout(() => fx.remove(), 3200);
+}
+function initPop() {
+  const cards = document.querySelectorAll("[data-pcr-pop]");
+  if (!cards.length) return;
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  cards.forEach(card => {
+    if (reduced || !card.animate) {
+      card.style.opacity = "1";
+      return;
+    }
+    const io = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) {
+        io.disconnect();
+        pop(card);
+      }
+    }, {
+      rootMargin: "0px 0px -5% 0px"
+    });
+    io.observe(card);
+  });
+}
+
+/***/ },
+
+/***/ "./src/scripts/reveal.js"
+/*!*******************************!*\
+  !*** ./src/scripts/reveal.js ***!
+  \*******************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initReveal),
+/* harmony export */   initParallax: () => (/* binding */ initParallax)
+/* harmony export */ });
+// Muestra los elementos [data-reveal] al entrar en pantalla (ver src/index.css).
+function initReveal() {
+  window.pcrRevealReady = true;
+  const items = document.querySelectorAll("[data-reveal]");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(el => el.classList.add("is-visible"));
+    return;
+  }
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    rootMargin: "0px 0px -24px 0px",
+    threshold: 0.05
+  });
+  items.forEach(el => observer.observe(el));
+}
+
+// Parallax leve del print del Bay Area (máximo 20 px, CLAUDE_PCR.md §2). Sin efecto con reduced motion.
+function initParallax() {
+  const items = [...document.querySelectorAll("[data-parallax]")];
+  if (!items.length || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let ticking = false;
+  function update() {
+    const vh = window.innerHeight;
+    items.forEach(el => {
+      const r = el.getBoundingClientRect();
+      const progress = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
+      el.style.transform = `translate3d(0, ${(progress * 20).toFixed(1)}px, 0)`;
+    });
+    ticking = false;
+  }
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+  }, {
+    passive: true
+  });
+  update();
+}
+
+/***/ },
+
+/***/ "./src/scripts/welcome.js"
+/*!********************************!*\
+  !*** ./src/scripts/welcome.js ***!
+  \********************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ initWelcome)
+/* harmony export */ });
+/*
+  Modal de bienvenida (template-parts/welcome.php).
+  - Solo en la primera visita: se recuerda en localStorage ("pcr-welcome"), sin datos personales.
+  - Se abre con calma (1.8 s después de cargar) y nunca si el visitante ya está escribiendo en un formulario.
+  - <dialog> nativo: atrapa el foco, Escape cierra, el resto de la página queda inerte.
+  - Clic en el fondo o en "Explore the site" cierra. Al cerrar avisa con "pcr:welcome-closed" (el chat espera a ese evento).
+  - Movimiento sereno vía CSS (src/index.css, .pcr-welcome); sin animación con prefers-reduced-motion.
+*/
+const KEY = "pcr-welcome";
+function seen() {
+  try {
+    return localStorage.getItem(KEY) === "1";
+  } catch (e) {
+    return true;
+  } // sin storage: no molestar
+}
+function remember() {
+  try {
+    localStorage.setItem(KEY, "1");
+  } catch (e) {/* modo privado */}
+}
+function initWelcome() {
+  const dlg = document.getElementById("pcr-welcome");
+  if (!dlg || typeof dlg.showModal !== "function" || seen()) return;
+  const close = () => {
+    if (!dlg.open || dlg.classList.contains("is-closing")) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    dlg.classList.add("is-closing");
+    setTimeout(() => {
+      dlg.close();
+      dlg.classList.remove("is-closing");
+    }, reduced ? 0 : 320);
+  };
+  dlg.querySelectorAll("[data-welcome-close]").forEach(b => b.addEventListener("click", close));
+  // Clic en el fondo (fuera de la caja)
+  dlg.addEventListener("click", e => {
+    if (e.target !== dlg) return;
+    const r = dlg.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close();
+  });
+  // Escape: cierre con la misma transición
+  dlg.addEventListener("cancel", e => {
+    e.preventDefault();
+    close();
+  });
+  dlg.addEventListener("close", () => {
+    document.documentElement.classList.remove("pcr-welcome-open");
+    window.dispatchEvent(new CustomEvent("pcr:welcome-closed"));
+  });
+  setTimeout(() => {
+    const active = document.activeElement;
+    if (active && active.matches("input, textarea, select")) {
+      remember();
+      return;
+    } // ya está ocupado: no interrumpir
+    remember();
+    document.documentElement.classList.add("pcr-welcome-open");
+    dlg.showModal();
+    // El foco va al titular (no al botón de cerrar) para que el lector de pantalla lea el mensaje
+    const title = dlg.querySelector("#pcr-welcome-title");
+    if (title) {
+      title.setAttribute("tabindex", "-1");
+      title.focus({
+        preventScroll: true
+      });
+    }
+  }, 1800);
+}
+
+/***/ },
+
+/***/ "./node_modules/gsap/CSSPlugin.js"
+/*!****************************************!*\
+  !*** ./node_modules/gsap/CSSPlugin.js ***!
+  \****************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   CSSPlugin: () => (/* binding */ CSSPlugin),
+/* harmony export */   _createElement: () => (/* binding */ _createElement),
+/* harmony export */   _getBBox: () => (/* binding */ _getBBox),
+/* harmony export */   checkPrefix: () => (/* binding */ _checkPropPrefix),
+/* harmony export */   "default": () => (/* binding */ CSSPlugin)
+/* harmony export */ });
+/* harmony import */ var _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./gsap-core.js */ "./node_modules/gsap/gsap-core.js");
+/*!
+ * CSSPlugin 3.15.1
+ * https://gsap.com
+ *
+ * Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/
+
+/* eslint-disable */
+
+
+var _win,
+    _doc,
+    _docElement,
+    _pluginInitted,
+    _tempDiv,
+    _tempDivStyler,
+    _recentSetterPlugin,
+    _reverting,
+    _windowExists = function _windowExists() {
+  return typeof window !== "undefined";
+},
+    _transformProps = {},
+    _RAD2DEG = 180 / Math.PI,
+    _DEG2RAD = Math.PI / 180,
+    _atan2 = Math.atan2,
+    _bigNum = 1e8,
+    _capsExp = /([A-Z])/g,
+    _horizontalExp = /(left|right|width|margin|padding|x)/i,
+    _complexExp = /[\s,\(]\S/,
+    _propertyAliases = {
+  autoAlpha: "opacity,visibility",
+  scale: "scaleX,scaleY",
+  alpha: "opacity"
+},
+    _renderCSSProp = function _renderCSSProp(ratio, data) {
+  return data.set(data.t, data.p, Math.round((data.s + data.c * ratio) * 10000) / 10000 + data.u, data);
+},
+    _renderPropWithEnd = function _renderPropWithEnd(ratio, data) {
+  return data.set(data.t, data.p, ratio === 1 ? data.e : Math.round((data.s + data.c * ratio) * 10000) / 10000 + data.u, data);
+},
+    _renderCSSPropWithBeginning = function _renderCSSPropWithBeginning(ratio, data) {
+  return data.set(data.t, data.p, ratio ? Math.round((data.s + data.c * ratio) * 10000) / 10000 + data.u : data.b, data);
+},
+    //if units change, we need a way to render the original unit/value when the tween goes all the way back to the beginning (ratio:0)
+_renderCSSPropWithBeginningAndEnd = function _renderCSSPropWithBeginningAndEnd(ratio, data) {
+  return data.set(data.t, data.p, ratio === 1 ? data.e : ratio ? Math.round((data.s + data.c * ratio) * 10000) / 10000 + data.u : data.b, data);
+},
+    //if units change, we need a way to render the original unit/value when the tween goes all the way back to the beginning (ratio:0)
+_renderRoundedCSSProp = function _renderRoundedCSSProp(ratio, data) {
+  var value = data.s + data.c * ratio;
+  data.set(data.t, data.p, ~~(value + (value < 0 ? -.5 : .5)) + data.u, data);
+},
+    _renderNonTweeningValue = function _renderNonTweeningValue(ratio, data) {
+  return data.set(data.t, data.p, ratio ? data.e : data.b, data);
+},
+    _renderNonTweeningValueOnlyAtEnd = function _renderNonTweeningValueOnlyAtEnd(ratio, data) {
+  return data.set(data.t, data.p, ratio !== 1 ? data.b : data.e, data);
+},
+    _setterCSSStyle = function _setterCSSStyle(target, property, value) {
+  return target.style[property] = value;
+},
+    _setterCSSProp = function _setterCSSProp(target, property, value) {
+  return target.style.setProperty(property, value);
+},
+    _setterTransform = function _setterTransform(target, property, value) {
+  return target._gsap[property] = value;
+},
+    _setterScale = function _setterScale(target, property, value) {
+  return target._gsap.scaleX = target._gsap.scaleY = value;
+},
+    _setterScaleWithRender = function _setterScaleWithRender(target, property, value, data, ratio) {
+  var cache = target._gsap;
+  cache.scaleX = cache.scaleY = value;
+  cache.renderTransform(ratio, cache);
+},
+    _setterTransformWithRender = function _setterTransformWithRender(target, property, value, data, ratio) {
+  var cache = target._gsap;
+  cache[property] = value;
+  cache.renderTransform(ratio, cache);
+},
+    _transformProp = "transform",
+    _transformOriginProp = _transformProp + "Origin",
+    _saveStyle = function _saveStyle(property, isNotCSS) {
+  var _this = this;
+
+  var target = this.target,
+      style = target.style,
+      cache = target._gsap;
+
+  if (property in _transformProps && style) {
+    this.tfm = this.tfm || {};
+
+    if (property !== "transform") {
+      property = _propertyAliases[property] || property;
+      ~property.indexOf(",") ? property.split(",").forEach(function (a) {
+        return _this.tfm[a] = _get(target, a);
+      }) : this.tfm[property] = cache.x ? cache[property] : _get(target, property); // note: scale would map to "scaleX,scaleY", thus we loop and apply them both.
+
+      property === _transformOriginProp && (this.tfm.zOrigin = cache.zOrigin);
+    } else {
+      return _propertyAliases.transform.split(",").forEach(function (p) {
+        return _saveStyle.call(_this, p, isNotCSS);
+      });
+    }
+
+    if (this.props.indexOf(_transformProp) >= 0) {
+      return;
+    }
+
+    if (cache.svg) {
+      this.svgo = target.getAttribute("data-svg-origin");
+      this.props.push(_transformOriginProp, isNotCSS, "");
+    }
+
+    property = _transformProp;
+  }
+
+  (style || isNotCSS) && this.props.push(property, isNotCSS, style[property]);
+},
+    _removeIndependentTransforms = function _removeIndependentTransforms(style) {
+  if (style.translate) {
+    style.removeProperty("translate");
+    style.removeProperty("scale");
+    style.removeProperty("rotate");
+  }
+},
+    _revertStyle = function _revertStyle() {
+  var props = this.props,
+      target = this.target,
+      style = target.style,
+      cache = target._gsap,
+      i,
+      p;
+
+  for (i = 0; i < props.length; i += 3) {
+    // stored like this: property, isNotCSS, value
+    if (!props[i + 1]) {
+      props[i + 2] ? style[props[i]] = props[i + 2] : style.removeProperty(props[i].substr(0, 2) === "--" ? props[i] : props[i].replace(_capsExp, "-$1").toLowerCase());
+    } else if (props[i + 1] === 2) {
+      // non-CSS value (function-based)
+      target[props[i]](props[i + 2]);
+    } else {
+      // non-CSS value (not function-based)
+      target[props[i]] = props[i + 2];
+    }
+  }
+
+  if (this.tfm) {
+    for (p in this.tfm) {
+      cache[p] = this.tfm[p];
+    }
+
+    if (cache.svg) {
+      cache.renderTransform();
+      target.setAttribute("data-svg-origin", this.svgo || "");
+    }
+
+    i = _reverting();
+
+    if ((!i || !i.isStart) && !style[_transformProp]) {
+      _removeIndependentTransforms(style);
+
+      if (cache.zOrigin && style[_transformOriginProp]) {
+        style[_transformOriginProp] += " " + cache.zOrigin + "px"; // since we're uncaching, we must put the zOrigin back into the transformOrigin so that we can pull it out accurately when we parse again. Otherwise, we'd lose the z portion of the origin since we extract it to protect from Safari bugs.
+
+        cache.zOrigin = 0;
+        cache.renderTransform();
+      }
+
+      cache.uncache = 1; // if it's a startAt that's being reverted in the _initTween() of the core, we don't need to uncache transforms. This is purely a performance optimization.
+    }
+  }
+},
+    _getStyleSaver = function _getStyleSaver(target, properties) {
+  var saver = {
+    target: target,
+    props: [],
+    revert: _revertStyle,
+    save: _saveStyle
+  };
+  target._gsap || _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap.core.getCache(target); // just make sure there's a _gsap cache defined because we read from it in _saveStyle() and it's more efficient to just check it here once.
+
+  properties && target.style && target.nodeType && properties.split(",").forEach(function (p) {
+    return saver.save(p);
+  }); // make sure it's a DOM node too.
+
+  return saver;
+},
+    _supports3D,
+    _createElement = function _createElement(type, ns) {
+  var e = _doc.createElementNS ? _doc.createElementNS((ns || "http://www.w3.org/1999/xhtml").replace(/^https/, "http"), type) : _doc.createElement(type); //some servers swap in https for http in the namespace which can break things, making "style" inaccessible.
+
+  return e && e.style ? e : _doc.createElement(type); //some environments won't allow access to the element's style when created with a namespace in which case we default to the standard createElement() to work around the issue. Also note that when GSAP is embedded directly inside an SVG file, createElement() won't allow access to the style object in Firefox (see https://gsap.com/forums/topic/20215-problem-using-tweenmax-in-standalone-self-containing-svg-file-err-cannot-set-property-csstext-of-undefined/).
+},
+    _getComputedProperty = function _getComputedProperty(target, property, skipPrefixFallback) {
+  var cs = getComputedStyle(target);
+  return cs[property] || cs.getPropertyValue(property.replace(_capsExp, "-$1").toLowerCase()) || cs.getPropertyValue(property) || !skipPrefixFallback && _getComputedProperty(target, _checkPropPrefix(property) || property, 1) || ""; //css variables may not need caps swapped out for dashes and lowercase.
+},
+    _prefixes = "O,Moz,ms,Ms,Webkit".split(","),
+    _checkPropPrefix = function _checkPropPrefix(property, element, preferPrefix) {
+  var e = element || _tempDiv,
+      s = e.style,
+      i = 5;
+
+  if (property in s && !preferPrefix) {
+    return property;
+  }
+
+  property = property.charAt(0).toUpperCase() + property.substr(1);
+
+  while (i-- && !(_prefixes[i] + property in s)) {}
+
+  return i < 0 ? null : (i === 3 ? "ms" : i >= 0 ? _prefixes[i] : "") + property;
+},
+    _initCore = function _initCore() {
+  if (_windowExists() && window.document) {
+    _win = window;
+    _doc = _win.document;
+    _docElement = _doc.documentElement;
+    _tempDiv = _createElement("div") || {
+      style: {}
+    };
+    _tempDivStyler = _createElement("div");
+    _transformProp = _checkPropPrefix(_transformProp);
+    _transformOriginProp = _transformProp + "Origin";
+    _tempDiv.style.cssText = "border-width:0;line-height:0;position:absolute;padding:0"; //make sure to override certain properties that may contaminate measurements, in case the user has overreaching style sheets.
+
+    _supports3D = !!_checkPropPrefix("perspective");
+    _reverting = _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap.core.reverting;
+    _pluginInitted = 1;
+  }
+},
+    _getReparentedCloneBBox = function _getReparentedCloneBBox(target) {
+  //works around issues in some browsers (like Firefox) that don't correctly report getBBox() on SVG elements inside a <defs> element and/or <mask>. We try creating an SVG, adding it to the documentElement and toss the element in there so that it's definitely part of the rendering tree, then grab the bbox and if it works, we actually swap out the original getBBox() method for our own that does these extra steps whenever getBBox is needed. This helps ensure that performance is optimal (only do all these extra steps when absolutely necessary...most elements don't need it).
+  var owner = target.ownerSVGElement,
+      svg = _createElement("svg", owner && owner.getAttribute("xmlns") || "http://www.w3.org/2000/svg"),
+      clone = target.cloneNode(true),
+      bbox;
+
+  clone.style.display = "block";
+  svg.appendChild(clone);
+
+  _docElement.appendChild(svg);
+
+  try {
+    bbox = clone.getBBox();
+  } catch (e) {}
+
+  svg.removeChild(clone);
+
+  _docElement.removeChild(svg);
+
+  return bbox;
+},
+    _getAttributeFallbacks = function _getAttributeFallbacks(target, attributesArray) {
+  var i = attributesArray.length;
+
+  while (i--) {
+    if (target.hasAttribute(attributesArray[i])) {
+      return target.getAttribute(attributesArray[i]);
+    }
+  }
+},
+    _getBBox = function _getBBox(target) {
+  var bounds, cloned;
+
+  try {
+    bounds = target.getBBox(); //Firefox throws errors if you try calling getBBox() on an SVG element that's not rendered (like in a <symbol> or <defs>). https://bugzilla.mozilla.org/show_bug.cgi?id=612118
+  } catch (error) {
+    bounds = _getReparentedCloneBBox(target);
+    cloned = 1;
+  }
+
+  bounds && (bounds.width || bounds.height) || cloned || (bounds = _getReparentedCloneBBox(target)); //some browsers (like Firefox) misreport the bounds if the element has zero width and height (it just assumes it's at x:0, y:0), thus we need to manually grab the position in that case.
+
+  return bounds && !bounds.width && !bounds.x && !bounds.y ? {
+    x: +_getAttributeFallbacks(target, ["x", "cx", "x1"]) || 0,
+    y: +_getAttributeFallbacks(target, ["y", "cy", "y1"]) || 0,
+    width: 0,
+    height: 0
+  } : bounds;
+},
+    _isSVG = function _isSVG(e) {
+  return !!(e.getCTM && (!e.parentNode || e.ownerSVGElement) && _getBBox(e));
+},
+    //reports if the element is an SVG on which getBBox() actually works
+_removeProperty = function _removeProperty(target, property) {
+  if (property) {
+    var style = target.style,
+        first2Chars;
+
+    if (property in _transformProps && property !== _transformOriginProp) {
+      property = _transformProp;
+    }
+
+    if (style.removeProperty) {
+      first2Chars = property.substr(0, 2);
+
+      if (first2Chars === "ms" || property.substr(0, 6) === "webkit") {
+        //Microsoft and some Webkit browsers don't conform to the standard of capitalizing the first prefix character, so we adjust so that when we prefix the caps with a dash, it's correct (otherwise it'd be "ms-transform" instead of "-ms-transform" for IE9, for example)
+        property = "-" + property;
+      }
+
+      style.removeProperty(first2Chars === "--" ? property : property.replace(_capsExp, "-$1").toLowerCase());
+    } else {
+      //note: old versions of IE use "removeAttribute()" instead of "removeProperty()"
+      style.removeAttribute(property);
+    }
+  }
+},
+    _addNonTweeningPT = function _addNonTweeningPT(plugin, target, property, beginning, end, onlySetAtEnd) {
+  var pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(plugin._pt, target, property, 0, 1, onlySetAtEnd ? _renderNonTweeningValueOnlyAtEnd : _renderNonTweeningValue);
+  plugin._pt = pt;
+  pt.b = beginning;
+  pt.e = end;
+
+  plugin._props.push(property);
+
+  return pt;
+},
+    _nonConvertibleUnits = {
+  deg: 1,
+  rad: 1,
+  turn: 1
+},
+    _nonStandardLayouts = {
+  grid: 1,
+  flex: 1
+},
+    //takes a single value like 20px and converts it to the unit specified, like "%", returning only the numeric amount.
+_convertToUnit = function _convertToUnit(target, property, value, unit) {
+  var curValue = parseFloat(value) || 0,
+      curUnit = (value + "").trim().substr((curValue + "").length) || "px",
+      // some browsers leave extra whitespace at the beginning of CSS variables, hence the need to trim()
+  style = _tempDiv.style,
+      horizontal = _horizontalExp.test(property),
+      isRootSVG = target.tagName.toLowerCase() === "svg",
+      measureProperty = (isRootSVG ? "client" : "offset") + (horizontal ? "Width" : "Height"),
+      amount = 100,
+      toPixels = unit === "px",
+      toPercent = unit === "%",
+      px,
+      parent,
+      cache,
+      isSVG;
+
+  if (unit === curUnit || !curValue || _nonConvertibleUnits[unit] || _nonConvertibleUnits[curUnit]) {
+    return curValue;
+  }
+
+  curUnit !== "px" && !toPixels && (curValue = _convertToUnit(target, property, value, "px"));
+  isSVG = target.getCTM && _isSVG(target);
+
+  if ((toPercent || curUnit === "%") && (_transformProps[property] || ~property.indexOf("adius"))) {
+    px = isSVG ? target.getBBox()[horizontal ? "width" : "height"] : target[measureProperty];
+    return (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(toPercent ? curValue / px * amount : curValue / 100 * px);
+  }
+
+  style[horizontal ? "width" : "height"] = amount + (toPixels ? curUnit : unit);
+  parent = unit !== "rem" && ~property.indexOf("adius") || unit === "em" && target.appendChild && !isRootSVG ? target : target.parentNode;
+
+  if (isSVG) {
+    parent = (target.ownerSVGElement || {}).parentNode;
+  }
+
+  if (!parent || parent === _doc || !parent.appendChild) {
+    parent = _doc.body;
+  }
+
+  cache = parent._gsap;
+
+  if (cache && toPercent && cache.width && horizontal && cache.time === _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._ticker.time && !cache.uncache) {
+    return (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(curValue / cache.width * amount);
+  } else {
+    if (toPercent && (property === "height" || property === "width")) {
+      // if we're dealing with width/height that's inside a container with padding and/or it's a flexbox/grid container, we must apply it to the target itself rather than the _tempDiv in order to ensure complete accuracy, factoring in the parent's padding.
+      var v = target.style[property];
+      target.style[property] = amount + unit;
+      px = target[measureProperty];
+      v ? target.style[property] = v : _removeProperty(target, property);
+    } else {
+      (toPercent || curUnit === "%") && !_nonStandardLayouts[_getComputedProperty(parent, "display")] && (style.position = _getComputedProperty(target, "position"));
+      parent === target && (style.position = "static"); // like for borderRadius, if it's a % we must have it relative to the target itself but that may not have position: relative or position: absolute in which case it'd go up the chain until it finds its offsetParent (bad). position: static protects against that.
+
+      parent.appendChild(_tempDiv);
+      px = _tempDiv[measureProperty];
+      parent.removeChild(_tempDiv);
+      style.position = "absolute";
+    }
+
+    if (horizontal && toPercent) {
+      cache = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._getCache)(parent);
+      cache.time = _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._ticker.time;
+      cache.width = parent[measureProperty];
+    }
+  }
+
+  return (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(toPixels ? px * curValue / amount : px && curValue ? amount / px * curValue : 0);
+},
+    _get = function _get(target, property, unit, uncache) {
+  var value;
+  _pluginInitted || _initCore();
+
+  if (property in _propertyAliases && property !== "transform") {
+    property = _propertyAliases[property];
+
+    if (~property.indexOf(",")) {
+      property = property.split(",")[0];
+    }
+  }
+
+  if (_transformProps[property] && property !== "transform") {
+    value = _parseTransform(target, uncache);
+    value = property !== "transformOrigin" ? value[property] : value.svg ? value.origin : _firstTwoOnly(_getComputedProperty(target, _transformOriginProp)) + " " + value.zOrigin + "px";
+  } else {
+    value = target.style[property];
+
+    if (!value || value === "auto" || uncache || ~(value + "").indexOf("calc(")) {
+      value = _specialProps[property] && _specialProps[property](target, property, unit) || _getComputedProperty(target, property) || (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._getProperty)(target, property) || (property === "opacity" ? 1 : 0); // note: some browsers, like Firefox, don't report borderRadius correctly! Instead, it only reports every corner like  borderTopLeftRadius
+    }
+  }
+
+  return unit && !~(value + "").trim().indexOf(" ") ? _convertToUnit(target, property, value, unit) + unit : value;
+},
+    _tweenComplexCSSString = function _tweenComplexCSSString(target, prop, start, end) {
+  // note: we call _tweenComplexCSSString.call(pluginInstance...) to ensure that it's scoped properly. We may call it from within a plugin too, thus "this" would refer to the plugin.
+  if (!start || start === "none") {
+    // some browsers like Safari actually PREFER the prefixed property and mis-report the unprefixed value like clipPath (BUG). In other words, even though clipPath exists in the style ("clipPath" in target.style) and it's set in the CSS properly (along with -webkit-clip-path), Safari reports clipPath as "none" whereas WebkitClipPath reports accurately like "ellipse(100% 0% at 50% 0%)", so in this case we must SWITCH to using the prefixed property instead. See https://gsap.com/forums/topic/18310-clippath-doesnt-work-on-ios/
+    var p = _checkPropPrefix(prop, target, 1),
+        s = p && _getComputedProperty(target, p, 1);
+
+    if (s && s !== start) {
+      prop = p;
+      start = s;
+    } else if (prop === "borderColor") {
+      start = _getComputedProperty(target, "borderTopColor"); // Firefox bug: always reports "borderColor" as "", so we must fall back to borderTopColor. See https://gsap.com/forums/topic/24583-how-to-return-colors-that-i-had-after-reverse/
+    }
+  }
+
+  var pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(this._pt, target.style, prop, 0, 1, _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._renderComplexString),
+      index = 0,
+      matchIndex = 0,
+      a,
+      result,
+      startValues,
+      startNum,
+      color,
+      startValue,
+      endValue,
+      endNum,
+      chunk,
+      endUnit,
+      startUnit,
+      endValues;
+  pt.b = start;
+  pt.e = end;
+  start += ""; // ensure values are strings
+
+  end += "";
+
+  if (end.substring(0, 6) === "var(--") {
+    end = _getComputedProperty(target, end.substring(4, end.indexOf(")")));
+  }
+
+  if (end === "auto") {
+    startValue = target.style[prop];
+    target.style[prop] = end;
+    end = _getComputedProperty(target, prop) || end;
+    startValue ? target.style[prop] = startValue : _removeProperty(target, prop);
+  }
+
+  a = [start, end];
+
+  (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._colorStringFilter)(a); // pass an array with the starting and ending values and let the filter do whatever it needs to the values. If colors are found, it returns true and then we must match where the color shows up order-wise because for things like boxShadow, sometimes the browser provides the computed values with the color FIRST, but the user provides it with the color LAST, so flip them if necessary. Same for drop-shadow().
+
+
+  start = a[0];
+  end = a[1];
+  startValues = start.match(_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._numWithUnitExp) || [];
+  endValues = end.match(_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._numWithUnitExp) || [];
+
+  if (endValues.length) {
+    while (result = _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._numWithUnitExp.exec(end)) {
+      endValue = result[0];
+      chunk = end.substring(index, result.index);
+
+      if (color) {
+        color = (color + 1) % 5;
+      } else if (chunk.substr(-5) === "rgba(" || chunk.substr(-5) === "hsla(") {
+        color = 1;
+      }
+
+      if (endValue !== (startValue = startValues[matchIndex++] || "")) {
+        startNum = parseFloat(startValue) || 0;
+        startUnit = startValue.substr((startNum + "").length);
+        endValue.charAt(1) === "=" && (endValue = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._parseRelative)(startNum, endValue) + startUnit);
+        endNum = parseFloat(endValue);
+        endUnit = endValue.substr((endNum + "").length);
+        index = _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._numWithUnitExp.lastIndex - endUnit.length;
+
+        if (!endUnit) {
+          //if something like "perspective:300" is passed in and we must add a unit to the end
+          endUnit = endUnit || _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.units[prop] || startUnit;
+
+          if (index === end.length) {
+            end += endUnit;
+            pt.e += endUnit;
+          }
+        }
+
+        if (startUnit !== endUnit) {
+          startNum = _convertToUnit(target, prop, startValue, endUnit) || 0;
+        } // these nested PropTweens are handled in a special way - we'll never actually call a render or setter method on them. We'll just loop through them in the parent complex string PropTween's render method.
+
+
+        pt._pt = {
+          _next: pt._pt,
+          p: chunk || matchIndex === 1 ? chunk : ",",
+          //note: SVG spec allows omission of comma/space when a negative sign is wedged between two numbers, like 2.5-5.3 instead of 2.5,-5.3 but when tweening, the negative value may switch to positive, so we insert the comma just in case.
+          s: startNum,
+          c: endNum - startNum,
+          m: color && color < 4 || prop === "zIndex" ? Math.round : 0
+        };
+      }
+    }
+
+    pt.c = index < end.length ? end.substring(index, end.length) : ""; //we use the "c" of the PropTween to store the final part of the string (after the last number)
+  } else {
+    pt.r = prop === "display" && end === "none" ? _renderNonTweeningValueOnlyAtEnd : _renderNonTweeningValue;
+  }
+
+  _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._relExp.test(end) && (pt.e = 0); //if the end string contains relative values or dynamic random(...) values, delete the end it so that on the final render we don't actually set it to the string with += or -= characters (forces it to use the calculated value).
+
+  this._pt = pt; //start the linked list with this new PropTween. Remember, we call _tweenComplexCSSString.call(pluginInstance...) to ensure that it's scoped properly. We may call it from within another plugin too, thus "this" would refer to the plugin.
+
+  return pt;
+},
+    _keywordToPercent = {
+  top: "0%",
+  bottom: "100%",
+  left: "0%",
+  right: "100%",
+  center: "50%"
+},
+    _convertKeywordsToPercentages = function _convertKeywordsToPercentages(value) {
+  var split = value.split(" "),
+      x = split[0],
+      y = split[1] || "50%";
+
+  if (x === "top" || x === "bottom" || y === "left" || y === "right") {
+    //the user provided them in the wrong order, so flip them
+    value = x;
+    x = y;
+    y = value;
+  }
+
+  split[0] = _keywordToPercent[x] || x;
+  split[1] = _keywordToPercent[y] || y;
+  return split.join(" ");
+},
+    _renderClearProps = function _renderClearProps(ratio, data) {
+  if (data.tween && data.tween._time === data.tween._dur) {
+    var target = data.t,
+        style = target.style,
+        props = data.u,
+        cache = target._gsap,
+        prop,
+        clearTransforms,
+        i;
+
+    if (props === "all" || props === true) {
+      style.cssText = "";
+      clearTransforms = 1;
+    } else {
+      props = props.split(",");
+      i = props.length;
+
+      while (--i > -1) {
+        prop = props[i];
+
+        if (_transformProps[prop]) {
+          clearTransforms = 1;
+          prop = prop === "transformOrigin" ? _transformOriginProp : _transformProp;
+        }
+
+        _removeProperty(target, prop);
+      }
+    }
+
+    if (clearTransforms) {
+      _removeProperty(target, _transformProp);
+
+      if (cache) {
+        cache.svg && target.removeAttribute("transform");
+        style.scale = style.rotate = style.translate = "none";
+
+        _parseTransform(target, 1); // force all the cached values back to "normal"/identity, otherwise if there's another tween that's already set to render transforms on this element, it could display the wrong values.
+
+
+        cache.uncache = 1;
+
+        _removeIndependentTransforms(style);
+      }
+    }
+  }
+},
+    // note: specialProps should return 1 if (and only if) they have a non-zero priority. It indicates we need to sort the linked list.
+_specialProps = {
+  clearProps: function clearProps(plugin, target, property, endValue, tween) {
+    if (tween.data !== "isFromStart") {
+      var pt = plugin._pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(plugin._pt, target, property, 0, 0, _renderClearProps);
+      pt.u = endValue;
+      pt.pr = -10;
+      pt.tween = tween;
+
+      plugin._props.push(property);
+
+      return 1;
+    }
+  }
+  /* className feature (about 0.4kb gzipped).
+  , className(plugin, target, property, endValue, tween) {
+  	let _renderClassName = (ratio, data) => {
+  			data.css.render(ratio, data.css);
+  			if (!ratio || ratio === 1) {
+  				let inline = data.rmv,
+  					target = data.t,
+  					p;
+  				target.setAttribute("class", ratio ? data.e : data.b);
+  				for (p in inline) {
+  					_removeProperty(target, p);
+  				}
+  			}
+  		},
+  		_getAllStyles = (target) => {
+  			let styles = {},
+  				computed = getComputedStyle(target),
+  				p;
+  			for (p in computed) {
+  				if (isNaN(p) && p !== "cssText" && p !== "length") {
+  					styles[p] = computed[p];
+  				}
+  			}
+  			_setDefaults(styles, _parseTransform(target, 1));
+  			return styles;
+  		},
+  		startClassList = target.getAttribute("class"),
+  		style = target.style,
+  		cssText = style.cssText,
+  		cache = target._gsap,
+  		classPT = cache.classPT,
+  		inlineToRemoveAtEnd = {},
+  		data = {t:target, plugin:plugin, rmv:inlineToRemoveAtEnd, b:startClassList, e:(endValue.charAt(1) !== "=") ? endValue : startClassList.replace(new RegExp("(?:\\s|^)" + endValue.substr(2) + "(?![\\w-])"), "") + ((endValue.charAt(0) === "+") ? " " + endValue.substr(2) : "")},
+  		changingVars = {},
+  		startVars = _getAllStyles(target),
+  		transformRelated = /(transform|perspective)/i,
+  		endVars, p;
+  	if (classPT) {
+  		classPT.r(1, classPT.d);
+  		_removeLinkedListItem(classPT.d.plugin, classPT, "_pt");
+  	}
+  	target.setAttribute("class", data.e);
+  	endVars = _getAllStyles(target, true);
+  	target.setAttribute("class", startClassList);
+  	for (p in endVars) {
+  		if (endVars[p] !== startVars[p] && !transformRelated.test(p)) {
+  			changingVars[p] = endVars[p];
+  			if (!style[p] && style[p] !== "0") {
+  				inlineToRemoveAtEnd[p] = 1;
+  			}
+  		}
+  	}
+  	cache.classPT = plugin._pt = new PropTween(plugin._pt, target, "className", 0, 0, _renderClassName, data, 0, -11);
+  	if (style.cssText !== cssText) { //only apply if things change. Otherwise, in cases like a background-image that's pulled dynamically, it could cause a refresh. See https://gsap.com/forums/topic/20368-possible-gsap-bug-switching-classnames-in-chrome/.
+  		style.cssText = cssText; //we recorded cssText before we swapped classes and ran _getAllStyles() because in cases when a className tween is overwritten, we remove all the related tweening properties from that class change (otherwise class-specific stuff can't override properties we've directly set on the target's style object due to specificity).
+  	}
+  	_parseTransform(target, true); //to clear the caching of transforms
+  	data.css = new gsap.plugins.css();
+  	data.css.init(target, changingVars, tween);
+  	plugin._props.push(...data.css._props);
+  	return 1;
+  }
+  */
+
+},
+
+/*
+ * --------------------------------------------------------------------------------------
+ * TRANSFORMS
+ * --------------------------------------------------------------------------------------
+ */
+_identity2DMatrix = [1, 0, 0, 1, 0, 0],
+    _rotationalProperties = {},
+    _isNullTransform = function _isNullTransform(value) {
+  return value === "matrix(1, 0, 0, 1, 0, 0)" || value === "none" || !value;
+},
+    _getComputedTransformMatrixAsArray = function _getComputedTransformMatrixAsArray(target) {
+  var matrixString = _getComputedProperty(target, _transformProp);
+
+  return _isNullTransform(matrixString) ? _identity2DMatrix : matrixString.substr(7).match(_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._numExp).map(_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round);
+},
+    _getMatrix = function _getMatrix(target, force2D) {
+  var cache = target._gsap || (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._getCache)(target),
+      style = target.style,
+      matrix = _getComputedTransformMatrixAsArray(target),
+      parent,
+      nextSibling,
+      temp,
+      addedToDOM;
+
+  if (cache.svg && target.getAttribute("transform")) {
+    temp = target.transform.baseVal.consolidate().matrix; //ensures that even complex values like "translate(50,60) rotate(135,0,0)" are parsed because it mashes it into a matrix.
+
+    matrix = [temp.a, temp.b, temp.c, temp.d, temp.e, temp.f];
+    return matrix.join(",") === "1,0,0,1,0,0" ? _identity2DMatrix : matrix;
+  } else if (matrix === _identity2DMatrix && !target.offsetParent && target !== _docElement && !cache.svg) {
+    //note: if offsetParent is null, that means the element isn't in the normal document flow, like if it has display:none or one of its ancestors has display:none). Firefox returns null for getComputedStyle() if the element is in an iframe that has display:none. https://bugzilla.mozilla.org/show_bug.cgi?id=548397
+    //browsers don't report transforms accurately unless the element is in the DOM and has a display value that's not "none". Firefox and Microsoft browsers have a partial bug where they'll report transforms even if display:none BUT not any percentage-based values like translate(-50%, 8px) will be reported as if it's translate(0, 8px).
+    temp = style.display;
+    style.display = "block";
+    parent = target.parentNode;
+
+    if (!parent || !target.offsetParent && !target.getBoundingClientRect().width) {
+      // note: in 3.3.0 we switched target.offsetParent to _doc.body.contains(target) to avoid [sometimes unnecessary] MutationObserver calls but that wasn't adequate because there are edge cases where nested position: fixed elements need to get reparented to accurately sense transforms. See https://github.com/greensock/GSAP/issues/388 and https://github.com/greensock/GSAP/issues/375. Note: position: fixed elements report a null offsetParent but they could also be invisible because they're in an ancestor with display: none, so we check getBoundingClientRect(). We only want to alter the DOM if we absolutely have to because it can cause iframe content to reload, like a Vimeo video.
+      addedToDOM = 1; //flag
+
+      nextSibling = target.nextElementSibling;
+
+      _docElement.appendChild(target); //we must add it to the DOM in order to get values properly
+
+    }
+
+    matrix = _getComputedTransformMatrixAsArray(target);
+    temp ? style.display = temp : _removeProperty(target, "display");
+
+    if (addedToDOM) {
+      nextSibling ? parent.insertBefore(target, nextSibling) : parent ? parent.appendChild(target) : _docElement.removeChild(target);
+    }
+  }
+
+  return force2D && matrix.length > 6 ? [matrix[0], matrix[1], matrix[4], matrix[5], matrix[12], matrix[13]] : matrix;
+},
+    _applySVGOrigin = function _applySVGOrigin(target, origin, originIsAbsolute, smooth, matrixArray, pluginToAddPropTweensTo) {
+  var cache = target._gsap,
+      matrix = matrixArray || _getMatrix(target, true),
+      xOriginOld = cache.xOrigin || 0,
+      yOriginOld = cache.yOrigin || 0,
+      xOffsetOld = cache.xOffset || 0,
+      yOffsetOld = cache.yOffset || 0,
+      a = matrix[0],
+      b = matrix[1],
+      c = matrix[2],
+      d = matrix[3],
+      tx = matrix[4],
+      ty = matrix[5],
+      originSplit = origin.split(" "),
+      xOrigin = parseFloat(originSplit[0]) || 0,
+      yOrigin = parseFloat(originSplit[1]) || 0,
+      bounds,
+      determinant,
+      x,
+      y;
+
+  if (!originIsAbsolute) {
+    bounds = _getBBox(target);
+    xOrigin = bounds.x + (~originSplit[0].indexOf("%") ? xOrigin / 100 * bounds.width : xOrigin);
+    yOrigin = bounds.y + (~(originSplit[1] || originSplit[0]).indexOf("%") ? yOrigin / 100 * bounds.height : yOrigin); // if (!("xOrigin" in cache) && (xOrigin || yOrigin)) { // added in 3.12.3, reverted in 3.12.4; requires more exploration
+    // 	xOrigin -= bounds.x;
+    // 	yOrigin -= bounds.y;
+    // }
+  } else if (matrix !== _identity2DMatrix && (determinant = a * d - b * c)) {
+    //if it's zero (like if scaleX and scaleY are zero), skip it to avoid errors with dividing by zero.
+    x = xOrigin * (d / determinant) + yOrigin * (-c / determinant) + (c * ty - d * tx) / determinant;
+    y = xOrigin * (-b / determinant) + yOrigin * (a / determinant) - (a * ty - b * tx) / determinant;
+    xOrigin = x;
+    yOrigin = y; // theory: we only had to do this for smoothing and it assumes that the previous one was not originIsAbsolute.
+  }
+
+  if (smooth || smooth !== false && cache.smooth) {
+    tx = xOrigin - xOriginOld;
+    ty = yOrigin - yOriginOld;
+    cache.xOffset = xOffsetOld + (tx * a + ty * c) - tx;
+    cache.yOffset = yOffsetOld + (tx * b + ty * d) - ty;
+  } else {
+    cache.xOffset = cache.yOffset = 0;
+  }
+
+  cache.xOrigin = xOrigin;
+  cache.yOrigin = yOrigin;
+  cache.smooth = !!smooth;
+  cache.origin = origin;
+  cache.originIsAbsolute = !!originIsAbsolute;
+  target.style[_transformOriginProp] = "0px 0px"; //otherwise, if someone sets  an origin via CSS, it will likely interfere with the SVG transform attribute ones (because remember, we're baking the origin into the matrix() value).
+
+  if (pluginToAddPropTweensTo) {
+    _addNonTweeningPT(pluginToAddPropTweensTo, cache, "xOrigin", xOriginOld, xOrigin);
+
+    _addNonTweeningPT(pluginToAddPropTweensTo, cache, "yOrigin", yOriginOld, yOrigin);
+
+    _addNonTweeningPT(pluginToAddPropTweensTo, cache, "xOffset", xOffsetOld, cache.xOffset);
+
+    _addNonTweeningPT(pluginToAddPropTweensTo, cache, "yOffset", yOffsetOld, cache.yOffset);
+  }
+
+  target.setAttribute("data-svg-origin", xOrigin + " " + yOrigin);
+},
+    _parseTransform = function _parseTransform(target, uncache) {
+  var cache = target._gsap || new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.GSCache(target);
+
+  if ("x" in cache && !uncache && !cache.uncache) {
+    return cache;
+  }
+
+  var style = target.style,
+      invertedScaleX = cache.scaleX < 0,
+      px = "px",
+      deg = "deg",
+      cs = getComputedStyle(target),
+      origin = _getComputedProperty(target, _transformOriginProp) || "0",
+      x,
+      y,
+      z,
+      scaleX,
+      scaleY,
+      rotation,
+      rotationX,
+      rotationY,
+      skewX,
+      skewY,
+      perspective,
+      xOrigin,
+      yOrigin,
+      matrix,
+      angle,
+      cos,
+      sin,
+      a,
+      b,
+      c,
+      d,
+      a12,
+      a22,
+      t1,
+      t2,
+      t3,
+      a13,
+      a23,
+      a33,
+      a42,
+      a43,
+      a32;
+  x = y = z = rotation = rotationX = rotationY = skewX = skewY = perspective = 0;
+  scaleX = scaleY = 1;
+  cache.svg = !!(target.getCTM && _isSVG(target));
+
+  if (cs.translate) {
+    // accommodate independent transforms by combining them into normal ones.
+    if (cs.translate !== "none" || cs.scale !== "none" || cs.rotate !== "none") {
+      style[_transformProp] = (cs.translate !== "none" ? "translate3d(" + (cs.translate + " 0 0").split(" ").slice(0, 3).join(", ") + ") " : "") + (cs.rotate !== "none" ? "rotate(" + cs.rotate + ") " : "") + (cs.scale !== "none" ? "scale(" + cs.scale.split(" ").join(",") + ") " : "") + (cs[_transformProp] !== "none" ? cs[_transformProp] : "");
+    }
+
+    style.scale = style.rotate = style.translate = "none";
+  }
+
+  matrix = _getMatrix(target, cache.svg);
+
+  if (cache.svg) {
+    if (cache.uncache) {
+      // if cache.uncache is true (and maybe if origin is 0,0), we need to set element.style.transformOrigin = (cache.xOrigin - bbox.x) + "px " + (cache.yOrigin - bbox.y) + "px". Previously we let the data-svg-origin stay instead, but when introducing revert(), it complicated things.
+      t2 = target.getBBox();
+      origin = cache.xOrigin - t2.x + "px " + (cache.yOrigin - t2.y) + "px";
+      t1 = "";
+    } else {
+      t1 = !uncache && target.getAttribute("data-svg-origin"); //  Remember, to work around browser inconsistencies we always force SVG elements' transformOrigin to 0,0 and offset the translation accordingly.
+    }
+
+    _applySVGOrigin(target, t1 || origin, !!t1 || cache.originIsAbsolute, cache.smooth !== false, matrix);
+  }
+
+  xOrigin = cache.xOrigin || 0;
+  yOrigin = cache.yOrigin || 0;
+
+  if (matrix !== _identity2DMatrix) {
+    a = matrix[0]; //a11
+
+    b = matrix[1]; //a21
+
+    c = matrix[2]; //a31
+
+    d = matrix[3]; //a41
+
+    x = a12 = matrix[4];
+    y = a22 = matrix[5]; //2D matrix
+
+    if (matrix.length === 6) {
+      scaleX = Math.sqrt(a * a + b * b);
+      scaleY = Math.sqrt(d * d + c * c);
+      rotation = a || b ? _atan2(b, a) * _RAD2DEG : 0; //note: if scaleX is 0, we cannot accurately measure rotation. Same for skewX with a scaleY of 0. Therefore, we default to the previously recorded value (or zero if that doesn't exist).
+
+      skewX = c || d ? _atan2(c, d) * _RAD2DEG + rotation : 0;
+      skewX && (scaleY *= Math.abs(Math.cos(skewX * _DEG2RAD)));
+
+      if (cache.svg) {
+        x -= xOrigin - (xOrigin * a + yOrigin * c);
+        y -= yOrigin - (xOrigin * b + yOrigin * d);
+      } //3D matrix
+
+    } else {
+      a32 = matrix[6];
+      a42 = matrix[7];
+      a13 = matrix[8];
+      a23 = matrix[9];
+      a33 = matrix[10];
+      a43 = matrix[11];
+      x = matrix[12];
+      y = matrix[13];
+      z = matrix[14];
+      angle = _atan2(a32, a33);
+      rotationX = angle * _RAD2DEG; //rotationX
+
+      if (angle) {
+        cos = Math.cos(-angle);
+        sin = Math.sin(-angle);
+        t1 = a12 * cos + a13 * sin;
+        t2 = a22 * cos + a23 * sin;
+        t3 = a32 * cos + a33 * sin;
+        a13 = a12 * -sin + a13 * cos;
+        a23 = a22 * -sin + a23 * cos;
+        a33 = a32 * -sin + a33 * cos;
+        a43 = a42 * -sin + a43 * cos;
+        a12 = t1;
+        a22 = t2;
+        a32 = t3;
+      } //rotationY
+
+
+      angle = _atan2(-c, a33);
+      rotationY = angle * _RAD2DEG;
+
+      if (angle) {
+        cos = Math.cos(-angle);
+        sin = Math.sin(-angle);
+        t1 = a * cos - a13 * sin;
+        t2 = b * cos - a23 * sin;
+        t3 = c * cos - a33 * sin;
+        a43 = d * sin + a43 * cos;
+        a = t1;
+        b = t2;
+        c = t3;
+      } //rotationZ
+
+
+      angle = _atan2(b, a);
+      rotation = angle * _RAD2DEG;
+
+      if (angle) {
+        cos = Math.cos(angle);
+        sin = Math.sin(angle);
+        t1 = a * cos + b * sin;
+        t2 = a12 * cos + a22 * sin;
+        b = b * cos - a * sin;
+        a22 = a22 * cos - a12 * sin;
+        a = t1;
+        a12 = t2;
+      }
+
+      if (rotationX && Math.abs(rotationX) + Math.abs(rotation) > 359.9) {
+        //when rotationY is set, it will often be parsed as 180 degrees different than it should be, and rotationX and rotation both being 180 (it looks the same), so we adjust for that here.
+        rotationX = rotation = 0;
+        rotationY = 180 - rotationY;
+      }
+
+      scaleX = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(Math.sqrt(a * a + b * b + c * c));
+      scaleY = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(Math.sqrt(a22 * a22 + a32 * a32));
+      angle = _atan2(a12, a22);
+      skewX = Math.abs(angle) > 0.0002 ? angle * _RAD2DEG : 0;
+      perspective = a43 ? 1 / (a43 < 0 ? -a43 : a43) : 0;
+    }
+
+    if (cache.svg) {
+      //sense if there are CSS transforms applied on an SVG element in which case we must overwrite them when rendering. The transform attribute is more reliable cross-browser, but we can't just remove the CSS ones because they may be applied in a CSS rule somewhere (not just inline).
+      t1 = target.getAttribute("transform");
+      cache.forceCSS = target.setAttribute("transform", "") || !_isNullTransform(_getComputedProperty(target, _transformProp));
+      t1 && target.setAttribute("transform", t1);
+    }
+  }
+
+  if (Math.abs(skewX) > 90 && Math.abs(skewX) < 270) {
+    if (invertedScaleX) {
+      scaleX *= -1;
+      skewX += rotation <= 0 ? 180 : -180;
+      rotation += rotation <= 0 ? 180 : -180;
+    } else {
+      scaleY *= -1;
+      skewX += skewX <= 0 ? 180 : -180;
+    }
+  }
+
+  uncache = uncache || cache.uncache;
+  cache.x = x - ((cache.xPercent = x && (!uncache && cache.xPercent || (Math.round(target.offsetWidth / 2) === Math.round(-x) ? -50 : 0))) ? target.offsetWidth * cache.xPercent / 100 : 0) + px;
+  cache.y = y - ((cache.yPercent = y && (!uncache && cache.yPercent || (Math.round(target.offsetHeight / 2) === Math.round(-y) ? -50 : 0))) ? target.offsetHeight * cache.yPercent / 100 : 0) + px;
+  cache.z = z + px;
+  cache.scaleX = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(scaleX);
+  cache.scaleY = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(scaleY);
+  cache.rotation = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(rotation) + deg;
+  cache.rotationX = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(rotationX) + deg;
+  cache.rotationY = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(rotationY) + deg;
+  cache.skewX = skewX + deg;
+  cache.skewY = skewY + deg;
+  cache.transformPerspective = perspective + px;
+
+  if (cache.zOrigin = parseFloat(origin.split(" ")[2]) || !uncache && cache.zOrigin || 0) {
+    style[_transformOriginProp] = _firstTwoOnly(origin);
+  }
+
+  cache.xOffset = cache.yOffset = 0;
+  cache.force3D = _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.force3D;
+  cache.renderTransform = cache.svg ? _renderSVGTransforms : _supports3D ? _renderCSSTransforms : _renderNon3DTransforms;
+  cache.uncache = 0;
+  return cache;
+},
+    _firstTwoOnly = function _firstTwoOnly(value) {
+  return (value = value.split(" "))[0] + " " + value[1];
+},
+    //for handling transformOrigin values, stripping out the 3rd dimension
+_addPxTranslate = function _addPxTranslate(target, start, value) {
+  var unit = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(start);
+  return (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(parseFloat(start) + parseFloat(_convertToUnit(target, "x", value + "px", unit))) + unit;
+},
+    _renderNon3DTransforms = function _renderNon3DTransforms(ratio, cache) {
+  cache.z = "0px";
+  cache.rotationY = cache.rotationX = "0deg";
+  cache.force3D = 0;
+
+  _renderCSSTransforms(ratio, cache);
+},
+    _zeroDeg = "0deg",
+    _zeroPx = "0px",
+    _endParenthesis = ") ",
+    _renderCSSTransforms = function _renderCSSTransforms(ratio, cache) {
+  var _ref = cache || this,
+      xPercent = _ref.xPercent,
+      yPercent = _ref.yPercent,
+      x = _ref.x,
+      y = _ref.y,
+      z = _ref.z,
+      rotation = _ref.rotation,
+      rotationY = _ref.rotationY,
+      rotationX = _ref.rotationX,
+      skewX = _ref.skewX,
+      skewY = _ref.skewY,
+      scaleX = _ref.scaleX,
+      scaleY = _ref.scaleY,
+      transformPerspective = _ref.transformPerspective,
+      force3D = _ref.force3D,
+      target = _ref.target,
+      zOrigin = _ref.zOrigin,
+      transforms = "",
+      use3D = force3D === "auto" && ratio && ratio !== 1 || force3D === true; // Safari has a bug that causes it not to render 3D transform-origin values properly, so we force the z origin to 0, record it in the cache, and then do the math here to offset the translate values accordingly (basically do the 3D transform-origin part manually)
+
+
+  if (zOrigin && (rotationX !== _zeroDeg || rotationY !== _zeroDeg)) {
+    var angle = parseFloat(rotationY) * _DEG2RAD,
+        a13 = Math.sin(angle),
+        a33 = Math.cos(angle),
+        cos;
+
+    angle = parseFloat(rotationX) * _DEG2RAD;
+    cos = Math.cos(angle);
+    x = _addPxTranslate(target, x, a13 * cos * -zOrigin);
+    y = _addPxTranslate(target, y, -Math.sin(angle) * -zOrigin);
+    z = _addPxTranslate(target, z, a33 * cos * -zOrigin + zOrigin);
+  }
+
+  if (transformPerspective !== _zeroPx) {
+    transforms += "perspective(" + transformPerspective + _endParenthesis;
+  }
+
+  if (xPercent || yPercent) {
+    transforms += "translate(" + xPercent + "%, " + yPercent + "%) ";
+  }
+
+  if (use3D || x !== _zeroPx || y !== _zeroPx || z !== _zeroPx) {
+    transforms += z !== _zeroPx || use3D ? "translate3d(" + x + ", " + y + ", " + z + ") " : "translate(" + x + ", " + y + _endParenthesis;
+  }
+
+  if (rotation !== _zeroDeg) {
+    transforms += "rotate(" + rotation + _endParenthesis;
+  }
+
+  if (rotationY !== _zeroDeg) {
+    transforms += "rotateY(" + rotationY + _endParenthesis;
+  }
+
+  if (rotationX !== _zeroDeg) {
+    transforms += "rotateX(" + rotationX + _endParenthesis;
+  }
+
+  if (skewX !== _zeroDeg || skewY !== _zeroDeg) {
+    transforms += "skew(" + skewX + ", " + skewY + _endParenthesis;
+  }
+
+  if (scaleX !== 1 || scaleY !== 1) {
+    transforms += "scale(" + scaleX + ", " + scaleY + _endParenthesis;
+  }
+
+  target.style[_transformProp] = transforms || "translate(0, 0)";
+},
+    _renderSVGTransforms = function _renderSVGTransforms(ratio, cache) {
+  var _ref2 = cache || this,
+      xPercent = _ref2.xPercent,
+      yPercent = _ref2.yPercent,
+      x = _ref2.x,
+      y = _ref2.y,
+      rotation = _ref2.rotation,
+      skewX = _ref2.skewX,
+      skewY = _ref2.skewY,
+      scaleX = _ref2.scaleX,
+      scaleY = _ref2.scaleY,
+      target = _ref2.target,
+      xOrigin = _ref2.xOrigin,
+      yOrigin = _ref2.yOrigin,
+      xOffset = _ref2.xOffset,
+      yOffset = _ref2.yOffset,
+      forceCSS = _ref2.forceCSS,
+      tx = parseFloat(x),
+      ty = parseFloat(y),
+      a11,
+      a21,
+      a12,
+      a22,
+      temp;
+
+  rotation = parseFloat(rotation);
+  skewX = parseFloat(skewX);
+  skewY = parseFloat(skewY);
+
+  if (skewY) {
+    //for performance reasons, we combine all skewing into the skewX and rotation values. Remember, a skewY of 10 degrees looks the same as a rotation of 10 degrees plus a skewX of 10 degrees.
+    skewY = parseFloat(skewY);
+    skewX += skewY;
+    rotation += skewY;
+  }
+
+  if (rotation || skewX) {
+    rotation *= _DEG2RAD;
+    skewX *= _DEG2RAD;
+    a11 = Math.cos(rotation) * scaleX;
+    a21 = Math.sin(rotation) * scaleX;
+    a12 = Math.sin(rotation - skewX) * -scaleY;
+    a22 = Math.cos(rotation - skewX) * scaleY;
+
+    if (skewX) {
+      skewY *= _DEG2RAD;
+      temp = Math.tan(skewX - skewY);
+      temp = Math.sqrt(1 + temp * temp);
+      a12 *= temp;
+      a22 *= temp;
+
+      if (skewY) {
+        temp = Math.tan(skewY);
+        temp = Math.sqrt(1 + temp * temp);
+        a11 *= temp;
+        a21 *= temp;
+      }
+    }
+
+    a11 = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(a11);
+    a21 = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(a21);
+    a12 = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(a12);
+    a22 = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(a22);
+  } else {
+    a11 = scaleX;
+    a22 = scaleY;
+    a21 = a12 = 0;
+  }
+
+  if (tx && !~(x + "").indexOf("px") || ty && !~(y + "").indexOf("px")) {
+    tx = _convertToUnit(target, "x", x, "px");
+    ty = _convertToUnit(target, "y", y, "px");
+  }
+
+  if (xOrigin || yOrigin || xOffset || yOffset) {
+    tx = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(tx + xOrigin - (xOrigin * a11 + yOrigin * a12) + xOffset);
+    ty = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(ty + yOrigin - (xOrigin * a21 + yOrigin * a22) + yOffset);
+  }
+
+  if (xPercent || yPercent) {
+    //The SVG spec doesn't support percentage-based translation in the "transform" attribute, so we merge it into the translation to simulate it.
+    temp = target.getBBox();
+    tx = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(tx + xPercent / 100 * temp.width);
+    ty = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._round)(ty + yPercent / 100 * temp.height);
+  }
+
+  temp = "matrix(" + a11 + "," + a21 + "," + a12 + "," + a22 + "," + tx + "," + ty + ")";
+  target.setAttribute("transform", temp);
+  forceCSS && (target.style[_transformProp] = temp); //some browsers prioritize CSS transforms over the transform attribute. When we sense that the user has CSS transforms applied, we must overwrite them this way (otherwise some browser simply won't render the transform attribute changes!)
+},
+    _addRotationalPropTween = function _addRotationalPropTween(plugin, target, property, startNum, endValue) {
+  var cap = 360,
+      isString = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._isString)(endValue),
+      endNum = parseFloat(endValue) * (isString && ~endValue.indexOf("rad") ? _RAD2DEG : 1),
+      change = endNum - startNum,
+      finalValue = startNum + change + "deg",
+      direction,
+      pt;
+
+  if (isString) {
+    direction = endValue.split("_")[1];
+
+    if (direction === "short") {
+      change %= cap;
+
+      if (change !== change % (cap / 2)) {
+        change += change < 0 ? cap : -cap;
+      }
+    }
+
+    if (direction === "cw" && change < 0) {
+      change = (change + cap * _bigNum) % cap - ~~(change / cap) * cap;
+    } else if (direction === "ccw" && change > 0) {
+      change = (change - cap * _bigNum) % cap - ~~(change / cap) * cap;
+    }
+  }
+
+  plugin._pt = pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(plugin._pt, target, property, startNum, change, _renderPropWithEnd);
+  pt.e = finalValue;
+  pt.u = "deg";
+
+  plugin._props.push(property);
+
+  return pt;
+},
+    _assign = function _assign(target, source) {
+  // Internet Explorer doesn't have Object.assign(), so we recreate it here.
+  for (var p in source) {
+    target[p] = source[p];
+  }
+
+  return target;
+},
+    _addRawTransformPTs = function _addRawTransformPTs(plugin, transforms, target) {
+  //for handling cases where someone passes in a whole transform string, like transform: "scale(2, 3) rotate(20deg) translateY(30em)"
+  var startCache = _assign({}, target._gsap),
+      exclude = "perspective,force3D,transformOrigin,svgOrigin",
+      style = target.style,
+      endCache,
+      p,
+      startValue,
+      endValue,
+      startNum,
+      endNum,
+      startUnit,
+      endUnit;
+
+  if (startCache.svg) {
+    startValue = target.getAttribute("transform");
+    target.setAttribute("transform", "");
+    style[_transformProp] = transforms;
+    endCache = _parseTransform(target, 1);
+
+    _removeProperty(target, _transformProp);
+
+    target.setAttribute("transform", startValue);
+  } else {
+    startValue = getComputedStyle(target)[_transformProp];
+    style[_transformProp] = transforms;
+    endCache = _parseTransform(target, 1);
+    style[_transformProp] = startValue;
+  }
+
+  for (p in _transformProps) {
+    startValue = startCache[p];
+    endValue = endCache[p];
+
+    if (startValue !== endValue && exclude.indexOf(p) < 0) {
+      //tweening to no perspective gives very unintuitive results - just keep the same perspective in that case.
+      startUnit = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(startValue);
+      endUnit = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(endValue);
+      startNum = startUnit !== endUnit ? _convertToUnit(target, p, startValue, endUnit) : parseFloat(startValue);
+      endNum = parseFloat(endValue);
+      plugin._pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(plugin._pt, endCache, p, startNum, endNum - startNum, _renderCSSProp);
+      plugin._pt.u = endUnit || 0;
+
+      plugin._props.push(p);
+    }
+  }
+
+  _assign(endCache, startCache);
+}; // handle splitting apart padding, margin, borderWidth, and borderRadius into their 4 components. Firefox, for example, won't report borderRadius correctly - it will only do borderTopLeftRadius and the other corners. We also want to handle paddingTop, marginLeft, borderRightWidth, etc.
+
+
+(0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._forEachName)("padding,margin,Width,Radius", function (name, index) {
+  var t = "Top",
+      r = "Right",
+      b = "Bottom",
+      l = "Left",
+      props = (index < 3 ? [t, r, b, l] : [t + l, t + r, b + r, b + l]).map(function (side) {
+    return index < 2 ? name + side : "border" + side + name;
+  });
+
+  _specialProps[index > 1 ? "border" + name : name] = function (plugin, target, property, endValue, tween) {
+    var a, vars;
+
+    if (arguments.length < 4) {
+      // getter, passed target, property, and unit (from _get())
+      a = props.map(function (prop) {
+        return _get(plugin, prop, property);
+      });
+      vars = a.join(" ");
+      return vars.split(a[0]).length === 5 ? a[0] : vars;
+    }
+
+    a = (endValue + "").split(" ");
+    vars = {};
+    props.forEach(function (prop, i) {
+      return vars[prop] = a[i] = a[i] || a[(i - 1) / 2 | 0];
+    });
+    plugin.init(target, vars, tween);
+  };
+});
+
+var CSSPlugin = {
+  name: "css",
+  register: _initCore,
+  targetTest: function targetTest(target) {
+    return target.style && target.nodeType;
+  },
+  init: function init(target, vars, tween, index, targets) {
+    var props = this._props,
+        style = target.style,
+        startAt = tween.vars.startAt,
+        startValue,
+        endValue,
+        endNum,
+        startNum,
+        type,
+        specialProp,
+        p,
+        startUnit,
+        endUnit,
+        relative,
+        isTransformRelated,
+        transformPropTween,
+        cache,
+        smooth,
+        hasPriority,
+        inlineProps,
+        finalTransformValue;
+    _pluginInitted || _initCore(); // we may call init() multiple times on the same plugin instance, like when adding special properties, so make sure we don't overwrite the revert data or inlineProps
+
+    this.styles = this.styles || _getStyleSaver(target);
+    inlineProps = this.styles.props;
+    this.tween = tween;
+
+    for (p in vars) {
+      if (p === "autoRound") {
+        continue;
+      }
+
+      endValue = vars[p];
+
+      if (_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._plugins[p] && (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._checkPlugin)(p, vars, tween, index, target, targets)) {
+        // plugins
+        continue;
+      }
+
+      type = typeof endValue;
+      specialProp = _specialProps[p];
+
+      if (type === "function") {
+        endValue = endValue.call(tween, index, target, targets);
+        type = typeof endValue;
+      }
+
+      if (type === "string" && ~endValue.indexOf("random(")) {
+        endValue = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._replaceRandom)(endValue);
+      }
+
+      if (specialProp) {
+        specialProp(this, target, p, endValue, tween) && (hasPriority = 1);
+      } else if (p.substr(0, 2) === "--") {
+        //CSS variable
+        startValue = (getComputedStyle(target).getPropertyValue(p) + "").trim();
+        endValue += "";
+        _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._colorExp.lastIndex = 0;
+
+        if (!_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._colorExp.test(startValue)) {
+          // colors don't have units
+          startUnit = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(startValue);
+          endUnit = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(endValue);
+          endUnit ? startUnit !== endUnit && (startValue = _convertToUnit(target, p, startValue, endUnit) + endUnit) : startUnit && (endValue += startUnit);
+        }
+
+        this.add(style, "setProperty", startValue, endValue, index, targets, 0, 0, p);
+        props.push(p);
+        inlineProps.push(p, 0, style[p]);
+      } else if (type !== "undefined") {
+        if (startAt && p in startAt) {
+          // in case someone hard-codes a complex value as the start, like top: "calc(2vh / 2)". Without this, it'd use the computed value (always in px)
+          startValue = typeof startAt[p] === "function" ? startAt[p].call(tween, index, target, targets) : startAt[p];
+          (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._isString)(startValue) && ~startValue.indexOf("random(") && (startValue = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._replaceRandom)(startValue));
+          (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(startValue + "") || startValue === "auto" || (startValue += _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.units[p] || (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(_get(target, p)) || ""); // for cases when someone passes in a unitless value like {x: 100}; if we try setting translate(100, 0px) it won't work.
+
+          (startValue + "").charAt(1) === "=" && (startValue = _get(target, p)); // can't work with relative values
+        } else {
+          startValue = _get(target, p);
+        }
+
+        startNum = parseFloat(startValue);
+        relative = type === "string" && endValue.charAt(1) === "=" && endValue.substr(0, 2);
+        relative && (endValue = endValue.substr(2));
+        endNum = parseFloat(endValue);
+
+        if (p in _propertyAliases) {
+          if (p === "autoAlpha") {
+            //special case where we control the visibility along with opacity. We still allow the opacity value to pass through and get tweened.
+            if (startNum === 1 && _get(target, "visibility") === "hidden" && endNum) {
+              //if visibility is initially set to "hidden", we should interpret that as intent to make opacity 0 (a convenience)
+              startNum = 0;
+            }
+
+            inlineProps.push("visibility", 0, style.visibility);
+
+            _addNonTweeningPT(this, style, "visibility", startNum ? "inherit" : "hidden", endNum ? "inherit" : "hidden", !endNum);
+          }
+
+          if (p !== "scale" && p !== "transform") {
+            p = _propertyAliases[p];
+            ~p.indexOf(",") && (p = p.split(",")[0]);
+          }
+        }
+
+        isTransformRelated = p in _transformProps; //--- TRANSFORM-RELATED ---
+
+        if (isTransformRelated) {
+          this.styles.save(p);
+          finalTransformValue = endValue; // this is always the same as endValue except when it's a var(--) value, in which case we need to calculate the end value.
+
+          if (type === "string" && endValue.substring(0, 6) === "var(--") {
+            endValue = _getComputedProperty(target, endValue.substring(4, endValue.indexOf(")")));
+
+            if (endValue.substring(0, 5) === "calc(") {
+              var origPerspective = target.style.perspective;
+              target.style.perspective = endValue;
+              endValue = _getComputedProperty(target, "perspective");
+              origPerspective ? target.style.perspective = origPerspective : _removeProperty(target, "perspective");
+            }
+
+            endNum = parseFloat(endValue);
+          }
+
+          if (!transformPropTween) {
+            cache = target._gsap;
+            cache.renderTransform && !vars.parseTransform || _parseTransform(target, vars.parseTransform); // if, for example, gsap.set(... {transform:"translateX(50vw)"}), the _get() call doesn't parse the transform, thus cache.renderTransform won't be set yet so force the parsing of the transform here.
+
+            smooth = vars.smoothOrigin !== false && cache.smooth;
+            transformPropTween = this._pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(this._pt, style, _transformProp, 0, 1, cache.renderTransform, cache, 0, -1); //the first time through, create the rendering PropTween so that it runs LAST (in the linked list, we keep adding to the beginning)
+
+            transformPropTween.dep = 1; //flag it as dependent so that if things get killed/overwritten and this is the only PropTween left, we can safely kill the whole tween.
+          }
+
+          if (p === "scale") {
+            this._pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(this._pt, cache, "scaleY", cache.scaleY, (relative ? (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._parseRelative)(cache.scaleY, relative + endNum) : endNum) - cache.scaleY || 0, _renderCSSProp);
+            this._pt.u = 0;
+            props.push("scaleY", p);
+            p += "X";
+          } else if (p === "transformOrigin") {
+            inlineProps.push(_transformOriginProp, 0, style[_transformOriginProp]);
+            endValue = _convertKeywordsToPercentages(endValue); //in case something like "left top" or "bottom right" is passed in. Convert to percentages.
+
+            if (cache.svg) {
+              _applySVGOrigin(target, endValue, 0, smooth, 0, this);
+            } else {
+              endUnit = parseFloat(endValue.split(" ")[2]) || 0; //handle the zOrigin separately!
+
+              endUnit !== cache.zOrigin && _addNonTweeningPT(this, cache, "zOrigin", cache.zOrigin, endUnit);
+
+              _addNonTweeningPT(this, style, p, _firstTwoOnly(startValue), _firstTwoOnly(endValue));
+            }
+
+            continue;
+          } else if (p === "svgOrigin") {
+            _applySVGOrigin(target, endValue, 1, smooth, 0, this);
+
+            continue;
+          } else if (p in _rotationalProperties) {
+            _addRotationalPropTween(this, cache, p, startNum, relative ? (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._parseRelative)(startNum, relative + endValue) : endValue);
+
+            continue;
+          } else if (p === "smoothOrigin") {
+            _addNonTweeningPT(this, cache, "smooth", cache.smooth, endValue);
+
+            continue;
+          } else if (p === "force3D") {
+            cache[p] = endValue;
+            continue;
+          } else if (p === "transform") {
+            _addRawTransformPTs(this, endValue, target);
+
+            continue;
+          }
+        } else if (!(p in style)) {
+          p = _checkPropPrefix(p) || p;
+        }
+
+        if (isTransformRelated || (endNum || endNum === 0) && (startNum || startNum === 0) && !_complexExp.test(endValue) && p in style) {
+          startUnit = (startValue + "").substr((startNum + "").length);
+          endNum || (endNum = 0); // protect against NaN
+
+          endUnit = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.getUnit)(endValue) || (p in _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.units ? _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.units[p] : startUnit);
+          startUnit !== endUnit && (startNum = _convertToUnit(target, p, startValue, endUnit));
+          this._pt = new _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.PropTween(this._pt, isTransformRelated ? cache : style, p, startNum, (relative ? (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._parseRelative)(startNum, relative + endNum) : endNum) - startNum, !isTransformRelated && (endUnit === "px" || p === "zIndex") && vars.autoRound !== false ? _renderRoundedCSSProp : _renderCSSProp);
+          this._pt.u = endUnit || 0;
+
+          if (isTransformRelated && finalTransformValue !== endValue) {
+            this._pt.b = startValue;
+            this._pt.e = finalTransformValue;
+            this._pt.r = _renderCSSPropWithBeginningAndEnd;
+          } else if (startUnit !== endUnit && endUnit !== "%") {
+            //when the tween goes all the way back to the beginning, we need to revert it to the OLD/ORIGINAL value (with those units). We record that as a "b" (beginning) property and point to a render method that handles that. (performance optimization)
+            this._pt.b = startValue;
+            this._pt.r = _renderCSSPropWithBeginning;
+          }
+        } else if (!(p in style)) {
+          if (p in target) {
+            //maybe it's not a style - it could be a property added directly to an element in which case we'll try to animate that.
+            this.add(target, p, startValue || target[p], relative ? relative + endValue : endValue, index, targets);
+          } else if (p !== "parseTransform") {
+            (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._missingPlugin)(p, endValue);
+
+            continue;
+          }
+        } else {
+          _tweenComplexCSSString.call(this, target, p, startValue, relative ? relative + endValue : endValue);
+        }
+
+        isTransformRelated || (p in style ? inlineProps.push(p, 0, style[p]) : typeof target[p] === "function" ? inlineProps.push(p, 2, target[p]()) : inlineProps.push(p, 1, startValue || target[p]));
+        props.push(p);
+      }
+    }
+
+    hasPriority && (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._sortPropTweensByPriority)(this);
+  },
+  render: function render(ratio, data) {
+    if (data.tween._time || !_reverting()) {
+      var pt = data._pt;
+
+      while (pt) {
+        pt.r(ratio, pt.d);
+        pt = pt._next;
+      }
+    } else {
+      data.styles.revert();
+    }
+  },
+  get: _get,
+  aliases: _propertyAliases,
+  getSetter: function getSetter(target, property, plugin) {
+    //returns a setter function that accepts target, property, value and applies it accordingly. Remember, properties like "x" aren't as simple as target.style.property = value because they've got to be applied to a proxy object and then merged into a transform string in a renderer.
+    var p = _propertyAliases[property];
+    p && p.indexOf(",") < 0 && (property = p);
+    return property in _transformProps && property !== _transformOriginProp && (target._gsap.x || _get(target, "x")) ? plugin && _recentSetterPlugin === plugin ? property === "scale" ? _setterScale : _setterTransform : (_recentSetterPlugin = plugin || {}) && (property === "scale" ? _setterScaleWithRender : _setterTransformWithRender) : target.style && !(0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._isUndefined)(target.style[property]) ? _setterCSSStyle : ~property.indexOf("-") ? _setterCSSProp : (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._getSetter)(target, property);
+  },
+  core: {
+    _removeProperty: _removeProperty,
+    _getMatrix: _getMatrix
+  }
+};
+_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap.utils.checkPrefix = _checkPropPrefix;
+_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap.core.getStyleSaver = _getStyleSaver;
+
+(function (positionAndScale, rotation, others, aliases) {
+  var all = (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._forEachName)(positionAndScale + "," + rotation + "," + others, function (name) {
+    _transformProps[name] = 1;
+  });
+
+  (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._forEachName)(rotation, function (name) {
+    _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.units[name] = "deg";
+    _rotationalProperties[name] = 1;
+  });
+
+  _propertyAliases[all[13]] = positionAndScale + "," + rotation;
+
+  (0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._forEachName)(aliases, function (name) {
+    var split = name.split(":");
+    _propertyAliases[split[1]] = all[split[0]];
+  });
+})("x,y,z,scale,scaleX,scaleY,xPercent,yPercent", "rotation,rotationX,rotationY,skewX,skewY", "transform,transformOrigin,svgOrigin,force3D,smoothOrigin,transformPerspective", "0:translateX,1:translateY,2:translateZ,8:rotate,8:rotationZ,8:rotateZ,9:rotateX,10:rotateY");
+
+(0,_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._forEachName)("x,y,z,top,right,bottom,left,width,height,fontSize,padding,margin,perspective", function (name) {
+  _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__._config.units[name] = "px";
+});
+
+_gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap.registerPlugin(CSSPlugin);
+
+
+/***/ },
+
+/***/ "./node_modules/gsap/DrawSVGPlugin.js"
+/*!********************************************!*\
+  !*** ./node_modules/gsap/DrawSVGPlugin.js ***!
+  \********************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   DrawSVGPlugin: () => (/* binding */ DrawSVGPlugin),
+/* harmony export */   "default": () => (/* binding */ DrawSVGPlugin)
+/* harmony export */ });
+/*!
+ * DrawSVGPlugin 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/
+
+/* eslint-disable */
+var gsap,
+    _toArray,
+    _doc,
+    _win,
+    _isEdge,
+    _coreInitted,
+    _warned,
+    _getStyleSaver,
+    _reverting,
+    _windowExists = function _windowExists() {
+  return typeof window !== "undefined";
+},
+    _getGSAP = function _getGSAP() {
+  return gsap || _windowExists() && (gsap = window.gsap) && gsap.registerPlugin && gsap;
+},
+    _numExp = /[-+=\.]*\d+[\.e\-\+]*\d*[e\-\+]*\d*/gi,
+    //finds any numbers, including ones that start with += or -=, negative numbers, and ones in scientific notation like 1e-8.
+_types = {
+  rect: ["width", "height"],
+  circle: ["r", "r"],
+  ellipse: ["rx", "ry"],
+  line: ["x2", "y2"]
+},
+    _round = function _round(value) {
+  return Math.round(value * 10000) / 10000;
+},
+    _parseNum = function _parseNum(value) {
+  return parseFloat(value) || 0;
+},
+    _parseSingleVal = function _parseSingleVal(value, length) {
+  var num = _parseNum(value);
+
+  return ~value.indexOf("%") ? num / 100 * length : num;
+},
+    _getAttributeAsNumber = function _getAttributeAsNumber(target, attr) {
+  return _parseNum(target.getAttribute(attr));
+},
+    _sqrt = Math.sqrt,
+    _getDistance = function _getDistance(x1, y1, x2, y2, scaleX, scaleY) {
+  return _sqrt(Math.pow((_parseNum(x2) - _parseNum(x1)) * scaleX, 2) + Math.pow((_parseNum(y2) - _parseNum(y1)) * scaleY, 2));
+},
+    _warn = function _warn(message) {
+  return console.warn(message);
+},
+    _hasNonScalingStroke = function _hasNonScalingStroke(target) {
+  return target.getAttribute("vector-effect") === "non-scaling-stroke";
+},
+    _bonusValidated = 1,
+    //<name>DrawSVGPlugin</name>
+//accepts values like "100%" or "20% 80%" or "20 50" and parses it into an absolute start and end position on the line/stroke based on its length. Returns an an array with the start and end values, like [0, 243]
+_parse = function _parse(value, length, defaultStart) {
+  var i = value.indexOf(" "),
+      s,
+      e;
+
+  if (i < 0) {
+    s = defaultStart !== undefined ? defaultStart + "" : value;
+    e = value;
+  } else {
+    s = value.substr(0, i);
+    e = value.substr(i + 1);
+  }
+
+  s = _parseSingleVal(s, length);
+  e = _parseSingleVal(e, length);
+  return s > e ? [e, s] : [s, e];
+},
+    _getLength = function _getLength(target) {
+  target = _toArray(target)[0];
+
+  if (!target) {
+    return 0;
+  }
+
+  var type = target.tagName.toLowerCase(),
+      style = target.style,
+      scaleX = 1,
+      scaleY = 1,
+      length,
+      bbox,
+      points,
+      prevPoint,
+      i,
+      rx,
+      ry;
+
+  if (_hasNonScalingStroke(target)) {
+    //non-scaling-stroke basically scales the shape and then strokes it at the screen-level (after transforms), thus we need to adjust the length accordingly.
+    scaleY = target.getScreenCTM();
+    scaleX = _sqrt(scaleY.a * scaleY.a + scaleY.b * scaleY.b);
+    scaleY = _sqrt(scaleY.d * scaleY.d + scaleY.c * scaleY.c);
+  }
+
+  try {
+    //IE bug: calling <path>.getTotalLength() locks the repaint area of the stroke to whatever its current dimensions are on that frame/tick. To work around that, we must call getBBox() to force IE to recalculate things.
+    bbox = target.getBBox(); //solely for fixing bug in IE - we don't actually use the bbox.
+  } catch (e) {
+    //firefox has a bug that throws an error if the element isn't visible.
+    _warn("Some browsers won't measure invisible elements (like display:none or masks inside defs).");
+  }
+
+  var _ref = bbox || {
+    x: 0,
+    y: 0,
+    width: 0,
+    height: 0
+  },
+      x = _ref.x,
+      y = _ref.y,
+      width = _ref.width,
+      height = _ref.height;
+
+  if ((!bbox || !width && !height) && _types[type]) {
+    //if the element isn't visible, try to discern width/height using its attributes.
+    width = _getAttributeAsNumber(target, _types[type][0]);
+    height = _getAttributeAsNumber(target, _types[type][1]);
+
+    if (type !== "rect" && type !== "line") {
+      //double the radius for circles and ellipses
+      width *= 2;
+      height *= 2;
+    }
+
+    if (type === "line") {
+      x = _getAttributeAsNumber(target, "x1");
+      y = _getAttributeAsNumber(target, "y1");
+      width = Math.abs(width - x);
+      height = Math.abs(height - y);
+    }
+  }
+
+  if (type === "path") {
+    prevPoint = style.strokeDasharray;
+    style.strokeDasharray = "none";
+    length = target.getTotalLength() || 0;
+    _round(scaleX) !== _round(scaleY) && !_warned && (_warned = 1) && _warn("Warning: <path> length cannot be measured when vector-effect is non-scaling-stroke and the element isn't proportionally scaled.");
+    length *= (scaleX + scaleY) / 2;
+    style.strokeDasharray = prevPoint;
+  } else if (type === "rect") {
+    length = width * 2 * scaleX + height * 2 * scaleY;
+  } else if (type === "line") {
+    length = _getDistance(x, y, x + width, y + height, scaleX, scaleY);
+  } else if (type === "polyline" || type === "polygon") {
+    points = target.getAttribute("points").match(_numExp) || [];
+    type === "polygon" && points.push(points[0], points[1]);
+    length = 0;
+
+    for (i = 2; i < points.length; i += 2) {
+      length += _getDistance(points[i - 2], points[i - 1], points[i], points[i + 1], scaleX, scaleY) || 0;
+    }
+  } else if (type === "circle" || type === "ellipse") {
+    rx = width / 2 * scaleX;
+    ry = height / 2 * scaleY;
+    length = Math.PI * (3 * (rx + ry) - _sqrt((3 * rx + ry) * (rx + 3 * ry)));
+  }
+
+  return length || 0;
+},
+    _getPosition = function _getPosition(target, length) {
+  target = _toArray(target)[0];
+
+  if (!target) {
+    return [0, 0];
+  }
+
+  length || (length = _getLength(target) + 1);
+
+  var cs = _win.getComputedStyle(target),
+      dash = cs.strokeDasharray || "",
+      offset = _parseNum(cs.strokeDashoffset),
+      i = dash.indexOf(",");
+
+  i < 0 && (i = dash.indexOf(" "));
+  dash = i < 0 ? length : _parseNum(dash.substr(0, i));
+  dash > length && (dash = length);
+  return [-offset || 0, dash - offset || 0];
+},
+    _initCore = function _initCore() {
+  if (_windowExists()) {
+    _doc = document;
+    _win = window;
+    _coreInitted = gsap = _getGSAP();
+    _toArray = gsap.utils.toArray;
+    _getStyleSaver = gsap.core.getStyleSaver;
+
+    _reverting = gsap.core.reverting || function () {};
+
+    _isEdge = ((_win.navigator || {}).userAgent || "").indexOf("Edge") !== -1; //Microsoft Edge has a bug that causes it not to redraw the path correctly if the stroke-linecap is anything other than "butt" (like "round") and it doesn't match the stroke-linejoin. A way to trigger it is to change the stroke-miterlimit, so we'll only do that if/when we have to (to maximize performance)
+  }
+};
+
+var DrawSVGPlugin = {
+  version: "3.15.1",
+  name: "drawSVG",
+  register: function register(core) {
+    gsap = core;
+
+    _initCore();
+  },
+  init: function init(target, value, tween, index, targets) {
+    if (!target.getBBox) {
+      return false;
+    }
+
+    _coreInitted || _initCore();
+
+    var length = _getLength(target),
+        start,
+        end,
+        cs;
+
+    this.styles = _getStyleSaver && _getStyleSaver(target, "strokeDashoffset,strokeDasharray,strokeMiterlimit");
+    this.tween = tween;
+    this._style = target.style;
+    this._target = target;
+
+    if (value + "" === "true") {
+      value = "0 100%";
+    } else if (!value) {
+      value = "0 0";
+    } else if ((value + "").indexOf(" ") === -1) {
+      value = "0 " + value;
+    }
+
+    start = _getPosition(target, length);
+    end = _parse(value, length, start[0]);
+    this._length = _round(length);
+    this._dash = _round(start[1] - start[0]); //some browsers render artifacts if dash is 0, so we use a very small number in that case.
+
+    this._offset = _round(-start[0]);
+    this._dashPT = this.add(this, "_dash", this._dash, _round(end[1] - end[0]), 0, 0, 0, 0, 0, 1);
+    this._offsetPT = this.add(this, "_offset", this._offset, _round(-end[0]), 0, 0, 0, 0, 0, 1);
+
+    if (_isEdge) {
+      //to work around a bug in Microsoft Edge, animate the stroke-miterlimit by 0.0001 just to trigger the repaint (unnecessary if it's "round" and stroke-linejoin is also "round"). Imperceptible, relatively high-performance, and effective. Another option was to set the "d" <path> attribute to its current value on every tick, but that seems like it'd be much less performant.
+      cs = _win.getComputedStyle(target);
+
+      if (cs.strokeLinecap !== cs.strokeLinejoin) {
+        end = _parseNum(cs.strokeMiterlimit);
+        this.add(target.style, "strokeMiterlimit", end, end + 0.01);
+      }
+    }
+
+    this._live = _hasNonScalingStroke(target) || ~(value + "").indexOf("live");
+    this._nowrap = ~(value + "").indexOf("nowrap");
+
+    this._props.push("drawSVG");
+
+    return _bonusValidated;
+  },
+  render: function render(ratio, data) {
+    if (data.tween._time || !_reverting()) {
+      var pt = data._pt,
+          style = data._style,
+          length,
+          lengthRatio,
+          dash,
+          offset;
+
+      if (pt) {
+        //when the element has vector-effect="non-scaling-stroke" and the SVG is resized (like on a window resize), it actually changes the length of the stroke! So we must sense that and make the proper adjustments.
+        if (data._live) {
+          length = _getLength(data._target);
+
+          if (length !== data._length) {
+            lengthRatio = length / data._length;
+            data._length = length;
+
+            if (data._offsetPT) {
+              data._offsetPT.s *= lengthRatio;
+              data._offsetPT.c *= lengthRatio;
+            }
+
+            if (data._dashPT) {
+              data._dashPT.s *= lengthRatio;
+              data._dashPT.c *= lengthRatio;
+            } else {
+              data._dash *= lengthRatio;
+            }
+          }
+        }
+
+        while (pt) {
+          pt.r(ratio, pt.d);
+          pt = pt._next;
+        }
+
+        dash = data._dash || ratio && ratio !== 1 && 0.0001 || 0; // only let it be zero if it's at the start or end of the tween.
+
+        length = data._length - dash + 0.1;
+        offset = data._offset;
+        dash && offset && dash + Math.abs(offset % data._length) > data._length - 0.05 && (offset += offset < 0 ? 0.005 : -0.005) && (length += 0.005);
+        style.strokeDashoffset = dash ? offset : offset + 0.001;
+        style.strokeDasharray = length < 0.1 ? "none" : dash ? dash + "px," + (data._nowrap ? 999999 : length) + "px" : "0px, 999999px";
+      }
+    } else {
+      data.styles.revert();
+    }
+  },
+  getLength: _getLength,
+  getPosition: _getPosition
+};
+_getGSAP() && gsap.registerPlugin(DrawSVGPlugin);
+
+
+/***/ },
+
+/***/ "./node_modules/gsap/Observer.js"
+/*!***************************************!*\
+  !*** ./node_modules/gsap/Observer.js ***!
+  \***************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   Observer: () => (/* binding */ Observer),
+/* harmony export */   _getProxyProp: () => (/* binding */ _getProxyProp),
+/* harmony export */   _getScrollFunc: () => (/* binding */ _getScrollFunc),
+/* harmony export */   _getTarget: () => (/* binding */ _getTarget),
+/* harmony export */   _getVelocityProp: () => (/* binding */ _getVelocityProp),
+/* harmony export */   _horizontal: () => (/* binding */ _horizontal),
+/* harmony export */   _isViewport: () => (/* binding */ _isViewport),
+/* harmony export */   _proxies: () => (/* binding */ _proxies),
+/* harmony export */   _scrollers: () => (/* binding */ _scrollers),
+/* harmony export */   _vertical: () => (/* binding */ _vertical),
+/* harmony export */   "default": () => (/* binding */ Observer)
+/* harmony export */ });
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
+
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }
+
+/*!
+ * Observer 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/
+
+/* eslint-disable */
+var gsap,
+    _coreInitted,
+    _clamp,
+    _win,
+    _doc,
+    _docEl,
+    _body,
+    _isTouch,
+    _pointerType,
+    ScrollTrigger,
+    _root,
+    _normalizer,
+    _eventTypes,
+    _context,
+    _getGSAP = function _getGSAP() {
+  return gsap || typeof window !== "undefined" && (gsap = window.gsap) && gsap.registerPlugin && gsap;
+},
+    _startup = 1,
+    _observers = [],
+    _scrollers = [],
+    _proxies = [],
+    _getTime = Date.now,
+    _bridge = function _bridge(name, value) {
+  return value;
+},
+    _integrate = function _integrate() {
+  var core = ScrollTrigger.core,
+      data = core.bridge || {},
+      scrollers = core._scrollers,
+      proxies = core._proxies;
+  scrollers.push.apply(scrollers, _scrollers);
+  proxies.push.apply(proxies, _proxies);
+  _scrollers = scrollers;
+  _proxies = proxies;
+
+  _bridge = function _bridge(name, value) {
+    return data[name](value);
+  };
+},
+    _getProxyProp = function _getProxyProp(element, property) {
+  return ~_proxies.indexOf(element) && _proxies[_proxies.indexOf(element) + 1][property];
+},
+    _isViewport = function _isViewport(el) {
+  return !!~_root.indexOf(el);
+},
+    _addListener = function _addListener(element, type, func, passive, capture) {
+  return element.addEventListener(type, func, {
+    passive: passive !== false,
+    capture: !!capture
+  });
+},
+    _removeListener = function _removeListener(element, type, func, capture) {
+  return element.removeEventListener(type, func, !!capture);
+},
+    _scrollLeft = "scrollLeft",
+    _scrollTop = "scrollTop",
+    _onScroll = function _onScroll() {
+  return _normalizer && _normalizer.isPressed || _scrollers.cache++;
+},
+    _scrollCacheFunc = function _scrollCacheFunc(f, doNotCache) {
+  var cachingFunc = function cachingFunc(value) {
+    // since reading the scrollTop/scrollLeft/pageOffsetY/pageOffsetX can trigger a layout, this function allows us to cache the value so it only gets read fresh after a "scroll" event fires (or while we're refreshing because that can lengthen the page and alter the scroll position). when "soft" is true, that means don't actually set the scroll, but cache the new value instead (useful in ScrollSmoother)
+    if (value || value === 0) {
+      _startup && _win.history.scrollRestoration !== "manual" && (_win.history.scrollRestoration = "manual"); // otherwise the new position will get overwritten by the browser onload.
+
+      var isNormalizing = _normalizer && _normalizer.isPressed;
+      value = cachingFunc.v = Math.round(value) || (_normalizer && _normalizer.iOS ? 1 : 0); //TODO: iOS Bug: if you allow it to go to 0, Safari can start to report super strange (wildly inaccurate) touch positions!
+
+      f(value);
+      cachingFunc.cacheID = _scrollers.cache;
+      isNormalizing && _bridge("ss", value); // set scroll (notify ScrollTrigger so it can dispatch a "scrollStart" event if necessary
+    } else if (doNotCache || _scrollers.cache !== cachingFunc.cacheID || _bridge("ref")) {
+      cachingFunc.cacheID = _scrollers.cache;
+      cachingFunc.v = f();
+    }
+
+    return cachingFunc.v + cachingFunc.offset;
+  };
+
+  cachingFunc.offset = 0;
+  return f && cachingFunc;
+},
+    _horizontal = {
+  s: _scrollLeft,
+  p: "left",
+  p2: "Left",
+  os: "right",
+  os2: "Right",
+  d: "width",
+  d2: "Width",
+  a: "x",
+  sc: _scrollCacheFunc(function (value) {
+    return arguments.length ? _win.scrollTo(value, _vertical.sc()) : _win.pageXOffset || _doc[_scrollLeft] || _docEl[_scrollLeft] || _body[_scrollLeft] || 0;
+  })
+},
+    _vertical = {
+  s: _scrollTop,
+  p: "top",
+  p2: "Top",
+  os: "bottom",
+  os2: "Bottom",
+  d: "height",
+  d2: "Height",
+  a: "y",
+  op: _horizontal,
+  sc: _scrollCacheFunc(function (value) {
+    return arguments.length ? _win.scrollTo(_horizontal.sc(), value) : _win.pageYOffset || _doc[_scrollTop] || _docEl[_scrollTop] || _body[_scrollTop] || 0;
+  })
+},
+    _getTarget = function _getTarget(t, self) {
+  return (self && self._ctx && self._ctx.selector || gsap.utils.toArray)(t)[0] || (typeof t === "string" && gsap.config().nullTargetWarn !== false ? console.warn("Element not found:", t) : null);
+},
+    _isWithin = function _isWithin(element, list) {
+  // check if the element is in the list or is a descendant of an element in the list.
+  var i = list.length;
+
+  while (i--) {
+    if (list[i] === element || list[i].contains(element)) {
+      return true;
+    }
+  }
+
+  return false;
+},
+    _getScrollFunc = function _getScrollFunc(element, _ref) {
+  var s = _ref.s,
+      sc = _ref.sc;
+  // we store the scroller functions in an alternating sequenced Array like [element, verticalScrollFunc, horizontalScrollFunc, ...] so that we can minimize memory, maximize performance, and we also record the last position as a ".rec" property in order to revert to that after refreshing to ensure things don't shift around.
+  _isViewport(element) && (element = _doc.scrollingElement || _docEl);
+
+  var i = _scrollers.indexOf(element),
+      offset = sc === _vertical.sc ? 1 : 2;
+
+  !~i && (i = _scrollers.push(element) - 1);
+  _scrollers[i + offset] || _addListener(element, "scroll", _onScroll); // clear the cache when a scroll occurs
+
+  var prev = _scrollers[i + offset],
+      func = prev || (_scrollers[i + offset] = _scrollCacheFunc(_getProxyProp(element, s), true) || (_isViewport(element) ? sc : _scrollCacheFunc(function (value) {
+    return arguments.length ? element[s] = value : element[s];
+  })));
+  func.target = element;
+  prev || (func.smooth = gsap.getProperty(element, "scrollBehavior") === "smooth"); // only set it the first time (don't reset every time a scrollFunc is requested because perhaps it happens during a refresh() when it's disabled in ScrollTrigger.
+
+  return func;
+},
+    _getVelocityProp = function _getVelocityProp(value, minTimeRefresh, useDelta) {
+  var v1 = value,
+      v2 = value,
+      t1 = _getTime(),
+      t2 = t1,
+      min = minTimeRefresh || 50,
+      dropToZeroTime = Math.max(500, min * 3),
+      update = function update(value, force) {
+    var t = _getTime();
+
+    if (force || t - t1 > min) {
+      v2 = v1;
+      v1 = value;
+      t2 = t1;
+      t1 = t;
+    } else if (useDelta) {
+      v1 += value;
+    } else {
+      // not totally necessary, but makes it a bit more accurate by adjusting the v1 value according to the new slope. This way we're not just ignoring the incoming data. Removing for now because it doesn't seem to make much practical difference and it's probably not worth the kb.
+      v1 = v2 + (value - v2) / (t - t2) * (t1 - t2);
+    }
+  },
+      reset = function reset() {
+    v2 = v1 = useDelta ? 0 : v1;
+    t2 = t1 = 0;
+  },
+      getVelocity = function getVelocity(latestValue) {
+    var tOld = t2,
+        vOld = v2,
+        t = _getTime();
+
+    (latestValue || latestValue === 0) && latestValue !== v1 && update(latestValue);
+    return t1 === t2 || t - t2 > dropToZeroTime ? 0 : (v1 + (useDelta ? vOld : -vOld)) / ((useDelta ? t : t1) - tOld) * 1000;
+  };
+
+  return {
+    update: update,
+    reset: reset,
+    getVelocity: getVelocity
+  };
+},
+    _getEvent = function _getEvent(e, preventDefault) {
+  preventDefault && !e._gsapAllow && e.cancelable !== false && e.preventDefault();
+  return e.changedTouches ? e.changedTouches[0] : e;
+},
+    _getAbsoluteMax = function _getAbsoluteMax(a) {
+  var max = Math.max.apply(Math, a),
+      min = Math.min.apply(Math, a);
+  return Math.abs(max) >= Math.abs(min) ? max : min;
+},
+    _setScrollTrigger = function _setScrollTrigger() {
+  ScrollTrigger = gsap.core.globals().ScrollTrigger;
+  ScrollTrigger && ScrollTrigger.core && _integrate();
+},
+    _initCore = function _initCore(core) {
+  gsap = core || _getGSAP();
+
+  if (!_coreInitted && gsap && typeof document !== "undefined" && document.body) {
+    _win = window;
+    _doc = document;
+    _docEl = _doc.documentElement;
+    _body = _doc.body;
+    _root = [_win, _doc, _docEl, _body];
+    _clamp = gsap.utils.clamp;
+
+    _context = gsap.core.context || function () {};
+
+    _pointerType = "onpointerenter" in _body ? "pointer" : "mouse"; // isTouch is 0 if no touch, 1 if ONLY touch, and 2 if it can accommodate touch but also other types like mouse/pointer.
+
+    _isTouch = Observer.isTouch = _win.matchMedia && _win.matchMedia("(hover: none), (pointer: coarse)").matches ? 1 : "ontouchstart" in _win || navigator.maxTouchPoints > 0 || navigator.msMaxTouchPoints > 0 ? 2 : 0;
+    _eventTypes = Observer.eventTypes = ("ontouchstart" in _docEl ? "touchstart,touchmove,touchcancel,touchend" : !("onpointerdown" in _docEl) ? "mousedown,mousemove,mouseup,mouseup" : "pointerdown,pointermove,pointercancel,pointerup").split(",");
+    setTimeout(function () {
+      return _startup = 0;
+    }, 500);
+    _coreInitted = 1;
+  }
+
+  ScrollTrigger || _setScrollTrigger(); // Observer might be initted BEFORE ScrollTrigger, so don't put this with the initting code. ScrollTrigger will call Observer.register() when it inits.
+
+  return _coreInitted;
+};
+
+_horizontal.op = _vertical;
+_scrollers.cache = 0;
+var Observer = /*#__PURE__*/function () {
+  function Observer(vars) {
+    this.init(vars);
+  }
+
+  var _proto = Observer.prototype;
+
+  _proto.init = function init(vars) {
+    _coreInitted || _initCore(gsap) || console.warn("Please gsap.registerPlugin(Observer)");
+    ScrollTrigger || _setScrollTrigger();
+    var tolerance = vars.tolerance,
+        dragMinimum = vars.dragMinimum,
+        type = vars.type,
+        target = vars.target,
+        lineHeight = vars.lineHeight,
+        debounce = vars.debounce,
+        preventDefault = vars.preventDefault,
+        onStop = vars.onStop,
+        onStopDelay = vars.onStopDelay,
+        ignore = vars.ignore,
+        wheelSpeed = vars.wheelSpeed,
+        event = vars.event,
+        onDragStart = vars.onDragStart,
+        onDragEnd = vars.onDragEnd,
+        onDrag = vars.onDrag,
+        onPress = vars.onPress,
+        onRelease = vars.onRelease,
+        onRight = vars.onRight,
+        onLeft = vars.onLeft,
+        onUp = vars.onUp,
+        onDown = vars.onDown,
+        onChangeX = vars.onChangeX,
+        onChangeY = vars.onChangeY,
+        onChange = vars.onChange,
+        onToggleX = vars.onToggleX,
+        onToggleY = vars.onToggleY,
+        onHover = vars.onHover,
+        onHoverEnd = vars.onHoverEnd,
+        onMove = vars.onMove,
+        ignoreCheck = vars.ignoreCheck,
+        isNormalizer = vars.isNormalizer,
+        onGestureStart = vars.onGestureStart,
+        onGestureEnd = vars.onGestureEnd,
+        onWheel = vars.onWheel,
+        onEnable = vars.onEnable,
+        onDisable = vars.onDisable,
+        onClick = vars.onClick,
+        scrollSpeed = vars.scrollSpeed,
+        capture = vars.capture,
+        allowClicks = vars.allowClicks,
+        lockAxis = vars.lockAxis,
+        onLockAxis = vars.onLockAxis;
+    this.target = target = _getTarget(target) || _docEl;
+    this.vars = vars;
+    ignore && (ignore = gsap.utils.toArray(ignore));
+    tolerance = tolerance || 1e-9;
+    dragMinimum = dragMinimum || 0;
+    wheelSpeed = wheelSpeed || 1;
+    scrollSpeed = scrollSpeed || 1;
+    type = type || "wheel,touch,pointer";
+    debounce = debounce !== false;
+    lineHeight || (lineHeight = parseFloat(_win.getComputedStyle(_body).lineHeight) || 22); // note: browser may report "normal", so default to 22.
+
+    var id,
+        onStopDelayedCall,
+        dragged,
+        moved,
+        wheeled,
+        locked,
+        axis,
+        self = this,
+        prevDeltaX = 0,
+        prevDeltaY = 0,
+        passive = vars.passive || !preventDefault && vars.passive !== false,
+        scrollFuncX = _getScrollFunc(target, _horizontal),
+        scrollFuncY = _getScrollFunc(target, _vertical),
+        scrollX = scrollFuncX(),
+        scrollY = scrollFuncY(),
+        limitToTouch = ~type.indexOf("touch") && !~type.indexOf("pointer") && _eventTypes[0] === "pointerdown",
+        // for devices that accommodate mouse events and touch events, we need to distinguish.
+    isViewport = _isViewport(target),
+        ownerDoc = target.ownerDocument || _doc,
+        deltaX = [0, 0, 0],
+        // wheel, scroll, pointer/touch
+    deltaY = [0, 0, 0],
+        onClickTime = 0,
+        clickCapture = function clickCapture() {
+      return onClickTime = _getTime();
+    },
+        _ignoreCheck = function _ignoreCheck(e, isPointerOrTouch) {
+      return (self.event = e) && ignore && _isWithin(e.target, ignore) || isPointerOrTouch && limitToTouch && e.pointerType !== "touch" || ignoreCheck && ignoreCheck(e, isPointerOrTouch);
+    },
+        onStopFunc = function onStopFunc() {
+      self._vx.reset();
+
+      self._vy.reset();
+
+      onStopDelayedCall.pause();
+      onStop && onStop(self);
+    },
+        update = function update() {
+      var dx = self.deltaX = _getAbsoluteMax(deltaX),
+          dy = self.deltaY = _getAbsoluteMax(deltaY),
+          changedX = Math.abs(dx) >= tolerance,
+          changedY = Math.abs(dy) >= tolerance;
+
+      onChange && (changedX || changedY) && onChange(self, dx, dy, deltaX, deltaY); // in ScrollTrigger.normalizeScroll(), we need to know if it was touch/pointer so we need access to the deltaX/deltaY Arrays before we clear them out.
+
+      if (changedX) {
+        onRight && self.deltaX > 0 && onRight(self);
+        onLeft && self.deltaX < 0 && onLeft(self);
+        onChangeX && onChangeX(self);
+        onToggleX && self.deltaX < 0 !== prevDeltaX < 0 && onToggleX(self);
+        prevDeltaX = self.deltaX;
+        deltaX[0] = deltaX[1] = deltaX[2] = 0;
+      }
+
+      if (changedY) {
+        onDown && self.deltaY > 0 && onDown(self);
+        onUp && self.deltaY < 0 && onUp(self);
+        onChangeY && onChangeY(self);
+        onToggleY && self.deltaY < 0 !== prevDeltaY < 0 && onToggleY(self);
+        prevDeltaY = self.deltaY;
+        deltaY[0] = deltaY[1] = deltaY[2] = 0;
+      }
+
+      if (moved || dragged) {
+        onMove && onMove(self);
+
+        if (dragged) {
+          onDragStart && dragged === 1 && onDragStart(self);
+          onDrag && onDrag(self);
+          dragged = 0;
+        }
+
+        moved = false;
+      }
+
+      locked && !(locked = false) && onLockAxis && onLockAxis(self);
+
+      if (wheeled) {
+        onWheel(self);
+        wheeled = false;
+      }
+
+      id = 0;
+    },
+        onDelta = function onDelta(x, y, index) {
+      deltaX[index] += x;
+      deltaY[index] += y;
+
+      self._vx.update(x);
+
+      self._vy.update(y);
+
+      debounce ? id || (id = requestAnimationFrame(update)) : update();
+    },
+        onTouchOrPointerDelta = function onTouchOrPointerDelta(x, y) {
+      if (lockAxis && !axis) {
+        self.axis = axis = Math.abs(x) > Math.abs(y) ? "x" : "y";
+        locked = true;
+      }
+
+      if (axis !== "y") {
+        deltaX[2] += x;
+
+        self._vx.update(x, true); // update the velocity as frequently as possible instead of in the debounced function so that very quick touch-scrolls (flicks) feel natural. If it's the mouse/touch/pointer, force it so that we get snappy/accurate momentum scroll.
+
+      }
+
+      if (axis !== "x") {
+        deltaY[2] += y;
+
+        self._vy.update(y, true);
+      }
+
+      debounce ? id || (id = requestAnimationFrame(update)) : update();
+    },
+        _onDrag = function _onDrag(e) {
+      if (_ignoreCheck(e, 1)) {
+        return;
+      }
+
+      e = _getEvent(e, preventDefault);
+      var x = e.clientX,
+          y = e.clientY,
+          dx = x - self.x,
+          dy = y - self.y,
+          isDragging = self.isDragging;
+      self.x = x;
+      self.y = y;
+
+      if (isDragging || (dx || dy) && (Math.abs(self.startX - x) >= dragMinimum || Math.abs(self.startY - y) >= dragMinimum)) {
+        dragged || (dragged = isDragging ? 2 : 1); // dragged: 0 = not dragging, 1 = first drag, 2 = normal drag
+
+        isDragging || (self.isDragging = true);
+        onTouchOrPointerDelta(dx, dy);
+      }
+    },
+        _onPress = self.onPress = function (e) {
+      if (_ignoreCheck(e, 1) || e && e.button) {
+        return;
+      }
+
+      self.axis = axis = null;
+      onStopDelayedCall.pause();
+      self.isPressed = true;
+      e = _getEvent(e); // note: may need to preventDefault(?) Won't side-scroll on iOS Safari if we do, though.
+
+      prevDeltaX = prevDeltaY = 0;
+      self.startX = self.x = e.clientX;
+      self.startY = self.y = e.clientY;
+
+      self._vx.reset(); // otherwise the t2 may be stale if the user touches and flicks super fast and releases in less than 2 requestAnimationFrame ticks, causing velocity to be 0.
+
+
+      self._vy.reset();
+
+      _addListener(isNormalizer ? target : ownerDoc, _eventTypes[1], _onDrag, passive, true);
+
+      self.deltaX = self.deltaY = 0;
+      onPress && onPress(self);
+    },
+        _onRelease = self.onRelease = function (e) {
+      if (_ignoreCheck(e, 1)) {
+        return;
+      }
+
+      _removeListener(isNormalizer ? target : ownerDoc, _eventTypes[1], _onDrag, true);
+
+      var isTrackingDrag = !isNaN(self.y - self.startY),
+          wasDragging = self.isDragging,
+          isDragNotClick = wasDragging && (Math.abs(self.x - self.startX) > 3 || Math.abs(self.y - self.startY) > 3),
+          // some touch devices need some wiggle room in terms of sensing clicks - the finger may move a few pixels.
+      eventData = _getEvent(e);
+
+      if (!isDragNotClick && isTrackingDrag) {
+        self._vx.reset();
+
+        self._vy.reset(); //if (preventDefault && allowClicks && self.isPressed) { // check isPressed because in a rare edge case, the inputObserver in ScrollTrigger may stopPropagation() on the press/drag, so the onRelease may get fired without the onPress/onDrag ever getting called, thus it could trigger a click to occur on a link after scroll-dragging it.
+
+
+        if (preventDefault && allowClicks) {
+          gsap.delayedCall(0.08, function () {
+            // some browsers (like Firefox) won't trust script-generated clicks, so if the user tries to click on a video to play it, for example, it simply won't work. Since a regular "click" event will most likely be generated anyway (one that has its isTrusted flag set to true), we must slightly delay our script-generated click so that the "real"/trusted one is prioritized. Remember, when there are duplicate events in quick succession, we suppress all but the first one. Some browsers don't even trigger the "real" one at all, so our synthetic one is a safety valve that ensures that no matter what, a click event does get dispatched.
+            if (_getTime() - onClickTime > 300 && !e.defaultPrevented) {
+              if (e.target.click) {
+                //some browsers (like mobile Safari) don't properly trigger the click event
+                e.target.click();
+              } else if (ownerDoc.createEvent) {
+                var syntheticEvent = ownerDoc.createEvent("MouseEvents");
+                syntheticEvent.initMouseEvent("click", true, true, _win, 1, eventData.screenX, eventData.screenY, eventData.clientX, eventData.clientY, false, false, false, false, 0, null);
+                e.target.dispatchEvent(syntheticEvent);
+              }
+            }
+          });
+        }
+      }
+
+      self.isDragging = self.isGesturing = self.isPressed = false;
+      onStop && wasDragging && !isNormalizer && onStopDelayedCall.restart(true);
+      dragged && update(); // in case debouncing, we don't want onDrag to fire AFTER onDragEnd().
+
+      onDragEnd && wasDragging && onDragEnd(self);
+      onRelease && onRelease(self, isDragNotClick);
+    },
+        _onGestureStart = function _onGestureStart(e) {
+      return e.touches && e.touches.length > 1 && (self.isGesturing = true) && onGestureStart(e, self.isDragging);
+    },
+        _onGestureEnd = function _onGestureEnd() {
+      return (self.isGesturing = false) || onGestureEnd(self);
+    },
+        onScroll = function onScroll(e) {
+      if (_ignoreCheck(e)) {
+        return;
+      }
+
+      var x = scrollFuncX(),
+          y = scrollFuncY();
+      onDelta((x - scrollX) * scrollSpeed, (y - scrollY) * scrollSpeed, 1);
+      scrollX = x;
+      scrollY = y;
+      onStop && onStopDelayedCall.restart(true);
+    },
+        _onWheel = function _onWheel(e) {
+      if (_ignoreCheck(e)) {
+        return;
+      }
+
+      e = _getEvent(e, preventDefault);
+      onWheel && (wheeled = true);
+      var multiplier = (e.deltaMode === 1 ? lineHeight : e.deltaMode === 2 ? _win.innerHeight : 1) * wheelSpeed;
+      onDelta(e.deltaX * multiplier, e.deltaY * multiplier, 0);
+      onStop && !isNormalizer && onStopDelayedCall.restart(true);
+    },
+        _onMove = function _onMove(e) {
+      if (_ignoreCheck(e)) {
+        return;
+      }
+
+      var x = e.clientX,
+          y = e.clientY,
+          dx = x - self.x,
+          dy = y - self.y;
+      self.x = x;
+      self.y = y;
+      moved = true;
+      onStop && onStopDelayedCall.restart(true);
+      (dx || dy) && onTouchOrPointerDelta(dx, dy);
+    },
+        _onHover = function _onHover(e) {
+      self.event = e;
+      onHover(self);
+    },
+        _onHoverEnd = function _onHoverEnd(e) {
+      self.event = e;
+      onHoverEnd(self);
+    },
+        _onClick = function _onClick(e) {
+      return _ignoreCheck(e) || _getEvent(e, preventDefault) && onClick(self);
+    };
+
+    onStopDelayedCall = self._dc = gsap.delayedCall(onStopDelay || 0.25, onStopFunc).pause();
+    self.deltaX = self.deltaY = 0;
+    self._vx = _getVelocityProp(0, 50, true);
+    self._vy = _getVelocityProp(0, 50, true);
+    self.scrollX = scrollFuncX;
+    self.scrollY = scrollFuncY;
+    self.isDragging = self.isGesturing = self.isPressed = false;
+
+    _context(this);
+
+    self.enable = function (e) {
+      if (!self.isEnabled) {
+        _addListener(isViewport ? ownerDoc : target, "scroll", _onScroll);
+
+        type.indexOf("scroll") >= 0 && _addListener(isViewport ? ownerDoc : target, "scroll", onScroll, passive, capture);
+        type.indexOf("wheel") >= 0 && _addListener(target, "wheel", _onWheel, passive, capture);
+
+        if (type.indexOf("touch") >= 0 && _isTouch || type.indexOf("pointer") >= 0) {
+          _addListener(target, _eventTypes[0], _onPress, passive, capture);
+
+          _addListener(ownerDoc, _eventTypes[2], _onRelease);
+
+          _addListener(ownerDoc, _eventTypes[3], _onRelease);
+
+          allowClicks && _addListener(target, "click", clickCapture, true, true);
+          onClick && _addListener(target, "click", _onClick);
+          onGestureStart && _addListener(ownerDoc, "gesturestart", _onGestureStart);
+          onGestureEnd && _addListener(ownerDoc, "gestureend", _onGestureEnd);
+          onHover && _addListener(target, _pointerType + "enter", _onHover);
+          onHoverEnd && _addListener(target, _pointerType + "leave", _onHoverEnd);
+          onMove && _addListener(target, _pointerType + "move", _onMove);
+        }
+
+        self.isEnabled = true;
+        self.isDragging = self.isGesturing = self.isPressed = moved = dragged = false;
+
+        self._vx.reset();
+
+        self._vy.reset();
+
+        scrollX = scrollFuncX();
+        scrollY = scrollFuncY();
+        e && e.type && _onPress(e);
+        onEnable && onEnable(self);
+      }
+
+      return self;
+    };
+
+    self.disable = function () {
+      if (self.isEnabled) {
+        // only remove the _onScroll listener if there aren't any others that rely on the functionality.
+        _observers.filter(function (o) {
+          return o !== self && _isViewport(o.target);
+        }).length || _removeListener(isViewport ? ownerDoc : target, "scroll", _onScroll);
+
+        if (self.isPressed) {
+          self._vx.reset();
+
+          self._vy.reset();
+
+          _removeListener(isNormalizer ? target : ownerDoc, _eventTypes[1], _onDrag, true);
+        }
+
+        _removeListener(isViewport ? ownerDoc : target, "scroll", onScroll, capture);
+
+        _removeListener(target, "wheel", _onWheel, capture);
+
+        _removeListener(target, _eventTypes[0], _onPress, capture);
+
+        _removeListener(ownerDoc, _eventTypes[2], _onRelease);
+
+        _removeListener(ownerDoc, _eventTypes[3], _onRelease);
+
+        _removeListener(target, "click", clickCapture, true);
+
+        _removeListener(target, "click", _onClick);
+
+        _removeListener(ownerDoc, "gesturestart", _onGestureStart);
+
+        _removeListener(ownerDoc, "gestureend", _onGestureEnd);
+
+        _removeListener(target, _pointerType + "enter", _onHover);
+
+        _removeListener(target, _pointerType + "leave", _onHoverEnd);
+
+        _removeListener(target, _pointerType + "move", _onMove);
+
+        self.isEnabled = self.isPressed = self.isDragging = false;
+        onDisable && onDisable(self);
+      }
+    };
+
+    self.kill = self.revert = function () {
+      self.disable();
+
+      var i = _observers.indexOf(self);
+
+      i >= 0 && _observers.splice(i, 1);
+      _normalizer === self && (_normalizer = 0);
+    };
+
+    _observers.push(self);
+
+    isNormalizer && _isViewport(target) && (_normalizer = self);
+    self.enable(event);
+  };
+
+  _createClass(Observer, [{
+    key: "velocityX",
+    get: function get() {
+      return this._vx.getVelocity();
+    }
+  }, {
+    key: "velocityY",
+    get: function get() {
+      return this._vy.getVelocity();
+    }
+  }]);
+
+  return Observer;
+}();
+Observer.version = "3.15.1";
+
+Observer.create = function (vars) {
+  return new Observer(vars);
+};
+
+Observer.register = _initCore;
+
+Observer.getAll = function () {
+  return _observers.slice();
+};
+
+Observer.getById = function (id) {
+  return _observers.filter(function (o) {
+    return o.vars.id === id;
+  })[0];
+};
+
+_getGSAP() && gsap.registerPlugin(Observer);
+
+
+/***/ },
+
+/***/ "./node_modules/gsap/ScrollTrigger.js"
+/*!********************************************!*\
+  !*** ./node_modules/gsap/ScrollTrigger.js ***!
+  \********************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   ScrollTrigger: () => (/* binding */ ScrollTrigger),
+/* harmony export */   "default": () => (/* binding */ ScrollTrigger)
+/* harmony export */ });
+/* harmony import */ var _Observer_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./Observer.js */ "./node_modules/gsap/Observer.js");
+/*!
+ * ScrollTrigger 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/
+
+/* eslint-disable */
+
+
+var gsap,
+    _coreInitted,
+    _win,
+    _doc,
+    _docEl,
+    _body,
+    _root,
+    _resizeDelay,
+    _toArray,
+    _clamp,
+    _time2,
+    _syncInterval,
+    _refreshing,
+    _pointerIsDown,
+    _transformProp,
+    _i,
+    _prevWidth,
+    _prevHeight,
+    _autoRefresh,
+    _sort,
+    _suppressOverwrites,
+    _ignoreResize,
+    _normalizer,
+    _ignoreMobileResize,
+    _baseScreenHeight,
+    _baseScreenWidth,
+    _fixIOSBug,
+    _context,
+    _scrollRestoration,
+    _div100vh,
+    _100vh,
+    _isReverted,
+    _clampingMax,
+    _limitCallbacks,
+    // if true, we'll only trigger callbacks if the active state toggles, so if you scroll immediately past both the start and end positions of a ScrollTrigger (thus inactive to inactive), neither its onEnter nor onLeave will be called. This is useful during startup.
+_startup = 1,
+    _getTime = Date.now,
+    _time1 = _getTime(),
+    _lastScrollTime = 0,
+    _enabled = 0,
+    _parseClamp = function _parseClamp(value, type, self) {
+  var clamp = _isString(value) && (value.substr(0, 6) === "clamp(" || value.indexOf("max") > -1);
+  self["_" + type + "Clamp"] = clamp;
+  return clamp ? value.substr(6, value.length - 7) : value;
+},
+    _keepClamp = function _keepClamp(value, clamp) {
+  return clamp && (!_isString(value) || value.substr(0, 6) !== "clamp(") ? "clamp(" + value + ")" : value;
+},
+    _rafBugFix = function _rafBugFix() {
+  return _enabled && requestAnimationFrame(_rafBugFix);
+},
+    // in some browsers (like Firefox), screen repaints weren't consistent unless we had SOMETHING queued up in requestAnimationFrame()! So this just creates a super simple loop to keep it alive and smooth out repaints.
+_pointerDownHandler = function _pointerDownHandler() {
+  return _pointerIsDown = 1;
+},
+    _pointerUpHandler = function _pointerUpHandler() {
+  return _pointerIsDown = 0;
+},
+    _passThrough = function _passThrough(v) {
+  return v;
+},
+    _round = function _round(value) {
+  return Math.round(value * 100000) / 100000 || 0;
+},
+    _windowExists = function _windowExists() {
+  return typeof window !== "undefined";
+},
+    _getGSAP = function _getGSAP() {
+  return gsap || _windowExists() && (gsap = window.gsap) && gsap.registerPlugin && gsap;
+},
+    _isViewport = function _isViewport(e) {
+  return !!~_root.indexOf(e);
+},
+    _getViewportDimension = function _getViewportDimension(dimensionProperty) {
+  return (dimensionProperty === "Height" ? _100vh : _win["inner" + dimensionProperty]) || _docEl["client" + dimensionProperty] || _body["client" + dimensionProperty];
+},
+    _getBoundsFunc = function _getBoundsFunc(element) {
+  return (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(element, "getBoundingClientRect") || (_isViewport(element) ? function () {
+    _winOffsets.width = _win.innerWidth;
+    _winOffsets.height = _100vh;
+    return _winOffsets;
+  } : function () {
+    return _getBounds(element);
+  });
+},
+    _getSizeFunc = function _getSizeFunc(scroller, isViewport, _ref) {
+  var d = _ref.d,
+      d2 = _ref.d2,
+      a = _ref.a;
+  return (a = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(scroller, "getBoundingClientRect")) ? function () {
+    return a()[d];
+  } : function () {
+    return (isViewport ? _getViewportDimension(d2) : scroller["client" + d2]) || 0;
+  };
+},
+    _getOffsetsFunc = function _getOffsetsFunc(element, isViewport) {
+  return !isViewport || ~_Observer_js__WEBPACK_IMPORTED_MODULE_0__._proxies.indexOf(element) ? _getBoundsFunc(element) : function () {
+    return _winOffsets;
+  };
+},
+    _maxScroll = function _maxScroll(element, _ref2) {
+  var s = _ref2.s,
+      d2 = _ref2.d2,
+      d = _ref2.d,
+      a = _ref2.a;
+  return Math.max(0, (s = "scroll" + d2) && (a = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(element, s)) ? a() - _getBoundsFunc(element)()[d] : _isViewport(element) ? (_docEl[s] || _body[s]) - _getViewportDimension(d2) : element[s] - element["offset" + d2]);
+},
+    _iterateAutoRefresh = function _iterateAutoRefresh(func, events) {
+  for (var i = 0; i < _autoRefresh.length; i += 3) {
+    (!events || ~events.indexOf(_autoRefresh[i + 1])) && func(_autoRefresh[i], _autoRefresh[i + 1], _autoRefresh[i + 2]);
+  }
+},
+    _isString = function _isString(value) {
+  return typeof value === "string";
+},
+    _isFunction = function _isFunction(value) {
+  return typeof value === "function";
+},
+    _isNumber = function _isNumber(value) {
+  return typeof value === "number";
+},
+    _isObject = function _isObject(value) {
+  return typeof value === "object";
+},
+    _endAnimation = function _endAnimation(animation, reversed, pause) {
+  return animation && animation.progress(reversed ? 0 : 1) && pause && animation.pause();
+},
+    _callback = function _callback(self, func, extraParam) {
+  if (self.enabled) {
+    var result = self._ctx ? self._ctx.add(function () {
+      return func(self, extraParam);
+    }) : func(self, extraParam);
+    result && result.totalTime && (self.callbackAnimation = result);
+  }
+},
+    _abs = Math.abs,
+    _left = "left",
+    _top = "top",
+    _right = "right",
+    _bottom = "bottom",
+    _width = "width",
+    _height = "height",
+    _Right = "Right",
+    _Left = "Left",
+    _Top = "Top",
+    _Bottom = "Bottom",
+    _padding = "padding",
+    _margin = "margin",
+    _Width = "Width",
+    _Height = "Height",
+    _px = "px",
+    _getComputedStyle = function _getComputedStyle(element) {
+  return _win.getComputedStyle(element.nodeType === Node.DOCUMENT_NODE ? element.scrollingElement : element);
+},
+    _makePositionable = function _makePositionable(element) {
+  // if the element already has position: absolute or fixed, leave that, otherwise make it position: relative
+  var position = _getComputedStyle(element).position;
+
+  element.style.position = position === "absolute" || position === "fixed" ? position : "relative";
+},
+    _setDefaults = function _setDefaults(obj, defaults) {
+  for (var p in defaults) {
+    p in obj || (obj[p] = defaults[p]);
+  }
+
+  return obj;
+},
+    _getBounds = function _getBounds(element, withoutTransforms) {
+  var tween = withoutTransforms && _getComputedStyle(element)[_transformProp] !== "matrix(1, 0, 0, 1, 0, 0)" && gsap.to(element, {
+    x: 0,
+    y: 0,
+    xPercent: 0,
+    yPercent: 0,
+    rotation: 0,
+    rotationX: 0,
+    rotationY: 0,
+    scale: 1,
+    skewX: 0,
+    skewY: 0
+  }).progress(1),
+      bounds = element.getBoundingClientRect ? element.getBoundingClientRect() : element.scrollingElement.getBoundingClientRect();
+  tween && tween.progress(0).kill();
+  return bounds;
+},
+    _getSize = function _getSize(element, _ref3) {
+  var d2 = _ref3.d2;
+  return element["offset" + d2] || element["client" + d2] || 0;
+},
+    _getLabelRatioArray = function _getLabelRatioArray(timeline) {
+  var a = [],
+      labels = timeline.labels,
+      duration = timeline.duration(),
+      p;
+
+  for (p in labels) {
+    a.push(labels[p] / duration);
+  }
+
+  return a;
+},
+    _getClosestLabel = function _getClosestLabel(animation) {
+  return function (value) {
+    return gsap.utils.snap(_getLabelRatioArray(animation), value);
+  };
+},
+    _snapDirectional = function _snapDirectional(snapIncrementOrArray) {
+  var snap = gsap.utils.snap(snapIncrementOrArray),
+      a = Array.isArray(snapIncrementOrArray) && snapIncrementOrArray.slice(0).sort(function (a, b) {
+    return a - b;
+  });
+  return a ? function (value, direction, threshold) {
+    if (threshold === void 0) {
+      threshold = 1e-3;
+    }
+
+    var i;
+
+    if (!direction) {
+      return snap(value);
+    }
+
+    if (direction > 0) {
+      value -= threshold; // to avoid rounding errors. If we're too strict, it might snap forward, then immediately again, and again.
+
+      for (i = 0; i < a.length; i++) {
+        if (a[i] >= value) {
+          return a[i];
+        }
+      }
+
+      return a[i - 1];
+    } else {
+      i = a.length;
+      value += threshold;
+
+      while (i--) {
+        if (a[i] <= value) {
+          return a[i];
+        }
+      }
+    }
+
+    return a[0];
+  } : function (value, direction, threshold) {
+    if (threshold === void 0) {
+      threshold = 1e-3;
+    }
+
+    var snapped = snap(value);
+    return !direction || Math.abs(snapped - value) < threshold || snapped - value < 0 === direction < 0 ? snapped : snap(direction < 0 ? value - snapIncrementOrArray : value + snapIncrementOrArray);
+  };
+},
+    _getLabelAtDirection = function _getLabelAtDirection(timeline) {
+  return function (value, st) {
+    return _snapDirectional(_getLabelRatioArray(timeline))(value, st.direction);
+  };
+},
+    _multiListener = function _multiListener(func, element, types, callback) {
+  return types.split(",").forEach(function (type) {
+    return func(element, type, callback);
+  });
+},
+    _addListener = function _addListener(element, type, func, nonPassive, capture) {
+  return element.addEventListener(type, func, {
+    passive: !nonPassive,
+    capture: !!capture
+  });
+},
+    _removeListener = function _removeListener(element, type, func, capture) {
+  return element.removeEventListener(type, func, !!capture);
+},
+    _wheelListener = function _wheelListener(func, el, scrollFunc) {
+  scrollFunc = scrollFunc && scrollFunc.wheelHandler;
+
+  if (scrollFunc) {
+    func(el, "wheel", scrollFunc);
+    func(el, "touchmove", scrollFunc);
+  }
+},
+    _markerDefaults = {
+  startColor: "green",
+  endColor: "red",
+  indent: 0,
+  fontSize: "16px",
+  fontWeight: "normal"
+},
+    _defaults = {
+  toggleActions: "play",
+  anticipatePin: 0
+},
+    _keywords = {
+  top: 0,
+  left: 0,
+  center: 0.5,
+  bottom: 1,
+  right: 1
+},
+    _offsetToPx = function _offsetToPx(value, size) {
+  if (_isString(value)) {
+    var eqIndex = value.indexOf("="),
+        relative = ~eqIndex ? +(value.charAt(eqIndex - 1) + 1) * parseFloat(value.substr(eqIndex + 1)) : 0;
+
+    if (~eqIndex) {
+      value.indexOf("%") > eqIndex && (relative *= size / 100);
+      value = value.substr(0, eqIndex - 1);
+    }
+
+    value = relative + (value in _keywords ? _keywords[value] * size : ~value.indexOf("%") ? parseFloat(value) * size / 100 : parseFloat(value) || 0);
+  }
+
+  return value;
+},
+    _createMarker = function _createMarker(type, name, container, direction, _ref4, offset, matchWidthEl, containerAnimation) {
+  var startColor = _ref4.startColor,
+      endColor = _ref4.endColor,
+      fontSize = _ref4.fontSize,
+      indent = _ref4.indent,
+      fontWeight = _ref4.fontWeight;
+
+  var e = _doc.createElement("div"),
+      useFixedPosition = _isViewport(container) || (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(container, "pinType") === "fixed",
+      isScroller = type.indexOf("scroller") !== -1,
+      parent = useFixedPosition ? _body : container.tagName === "IFRAME" ? container.contentDocument.body : container,
+      isStart = type.indexOf("start") !== -1,
+      color = isStart ? startColor : endColor,
+      css = "border-color:" + color + ";font-size:" + fontSize + ";color:" + color + ";font-weight:" + fontWeight + ";pointer-events:none;white-space:nowrap;font-family:sans-serif,Arial;z-index:1000;padding:4px 8px;border-width:0;border-style:solid;";
+
+  css += "position:" + ((isScroller || containerAnimation) && useFixedPosition ? "fixed;" : "absolute;");
+  (isScroller || containerAnimation || !useFixedPosition) && (css += (direction === _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical ? _right : _bottom) + ":" + (offset + parseFloat(indent)) + "px;");
+  matchWidthEl && (css += "box-sizing:border-box;text-align:left;width:" + matchWidthEl.offsetWidth + "px;");
+  e._isStart = isStart;
+  e.setAttribute("class", "gsap-marker-" + type + (name ? " marker-" + name : ""));
+  e.style.cssText = css;
+  e.innerText = name || name === 0 ? type + "-" + name : type;
+  parent.children[0] ? parent.insertBefore(e, parent.children[0]) : parent.appendChild(e);
+  e._offset = e["offset" + direction.op.d2];
+
+  _positionMarker(e, 0, direction, isStart);
+
+  return e;
+},
+    _positionMarker = function _positionMarker(marker, start, direction, flipped) {
+  var vars = {
+    display: "block"
+  },
+      side = direction[flipped ? "os2" : "p2"],
+      oppositeSide = direction[flipped ? "p2" : "os2"];
+  marker._isFlipped = flipped;
+  vars[direction.a + "Percent"] = flipped ? -100 : 0;
+  vars[direction.a] = flipped ? "1px" : 0;
+  vars["border" + side + _Width] = 1;
+  vars["border" + oppositeSide + _Width] = 0;
+  vars[direction.p] = start + "px";
+  gsap.set(marker, vars);
+},
+    _triggers = [],
+    _ids = {},
+    _rafID,
+    _sync = function _sync() {
+  return _getTime() - _lastScrollTime > 34 && (_rafID || (_rafID = requestAnimationFrame(_updateAll)));
+},
+    _onScroll = function _onScroll() {
+  // previously, we tried to optimize performance by batching/deferring to the next requestAnimationFrame(), but discovered that Safari has a few bugs that make this unworkable (especially on iOS). See https://codepen.io/GreenSock/pen/16c435b12ef09c38125204818e7b45fc?editors=0010 and https://codepen.io/GreenSock/pen/JjOxYpQ/3dd65ccec5a60f1d862c355d84d14562?editors=0010 and https://codepen.io/GreenSock/pen/ExbrPNa/087cef197dc35445a0951e8935c41503?editors=0010
+  if (!_normalizer || !_normalizer.isPressed || _normalizer.startX > _body.clientWidth) {
+    // if the user is dragging the scrollbar, allow it.
+    _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++;
+
+    if (_normalizer) {
+      _rafID || (_rafID = requestAnimationFrame(_updateAll));
+    } else {
+      _updateAll(); // Safari in particular (on desktop) NEEDS the immediate update rather than waiting for a requestAnimationFrame() whereas iOS seems to benefit from waiting for the requestAnimationFrame() tick, at least when normalizing. See https://codepen.io/GreenSock/pen/qBYozqO?editors=0110
+
+    }
+
+    _lastScrollTime || _dispatch("scrollStart");
+    _lastScrollTime = _getTime();
+  }
+},
+    _setBaseDimensions = function _setBaseDimensions() {
+  _baseScreenWidth = _win.innerWidth;
+  _baseScreenHeight = _win.innerHeight;
+},
+    _onResize = function _onResize(force) {
+  _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++;
+  (force === true || !_refreshing && !_ignoreResize && !_doc.fullscreenElement && !_doc.webkitFullscreenElement && (!_ignoreMobileResize || _baseScreenWidth !== _win.innerWidth || Math.abs(_win.innerHeight - _baseScreenHeight) > _win.innerHeight * 0.25)) && _resizeDelay.restart(true);
+},
+    // ignore resizes triggered by refresh()
+_listeners = {},
+    _emptyArray = [],
+    _softRefresh = function _softRefresh() {
+  return _removeListener(ScrollTrigger, "scrollEnd", _softRefresh) || _refreshAll(true);
+},
+    _dispatch = function _dispatch(type) {
+  return _listeners[type] && _listeners[type].map(function (f) {
+    return f();
+  }) || _emptyArray;
+},
+    _savedStyles = [],
+    // when ScrollTrigger.saveStyles() is called, the inline styles are recorded in this Array in a sequential format like [element, cssText, gsCache, media]. This keeps it very memory-efficient and fast to iterate through.
+_revertRecorded = function _revertRecorded(media) {
+  for (var i = 0; i < _savedStyles.length; i += 5) {
+    if (!media || _savedStyles[i + 4] && _savedStyles[i + 4].query === media) {
+      _savedStyles[i].style.cssText = _savedStyles[i + 1];
+      _savedStyles[i].getBBox && _savedStyles[i].setAttribute("transform", _savedStyles[i + 2] || "");
+      _savedStyles[i + 3].uncache = 1;
+    }
+  }
+},
+    _recordScrollPositions = function _recordScrollPositions() {
+  // record the current scroll position. Force a fresh read by bumping the shared cache (not each cacheID — after exactly one scroll event, ++cacheID can make cacheID === cache and return a stale value). Also some browsers take a little while to dispatch the "scroll" event and the user may have changed the scroll position and then called ScrollTrigger.refresh() right away
+  _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++;
+
+  _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.forEach(function (obj) {
+    return _isFunction(obj) && (obj.rec = obj());
+  });
+},
+    _revertAll = function _revertAll(kill, media) {
+  var trigger;
+
+  for (_i = 0; _i < _triggers.length; _i++) {
+    trigger = _triggers[_i];
+
+    if (trigger && (!media || trigger._ctx === media)) {
+      if (kill) {
+        trigger.kill(1);
+      } else {
+        trigger.revert(true, true);
+      }
+    }
+  }
+
+  _isReverted = true;
+  media && _revertRecorded(media);
+  media || _dispatch("revert");
+},
+    _clearScrollMemory = function _clearScrollMemory(scrollRestoration, force) {
+  // zero-out all the recorded scroll positions. Don't use _triggers because if, for example, .matchMedia() is used to create some ScrollTriggers and then the user resizes and it removes ALL ScrollTriggers, and then go back to a size where there are ScrollTriggers, it would have kept the position(s) saved from the initial state.
+  _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++;
+  (force || !_refreshingAll) && _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.forEach(function (obj) {
+    return _isFunction(obj) && obj.cacheID++ && (obj.rec = 0);
+  });
+
+  if (_isString(scrollRestoration)) {
+    _scrollRestoration = scrollRestoration;
+    _win.history.scrollRestoration !== scrollRestoration && (_win.history.scrollRestoration = scrollRestoration);
+  }
+},
+    _refreshingAll,
+    _refreshID = 0,
+    _queueRefreshID,
+    _queueRefreshAll = function _queueRefreshAll() {
+  // we don't want to call _refreshAll() every time we create a new ScrollTrigger (for performance reasons) - it's better to batch them. Some frameworks dynamically load content and we can't rely on the window's "load" or "DOMContentLoaded" events to trigger it.
+  if (_queueRefreshID !== _refreshID) {
+    var id = _queueRefreshID = _refreshID;
+    requestAnimationFrame(function () {
+      return id === _refreshID && _refreshAll(true);
+    });
+  }
+},
+    _refresh100vh = function _refresh100vh() {
+  _body.appendChild(_div100vh);
+
+  _100vh = !_normalizer && _div100vh.offsetHeight || _win.innerHeight;
+
+  _body.removeChild(_div100vh);
+},
+    _hideAllMarkers = function _hideAllMarkers(hide) {
+  return _toArray(".gsap-marker-start, .gsap-marker-end, .gsap-marker-scroller-start, .gsap-marker-scroller-end").forEach(function (el) {
+    return el.style.display = hide ? "none" : "block";
+  });
+},
+    _refreshAll = function _refreshAll(force, skipRevert) {
+  _docEl = _doc.documentElement; // some frameworks like Astro may cache the <body> and replace it during routing, so we'll just re-record the _docEl and _body for safety (otherwise, the markers may not get added properly).
+
+  _body = _doc.body;
+  _root = [_win, _doc, _docEl, _body];
+
+  if (_lastScrollTime && !force && !_isReverted) {
+    _addListener(ScrollTrigger, "scrollEnd", _softRefresh);
+
+    return;
+  }
+
+  _refresh100vh();
+
+  _refreshingAll = ScrollTrigger.isRefreshing = true;
+  _isReverted || _recordScrollPositions();
+
+  var refreshInits = _dispatch("refreshInit");
+
+  _sort && ScrollTrigger.sort();
+  skipRevert || _revertAll();
+
+  _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.forEach(function (obj) {
+    if (_isFunction(obj)) {
+      obj.smooth && (obj.target.style.scrollBehavior = "auto"); // smooth scrolling interferes
+
+      obj(0);
+    }
+  });
+
+  _triggers.slice(0).forEach(function (t) {
+    return t.refresh();
+  }); // don't loop with _i because during a refresh() someone could call ScrollTrigger.update() which would iterate through _i resulting in a skip.
+
+
+  _isReverted = false;
+
+  _triggers.forEach(function (t) {
+    // nested pins (pinnedContainer) with pinSpacing may expand the container, so we must accommodate that here.
+    if (t._subPinOffset && t.pin) {
+      var prop = t.vars.horizontal ? "offsetWidth" : "offsetHeight",
+          original = t.pin[prop];
+      t.revert(true, 1);
+      t.adjustPinSpacing(t.pin[prop] - original);
+      t.refresh();
+    }
+  });
+
+  _clampingMax = 1; // pinSpacing might be propping a page open, thus when we .setPositions() to clamp a ScrollTrigger's end we should leave the pinSpacing alone. That's what this flag is for.
+
+  _hideAllMarkers(true);
+
+  _triggers.forEach(function (t) {
+    // the scroller's max scroll position may change after all the ScrollTriggers refreshed (like pinning could push it down), so we need to loop back and correct any with end: "max". Same for anything with a clamped end
+    var max = _maxScroll(t.scroller, t._dir),
+        endClamp = t.vars.end === "max" || t._endClamp && t.end > max,
+        startClamp = t._startClamp && t.start >= max;
+
+    (endClamp || startClamp) && t.setPositions(startClamp ? max - 1 : t.start, endClamp ? Math.max(startClamp ? max : t.start + 1, max) : t.end, true);
+  });
+
+  _hideAllMarkers(false);
+
+  _clampingMax = 0;
+  refreshInits.forEach(function (result) {
+    return result && result.render && result.render(-1);
+  }); // if the onRefreshInit() returns an animation (typically a gsap.set()), revert it. This makes it easy to put things in a certain spot before refreshing for measurement purposes, and then put things back.
+
+  _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.forEach(function (obj) {
+    if (_isFunction(obj)) {
+      obj.smooth && requestAnimationFrame(function () {
+        return obj.target.style.scrollBehavior = "smooth";
+      });
+      obj.rec && obj(obj.rec);
+    }
+  });
+
+  _clearScrollMemory(_scrollRestoration, 1);
+
+  _resizeDelay.pause();
+
+  _refreshID++;
+  _refreshingAll = 2;
+
+  _updateAll(2);
+
+  _triggers.forEach(function (t) {
+    return _isFunction(t.vars.onRefresh) && t.vars.onRefresh(t);
+  });
+
+  _refreshingAll = ScrollTrigger.isRefreshing = false;
+
+  _dispatch("refresh");
+},
+    _lastScroll = 0,
+    _direction = 1,
+    _primary,
+    _updateAll = function _updateAll(force) {
+  if (force === 2 || !_refreshingAll && !_isReverted) {
+    // _isReverted could be true if, for example, a matchMedia() is in the process of executing. We don't want to update during the time everything is reverted.
+    ScrollTrigger.isUpdating = true;
+    _primary && _primary.update(0); // ScrollSmoother uses refreshPriority -9999 to become the primary that gets updated before all others because it affects the scroll position.
+
+    var l = _triggers.length,
+        time = _getTime(),
+        recordVelocity = time - _time1 >= 50,
+        scroll = l && _triggers[0].scroll();
+
+    _direction = _lastScroll > scroll ? -1 : 1;
+    _refreshingAll || (_lastScroll = scroll);
+
+    if (recordVelocity) {
+      if (_lastScrollTime && !_pointerIsDown && time - _lastScrollTime > 200) {
+        _lastScrollTime = 0;
+
+        _dispatch("scrollEnd");
+      }
+
+      _time2 = _time1;
+      _time1 = time;
+    }
+
+    if (_direction < 0) {
+      _i = l;
+
+      while (_i-- > 0) {
+        _triggers[_i] && _triggers[_i].update(0, recordVelocity);
+      }
+
+      _direction = 1;
+    } else {
+      for (_i = 0; _i < l; _i++) {
+        _triggers[_i] && _triggers[_i].update(0, recordVelocity);
+      }
+    }
+
+    ScrollTrigger.isUpdating = false;
+  }
+
+  _rafID = 0;
+},
+    _propNamesToCopy = [_left, _top, _bottom, _right, _margin + _Bottom, _margin + _Right, _margin + _Top, _margin + _Left, "display", "flexShrink", "float", "zIndex", "gridColumnStart", "gridColumnEnd", "gridRowStart", "gridRowEnd", "gridArea", "justifySelf", "alignSelf", "placeSelf", "order"],
+    _stateProps = _propNamesToCopy.concat([_width, _height, "boxSizing", "max" + _Width, "max" + _Height, "position", _margin, _padding, _padding + _Top, _padding + _Right, _padding + _Bottom, _padding + _Left]),
+    _swapPinOut = function _swapPinOut(pin, spacer, state) {
+  _setState(state);
+
+  var cache = pin._gsap;
+
+  if (cache.spacerIsNative) {
+    _setState(cache.spacerState);
+  } else if (pin._gsap.swappedIn) {
+    var parent = spacer.parentNode;
+
+    if (parent) {
+      parent.insertBefore(pin, spacer);
+      parent.removeChild(spacer);
+    }
+  }
+
+  pin._gsap.swappedIn = false;
+},
+    _swapPinIn = function _swapPinIn(pin, spacer, cs, spacerState) {
+  if (!pin._gsap.swappedIn) {
+    var i = _propNamesToCopy.length,
+        spacerStyle = spacer.style,
+        pinStyle = pin.style,
+        p;
+
+    while (i--) {
+      p = _propNamesToCopy[i];
+      spacerStyle[p] = cs[p];
+    }
+
+    spacerStyle.position = cs.position === "absolute" ? "absolute" : "relative";
+    cs.display === "inline" && (spacerStyle.display = "inline-block");
+    pinStyle[_bottom] = pinStyle[_right] = "auto";
+    spacerStyle.flexBasis = cs.flexBasis || "auto";
+    spacerStyle.overflow = "visible";
+    spacerStyle.boxSizing = "border-box";
+    spacerStyle[_width] = _getSize(pin, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal) + _px;
+    spacerStyle[_height] = _getSize(pin, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical) + _px;
+    spacerStyle[_padding] = pinStyle[_margin] = pinStyle[_top] = pinStyle[_left] = "0";
+
+    _setState(spacerState);
+
+    pinStyle[_width] = pinStyle["max" + _Width] = cs[_width];
+    pinStyle[_height] = pinStyle["max" + _Height] = cs[_height];
+    pinStyle[_padding] = cs[_padding];
+
+    if (pin.parentNode !== spacer) {
+      pin.parentNode.insertBefore(spacer, pin);
+      spacer.appendChild(pin);
+    }
+
+    pin._gsap.swappedIn = true;
+  }
+},
+    _capsExp = /([A-Z])/g,
+    _setState = function _setState(state) {
+  if (state) {
+    var style = state.t.style,
+        l = state.length,
+        i = 0,
+        p,
+        value;
+    (state.t._gsap || gsap.core.getCache(state.t)).uncache = 1; // otherwise transforms may be off
+
+    for (; i < l; i += 2) {
+      value = state[i + 1];
+      p = state[i];
+
+      if (value) {
+        style[p] = value;
+      } else if (style[p]) {
+        style.removeProperty(p.replace(_capsExp, "-$1").toLowerCase());
+      }
+    }
+  }
+},
+    _getState = function _getState(element) {
+  // returns an Array with alternating values like [property, value, property, value] and a "t" property pointing to the target (element). Makes it fast and cheap.
+  var l = _stateProps.length,
+      style = element.style,
+      state = [],
+      i = 0;
+
+  for (; i < l; i++) {
+    state.push(_stateProps[i], style[_stateProps[i]]);
+  }
+
+  state.t = element;
+  return state;
+},
+    _copyState = function _copyState(state, override, omitOffsets) {
+  var result = [],
+      l = state.length,
+      i = omitOffsets ? 8 : 0,
+      // skip top, left, right, bottom if omitOffsets is true
+  p;
+
+  for (; i < l; i += 2) {
+    p = state[i];
+    result.push(p, p in override ? override[p] : state[i + 1]);
+  }
+
+  result.t = state.t;
+  return result;
+},
+    _winOffsets = {
+  left: 0,
+  top: 0
+},
+    // // potential future feature (?) Allow users to calculate where a trigger hits (scroll position) like getScrollPosition("#id", "top bottom")
+// _getScrollPosition = (trigger, position, {scroller, containerAnimation, horizontal}) => {
+// 	scroller = _getTarget(scroller || _win);
+// 	let direction = horizontal ? _horizontal : _vertical,
+// 		isViewport = _isViewport(scroller);
+// 	_getSizeFunc(scroller, isViewport, direction);
+// 	return _parsePosition(position, _getTarget(trigger), _getSizeFunc(scroller, isViewport, direction)(), direction, _getScrollFunc(scroller, direction)(), 0, 0, 0, _getOffsetsFunc(scroller, isViewport)(), isViewport ? 0 : parseFloat(_getComputedStyle(scroller)["border" + direction.p2 + _Width]) || 0, 0, containerAnimation ? containerAnimation.duration() : _maxScroll(scroller), containerAnimation);
+// },
+_parsePosition = function _parsePosition(value, trigger, scrollerSize, direction, scroll, marker, markerScroller, self, scrollerBounds, borderWidth, useFixedPosition, scrollerMax, containerAnimation, clampZeroProp) {
+  _isFunction(value) && (value = value(self));
+
+  if (_isString(value) && value.substr(0, 3) === "max") {
+    value = scrollerMax + (value.charAt(4) === "=" ? _offsetToPx("0" + value.substr(3), scrollerSize) : 0);
+  }
+
+  var time = containerAnimation ? containerAnimation.time() : 0,
+      p1,
+      p2,
+      element;
+  containerAnimation && containerAnimation.seek(0);
+  isNaN(value) || (value = +value); // convert a string number like "45" to an actual number
+
+  if (!_isNumber(value)) {
+    _isFunction(trigger) && (trigger = trigger(self));
+    var offsets = (value || "0").split(" "),
+        bounds,
+        localOffset,
+        globalOffset,
+        display;
+    element = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(trigger, self) || _body;
+    bounds = _getBounds(element) || {};
+
+    if ((!bounds || !bounds.left && !bounds.top) && _getComputedStyle(element).display === "none") {
+      // if display is "none", it won't report getBoundingClientRect() properly
+      display = element.style.display;
+      element.style.display = "block";
+      bounds = _getBounds(element);
+      display ? element.style.display = display : element.style.removeProperty("display");
+    }
+
+    localOffset = _offsetToPx(offsets[0], bounds[direction.d]);
+    globalOffset = _offsetToPx(offsets[1] || "0", scrollerSize);
+    value = bounds[direction.p] - scrollerBounds[direction.p] - borderWidth + localOffset + scroll - globalOffset;
+    markerScroller && _positionMarker(markerScroller, globalOffset, direction, scrollerSize - globalOffset < 20 || markerScroller._isStart && globalOffset > 20);
+    scrollerSize -= scrollerSize - globalOffset; // adjust for the marker
+  } else {
+    containerAnimation && (value = gsap.utils.mapRange(containerAnimation.scrollTrigger.start, containerAnimation.scrollTrigger.end, 0, scrollerMax, value));
+    markerScroller && _positionMarker(markerScroller, scrollerSize, direction, true);
+  }
+
+  if (clampZeroProp) {
+    self[clampZeroProp] = value || -0.001;
+    value < 0 && (value = 0);
+  }
+
+  if (marker) {
+    var position = value + scrollerSize,
+        isStart = marker._isStart;
+    p1 = "scroll" + direction.d2;
+
+    _positionMarker(marker, position, direction, isStart && position > 20 || !isStart && (useFixedPosition ? Math.max(_body[p1], _docEl[p1]) : marker.parentNode[p1]) <= position + 1);
+
+    if (useFixedPosition) {
+      scrollerBounds = _getBounds(markerScroller);
+      useFixedPosition && (marker.style[direction.op.p] = scrollerBounds[direction.op.p] - direction.op.m - marker._offset + _px);
+    }
+  }
+
+  if (containerAnimation && element) {
+    p1 = _getBounds(element);
+    containerAnimation.seek(scrollerMax);
+    p2 = _getBounds(element);
+    containerAnimation._caScrollDist = p1[direction.p] - p2[direction.p];
+    value = value / containerAnimation._caScrollDist * scrollerMax;
+  }
+
+  containerAnimation && containerAnimation.seek(time);
+  return containerAnimation ? value : Math.round(value);
+},
+    _prefixExp = /(webkit|moz|length|cssText|inset)/i,
+    _reparent = function _reparent(element, parent, top, left) {
+  if (element.parentNode !== parent) {
+    var style = element.style,
+        p,
+        cs;
+
+    if (parent === _body) {
+      element._stOrig = style.cssText; // record original inline styles so we can revert them later
+
+      cs = _getComputedStyle(element);
+
+      for (p in cs) {
+        // must copy all relevant styles to ensure that nothing changes visually when we reparent to the <body>. Skip the vendor prefixed ones.
+        if (!+p && !_prefixExp.test(p) && cs[p] && typeof style[p] === "string" && p !== "0") {
+          style[p] = cs[p];
+        }
+      }
+
+      style.top = top;
+      style.left = left;
+    } else {
+      style.cssText = element._stOrig;
+    }
+
+    gsap.core.getCache(element).uncache = 1;
+    parent.appendChild(element);
+  }
+},
+    _interruptionTracker = function _interruptionTracker(getValueFunc, initialValue, onInterrupt) {
+  var last1 = initialValue,
+      last2 = last1;
+  return function (value) {
+    var current = Math.round(getValueFunc()); // round because in some [very uncommon] Windows environments, scroll can get reported with decimals even though it was set without.
+
+    if (current !== last1 && current !== last2 && Math.abs(current - last1) > 3 && Math.abs(current - last2) > 3) {
+      // if the user scrolls, kill the tween. iOS Safari intermittently misreports the scroll position, it may be the most recently-set one or the one before that! When Safari is zoomed (CMD-+), it often misreports as 1 pixel off too! So if we set the scroll position to 125, for example, it'll actually report it as 124.
+      value = current;
+      onInterrupt && onInterrupt();
+    }
+
+    last2 = last1;
+    last1 = Math.round(value);
+    return last1;
+  };
+},
+    _shiftMarker = function _shiftMarker(marker, direction, value) {
+  var vars = {};
+  vars[direction.p] = "+=" + value;
+  gsap.set(marker, vars);
+},
+    // _mergeAnimations = animations => {
+// 	let tl = gsap.timeline({smoothChildTiming: true}).startTime(Math.min(...animations.map(a => a.globalTime(0))));
+// 	animations.forEach(a => {let time = a.totalTime(); tl.add(a); a.totalTime(time); });
+// 	tl.smoothChildTiming = false;
+// 	return tl;
+// },
+// returns a function that can be used to tween the scroll position in the direction provided, and when doing so it'll add a .tween property to the FUNCTION itself, and remove it when the tween completes or gets killed. This gives us a way to have multiple ScrollTriggers use a central function for any given scroller and see if there's a scroll tween running (which would affect if/how things get updated)
+_getTweenCreator = function _getTweenCreator(scroller, direction) {
+  var getScroll = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getScrollFunc)(scroller, direction),
+      prop = "_scroll" + direction.p2,
+      // add a tweenable property to the scroller that's a getter/setter function, like _scrollTop or _scrollLeft. This way, if someone does gsap.killTweensOf(scroller) it'll kill the scroll tween.
+  getTween = function getTween(scrollTo, vars, initialValue, change1, change2) {
+    var tween = getTween.tween,
+        onComplete = vars.onComplete,
+        modifiers = {};
+    initialValue = initialValue || getScroll();
+
+    var checkForInterruption = _interruptionTracker(getScroll, initialValue, function () {
+      tween.kill();
+      getTween.tween = 0;
+    });
+
+    change2 = change1 && change2 || 0; // if change1 is 0, we set that to the difference and ignore change2. Otherwise, there would be a compound effect.
+
+    change1 = change1 || scrollTo - initialValue;
+    tween && tween.kill();
+    vars[prop] = scrollTo;
+    vars.inherit = false;
+    vars.modifiers = modifiers;
+
+    modifiers[prop] = function () {
+      return checkForInterruption(initialValue + change1 * tween.ratio + change2 * tween.ratio * tween.ratio);
+    };
+
+    vars.onUpdate = function () {
+      _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++;
+      getTween.tween && _updateAll(); // if it was interrupted/killed, like in a context.revert(), don't force an updateAll()
+    };
+
+    vars.onComplete = function () {
+      getTween.tween = 0;
+      onComplete && onComplete.call(tween);
+    };
+
+    tween = getTween.tween = gsap.to(scroller, vars);
+    return tween;
+  };
+
+  scroller[prop] = getScroll;
+
+  getScroll.wheelHandler = function () {
+    return getTween.tween && getTween.tween.kill() && (getTween.tween = 0);
+  };
+
+  _addListener(scroller, "wheel", getScroll.wheelHandler); // Windows machines handle mousewheel scrolling in chunks (like "3 lines per scroll") meaning the typical strategy for cancelling the scroll isn't as sensitive. It's much more likely to match one of the previous 2 scroll event positions. So we kill any snapping as soon as there's a wheel event.
+
+
+  ScrollTrigger.isTouch && _addListener(scroller, "touchmove", getScroll.wheelHandler);
+  return getTween;
+};
+
+var ScrollTrigger = /*#__PURE__*/function () {
+  function ScrollTrigger(vars, animation) {
+    _coreInitted || ScrollTrigger.register(gsap) || console.warn("Please gsap.registerPlugin(ScrollTrigger)");
+
+    _context(this);
+
+    this.init(vars, animation);
+  }
+
+  var _proto = ScrollTrigger.prototype;
+
+  _proto.init = function init(vars, animation) {
+    this.progress = this.start = 0;
+    this.vars && this.kill(true, true); // in case it's being initted again
+
+    if (!_enabled) {
+      this.update = this.refresh = this.kill = _passThrough;
+      return;
+    }
+
+    vars = _setDefaults(_isString(vars) || _isNumber(vars) || vars.nodeType ? {
+      trigger: vars
+    } : vars, _defaults);
+
+    var _vars = vars,
+        onUpdate = _vars.onUpdate,
+        toggleClass = _vars.toggleClass,
+        id = _vars.id,
+        onToggle = _vars.onToggle,
+        onRefresh = _vars.onRefresh,
+        scrub = _vars.scrub,
+        trigger = _vars.trigger,
+        pin = _vars.pin,
+        pinSpacing = _vars.pinSpacing,
+        invalidateOnRefresh = _vars.invalidateOnRefresh,
+        anticipatePin = _vars.anticipatePin,
+        onScrubComplete = _vars.onScrubComplete,
+        onSnapComplete = _vars.onSnapComplete,
+        once = _vars.once,
+        snap = _vars.snap,
+        pinReparent = _vars.pinReparent,
+        pinSpacer = _vars.pinSpacer,
+        containerAnimation = _vars.containerAnimation,
+        fastScrollEnd = _vars.fastScrollEnd,
+        preventOverlaps = _vars.preventOverlaps,
+        direction = vars.horizontal || vars.containerAnimation && vars.horizontal !== false ? _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal : _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical,
+        isToggle = !scrub && scrub !== 0,
+        scroller = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(vars.scroller || _win),
+        scrollerCache = gsap.core.getCache(scroller),
+        isViewport = _isViewport(scroller),
+        useFixedPosition = ("pinType" in vars ? vars.pinType : (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(scroller, "pinType") || isViewport && "fixed") === "fixed",
+        callbacks = [vars.onEnter, vars.onLeave, vars.onEnterBack, vars.onLeaveBack],
+        toggleActions = isToggle && vars.toggleActions.split(" "),
+        markers = "markers" in vars ? vars.markers : _defaults.markers,
+        borderWidth = isViewport ? 0 : parseFloat(_getComputedStyle(scroller)["border" + direction.p2 + _Width]) || 0,
+        self = this,
+        onRefreshInit = vars.onRefreshInit && function () {
+      return vars.onRefreshInit(self);
+    },
+        getScrollerSize = _getSizeFunc(scroller, isViewport, direction),
+        getScrollerOffsets = _getOffsetsFunc(scroller, isViewport),
+        lastSnap = 0,
+        lastRefresh = 0,
+        prevProgress = 0,
+        scrollFunc = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getScrollFunc)(scroller, direction),
+        tweenTo,
+        pinCache,
+        snapFunc,
+        scroll1,
+        scroll2,
+        start,
+        end,
+        markerStart,
+        markerEnd,
+        markerStartTrigger,
+        markerEndTrigger,
+        markerVars,
+        executingOnRefresh,
+        change,
+        pinOriginalState,
+        pinActiveState,
+        pinState,
+        spacer,
+        offset,
+        pinGetter,
+        pinSetter,
+        pinStart,
+        pinChange,
+        spacingStart,
+        spacerState,
+        markerStartSetter,
+        pinMoves,
+        markerEndSetter,
+        cs,
+        snap1,
+        snap2,
+        scrubTween,
+        scrubSmooth,
+        snapDurClamp,
+        snapDelayedCall,
+        prevScroll,
+        prevAnimProgress,
+        caMarkerSetter,
+        customRevertReturn; // for the sake of efficiency, _startClamp/_endClamp serve like a truthy value indicating that clamping was enabled on the start/end, and ALSO store the actual pre-clamped numeric value. We tap into that in ScrollSmoother for speed effects. So for example, if start="clamp(top bottom)" results in a start of -100 naturally, it would get clamped to 0 but -100 would be stored in _startClamp.
+
+
+    self._startClamp = self._endClamp = false;
+    self._dir = direction;
+    anticipatePin *= 45;
+    self.scroller = scroller;
+    self.scroll = containerAnimation ? containerAnimation.time.bind(containerAnimation) : scrollFunc;
+    scroll1 = scrollFunc();
+    _isReverted && scrollFunc.rec == null && (scrollFunc.rec = scroll1); // if this scroller was first discovered while matchMedia was recreating contexts, it missed the initial scroll-position recording
+
+    self.vars = vars;
+    animation = animation || vars.animation;
+
+    if ("refreshPriority" in vars) {
+      _sort = 1;
+      vars.refreshPriority === -9999 && (_primary = self); // used by ScrollSmoother
+    }
+
+    scrollerCache.tweenScroll = scrollerCache.tweenScroll || {
+      top: _getTweenCreator(scroller, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical),
+      left: _getTweenCreator(scroller, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal)
+    };
+    self.tweenTo = tweenTo = scrollerCache.tweenScroll[direction.p];
+
+    self.scrubDuration = function (value) {
+      scrubSmooth = _isNumber(value) && value;
+
+      if (!scrubSmooth) {
+        scrubTween && scrubTween.progress(1).kill();
+        scrubTween = 0;
+      } else {
+        scrubTween ? scrubTween.duration(value) : scrubTween = gsap.to(animation, {
+          ease: "expo",
+          totalProgress: "+=0",
+          inherit: false,
+          duration: scrubSmooth,
+          paused: true,
+          onComplete: function onComplete() {
+            return onScrubComplete && onScrubComplete(self);
+          }
+        });
+      }
+    };
+
+    if (animation) {
+      animation.vars.lazy = false;
+      animation._initted && !self.isReverted || animation.vars.immediateRender !== false && vars.immediateRender !== false && animation.duration() && animation.render(0, true, true); // special case: if this ScrollTrigger gets re-initted, a from() tween with a stagger could get initted initially and then reverted on the re-init which means it'll need to get rendered again here to properly display things. Otherwise, See https://gsap.com/forums/topic/36777-scrollsmoother-splittext-nextjs/ and https://codepen.io/GreenSock/pen/eYPyPpd?editors=0010
+
+      self.animation = animation.pause();
+      animation.scrollTrigger = self;
+      self.scrubDuration(scrub);
+      snap1 = 0;
+      id || (id = animation.vars.id);
+    }
+
+    if (snap) {
+      // TODO: potential idea: use legitimate CSS scroll snapping by pushing invisible elements into the DOM that serve as snap positions, and toggle the document.scrollingElement.style.scrollSnapType onToggle. See https://codepen.io/GreenSock/pen/JjLrgWM for a quick proof of concept.
+      if (!_isObject(snap) || snap.push) {
+        snap = {
+          snapTo: snap
+        };
+      }
+
+      "scrollBehavior" in _body.style && gsap.set(isViewport ? [_body, _docEl] : scroller, {
+        scrollBehavior: "auto"
+      }); // smooth scrolling doesn't work with snap.
+
+      _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.forEach(function (o) {
+        return _isFunction(o) && o.target === (isViewport ? _doc.scrollingElement || _docEl : scroller) && (o.smooth = false);
+      }); // note: set smooth to false on both the vertical and horizontal scroll getters/setters
+
+
+      snapFunc = _isFunction(snap.snapTo) ? snap.snapTo : snap.snapTo === "labels" ? _getClosestLabel(animation) : snap.snapTo === "labelsDirectional" ? _getLabelAtDirection(animation) : snap.directional !== false ? function (value, st) {
+        return _snapDirectional(snap.snapTo)(value, _getTime() - lastRefresh < 500 ? 0 : st.direction);
+      } : gsap.utils.snap(snap.snapTo);
+      snapDurClamp = snap.duration || {
+        min: 0.1,
+        max: 2
+      };
+      snapDurClamp = _isObject(snapDurClamp) ? _clamp(snapDurClamp.min, snapDurClamp.max) : _clamp(snapDurClamp, snapDurClamp);
+      snapDelayedCall = gsap.delayedCall(snap.delay || scrubSmooth / 2 || 0.1, function () {
+        var scroll = scrollFunc(),
+            refreshedRecently = _getTime() - lastRefresh < 500,
+            tween = tweenTo.tween;
+
+        if ((refreshedRecently || Math.abs(self.getVelocity()) < 10) && !tween && !_pointerIsDown && lastSnap !== scroll) {
+          var progress = (scroll - start) / change,
+              totalProgress = animation && !isToggle ? animation.totalProgress() : progress,
+              velocity = refreshedRecently ? 0 : (totalProgress - snap2) / (_getTime() - _time2) * 1000 || 0,
+              change1 = gsap.utils.clamp(-progress, 1 - progress, _abs(velocity / 2) * velocity / 0.185),
+              naturalEnd = progress + (snap.inertia === false ? 0 : change1),
+              endValue,
+              endScroll,
+              _snap = snap,
+              onStart = _snap.onStart,
+              _onInterrupt = _snap.onInterrupt,
+              _onComplete = _snap.onComplete;
+          endValue = snapFunc(naturalEnd, self);
+          _isNumber(endValue) || (endValue = naturalEnd); // in case the function didn't return a number, fall back to using the naturalEnd
+
+          endScroll = Math.max(0, Math.round(start + endValue * change));
+
+          if (scroll <= end && scroll >= start && endScroll !== scroll) {
+            if (tween && !tween._initted && tween.data <= _abs(endScroll - scroll)) {
+              // there's an overlapping snap! So we must figure out which one is closer and let that tween live.
+              return;
+            }
+
+            if (snap.inertia === false) {
+              change1 = endValue - progress;
+            }
+
+            tweenTo(endScroll, {
+              duration: snapDurClamp(_abs(Math.max(_abs(naturalEnd - totalProgress), _abs(endValue - totalProgress)) * 0.185 / velocity / 0.05 || 0)),
+              ease: snap.ease || "power3",
+              data: _abs(endScroll - scroll),
+              // record the distance so that if another snap tween occurs (conflict) we can prioritize the closest snap.
+              onInterrupt: function onInterrupt() {
+                return snapDelayedCall.restart(true) && _onInterrupt && _callback(self, _onInterrupt);
+              },
+              onComplete: function onComplete() {
+                self.update();
+                lastSnap = scrollFunc();
+
+                if (animation && !isToggle) {
+                  // the resolution of the scrollbar is limited, so we should correct the scrubbed animation's playhead at the end to match EXACTLY where it was supposed to snap
+                  scrubTween ? scrubTween.resetTo("totalProgress", endValue, animation._tTime / animation._tDur) : animation.progress(endValue);
+                }
+
+                snap1 = snap2 = animation && !isToggle ? animation.totalProgress() : self.progress;
+                onSnapComplete && onSnapComplete(self);
+                _onComplete && _callback(self, _onComplete);
+              }
+            }, scroll, change1 * change, endScroll - scroll - change1 * change);
+            onStart && _callback(self, onStart, tweenTo.tween);
+          }
+        } else if (self.isActive && lastSnap !== scroll) {
+          snapDelayedCall.restart(true);
+        }
+      }).pause();
+    }
+
+    id && (_ids[id] = self);
+    trigger = self.trigger = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(trigger || pin !== true && pin); // if a trigger has some kind of scroll-related effect applied that could contaminate the "y" or "x" position (like a ScrollSmoother effect), we needed a way to temporarily revert it, so we use the stRevert property of the gsCache. It can return another function that we'll call at the end so it can return to its normal state.
+
+    customRevertReturn = trigger && trigger._gsap && trigger._gsap.stRevert;
+    customRevertReturn && (customRevertReturn = customRevertReturn(self));
+    pin = pin === true ? trigger : (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(pin);
+    _isString(toggleClass) && (toggleClass = {
+      targets: trigger,
+      className: toggleClass
+    });
+
+    if (pin) {
+      pinSpacing === false || pinSpacing === _margin || (pinSpacing = !pinSpacing && pin.parentNode && pin.parentNode.style && _getComputedStyle(pin.parentNode).display === "flex" ? false : _padding); // if the parent is display: flex, don't apply pinSpacing by default. We should check that pin.parentNode is an element (not shadow dom window)
+
+      self.pin = pin;
+      pinCache = gsap.core.getCache(pin);
+
+      if (!pinCache.spacer) {
+        // record the spacer and pinOriginalState on the cache in case someone tries pinning the same element with MULTIPLE ScrollTriggers - we don't want to have multiple spacers or record the "original" pin state after it has already been affected by another ScrollTrigger.
+        if (pinSpacer) {
+          pinSpacer = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(pinSpacer);
+          pinSpacer && !pinSpacer.nodeType && (pinSpacer = pinSpacer.current || pinSpacer.nativeElement); // for React & Angular
+
+          pinCache.spacerIsNative = !!pinSpacer;
+          pinSpacer && (pinCache.spacerState = _getState(pinSpacer));
+        }
+
+        pinCache.spacer = spacer = pinSpacer || _doc.createElement("div");
+        spacer.classList.add("pin-spacer");
+        id && spacer.classList.add("pin-spacer-" + id);
+        pinCache.pinState = pinOriginalState = _getState(pin);
+      } else {
+        pinOriginalState = pinCache.pinState;
+      }
+
+      vars.force3D !== false && gsap.set(pin, {
+        force3D: true
+      });
+      self.spacer = spacer = pinCache.spacer;
+      cs = _getComputedStyle(pin);
+      spacingStart = cs[pinSpacing + direction.os2];
+      pinGetter = gsap.getProperty(pin);
+      pinSetter = gsap.quickSetter(pin, direction.a, _px); // pin.firstChild && !_maxScroll(pin, direction) && (pin.style.overflow = "hidden"); // protects from collapsing margins, but can have unintended consequences as demonstrated here: https://codepen.io/GreenSock/pen/1e42c7a73bfa409d2cf1e184e7a4248d so it was removed in favor of just telling people to set up their CSS to avoid the collapsing margins (overflow: hidden | auto is just one option. Another is border-top: 1px solid transparent).
+
+      _swapPinIn(pin, spacer, cs);
+
+      pinState = _getState(pin);
+    }
+
+    if (markers) {
+      markerVars = _isObject(markers) ? _setDefaults(markers, _markerDefaults) : _markerDefaults;
+      markerStartTrigger = _createMarker("scroller-start", id, scroller, direction, markerVars, 0);
+      markerEndTrigger = _createMarker("scroller-end", id, scroller, direction, markerVars, 0, markerStartTrigger);
+      offset = markerStartTrigger["offset" + direction.op.d2];
+
+      var content = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)((0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(scroller, "content") || scroller);
+
+      markerStart = this.markerStart = _createMarker("start", id, content, direction, markerVars, offset, 0, containerAnimation);
+      markerEnd = this.markerEnd = _createMarker("end", id, content, direction, markerVars, offset, 0, containerAnimation);
+      containerAnimation && (caMarkerSetter = gsap.quickSetter([markerStart, markerEnd], direction.a, _px));
+
+      if (!useFixedPosition && !(_Observer_js__WEBPACK_IMPORTED_MODULE_0__._proxies.length && (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getProxyProp)(scroller, "fixedMarkers") === true)) {
+        _makePositionable(isViewport ? _body : scroller);
+
+        gsap.set([markerStartTrigger, markerEndTrigger], {
+          force3D: true
+        });
+        markerStartSetter = gsap.quickSetter(markerStartTrigger, direction.a, _px);
+        markerEndSetter = gsap.quickSetter(markerEndTrigger, direction.a, _px);
+      }
+    }
+
+    if (containerAnimation) {
+      var oldOnUpdate = containerAnimation.vars.onUpdate,
+          oldParams = containerAnimation.vars.onUpdateParams;
+      containerAnimation.eventCallback("onUpdate", function () {
+        self.update(0, 0, 1);
+        oldOnUpdate && oldOnUpdate.apply(containerAnimation, oldParams || []);
+      });
+    }
+
+    self.previous = function () {
+      return _triggers[_triggers.indexOf(self) - 1];
+    };
+
+    self.next = function () {
+      return _triggers[_triggers.indexOf(self) + 1];
+    };
+
+    self.revert = function (revert, temp) {
+      if (!temp) {
+        return self.kill(true);
+      } // for compatibility with gsap.context() and gsap.matchMedia() which call revert()
+
+
+      var r = revert !== false || !self.enabled,
+          prevRefreshing = _refreshing;
+
+      if (r !== self.isReverted) {
+        if (r) {
+          prevScroll = Math.max(scrollFunc(), self.scroll.rec || 0); // record the scroll so we can revert later (repositioning/pinning things can affect scroll position). In the static refresh() method, we first record all the scroll positions as a reference.
+
+          prevProgress = self.progress;
+          prevAnimProgress = animation && animation.progress();
+        }
+
+        markerStart && [markerStart, markerEnd, markerStartTrigger, markerEndTrigger].forEach(function (m) {
+          return m.style.display = r ? "none" : "block";
+        });
+
+        if (r) {
+          _refreshing = self;
+          self.update(r); // make sure the pin is back in its original position so that all the measurements are correct. do this BEFORE swapping the pin out
+        }
+
+        if (pin && (!pinReparent || !self.isActive)) {
+          if (r) {
+            _swapPinOut(pin, spacer, pinOriginalState);
+          } else {
+            _swapPinIn(pin, spacer, _getComputedStyle(pin), spacerState);
+          }
+        }
+
+        r || self.update(r); // when we're restoring, the update should run AFTER swapping the pin into its pin-spacer.
+
+        _refreshing = prevRefreshing; // restore. We set it to true during the update() so that things fire properly in there.
+
+        self.isReverted = r;
+      }
+    };
+
+    self.refresh = function (soft, force, position, pinOffset) {
+      // position is typically only defined if it's coming from setPositions() - it's a way to skip the normal parsing. pinOffset is also only from setPositions() and is mostly related to fancy stuff we need to do in ScrollSmoother with effects
+      if ((_refreshing || !self.enabled) && !force) {
+        return;
+      }
+
+      if (pin && soft && _lastScrollTime) {
+        _addListener(ScrollTrigger, "scrollEnd", _softRefresh);
+
+        return;
+      }
+
+      !_refreshingAll && onRefreshInit && onRefreshInit(self);
+      _refreshing = self;
+
+      if (tweenTo.tween && !position) {
+        // we skip this if a position is passed in because typically that's from .setPositions() and it's best to allow in-progress snapping to continue.
+        tweenTo.tween.kill();
+        tweenTo.tween = 0;
+      }
+
+      scrubTween && scrubTween.pause();
+
+      if (invalidateOnRefresh && animation) {
+        animation.revert({
+          kill: false
+        }).invalidate();
+        animation.getChildren ? animation.getChildren(true, true, false).forEach(function (t) {
+          return t.vars.immediateRender && t.render(0, true, true);
+        }) : animation.vars.immediateRender && animation.render(0, true, true); // any from() or fromTo() tweens should render immediately (well, unless they have immediateRender: false)
+      }
+
+      self.isReverted || self.revert(true, true);
+      self._subPinOffset = false; // we'll set this to true in the sub-pins if we find any
+
+      var size = getScrollerSize(),
+          scrollerBounds = getScrollerOffsets(),
+          max = containerAnimation ? containerAnimation.duration() : _maxScroll(scroller, direction),
+          isFirstRefresh = change <= 0.01 || !change,
+          offset = 0,
+          otherPinOffset = pinOffset || 0,
+          parsedEnd = _isObject(position) ? position.end : vars.end,
+          parsedEndTrigger = vars.endTrigger || trigger,
+          parsedStart = _isObject(position) ? position.start : vars.start || (vars.start === 0 || !trigger ? 0 : pin ? "0 0" : "0 100%"),
+          pinnedContainer = self.pinnedContainer = vars.pinnedContainer && (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(vars.pinnedContainer, self),
+          triggerIndex = trigger && Math.max(0, _triggers.indexOf(self)) || 0,
+          i = triggerIndex,
+          cs,
+          bounds,
+          scroll,
+          isVertical,
+          override,
+          curTrigger,
+          curPin,
+          oppositeScroll,
+          initted,
+          revertedPins,
+          forcedOverflow,
+          markerStartOffset,
+          markerEndOffset;
+
+      if (markers && _isObject(position)) {
+        // if we alter the start/end positions with .setPositions(), it generally feeds in absolute NUMBERS which don't convey information about where to line up the markers, so to keep it intuitive, we record how far the trigger positions shift after applying the new numbers and then offset by that much in the opposite direction. We do the same to the associated trigger markers too of course.
+        markerStartOffset = gsap.getProperty(markerStartTrigger, direction.p);
+        markerEndOffset = gsap.getProperty(markerEndTrigger, direction.p);
+      }
+
+      while (i-- > 0) {
+        // user might try to pin the same element more than once, so we must find any prior triggers with the same pin, revert them, and determine how long they're pinning so that we can offset things appropriately. Make sure we revert from last to first so that things "rewind" properly.
+        curTrigger = _triggers[i];
+        curTrigger.end || curTrigger.refresh(0, 1) || (_refreshing = self); // if it's a timeline-based trigger that hasn't been fully initialized yet because it's waiting for 1 tick, just force the refresh() here, otherwise if it contains a pin that's supposed to affect other ScrollTriggers further down the page, they won't be adjusted properly.
+
+        curPin = curTrigger.pin;
+
+        if (curPin && (curPin === trigger || curPin === pin || curPin === pinnedContainer) && !curTrigger.isReverted) {
+          revertedPins || (revertedPins = []);
+          revertedPins.unshift(curTrigger); // we'll revert from first to last to make sure things reach their end state properly
+
+          curTrigger.revert(true, true);
+        }
+
+        if (curTrigger !== _triggers[i]) {
+          // in case it got removed.
+          triggerIndex--;
+          i--;
+        }
+      }
+
+      _isFunction(parsedStart) && (parsedStart = parsedStart(self));
+      parsedStart = _parseClamp(parsedStart, "start", self);
+      start = _parsePosition(parsedStart, trigger, size, direction, scrollFunc(), markerStart, markerStartTrigger, self, scrollerBounds, borderWidth, useFixedPosition, max, containerAnimation, self._startClamp && "_startClamp") || (pin ? -0.001 : 0);
+      _isFunction(parsedEnd) && (parsedEnd = parsedEnd(self));
+
+      if (_isString(parsedEnd) && !parsedEnd.indexOf("+=")) {
+        if (~parsedEnd.indexOf(" ")) {
+          parsedEnd = (_isString(parsedStart) ? parsedStart.split(" ")[0] : "") + parsedEnd;
+        } else {
+          offset = _offsetToPx(parsedEnd.substr(2), size);
+          parsedEnd = _isString(parsedStart) ? parsedStart : (containerAnimation ? gsap.utils.mapRange(0, containerAnimation.duration(), containerAnimation.scrollTrigger.start, containerAnimation.scrollTrigger.end, start) : start) + offset; // _parsePosition won't factor in the offset if the start is a number, so do it here.
+
+          parsedEndTrigger = trigger;
+        }
+      }
+
+      parsedEnd = _parseClamp(parsedEnd, "end", self);
+      end = Math.max(start, _parsePosition(parsedEnd || (parsedEndTrigger ? "100% 0" : max), parsedEndTrigger, size, direction, scrollFunc() + offset, markerEnd, markerEndTrigger, self, scrollerBounds, borderWidth, useFixedPosition, max, containerAnimation, self._endClamp && "_endClamp")) || -0.001;
+      offset = 0;
+      i = triggerIndex;
+
+      while (i--) {
+        curTrigger = _triggers[i] || {};
+        curPin = curTrigger.pin;
+
+        if (curPin && curTrigger.start - curTrigger._pinPush <= start && !containerAnimation && curTrigger.end > 0) {
+          cs = curTrigger.end - (self._startClamp ? Math.max(0, curTrigger.start) : curTrigger.start);
+
+          if ((curPin === trigger && curTrigger.start - curTrigger._pinPush < start || curPin === pinnedContainer) && isNaN(parsedStart)) {
+            // numeric start values shouldn't be offset at all - treat them as absolute
+            offset += cs * (1 - curTrigger.progress);
+          }
+
+          curPin === pin && (otherPinOffset += cs);
+        }
+      }
+
+      start += offset;
+      end += offset;
+      self._startClamp && (self._startClamp += offset);
+
+      if (self._endClamp && !_refreshingAll) {
+        self._endClamp = end || -0.001;
+        end = Math.min(end, _maxScroll(scroller, direction));
+      }
+
+      change = end - start || (start -= 0.01) && 0.001;
+
+      if (isFirstRefresh) {
+        // on the very first refresh(), the prevProgress couldn't have been accurate yet because the start/end were never calculated, so we set it here. Before 3.11.5, it could lead to an inaccurate scroll position restoration with snapping.
+        prevProgress = gsap.utils.clamp(0, 1, gsap.utils.normalize(start, end, prevScroll));
+      }
+
+      self._pinPush = otherPinOffset;
+
+      if (markerStart && offset) {
+        // offset the markers if necessary
+        cs = {};
+        cs[direction.a] = "+=" + offset;
+        pinnedContainer && (cs[direction.p] = "-=" + scrollFunc());
+        gsap.set([markerStart, markerEnd], cs);
+      }
+
+      if (pin && !(_clampingMax && self.end >= _maxScroll(scroller, direction))) {
+        cs = _getComputedStyle(pin);
+        isVertical = direction === _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical;
+        scroll = scrollFunc(); // recalculate because the triggers can affect the scroll
+
+        pinStart = parseFloat(pinGetter(direction.a)) + otherPinOffset;
+
+        if (!max && end > 1) {
+          // makes sure the scroller has a scrollbar, otherwise if something has width: 100%, for example, it would be too big (exclude the scrollbar). See https://gsap.com/forums/topic/25182-scrolltrigger-width-of-page-increase-where-markers-are-set-to-false/
+          forcedOverflow = (isViewport ? _doc.scrollingElement || _docEl : scroller).style;
+          forcedOverflow = {
+            style: forcedOverflow,
+            value: forcedOverflow["overflow" + direction.a.toUpperCase()]
+          };
+
+          if (isViewport && _getComputedStyle(_body)["overflow" + direction.a.toUpperCase()] !== "scroll") {
+            // avoid an extra scrollbar if BOTH <html> and <body> have overflow set to "scroll"
+            forcedOverflow.style["overflow" + direction.a.toUpperCase()] = "scroll";
+          }
+        }
+
+        _swapPinIn(pin, spacer, cs);
+
+        pinState = _getState(pin); // transforms will interfere with the top/left/right/bottom placement, so remove them temporarily. getBoundingClientRect() factors in transforms.
+
+        bounds = _getBounds(pin, true);
+        oppositeScroll = useFixedPosition && (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getScrollFunc)(scroller, isVertical ? _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal : _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical)();
+
+        if (pinSpacing) {
+          spacerState = [pinSpacing + direction.os2, change + otherPinOffset + _px];
+          spacerState.t = spacer;
+          i = pinSpacing === _padding ? _getSize(pin, direction) + change + otherPinOffset : 0;
+
+          if (i) {
+            spacerState.push(direction.d, i + _px); // for box-sizing: border-box (must include padding).
+
+            spacer.style.flexBasis !== "auto" && (spacer.style.flexBasis = i + _px);
+          }
+
+          _setState(spacerState);
+
+          if (pinnedContainer) {
+            // in ScrollTrigger.refresh(), we need to re-evaluate the pinContainer's size because this pinSpacing may stretch it out, but we can't just add the exact distance because depending on layout, it may not push things down or it may only do so partially.
+            _triggers.forEach(function (t) {
+              if (t.pin === pinnedContainer && t.vars.pinSpacing !== false) {
+                t._subPinOffset = true;
+              }
+            });
+          }
+
+          useFixedPosition && scrollFunc(prevScroll);
+        } else {
+          i = _getSize(pin, direction);
+          i && spacer.style.flexBasis !== "auto" && (spacer.style.flexBasis = i + _px);
+        }
+
+        if (useFixedPosition) {
+          override = {
+            top: bounds.top + (isVertical ? scroll - start : oppositeScroll) + _px,
+            left: bounds.left + (isVertical ? oppositeScroll : scroll - start) + _px,
+            boxSizing: "border-box",
+            position: "fixed"
+          };
+          override[_width] = override["max" + _Width] = Math.ceil(bounds.width) + _px;
+          override[_height] = override["max" + _Height] = Math.ceil(bounds.height) + _px;
+          override[_margin] = override[_margin + _Top] = override[_margin + _Right] = override[_margin + _Bottom] = override[_margin + _Left] = "0";
+          override[_padding] = cs[_padding];
+          override[_padding + _Top] = cs[_padding + _Top];
+          override[_padding + _Right] = cs[_padding + _Right];
+          override[_padding + _Bottom] = cs[_padding + _Bottom];
+          override[_padding + _Left] = cs[_padding + _Left];
+          pinActiveState = _copyState(pinOriginalState, override, pinReparent);
+          _refreshingAll && scrollFunc(0);
+        }
+
+        if (animation) {
+          // the animation might be affecting the transform, so we must jump to the end, check the value, and compensate accordingly. Otherwise, when it becomes unpinned, the pinSetter() will get set to a value that doesn't include whatever the animation did.
+          initted = animation._initted; // if not, we must invalidate() after this step, otherwise it could lock in starting values prematurely.
+
+          _suppressOverwrites(1);
+
+          animation.render(animation.duration(), true, true);
+          pinChange = pinGetter(direction.a) - pinStart + change + otherPinOffset;
+          pinMoves = Math.abs(change - pinChange) > 1;
+          useFixedPosition && pinMoves && pinActiveState.splice(pinActiveState.length - 2, 2); // transform is the last property/value set in the state Array. Since the animation is controlling that, we should omit it.
+
+          animation.render(0, true, true);
+          initted || animation.invalidate(true);
+          animation.parent || animation.totalTime(animation.totalTime()); // if, for example, a toggleAction called play() and then refresh() happens and when we render(1) above, it would cause the animation to complete and get removed from its parent, so this makes sure it gets put back in.
+
+          _suppressOverwrites(0);
+        } else {
+          pinChange = change;
+        }
+
+        forcedOverflow && (forcedOverflow.value ? forcedOverflow.style["overflow" + direction.a.toUpperCase()] = forcedOverflow.value : forcedOverflow.style.removeProperty("overflow-" + direction.a));
+      } else if (trigger && scrollFunc() && !containerAnimation) {
+        // it may be INSIDE a pinned element, so walk up the tree and look for any elements with _pinOffset to compensate because anything with pinSpacing that's already scrolled would throw off the measurements in getBoundingClientRect()
+        bounds = trigger.parentNode;
+
+        while (bounds && bounds !== _body) {
+          if (bounds._pinOffset) {
+            start -= bounds._pinOffset;
+            end -= bounds._pinOffset;
+          }
+
+          bounds = bounds.parentNode;
+        }
+      }
+
+      revertedPins && revertedPins.forEach(function (t) {
+        return t.revert(false, true);
+      });
+      self.start = start;
+      self.end = end;
+      scroll1 = scroll2 = _refreshingAll ? prevScroll : scrollFunc(); // reset velocity
+
+      if (!containerAnimation && !_refreshingAll && !_isReverted) {
+        // preserve the recorded position throughout a matchMedia revert/recreate transaction
+        scroll1 < prevScroll && scrollFunc(prevScroll);
+        self.scroll.rec = 0;
+      }
+
+      self.revert(false, true);
+      lastRefresh = _getTime();
+
+      if (snapDelayedCall) {
+        lastSnap = -1; // just so snapping gets re-enabled, clear out any recorded last value
+        // self.isActive && scrollFunc(start + change * prevProgress); // previously this line was here to ensure that when snapping kicks in, it's from the previous progress but in some cases that's not desirable, like an all-page ScrollTrigger when new content gets added to the page, that'd totally change the progress.
+
+        snapDelayedCall.restart(true);
+      }
+
+      _refreshing = 0;
+      animation && isToggle && (animation._initted || prevAnimProgress) && animation.progress() !== prevAnimProgress && animation.progress(prevAnimProgress || 0, true).render(animation.time(), true, true); // must force a re-render because if saveStyles() was used on the target(s), the styles could have been wiped out during the refresh().
+
+      if (isFirstRefresh || prevProgress !== self.progress || containerAnimation || invalidateOnRefresh || animation && !animation._initted) {
+        // ensures that the direction is set properly (when refreshing, progress is set back to 0 initially, then back again to wherever it needs to be) and that callbacks are triggered.
+        animation && !isToggle && (animation._initted || prevProgress || animation.vars.immediateRender !== false) && animation.totalProgress(containerAnimation && start < -0.001 && !prevProgress ? gsap.utils.normalize(start, end, 0) : prevProgress, true); // to avoid issues where animation callbacks like onStart aren't triggered.
+
+        self.progress = isFirstRefresh || (scroll1 - start) / change === prevProgress ? 0 : prevProgress;
+      }
+
+      pin && pinSpacing && (spacer._pinOffset = Math.round(self.progress * pinChange));
+      scrubTween && scrubTween.invalidate();
+
+      if (!isNaN(markerStartOffset)) {
+        // numbers were passed in for the position which are absolute, so instead of just putting the markers at the very bottom of the viewport, we figure out how far they shifted down (it's safe to assume they were originally positioned in closer relation to the trigger element with values like "top", "center", a percentage or whatever, so we offset that much in the opposite direction to basically revert them to the relative position thy were at previously.
+        markerStartOffset -= gsap.getProperty(markerStartTrigger, direction.p);
+        markerEndOffset -= gsap.getProperty(markerEndTrigger, direction.p);
+
+        _shiftMarker(markerStartTrigger, direction, markerStartOffset);
+
+        _shiftMarker(markerStart, direction, markerStartOffset - (pinOffset || 0));
+
+        _shiftMarker(markerEndTrigger, direction, markerEndOffset);
+
+        _shiftMarker(markerEnd, direction, markerEndOffset - (pinOffset || 0));
+      }
+
+      isFirstRefresh && !_refreshingAll && self.update(); // edge case - when you reload a page when it's already scrolled down, some browsers fire a "scroll" event before DOMContentLoaded, triggering an updateAll(). If we don't update the self.progress as part of refresh(), then when it happens next, it may record prevProgress as 0 when it really shouldn't, potentially causing a callback in an animation to fire again.
+
+      if (onRefresh && !_refreshingAll && !executingOnRefresh) {
+        // when refreshing all, we do extra work to correct pinnedContainer sizes and ensure things don't exceed the maxScroll, so we should do all the refreshes at the end after all that work so that the start/end values are corrected.
+        executingOnRefresh = true;
+        onRefresh(self);
+        executingOnRefresh = false;
+      }
+    };
+
+    self.getVelocity = function () {
+      return (scrollFunc() - scroll2) / (_getTime() - _time2) * 1000 || 0;
+    };
+
+    self.endAnimation = function () {
+      _endAnimation(self.callbackAnimation);
+
+      if (animation) {
+        scrubTween ? scrubTween.progress(1) : !animation.paused() ? _endAnimation(animation, animation.reversed()) : isToggle || _endAnimation(animation, self.direction < 0, 1);
+      }
+    };
+
+    self.labelToScroll = function (label) {
+      return animation && animation.labels && (start || self.refresh() || start) + animation.labels[label] / animation.duration() * change || 0;
+    };
+
+    self.getTrailing = function (name) {
+      var i = _triggers.indexOf(self),
+          a = self.direction > 0 ? _triggers.slice(0, i).reverse() : _triggers.slice(i + 1);
+
+      return (_isString(name) ? a.filter(function (t) {
+        return t.vars.preventOverlaps === name;
+      }) : a).filter(function (t) {
+        return self.direction > 0 ? t.end <= start : t.start >= end;
+      });
+    };
+
+    self.update = function (reset, recordVelocity, forceFake) {
+      if (containerAnimation && !forceFake && !reset) {
+        return;
+      }
+
+      var scroll = _refreshingAll === true ? prevScroll : self.scroll(),
+          p = reset ? 0 : (scroll - start) / change,
+          clipped = p < 0 ? 0 : p > 1 ? 1 : p || 0,
+          prevProgress = self.progress,
+          isActive,
+          wasActive,
+          toggleState,
+          action,
+          stateChanged,
+          toggled,
+          isAtMax,
+          isTakingAction;
+
+      if (recordVelocity) {
+        scroll2 = scroll1;
+        scroll1 = containerAnimation ? scrollFunc() : scroll;
+
+        if (snap) {
+          snap2 = snap1;
+          snap1 = animation && !isToggle ? animation.totalProgress() : clipped;
+        }
+      } // anticipate the pinning a few ticks ahead of time based on velocity to avoid a visual glitch due to the fact that most browsers do scrolling on a separate thread (not synced with requestAnimationFrame).
+
+
+      if (anticipatePin && pin && !_refreshing && !_startup && _lastScrollTime) {
+        if (!clipped && start < scroll + (scroll - scroll2) / (_getTime() - _time2) * anticipatePin) {
+          clipped = 0.0001;
+        } else if (clipped === 1 && end > scroll + (scroll - scroll2) / (_getTime() - _time2) * anticipatePin) {
+          clipped = 0.9999;
+        }
+      }
+
+      if (clipped !== prevProgress && self.enabled) {
+        isActive = self.isActive = !!clipped && clipped < 1;
+        wasActive = !!prevProgress && prevProgress < 1;
+        toggled = isActive !== wasActive;
+        stateChanged = toggled || !!clipped !== !!prevProgress; // could go from start all the way to end, thus it didn't toggle but it did change state in a sense (may need to fire a callback)
+
+        self.direction = clipped > prevProgress ? 1 : -1;
+        self.progress = clipped;
+
+        if (stateChanged && !_refreshing) {
+          toggleState = clipped && !prevProgress ? 0 : clipped === 1 ? 1 : prevProgress === 1 ? 2 : 3; // 0 = enter, 1 = leave, 2 = enterBack, 3 = leaveBack (we prioritize the FIRST encounter, thus if you scroll really fast past the onEnter and onLeave in one tick, it'd prioritize onEnter.
+
+          if (isToggle) {
+            action = !toggled && toggleActions[toggleState + 1] !== "none" && toggleActions[toggleState + 1] || toggleActions[toggleState]; // if it didn't toggle, that means it shot right past and since we prioritize the "enter" action, we should switch to the "leave" in this case (but only if one is defined)
+
+            isTakingAction = animation && (action === "complete" || action === "reset" || action in animation);
+          }
+        }
+
+        preventOverlaps && (toggled || isTakingAction) && (isTakingAction || scrub || !animation) && (_isFunction(preventOverlaps) ? preventOverlaps(self) : self.getTrailing(preventOverlaps).forEach(function (t) {
+          return t.endAnimation();
+        }));
+
+        if (!isToggle) {
+          if (scrubTween && !_refreshing && !_startup) {
+            scrubTween._dp._time - scrubTween._start !== scrubTween._time && scrubTween.render(scrubTween._dp._time - scrubTween._start); // if there's a scrub on both the container animation and this one (or a ScrollSmoother), the update order would cause this one not to have rendered yet, so it wouldn't make any progress before we .restart() it heading toward the new progress so it'd appear stuck thus we force a render here.
+
+            if (scrubTween.resetTo) {
+              scrubTween.resetTo("totalProgress", clipped, animation._tTime / animation._tDur);
+            } else {
+              // legacy support (courtesy), before 3.10.0
+              scrubTween.vars.totalProgress = clipped;
+              scrubTween.invalidate().restart();
+            }
+          } else if (animation) {
+            animation.totalProgress(clipped, !!(_refreshing && (lastRefresh || reset)));
+          }
+        }
+
+        if (pin) {
+          reset && pinSpacing && (spacer.style[pinSpacing + direction.os2] = spacingStart);
+
+          if (!useFixedPosition) {
+            pinSetter(_round(pinStart + pinChange * clipped));
+          } else if (stateChanged) {
+            isAtMax = !reset && clipped > prevProgress && end + 1 > scroll && scroll + 1 >= _maxScroll(scroller, direction); // if it's at the VERY end of the page, don't switch away from position: fixed because it's pointless and it could cause a brief flash when the user scrolls back up (when it gets pinned again)
+
+            if (pinReparent) {
+              if (!reset && (isActive || isAtMax)) {
+                var bounds = _getBounds(pin, true),
+                    _offset = scroll - start;
+
+                _reparent(pin, _body, bounds.top + (direction === _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical ? _offset : 0) + _px, bounds.left + (direction === _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical ? 0 : _offset) + _px);
+              } else {
+                _reparent(pin, spacer);
+              }
+            }
+
+            _setState(isActive || isAtMax ? pinActiveState : pinState);
+
+            pinMoves && clipped < 1 && isActive || pinSetter(pinStart + (clipped === 1 && !isAtMax ? pinChange : 0));
+          }
+        }
+
+        snap && !tweenTo.tween && !_refreshing && !_startup && snapDelayedCall.restart(true);
+        toggleClass && (toggled || once && clipped && (clipped < 1 || !_limitCallbacks)) && _toArray(toggleClass.targets).forEach(function (el) {
+          return el.classList[isActive || once ? "add" : "remove"](toggleClass.className);
+        }); // classes could affect positioning, so do it even if reset or refreshing is true.
+
+        onUpdate && !isToggle && !reset && onUpdate(self);
+
+        if (stateChanged && !_refreshing) {
+          if (isToggle) {
+            if (isTakingAction) {
+              if (action === "complete") {
+                animation.pause().totalProgress(1);
+              } else if (action === "reset") {
+                animation.restart(true).pause();
+              } else if (action === "restart") {
+                animation.restart(true);
+              } else {
+                animation[action]();
+              }
+            }
+
+            onUpdate && onUpdate(self);
+          }
+
+          if (toggled || !_limitCallbacks) {
+            // on startup, the page could be scrolled and we don't want to fire callbacks that didn't toggle. For example onEnter shouldn't fire if the ScrollTrigger isn't actually entered.
+            onToggle && toggled && _callback(self, onToggle);
+            callbacks[toggleState] && _callback(self, callbacks[toggleState]);
+            once && (clipped === 1 ? self.kill(false, 1) : callbacks[toggleState] = 0); // a callback shouldn't be called again if once is true.
+
+            if (!toggled) {
+              // it's possible to go completely past, like from before the start to after the end (or vice-versa) in which case BOTH callbacks should be fired in that order
+              toggleState = clipped === 1 ? 1 : 3;
+              callbacks[toggleState] && _callback(self, callbacks[toggleState]);
+            }
+          }
+
+          if (fastScrollEnd && !isActive && Math.abs(self.getVelocity()) > (_isNumber(fastScrollEnd) ? fastScrollEnd : 2500)) {
+            _endAnimation(self.callbackAnimation);
+
+            scrubTween ? scrubTween.progress(1) : _endAnimation(animation, action === "reverse" ? 1 : !clipped, 1);
+          }
+        } else if (isToggle && onUpdate && !_refreshing) {
+          onUpdate(self);
+        }
+      } // update absolutely-positioned markers (only if the scroller isn't the viewport)
+
+
+      if (markerEndSetter) {
+        var n = containerAnimation ? scroll / containerAnimation.duration() * (containerAnimation._caScrollDist || 0) : scroll;
+        markerStartSetter(n + (markerStartTrigger._isFlipped ? 1 : 0));
+        markerEndSetter(n);
+      }
+
+      caMarkerSetter && caMarkerSetter(-scroll / containerAnimation.duration() * (containerAnimation._caScrollDist || 0));
+    };
+
+    self.enable = function (reset, refresh) {
+      if (!self.enabled) {
+        self.enabled = true;
+
+        _addListener(scroller, "resize", _onResize);
+
+        isViewport || _addListener(scroller, "scroll", _onScroll);
+        onRefreshInit && _addListener(ScrollTrigger, "refreshInit", onRefreshInit);
+
+        if (reset !== false) {
+          self.progress = prevProgress = 0;
+          scroll1 = scroll2 = lastSnap = scrollFunc();
+        }
+
+        refresh !== false && self.refresh();
+      }
+    };
+
+    self.getTween = function (snap) {
+      return snap && tweenTo ? tweenTo.tween : scrubTween;
+    };
+
+    self.setPositions = function (newStart, newEnd, keepClamp, pinOffset) {
+      // doesn't persist after refresh()! Intended to be a way to override values that were set during refresh(), like you could set it in onRefresh()
+      if (containerAnimation) {
+        // convert ratios into scroll positions. Remember, start/end values on ScrollTriggers that have a containerAnimation refer to the time (in seconds), NOT scroll positions.
+        var st = containerAnimation.scrollTrigger,
+            duration = containerAnimation.duration(),
+            _change = st.end - st.start;
+
+        newStart = st.start + _change * newStart / duration;
+        newEnd = st.start + _change * newEnd / duration;
+      }
+
+      self.refresh(false, false, {
+        start: _keepClamp(newStart, keepClamp && !!self._startClamp),
+        end: _keepClamp(newEnd, keepClamp && !!self._endClamp)
+      }, pinOffset);
+      self.update();
+    };
+
+    self.adjustPinSpacing = function (amount) {
+      if (spacerState && amount) {
+        var i = spacerState.indexOf(direction.d) + 1;
+        spacerState[i] = parseFloat(spacerState[i]) + amount + _px;
+        spacerState[1] = parseFloat(spacerState[1]) + amount + _px;
+
+        _setState(spacerState);
+      }
+    };
+
+    self.disable = function (reset, allowAnimation) {
+      reset !== false && self.revert(true, true);
+
+      if (self.enabled) {
+        self.enabled = self.isActive = false;
+        allowAnimation || scrubTween && scrubTween.pause();
+        prevScroll = 0;
+        pinCache && (pinCache.uncache = 1);
+        onRefreshInit && _removeListener(ScrollTrigger, "refreshInit", onRefreshInit);
+
+        if (snapDelayedCall) {
+          snapDelayedCall.pause();
+          tweenTo.tween && tweenTo.tween.kill() && (tweenTo.tween = 0);
+        }
+
+        if (!isViewport) {
+          var i = _triggers.length;
+
+          while (i--) {
+            if (_triggers[i].scroller === scroller && _triggers[i] !== self) {
+              return; //don't remove the listeners if there are still other triggers referencing it.
+            }
+          }
+
+          _removeListener(scroller, "resize", _onResize);
+
+          isViewport || _removeListener(scroller, "scroll", _onScroll);
+        }
+      }
+    };
+
+    self.kill = function (revert, allowAnimation) {
+      self.disable(revert, allowAnimation);
+      scrubTween && !allowAnimation && scrubTween.kill();
+      id && delete _ids[id];
+
+      var i = _triggers.indexOf(self);
+
+      i >= 0 && _triggers.splice(i, 1);
+      i === _i && _direction > 0 && _i--; // if we're in the middle of a refresh() or update(), splicing would cause skips in the index, so adjust...
+      // if no other ScrollTrigger instances of the same scroller are found, wipe out any recorded scroll position. Otherwise, in a single page application, for example, it could maintain scroll position when it really shouldn't. Skip while _isReverted so matchMediaInit's pre-revert recording survives context.kill before onMatch recreates triggers.
+
+      i = 0;
+
+      _triggers.forEach(function (t) {
+        return t.scroller === self.scroller && (i = 1);
+      });
+
+      i || _refreshingAll || _isReverted || (self.scroll.rec = 0);
+
+      if (animation) {
+        animation.scrollTrigger = null;
+        revert && animation.revert({
+          kill: false
+        });
+        allowAnimation || animation.kill();
+      }
+
+      markerStart && [markerStart, markerEnd, markerStartTrigger, markerEndTrigger].forEach(function (m) {
+        return m.parentNode && m.parentNode.removeChild(m);
+      });
+      _primary === self && (_primary = 0);
+
+      if (pin) {
+        pinCache && (pinCache.uncache = 1);
+        i = 0;
+
+        _triggers.forEach(function (t) {
+          return t.pin === pin && i++;
+        });
+
+        i || (pinCache.spacer = 0); // if there aren't any more ScrollTriggers with the same pin, remove the spacer, otherwise it could be contaminated with old/stale values if the user re-creates a ScrollTrigger for the same element.
+      }
+
+      vars.onKill && vars.onKill(self);
+    };
+
+    _triggers.push(self);
+
+    self.enable(false, false);
+    customRevertReturn && customRevertReturn(self);
+
+    if (animation && animation.add && !change) {
+      // if the animation is a timeline, it may not have been populated yet, so it wouldn't render at the proper place on the first refresh(), thus we should schedule one for the next tick. If "change" is defined, we know it must be re-enabling, thus we can refresh() right away.
+      var updateFunc = self.update; // some browsers may fire a scroll event BEFORE a tick elapses and/or the DOMContentLoaded fires. So there's a chance update() will be called BEFORE a refresh() has happened on a Timeline-attached ScrollTrigger which means the start/end won't be calculated yet. We don't want to add conditional logic inside the update() method (like check to see if end is defined and if not, force a refresh()) because that's a function that gets hit a LOT (performance). So we swap out the real update() method for this one that'll re-attach it the first time it gets called and of course forces a refresh().
+
+      self.update = function () {
+        self.update = updateFunc;
+        _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++; // otherwise a cached scroll position may get used in the refresh() in a very rare scenario, like if ScrollTriggers are created inside a DOMContentLoaded event and the queued requestAnimationFrame() fires beforehand. See https://gsap.com/community/forums/topic/41267-scrolltrigger-breaks-on-refresh-when-using-domcontentloaded/
+
+        start || end || self.refresh();
+      };
+
+      gsap.delayedCall(0.01, self.update);
+      change = 0.01;
+      start = end = 0;
+    } else {
+      self.refresh();
+    }
+
+    pin && _queueRefreshAll(); // pinning could affect the positions of other things, so make sure we queue a full refresh()
+  };
+
+  ScrollTrigger.register = function register(core) {
+    if (!_coreInitted) {
+      gsap = core || _getGSAP();
+      _windowExists() && window.document && ScrollTrigger.enable();
+      _coreInitted = _enabled;
+    }
+
+    return _coreInitted;
+  };
+
+  ScrollTrigger.defaults = function defaults(config) {
+    if (config) {
+      for (var p in config) {
+        _defaults[p] = config[p];
+      }
+    }
+
+    return _defaults;
+  };
+
+  ScrollTrigger.disable = function disable(reset, kill) {
+    _enabled = 0;
+
+    _triggers.forEach(function (trigger) {
+      return trigger[kill ? "kill" : "disable"](reset);
+    });
+
+    _removeListener(_win, "wheel", _onScroll);
+
+    _removeListener(_doc, "scroll", _onScroll);
+
+    clearInterval(_syncInterval);
+
+    _removeListener(_doc, "touchcancel", _passThrough);
+
+    _removeListener(_body, "touchstart", _passThrough);
+
+    _multiListener(_removeListener, _doc, "pointerdown,touchstart,mousedown", _pointerDownHandler);
+
+    _multiListener(_removeListener, _doc, "pointerup,touchend,mouseup", _pointerUpHandler);
+
+    _resizeDelay.kill();
+
+    _iterateAutoRefresh(_removeListener);
+
+    for (var i = 0; i < _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.length; i += 3) {
+      _wheelListener(_removeListener, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i], _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i + 1]);
+
+      _wheelListener(_removeListener, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i], _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i + 2]);
+    }
+  };
+
+  ScrollTrigger.enable = function enable() {
+    _win = window;
+    _doc = document;
+    _docEl = _doc.documentElement;
+    _body = _doc.body;
+
+    if (gsap) {
+      _toArray = gsap.utils.toArray;
+      _clamp = gsap.utils.clamp;
+      _context = gsap.core.context || _passThrough;
+      _suppressOverwrites = gsap.core.suppressOverwrites || _passThrough;
+      _scrollRestoration = _win.history.scrollRestoration || "auto";
+      _lastScroll = _win.pageYOffset || 0;
+      gsap.core.globals("ScrollTrigger", ScrollTrigger); // must register the global manually because in Internet Explorer, functions (classes) don't have a "name" property.
+
+      if (_body) {
+        _enabled = 1;
+        _div100vh = document.createElement("div"); // to solve mobile browser address bar show/hide resizing, we shouldn't rely on window.innerHeight. Instead, use a <div> with its height set to 100vh and measure that since that's what the scrolling is based on anyway and it's not affected by address bar showing/hiding.
+
+        _div100vh.style.height = "100vh";
+        _div100vh.style.position = "absolute";
+
+        _refresh100vh();
+
+        _rafBugFix();
+
+        _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.register(gsap); // isTouch is 0 if no touch, 1 if ONLY touch, and 2 if it can accommodate touch but also other types like mouse/pointer.
+
+        ScrollTrigger.isTouch = _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.isTouch;
+        _fixIOSBug = _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.isTouch && /(iPad|iPhone|iPod|Mac)/g.test(navigator.userAgent); // since 2017, iOS has had a bug that causes event.clientX/Y to be inaccurate when a scroll occurs, thus we must alternate ignoring every other touchmove event to work around it. See https://bugs.webkit.org/show_bug.cgi?id=181954 and https://codepen.io/GreenSock/pen/ExbrPNa/087cef197dc35445a0951e8935c41503
+
+        _ignoreMobileResize = _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.isTouch === 1;
+
+        _addListener(_win, "wheel", _onScroll); // mostly for 3rd party smooth scrolling libraries.
+
+
+        _root = [_win, _doc, _docEl, _body];
+
+        if (gsap.matchMedia) {
+          ScrollTrigger.matchMedia = function (vars) {
+            var mm = gsap.matchMedia(),
+                p;
+
+            for (p in vars) {
+              mm.add(p, vars[p]);
+            }
+
+            return mm;
+          };
+
+          gsap.addEventListener("matchMediaInit", function () {
+            _recordScrollPositions();
+
+            _revertAll();
+          });
+          gsap.addEventListener("matchMediaRevert", function () {
+            return _revertRecorded();
+          });
+          gsap.addEventListener("matchMedia", function () {
+            _refreshAll(0, 1);
+
+            _dispatch("matchMedia");
+          });
+          gsap.matchMedia().add("(orientation: portrait)", function () {
+            // when orientation changes, we should take new base measurements for the ignoreMobileResize feature.
+            _setBaseDimensions();
+
+            return _setBaseDimensions;
+          });
+        } else {
+          console.warn("Requires GSAP 3.11.0 or later");
+        }
+
+        _setBaseDimensions();
+
+        _addListener(_doc, "scroll", _onScroll); // some browsers (like Chrome), the window stops dispatching scroll events on the window if you scroll really fast, but it's consistent on the document!
+
+
+        var bodyHasStyle = _body.hasAttribute("style"),
+            bodyStyle = _body.style,
+            border = bodyStyle.borderTopStyle,
+            AnimationProto = gsap.core.Animation.prototype,
+            bounds,
+            i;
+
+        AnimationProto.revert || Object.defineProperty(AnimationProto, "revert", {
+          value: function value() {
+            return this.time(-0.01, true);
+          }
+        }); // only for backwards compatibility (Animation.revert() was added after 3.10.4)
+
+        bodyStyle.borderTopStyle = "solid"; // works around an issue where a margin of a child element could throw off the bounds of the _body, making it seem like there's a margin when there actually isn't. The border ensures that the bounds are accurate.
+
+        bounds = _getBounds(_body);
+        _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical.m = Math.round(bounds.top + _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical.sc()) || 0; // accommodate the offset of the <body> caused by margins and/or padding
+
+        _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal.m = Math.round(bounds.left + _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal.sc()) || 0;
+        border ? bodyStyle.borderTopStyle = border : bodyStyle.removeProperty("border-top-style");
+
+        if (!bodyHasStyle) {
+          // SSR frameworks like Next.js complain if this attribute gets added.
+          _body.setAttribute("style", ""); // it's not enough to just removeAttribute() - we must first set it to empty, otherwise Next.js complains.
+
+
+          _body.removeAttribute("style");
+        } // TODO: (?) maybe move to leveraging the velocity mechanism in Observer and skip intervals.
+
+
+        _syncInterval = setInterval(_sync, 250);
+        gsap.delayedCall(0.5, function () {
+          return _startup = 0;
+        });
+
+        _addListener(_doc, "touchcancel", _passThrough); // some older Android devices intermittently stop dispatching "touchmove" events if we don't listen for "touchcancel" on the document.
+
+
+        _addListener(_body, "touchstart", _passThrough); //works around Safari bug: https://gsap.com/forums/topic/21450-draggable-in-iframe-on-mobile-is-buggy/
+
+
+        _multiListener(_addListener, _doc, "pointerdown,touchstart,mousedown", _pointerDownHandler);
+
+        _multiListener(_addListener, _doc, "pointerup,touchend,mouseup", _pointerUpHandler);
+
+        _transformProp = gsap.utils.checkPrefix("transform");
+
+        _stateProps.push(_transformProp);
+
+        _coreInitted = _getTime();
+        _resizeDelay = gsap.delayedCall(0.2, _refreshAll).pause();
+        _autoRefresh = [_doc, "visibilitychange", function () {
+          var w = _win.innerWidth,
+              h = _win.innerHeight;
+
+          if (_doc.hidden) {
+            _prevWidth = w;
+            _prevHeight = h;
+          } else if (_prevWidth !== w || _prevHeight !== h) {
+            _onResize();
+          }
+        }, _doc, "DOMContentLoaded", _refreshAll, _win, "load", _refreshAll, _win, "resize", _onResize];
+
+        _iterateAutoRefresh(_addListener);
+
+        _triggers.forEach(function (trigger) {
+          return trigger.enable(0, 1);
+        });
+
+        for (i = 0; i < _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.length; i += 3) {
+          _wheelListener(_removeListener, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i], _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i + 1]);
+
+          _wheelListener(_removeListener, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i], _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers[i + 2]);
+        }
+      } else if (_doc) {
+        var onLoad = function onLoad() {
+          ScrollTrigger.enable();
+
+          _doc.removeEventListener("DOMContentLoaded", onLoad);
+        };
+
+        _doc.addEventListener("DOMContentLoaded", onLoad);
+      }
+    }
+  };
+
+  ScrollTrigger.config = function config(vars) {
+    "limitCallbacks" in vars && (_limitCallbacks = !!vars.limitCallbacks);
+    var ms = vars.syncInterval;
+    ms && clearInterval(_syncInterval) || (_syncInterval = ms) && setInterval(_sync, ms);
+    "ignoreMobileResize" in vars && (_ignoreMobileResize = ScrollTrigger.isTouch === 1 && vars.ignoreMobileResize);
+
+    if ("autoRefreshEvents" in vars) {
+      _iterateAutoRefresh(_removeListener) || _iterateAutoRefresh(_addListener, vars.autoRefreshEvents || "none");
+      _ignoreResize = (vars.autoRefreshEvents + "").indexOf("resize") === -1;
+    }
+  };
+
+  ScrollTrigger.scrollerProxy = function scrollerProxy(target, vars) {
+    var t = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(target),
+        i = _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.indexOf(t),
+        isViewport = _isViewport(t);
+
+    if (~i) {
+      _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.splice(i, isViewport ? 6 : 2);
+    }
+
+    if (vars) {
+      isViewport ? _Observer_js__WEBPACK_IMPORTED_MODULE_0__._proxies.unshift(_win, vars, _body, vars, _docEl, vars) : _Observer_js__WEBPACK_IMPORTED_MODULE_0__._proxies.unshift(t, vars);
+    }
+  };
+
+  ScrollTrigger.clearMatchMedia = function clearMatchMedia(query) {
+    _triggers.forEach(function (t) {
+      return t._ctx && t._ctx.query === query && t._ctx.kill(true, true);
+    });
+  };
+
+  ScrollTrigger.isInViewport = function isInViewport(element, ratio, horizontal) {
+    var bounds = (_isString(element) ? (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(element) : element).getBoundingClientRect(),
+        offset = bounds[horizontal ? _width : _height] * ratio || 0;
+    return horizontal ? bounds.right - offset > 0 && bounds.left + offset < _win.innerWidth : bounds.bottom - offset > 0 && bounds.top + offset < _win.innerHeight;
+  };
+
+  ScrollTrigger.positionInViewport = function positionInViewport(element, referencePoint, horizontal) {
+    _isString(element) && (element = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(element));
+    var bounds = element.getBoundingClientRect(),
+        size = bounds[horizontal ? _width : _height],
+        offset = referencePoint == null ? size / 2 : referencePoint in _keywords ? _keywords[referencePoint] * size : ~referencePoint.indexOf("%") ? parseFloat(referencePoint) * size / 100 : parseFloat(referencePoint) || 0;
+    return horizontal ? (bounds.left + offset) / _win.innerWidth : (bounds.top + offset) / _win.innerHeight;
+  };
+
+  ScrollTrigger.killAll = function killAll(allowListeners) {
+    _triggers.slice(0).forEach(function (t) {
+      return t.vars.id !== "ScrollSmoother" && t.kill();
+    });
+
+    if (allowListeners !== true) {
+      var listeners = _listeners.killAll || [];
+      _listeners = {};
+      listeners.forEach(function (f) {
+        return f();
+      });
+    }
+  };
+
+  return ScrollTrigger;
+}();
+ScrollTrigger.version = "3.15.1";
+
+ScrollTrigger.saveStyles = function (targets) {
+  return targets ? _toArray(targets).forEach(function (target) {
+    // saved styles are recorded in a consecutive alternating Array, like [element, cssText, transform attribute, cache, matchMedia, ...]
+    if (target && target.style) {
+      var i = _savedStyles.indexOf(target);
+
+      i >= 0 && _savedStyles.splice(i, 5);
+
+      _savedStyles.push(target, target.style.cssText, target.getBBox && target.getAttribute("transform"), gsap.core.getCache(target), _context());
+    }
+  }) : _savedStyles;
+};
+
+ScrollTrigger.revert = function (soft, media) {
+  return _revertAll(!soft, media);
+};
+
+ScrollTrigger.create = function (vars, animation) {
+  return new ScrollTrigger(vars, animation);
+};
+
+ScrollTrigger.refresh = function (safe) {
+  return safe ? _onResize(true) : (_coreInitted || ScrollTrigger.register()) && _refreshAll(true);
+};
+
+ScrollTrigger.update = function (force) {
+  return ++_Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache && _updateAll(force === true ? 2 : 0);
+};
+
+ScrollTrigger.clearScrollMemory = _clearScrollMemory;
+
+ScrollTrigger.maxScroll = function (element, horizontal) {
+  return _maxScroll(element, horizontal ? _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal : _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical);
+};
+
+ScrollTrigger.getScrollFunc = function (element, horizontal) {
+  return (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getScrollFunc)((0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(element), horizontal ? _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal : _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical);
+};
+
+ScrollTrigger.getById = function (id) {
+  return _ids[id];
+};
+
+ScrollTrigger.getAll = function () {
+  return _triggers.filter(function (t) {
+    return t.vars.id !== "ScrollSmoother";
+  });
+}; // it's common for people to ScrollTrigger.getAll(t => t.kill()) on page routes, for example, and we don't want it to ruin smooth scrolling by killing the main ScrollSmoother one.
+
+
+ScrollTrigger.isScrolling = function () {
+  return !!_lastScrollTime;
+};
+
+ScrollTrigger.snapDirectional = _snapDirectional;
+
+ScrollTrigger.addEventListener = function (type, callback) {
+  var a = _listeners[type] || (_listeners[type] = []);
+  ~a.indexOf(callback) || a.push(callback);
+};
+
+ScrollTrigger.removeEventListener = function (type, callback) {
+  var a = _listeners[type],
+      i = a && a.indexOf(callback);
+  i >= 0 && a.splice(i, 1);
+};
+
+ScrollTrigger.batch = function (targets, vars) {
+  var result = [],
+      varsCopy = {},
+      interval = vars.interval || 0.016,
+      batchMax = vars.batchMax || 1e9,
+      proxyCallback = function proxyCallback(type, callback) {
+    var elements = [],
+        triggers = [],
+        delay = gsap.delayedCall(interval, function () {
+      callback(elements, triggers);
+      elements = [];
+      triggers = [];
+    }).pause();
+    return function (self) {
+      elements.length || delay.restart(true);
+      elements.push(self.trigger);
+      triggers.push(self);
+      batchMax <= elements.length && delay.progress(1);
+    };
+  },
+      p;
+
+  for (p in vars) {
+    varsCopy[p] = p.substr(0, 2) === "on" && _isFunction(vars[p]) && p !== "onRefreshInit" ? proxyCallback(p, vars[p]) : vars[p];
+  }
+
+  if (_isFunction(batchMax)) {
+    batchMax = batchMax();
+
+    _addListener(ScrollTrigger, "refresh", function () {
+      return batchMax = vars.batchMax();
+    });
+  }
+
+  _toArray(targets).forEach(function (target) {
+    var config = {};
+
+    for (p in varsCopy) {
+      config[p] = varsCopy[p];
+    }
+
+    config.trigger = target;
+    result.push(ScrollTrigger.create(config));
+  });
+
+  return result;
+}; // to reduce file size. clamps the scroll and also returns a duration multiplier so that if the scroll gets chopped shorter, the duration gets curtailed as well (otherwise if you're very close to the top of the page, for example, and swipe up really fast, it'll suddenly slow down and take a long time to reach the top).
+
+
+var _clampScrollAndGetDurationMultiplier = function _clampScrollAndGetDurationMultiplier(scrollFunc, current, end, max) {
+  current > max ? scrollFunc(max) : current < 0 && scrollFunc(0);
+  return end > max ? (max - current) / (end - current) : end < 0 ? current / (current - end) : 1;
+},
+    _allowNativePanning = function _allowNativePanning(target, direction) {
+  if (direction === true) {
+    target.style.removeProperty("touch-action");
+  } else {
+    target.style.touchAction = direction === true ? "auto" : direction ? "pan-" + direction + (_Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.isTouch ? " pinch-zoom" : "") : "none"; // note: Firefox doesn't support it pinch-zoom properly, at least in addition to a pan-x or pan-y.
+  }
+
+  target === _docEl && _allowNativePanning(_body, direction);
+},
+    _overflow = {
+  auto: 1,
+  scroll: 1
+},
+    _nestedScroll = function _nestedScroll(_ref5) {
+  var event = _ref5.event,
+      target = _ref5.target,
+      axis = _ref5.axis;
+
+  var node = (event.changedTouches ? event.changedTouches[0] : event).target,
+      cache = node._gsap || gsap.core.getCache(node),
+      time = _getTime(),
+      cs;
+
+  if (!cache._isScrollT || time - cache._isScrollT > 2000) {
+    // cache for 2 seconds to improve performance.
+    while (node && node !== _body && (node.scrollHeight <= node.clientHeight && node.scrollWidth <= node.clientWidth || !(_overflow[(cs = _getComputedStyle(node)).overflowY] || _overflow[cs.overflowX]))) {
+      node = node.parentNode;
+    }
+
+    cache._isScroll = node && node !== target && !_isViewport(node) && (_overflow[(cs = _getComputedStyle(node)).overflowY] || _overflow[cs.overflowX]);
+    cache._isScrollT = time;
+  }
+
+  if (cache._isScroll || axis === "x") {
+    event.stopPropagation();
+    event._gsapAllow = true;
+  }
+},
+    // capture events on scrollable elements INSIDE the <body> and allow those by calling stopPropagation() when we find a scrollable ancestor
+_inputObserver = function _inputObserver(target, type, inputs, nested) {
+  return _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.create({
+    target: target,
+    capture: true,
+    debounce: false,
+    lockAxis: true,
+    type: type,
+    onWheel: nested = nested && _nestedScroll,
+    onPress: nested,
+    onDrag: nested,
+    onScroll: nested,
+    onEnable: function onEnable() {
+      return inputs && _addListener(_doc, _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.eventTypes[0], _captureInputs, false, true);
+    },
+    onDisable: function onDisable() {
+      return _removeListener(_doc, _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.eventTypes[0], _captureInputs, true);
+    }
+  });
+},
+    _inputExp = /(input|label|select|textarea)/i,
+    _inputIsFocused,
+    _captureInputs = function _captureInputs(e) {
+  var isInput = _inputExp.test(e.target.tagName);
+
+  if (isInput || _inputIsFocused) {
+    e._gsapAllow = true;
+    _inputIsFocused = isInput;
+  }
+},
+    _getScrollNormalizer = function _getScrollNormalizer(vars) {
+  _isObject(vars) || (vars = {});
+  vars.preventDefault = vars.isNormalizer = vars.allowClicks = true;
+  vars.type || (vars.type = "wheel,touch");
+  vars.debounce = !!vars.debounce;
+  vars.id = vars.id || "normalizer";
+
+  var _vars2 = vars,
+      normalizeScrollX = _vars2.normalizeScrollX,
+      momentum = _vars2.momentum,
+      allowNestedScroll = _vars2.allowNestedScroll,
+      onRelease = _vars2.onRelease,
+      self,
+      maxY,
+      target = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(vars.target) || _docEl,
+      smoother = gsap.core.globals().ScrollSmoother,
+      smootherInstance = smoother && smoother.get(),
+      content = _fixIOSBug && (vars.content && (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getTarget)(vars.content) || smootherInstance && vars.content !== false && !smootherInstance.smooth() && smootherInstance.content()),
+      scrollFuncY = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getScrollFunc)(target, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical),
+      scrollFuncX = (0,_Observer_js__WEBPACK_IMPORTED_MODULE_0__._getScrollFunc)(target, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal),
+      scale = 1,
+      initialScale = (_Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer.isTouch && _win.visualViewport ? _win.visualViewport.scale * _win.visualViewport.width : _win.outerWidth) / _win.innerWidth,
+      wheelRefresh = 0,
+      resolveMomentumDuration = _isFunction(momentum) ? function () {
+    return momentum(self);
+  } : function () {
+    return momentum || 2.8;
+  },
+      lastRefreshID,
+      skipTouchMove,
+      inputObserver = _inputObserver(target, vars.type, true, allowNestedScroll),
+      resumeTouchMove = function resumeTouchMove() {
+    return skipTouchMove = false;
+  },
+      scrollClampX = _passThrough,
+      scrollClampY = _passThrough,
+      updateClamps = function updateClamps() {
+    maxY = _maxScroll(target, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical);
+    scrollClampY = _clamp(_fixIOSBug ? 1 : 0, maxY);
+    normalizeScrollX && (scrollClampX = _clamp(0, _maxScroll(target, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal)));
+    lastRefreshID = _refreshID;
+  },
+      removeContentOffset = function removeContentOffset() {
+    content._gsap.y = _round(parseFloat(content._gsap.y) + scrollFuncY.offset) + "px";
+    content.style.transform = "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, " + parseFloat(content._gsap.y) + ", 0, 1)";
+    scrollFuncY.offset = scrollFuncY.cacheID = 0;
+  },
+      ignoreDrag = function ignoreDrag() {
+    if (skipTouchMove) {
+      requestAnimationFrame(resumeTouchMove);
+
+      var offset = _round(self.deltaY / 2),
+          scroll = scrollClampY(scrollFuncY.v - offset);
+
+      if (content && scroll !== scrollFuncY.v + scrollFuncY.offset) {
+        scrollFuncY.offset = scroll - scrollFuncY.v;
+
+        var y = _round((parseFloat(content && content._gsap.y) || 0) - scrollFuncY.offset);
+
+        content.style.transform = "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, " + y + ", 0, 1)";
+        content._gsap.y = y + "px";
+        scrollFuncY.cacheID = _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache;
+
+        _updateAll();
+      }
+
+      return true;
+    }
+
+    scrollFuncY.offset && removeContentOffset();
+    skipTouchMove = true;
+  },
+      tween,
+      startScrollX,
+      startScrollY,
+      onStopDelayedCall,
+      onResize = function onResize() {
+    // if the window resizes, like on an iPhone which Apple FORCES the address bar to show/hide even if we event.preventDefault(), it may be scrolling too far now that the address bar is showing, so we must dynamically adjust the momentum tween.
+    updateClamps();
+
+    if (tween.isActive() && tween.vars.scrollY > maxY) {
+      scrollFuncY() > maxY ? tween.progress(1) && scrollFuncY(maxY) : tween.resetTo("scrollY", maxY);
+    }
+  };
+
+  content && gsap.set(content, {
+    y: "+=0"
+  }); // to ensure there's a cache (element._gsap)
+
+  vars.ignoreCheck = function (e) {
+    return _fixIOSBug && e.type === "touchmove" && ignoreDrag(e) || scale > 1.05 && e.type !== "touchstart" || self.isGesturing || e.touches && e.touches.length > 1;
+  };
+
+  vars.onPress = function () {
+    skipTouchMove = false;
+    var prevScale = scale;
+    scale = _round((_win.visualViewport && _win.visualViewport.scale || 1) / initialScale);
+    tween.pause();
+    prevScale !== scale && _allowNativePanning(target, scale > 1.01 ? true : normalizeScrollX ? false : "x");
+    startScrollX = scrollFuncX();
+    startScrollY = scrollFuncY();
+    updateClamps();
+    lastRefreshID = _refreshID;
+  };
+
+  vars.onRelease = vars.onGestureStart = function (self, wasDragging) {
+    scrollFuncY.offset && removeContentOffset();
+
+    if (!wasDragging) {
+      onStopDelayedCall.restart(true);
+    } else {
+      _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers.cache++; // make sure we're pulling the non-cached value
+      // alternate algorithm: durX = Math.min(6, Math.abs(self.velocityX / 800)),	dur = Math.max(durX, Math.min(6, Math.abs(self.velocityY / 800))); dur = dur * (0.4 + (1 - _power4In(dur / 6)) * 0.6)) * (momentumSpeed || 1)
+
+      var dur = resolveMomentumDuration(),
+          currentScroll,
+          endScroll;
+
+      if (normalizeScrollX) {
+        currentScroll = scrollFuncX();
+        endScroll = currentScroll + dur * 0.05 * -self.velocityX / 0.227; // the constant .227 is from power4(0.05). velocity is inverted because scrolling goes in the opposite direction.
+
+        dur *= _clampScrollAndGetDurationMultiplier(scrollFuncX, currentScroll, endScroll, _maxScroll(target, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._horizontal));
+        tween.vars.scrollX = scrollClampX(endScroll);
+      }
+
+      currentScroll = scrollFuncY();
+      endScroll = currentScroll + dur * 0.05 * -self.velocityY / 0.227; // the constant .227 is from power4(0.05)
+
+      dur *= _clampScrollAndGetDurationMultiplier(scrollFuncY, currentScroll, endScroll, _maxScroll(target, _Observer_js__WEBPACK_IMPORTED_MODULE_0__._vertical));
+      tween.vars.scrollY = scrollClampY(endScroll);
+      tween.invalidate().duration(dur).play(0.01);
+
+      if (_fixIOSBug && tween.vars.scrollY >= maxY || currentScroll >= maxY - 1) {
+        // iOS bug: it'll show the address bar but NOT fire the window "resize" event until the animation is done but we must protect against overshoot so we leverage an onUpdate to do so.
+        gsap.to({}, {
+          onUpdate: onResize,
+          duration: dur
+        });
+      }
+    }
+
+    onRelease && onRelease(self);
+  };
+
+  vars.onWheel = function () {
+    tween._ts && tween.pause();
+
+    if (_getTime() - wheelRefresh > 1000) {
+      // after 1 second, refresh the clamps otherwise that'll only happen when ScrollTrigger.refresh() is called or for touch-scrolling.
+      lastRefreshID = 0;
+      wheelRefresh = _getTime();
+    }
+  };
+
+  vars.onChange = function (self, dx, dy, xArray, yArray) {
+    _refreshID !== lastRefreshID && updateClamps();
+    dx && normalizeScrollX && scrollFuncX(scrollClampX(xArray[2] === dx ? startScrollX + (self.startX - self.x) : scrollFuncX() + dx - xArray[1])); // for more precision, we track pointer/touch movement from the start, otherwise it'll drift.
+
+    if (dy) {
+      scrollFuncY.offset && removeContentOffset();
+      var isTouch = yArray[2] === dy,
+          y = isTouch ? startScrollY + self.startY - self.y : scrollFuncY() + dy - yArray[1],
+          yClamped = scrollClampY(y);
+      isTouch && y !== yClamped && (startScrollY += yClamped - y);
+      scrollFuncY(yClamped);
+    }
+
+    (dy || dx) && _updateAll();
+  };
+
+  vars.onEnable = function () {
+    _allowNativePanning(target, normalizeScrollX ? false : "x");
+
+    ScrollTrigger.addEventListener("refresh", onResize);
+
+    _addListener(_win, "resize", onResize);
+
+    if (scrollFuncY.smooth) {
+      scrollFuncY.target.style.scrollBehavior = "auto";
+      scrollFuncY.smooth = scrollFuncX.smooth = false;
+    }
+
+    inputObserver.enable();
+  };
+
+  vars.onDisable = function () {
+    _allowNativePanning(target, true);
+
+    _removeListener(_win, "resize", onResize);
+
+    ScrollTrigger.removeEventListener("refresh", onResize);
+    inputObserver.kill();
+  };
+
+  vars.lockAxis = vars.lockAxis !== false;
+  self = new _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer(vars);
+  self.iOS = _fixIOSBug; // used in the Observer getCachedScroll() function to work around an iOS bug that wreaks havoc with TouchEvent.clientY if we allow scroll to go all the way back to 0.
+
+  _fixIOSBug && !scrollFuncY() && scrollFuncY(1); // iOS bug causes event.clientY values to freak out (wildly inaccurate) if the scroll position is exactly 0.
+
+  _fixIOSBug && gsap.ticker.add(_passThrough); // prevent the ticker from sleeping
+
+  onStopDelayedCall = self._dc;
+  tween = gsap.to(self, {
+    ease: "power4",
+    paused: true,
+    inherit: false,
+    scrollX: normalizeScrollX ? "+=0.1" : "+=0",
+    scrollY: "+=0.1",
+    modifiers: {
+      scrollY: _interruptionTracker(scrollFuncY, scrollFuncY(), function () {
+        return tween.pause();
+      })
+    },
+    onUpdate: _updateAll,
+    onComplete: onStopDelayedCall.vars.onComplete
+  }); // we need the modifier to sense if the scroll position is altered outside of the momentum tween (like with a scrollTo tween) so we can pause() it to prevent conflicts.
+
+  return self;
+};
+
+ScrollTrigger.sort = function (func) {
+  if (_isFunction(func)) {
+    return _triggers.sort(func);
+  }
+
+  var scroll = _win.pageYOffset || 0;
+  ScrollTrigger.getAll().forEach(function (t) {
+    return t._sortY = t.trigger ? scroll + t.trigger.getBoundingClientRect().top : t.start + _win.innerHeight;
+  });
+  return _triggers.sort(func || function (a, b) {
+    return (a.vars.refreshPriority || 0) * -1e6 + (a.vars.containerAnimation ? 1e6 : a._sortY) - ((b.vars.containerAnimation ? 1e6 : b._sortY) + (b.vars.refreshPriority || 0) * -1e6);
+  }); // anything with a containerAnimation should refresh last.
+};
+
+ScrollTrigger.observe = function (vars) {
+  return new _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer(vars);
+};
+
+ScrollTrigger.normalizeScroll = function (vars) {
+  if (typeof vars === "undefined") {
+    return _normalizer;
+  }
+
+  if (vars === true && _normalizer) {
+    return _normalizer.enable();
+  }
+
+  if (vars === false) {
+    _normalizer && _normalizer.kill();
+    _normalizer = vars;
+    return;
+  }
+
+  var normalizer = vars instanceof _Observer_js__WEBPACK_IMPORTED_MODULE_0__.Observer ? vars : _getScrollNormalizer(vars);
+  _normalizer && _normalizer.target === normalizer.target && _normalizer.kill();
+  _isViewport(normalizer.target) && (_normalizer = normalizer);
+  return normalizer;
+};
+
+ScrollTrigger.core = {
+  // smaller file size way to leverage in ScrollSmoother and Observer
+  _getVelocityProp: _Observer_js__WEBPACK_IMPORTED_MODULE_0__._getVelocityProp,
+  _inputObserver: _inputObserver,
+  _scrollers: _Observer_js__WEBPACK_IMPORTED_MODULE_0__._scrollers,
+  _proxies: _Observer_js__WEBPACK_IMPORTED_MODULE_0__._proxies,
+  bridge: {
+    // when normalizeScroll sets the scroll position (ss = setScroll)
+    ss: function ss() {
+      _lastScrollTime || _dispatch("scrollStart");
+      _lastScrollTime = _getTime();
+    },
+    // a way to get the _refreshing value in Observer
+    ref: function ref() {
+      return _refreshing;
+    }
+  }
+};
+_getGSAP() && gsap.registerPlugin(ScrollTrigger);
+
+
+/***/ },
+
+/***/ "./node_modules/gsap/SplitText.js"
+/*!****************************************!*\
+  !*** ./node_modules/gsap/SplitText.js ***!
+  \****************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   SplitText: () => (/* binding */ SplitText),
+/* harmony export */   "default": () => (/* binding */ SplitText)
+/* harmony export */ });
+/*!
+ * SplitText 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle
+*/
+let gsap, _fonts, _splitProp = typeof Symbol === "function" ? Symbol() : "_split", _coreInitted, _initIfNecessary = () => _coreInitted || SplitText.register(window.gsap), _charSegmenter = typeof Intl !== "undefined" && "Segmenter" in Intl ? new Intl.Segmenter() : 0, _toArray = (r) => !r ? [] : typeof r === "string" ? _toArray(document.querySelectorAll(r)) : "length" in r ? Array.from(r).reduce((acc, cur) => {
+  typeof cur === "string" ? acc.push(..._toArray(cur)) : acc.push(cur);
+  return acc;
+}, []) : [r], _elements = (targets) => _toArray(targets).filter((e) => e && e.nodeType === 1), _emptyArray = [], _context = function() {
+}, _defaultContext = { add: (f) => f() }, _spacesRegEx = /\s+/g, _emojiSafeRegEx = new RegExp("\\p{RI}\\p{RI}|\\p{Emoji}(\\p{EMod}|\\u{FE0F}\\u{20E3}?|[\\u{E0020}-\\u{E007E}]+\\u{E007F})?(\\u{200D}\\p{Emoji}(\\p{EMod}|\\u{FE0F}\\u{20E3}?|[\\u{E0020}-\\u{E007E}]+\\u{E007F})?)*|.", "gu"), _emptyBounds = { left: 0, top: 0, width: 0, height: 0 }, _findNextValidBounds = (allBounds, startIndex) => {
+  while (++startIndex < allBounds.length && allBounds[startIndex] === _emptyBounds) {
+  }
+  return allBounds[startIndex] || _emptyBounds;
+}, _revertOriginal = ({ element, html, ariaL, ariaH }) => {
+  element.innerHTML = html;
+  ariaL ? element.setAttribute("aria-label", ariaL) : element.removeAttribute("aria-label");
+  ariaH ? element.setAttribute("aria-hidden", ariaH) : element.removeAttribute("aria-hidden");
+}, _stretchToFitSpecialChars = (collection, specialCharsRegEx) => {
+  if (specialCharsRegEx) {
+    let charsFound = new Set(collection.join("").match(specialCharsRegEx) || _emptyArray), i = collection.length, slots, word, char, combined;
+    if (charsFound.size) {
+      while (--i > -1) {
+        word = collection[i];
+        for (char of charsFound) {
+          if (char.startsWith(word) && char.length > word.length) {
+            slots = 0;
+            combined = word;
+            while (char.startsWith(combined += collection[i + ++slots]) && combined.length < char.length) {
+            }
+            if (slots && combined.length === char.length) {
+              collection[i] = char;
+              collection.splice(i + 1, slots);
+              break;
+            }
+          }
+        }
+      }
+    }
+  }
+  return collection;
+}, _disallowInline = (element) => window.getComputedStyle(element).display === "inline" && (element.style.display = "inline-block"), _insertNodeBefore = (newChild, parent, existingChild) => parent.insertBefore(typeof newChild === "string" ? document.createTextNode(newChild) : newChild, existingChild), _getWrapper = (type, config, collection) => {
+  let className = config[type + "sClass"] || "", { tag = "div", aria = "auto", propIndex = false } = config, display = type === "line" ? "block" : "inline-block", incrementClass = className.indexOf("++") > -1, wrapper = (text) => {
+    let el = document.createElement(tag), i = collection.length + 1;
+    className && (el.className = className + (incrementClass ? " " + className + i : ""));
+    propIndex && el.style.setProperty("--" + type, i + "");
+    aria !== "none" && el.setAttribute("aria-hidden", "true");
+    if (tag !== "span") {
+      el.style.position = "relative";
+      el.style.display = display;
+    }
+    el.textContent = text;
+    collection.push(el);
+    return el;
+  };
+  incrementClass && (className = className.replace("++", ""));
+  wrapper.collection = collection;
+  return wrapper;
+}, _getLineWrapper = (element, nodes, config, collection) => {
+  let lineWrapper = _getWrapper("line", config, collection), textAlign = window.getComputedStyle(element).textAlign || "left";
+  return (startIndex, endIndex) => {
+    let newLine = lineWrapper("");
+    newLine.style.textAlign = textAlign;
+    element.insertBefore(newLine, nodes[startIndex]);
+    for (; startIndex < endIndex; startIndex++) {
+      newLine.appendChild(nodes[startIndex]);
+    }
+    newLine.normalize();
+  };
+}, _splitWordsAndCharsRecursively = (element, config, wordWrapper, charWrapper, prepForCharsOnly, deepSlice, ignore, charSplitRegEx, specialCharsRegEx, isNested) => {
+  var _a;
+  let nodes = Array.from(element.childNodes), i = 0, { wordDelimiter, reduceWhiteSpace = true, prepareText } = config, elementBounds = element.getBoundingClientRect(), lastBounds = elementBounds, isPreformatted = !reduceWhiteSpace && window.getComputedStyle(element).whiteSpace.substring(0, 3) === "pre", rtl = deepSlice && isNested && window.getComputedStyle(element).direction === "rtl", ignoredPreviousSibling = 0, wordsCollection = wordWrapper.collection, wordDelimIsNotSpace, wordDelimString, wordDelimSplitter, curNode, words, curWordEl, startsWithSpace, endsWithSpace, j, bounds, curWordChars, clonedNode, curSubNode, tempSubNode, curTextContent, wordText, lastWordText, k;
+  if (typeof wordDelimiter === "object") {
+    wordDelimSplitter = wordDelimiter.delimiter || wordDelimiter;
+    wordDelimString = wordDelimiter.replaceWith || "";
+  } else {
+    wordDelimString = wordDelimiter === "" ? "" : wordDelimiter || " ";
+  }
+  wordDelimIsNotSpace = wordDelimString !== " ";
+  for (; i < nodes.length; i++) {
+    curNode = nodes[i];
+    if (curNode.nodeType === 3) {
+      curTextContent = curNode.textContent || "";
+      if (reduceWhiteSpace) {
+        curTextContent = curTextContent.replace(_spacesRegEx, " ");
+      } else if (isPreformatted) {
+        curTextContent = curTextContent.replace(/\n/g, wordDelimString + "\n");
+      }
+      prepareText && (curTextContent = prepareText(curTextContent, element));
+      curNode.textContent = curTextContent;
+      words = wordDelimString || wordDelimSplitter ? curTextContent.split(wordDelimSplitter || wordDelimString) : curTextContent.match(charSplitRegEx) || _emptyArray;
+      lastWordText = words[words.length - 1];
+      endsWithSpace = wordDelimIsNotSpace ? lastWordText.slice(-1) === " " : !lastWordText;
+      lastWordText || words.pop();
+      lastBounds = elementBounds;
+      startsWithSpace = wordDelimIsNotSpace ? words[0].charAt(0) === " " : !words[0];
+      startsWithSpace && _insertNodeBefore(" ", element, curNode);
+      words[0] || words.shift();
+      _stretchToFitSpecialChars(words, specialCharsRegEx);
+      deepSlice && isNested || (curNode.textContent = "");
+      for (j = 1; j <= words.length; j++) {
+        wordText = words[j - 1];
+        if (!reduceWhiteSpace && isPreformatted && wordText.charAt(0) === "\n") {
+          (_a = curNode.previousSibling) == null ? void 0 : _a.remove();
+          _insertNodeBefore(document.createElement("br"), element, curNode);
+          wordText = wordText.slice(1);
+        }
+        if (!reduceWhiteSpace && wordText === "") {
+          _insertNodeBefore(wordDelimString, element, curNode);
+        } else if (wordText === " ") {
+          element.insertBefore(document.createTextNode(" "), curNode);
+        } else {
+          wordDelimIsNotSpace && wordText.charAt(0) === " " && _insertNodeBefore(" ", element, curNode);
+          if (ignoredPreviousSibling && j === 1 && !startsWithSpace && wordsCollection.indexOf(ignoredPreviousSibling.parentNode) > -1) {
+            curWordEl = wordsCollection[wordsCollection.length - 1];
+            curWordEl.appendChild(document.createTextNode(charWrapper ? "" : wordText));
+          } else {
+            curWordEl = wordWrapper(charWrapper ? "" : wordText);
+            _insertNodeBefore(curWordEl, element, curNode);
+            ignoredPreviousSibling && j === 1 && !startsWithSpace && curWordEl.insertBefore(ignoredPreviousSibling, curWordEl.firstChild);
+          }
+          if (charWrapper) {
+            curWordChars = _charSegmenter ? _stretchToFitSpecialChars([..._charSegmenter.segment(wordText)].map((s) => s.segment), specialCharsRegEx) : wordText.match(charSplitRegEx) || _emptyArray;
+            if (specialCharsRegEx) {
+              let p = wordText.match(specialCharsRegEx);
+              p && p.some((s) => curWordChars.indexOf(s) < 0) && (curWordChars = wordText.match(charSplitRegEx) || _emptyArray);
+            }
+            for (k = 0; k < curWordChars.length; k++) {
+              curWordEl.appendChild(curWordChars[k] === " " ? document.createTextNode(" ") : charWrapper(curWordChars[k]));
+            }
+          }
+          if (deepSlice && isNested) {
+            curTextContent = curNode.textContent = curTextContent.substring(wordText.length + 1, curTextContent.length);
+            bounds = curWordEl.getBoundingClientRect();
+            if (bounds.top > lastBounds.top && (rtl ? bounds.left >= lastBounds.left : bounds.left <= lastBounds.left)) {
+              clonedNode = element.cloneNode();
+              curSubNode = element.childNodes[0];
+              while (curSubNode && curSubNode !== curWordEl) {
+                tempSubNode = curSubNode;
+                curSubNode = curSubNode.nextSibling;
+                clonedNode.appendChild(tempSubNode);
+              }
+              element.parentNode.insertBefore(clonedNode, element);
+              prepForCharsOnly && _disallowInline(clonedNode);
+            }
+            lastBounds = bounds;
+          }
+          if (j < words.length || endsWithSpace) {
+            _insertNodeBefore(j >= words.length ? " " : wordDelimIsNotSpace && wordText.slice(-1) === " " ? " " + wordDelimString : wordDelimString, element, curNode);
+          }
+        }
+      }
+      element.removeChild(curNode);
+      ignoredPreviousSibling = 0;
+    } else if (curNode.nodeType === 1) {
+      if (ignore && ignore.indexOf(curNode) > -1) {
+        wordsCollection.indexOf(curNode.previousSibling) > -1 && wordsCollection[wordsCollection.length - 1].appendChild(curNode);
+        ignoredPreviousSibling = curNode;
+      } else {
+        _splitWordsAndCharsRecursively(curNode, config, wordWrapper, charWrapper, prepForCharsOnly, deepSlice, ignore, charSplitRegEx, specialCharsRegEx, true);
+        ignoredPreviousSibling = 0;
+      }
+      prepForCharsOnly && _disallowInline(curNode);
+    }
+  }
+};
+const _SplitText = class _SplitText {
+  constructor(elements, config) {
+    this.isSplit = false;
+    _initIfNecessary();
+    this.elements = _elements(elements);
+    this.chars = [];
+    this.words = [];
+    this.lines = [];
+    this.masks = [];
+    this.vars = config;
+    this.elements.forEach((el) => {
+      var _a;
+      config.overwrite !== false && ((_a = el[_splitProp]) == null ? void 0 : _a._data.orig.filter(({ element }) => element === el).forEach(_revertOriginal));
+      el[_splitProp] = this;
+    });
+    this._split = () => this.isSplit && this.split(this.vars);
+    let orig = [], checkWidths = () => {
+      let i = orig.length, o;
+      while (i--) {
+        o = orig[i];
+        let w = o.element.offsetWidth;
+        if (w !== o.width) {
+          o.width = w;
+          this._split();
+          return;
+        }
+      }
+    };
+    this._data = { orig, obs: typeof ResizeObserver !== "undefined" && new ResizeObserver(() => {
+      clearTimeout(this._data.t);
+      this._data.t = setTimeout(checkWidths, 200);
+    }) };
+    _context(this);
+    this.split(config);
+  }
+  split(config) {
+    (this._ctx || _defaultContext).add(() => {
+      this.isSplit && this.revert();
+      this.vars = config = config || this.vars || {};
+      let { type = "chars,words,lines", aria = "auto", deepSlice = true, smartWrap, onSplit, autoSplit = false, specialChars, mask } = this.vars, splitLines = type.indexOf("lines") > -1, splitCharacters = type.indexOf("chars") > -1, splitWords = type.indexOf("words") > -1, onlySplitCharacters = splitCharacters && !splitWords && !splitLines, specialCharsRegEx = specialChars && ("push" in specialChars ? new RegExp("(?:" + specialChars.join("|") + ")", "gu") : specialChars), finalCharSplitRegEx = specialCharsRegEx ? new RegExp(specialCharsRegEx.source + "|" + _emojiSafeRegEx.source, "gu") : _emojiSafeRegEx, ignore = !!config.ignore && _elements(config.ignore), { orig, animTime, obs } = this._data, onSplitResult;
+      if (splitCharacters || splitWords || splitLines) {
+        this.elements.forEach((element, index) => {
+          orig[index] = {
+            element,
+            html: element.innerHTML,
+            ariaL: element.getAttribute("aria-label"),
+            ariaH: element.getAttribute("aria-hidden")
+          };
+          aria === "auto" ? element.setAttribute("aria-label", (element.textContent || "").trim()) : aria === "hidden" && element.setAttribute("aria-hidden", "true");
+          let chars = [], words = [], lines = [], charWrapper = splitCharacters ? _getWrapper("char", config, chars) : null, wordWrapper = _getWrapper("word", config, words), i, curWord, smartWrapSpan, nextSibling;
+          _splitWordsAndCharsRecursively(element, config, wordWrapper, charWrapper, onlySplitCharacters, deepSlice && (splitLines || onlySplitCharacters), ignore, finalCharSplitRegEx, specialCharsRegEx, false);
+          if (splitLines) {
+            let nodes = _toArray(element.childNodes), wrapLine = _getLineWrapper(element, nodes, config, lines), curNode, toRemove = [], lineStartIndex = 0, rtl = window.getComputedStyle(element).direction === "rtl", allBounds = nodes.map((n) => n.nodeType === 1 ? n.getBoundingClientRect() : _emptyBounds), lastBounds = _emptyBounds, curBounds;
+            for (i = 0; i < nodes.length; i++) {
+              curNode = nodes[i];
+              if (curNode.nodeType === 1) {
+                if (curNode.nodeName === "BR") {
+                  if (!i || nodes[i - 1].nodeName !== "BR") {
+                    toRemove.push(curNode);
+                    wrapLine(lineStartIndex, i + 1);
+                  }
+                  lineStartIndex = i + 1;
+                  lastBounds = _findNextValidBounds(allBounds, i);
+                } else {
+                  curBounds = allBounds[i];
+                  if (i && curBounds.top > lastBounds.top && (rtl ? curBounds.left + curBounds.width > lastBounds.left + 1 : curBounds.left < lastBounds.left + lastBounds.width - 1)) {
+                    wrapLine(lineStartIndex, i);
+                    lineStartIndex = i;
+                  }
+                  lastBounds = curBounds;
+                }
+              }
+            }
+            lineStartIndex < i && wrapLine(lineStartIndex, i);
+            toRemove.forEach((el) => {
+              var _a;
+              return (_a = el.parentNode) == null ? void 0 : _a.removeChild(el);
+            });
+          }
+          if (!splitWords) {
+            for (i = 0; i < words.length; i++) {
+              curWord = words[i];
+              if (splitCharacters || !curWord.nextSibling || curWord.nextSibling.nodeType !== 3) {
+                if (smartWrap && !splitLines) {
+                  smartWrapSpan = document.createElement("span");
+                  smartWrapSpan.style.whiteSpace = "nowrap";
+                  while (curWord.firstChild) {
+                    smartWrapSpan.appendChild(curWord.firstChild);
+                  }
+                  curWord.replaceWith(smartWrapSpan);
+                } else {
+                  curWord.replaceWith(...curWord.childNodes);
+                }
+              } else {
+                nextSibling = curWord.nextSibling;
+                if (nextSibling && nextSibling.nodeType === 3) {
+                  nextSibling.textContent = (curWord.textContent || "") + (nextSibling.textContent || "");
+                  curWord.remove();
+                }
+              }
+            }
+            words.length = 0;
+            element.normalize();
+          }
+          this.lines.push(...lines);
+          this.words.push(...words);
+          this.chars.push(...chars);
+        });
+        mask && this[mask] && this.masks.push(...this[mask].map((el) => {
+          let maskEl = el.cloneNode();
+          el.replaceWith(maskEl);
+          maskEl.appendChild(el);
+          el.className && (maskEl.className = el.className.trim().split(" ").map((s) => s + "-mask").join(" "));
+          maskEl.style.overflow = "clip";
+          maskEl.style.verticalAlign = "top";
+          return maskEl;
+        }));
+      }
+      this.isSplit = true;
+      _fonts && splitLines && autoSplit && _fonts.addEventListener("loadingdone", this._split);
+      if ((onSplitResult = onSplit && onSplit(this)) && onSplitResult.totalTime) {
+        this._data.anim = animTime ? onSplitResult.totalTime(animTime) : onSplitResult;
+      }
+      splitLines && autoSplit && this.elements.forEach((element, index) => {
+        orig[index].width = element.offsetWidth;
+        obs && obs.observe(element);
+      });
+    });
+    return this;
+  }
+  kill() {
+    let { obs, t } = this._data;
+    obs && obs.disconnect();
+    clearTimeout(t);
+    _fonts == null ? void 0 : _fonts.removeEventListener("loadingdone", this._split);
+  }
+  revert() {
+    var _a, _b;
+    if (this.isSplit) {
+      let { orig, anim } = this._data;
+      this.kill();
+      orig.forEach(_revertOriginal);
+      this.chars.length = this.words.length = this.lines.length = orig.length = this.masks.length = 0;
+      this.isSplit = false;
+      if (anim) {
+        this._data.animTime = anim.totalTime();
+        anim.revert();
+      }
+      (_b = (_a = this.vars).onRevert) == null ? void 0 : _b.call(_a, this);
+    }
+    return this;
+  }
+  static create(elements, config) {
+    return new _SplitText(elements, config);
+  }
+  static register(core) {
+    gsap = gsap || core || window.gsap;
+    if (gsap) {
+      _toArray = gsap.utils.toArray;
+      _context = gsap.core.context || _context;
+    }
+    if (!_coreInitted && window.innerWidth > 0) {
+      _fonts = document.fonts;
+      _coreInitted = true;
+    }
+  }
+};
+_SplitText.version = "3.15.1";
+let SplitText = _SplitText;
+
+
+
+/***/ },
+
+/***/ "./node_modules/gsap/gsap-core.js"
+/*!****************************************!*\
+  !*** ./node_modules/gsap/gsap-core.js ***!
+  \****************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   Animation: () => (/* binding */ Animation),
+/* harmony export */   Back: () => (/* binding */ Back),
+/* harmony export */   Bounce: () => (/* binding */ Bounce),
+/* harmony export */   Circ: () => (/* binding */ Circ),
+/* harmony export */   Cubic: () => (/* binding */ Cubic),
+/* harmony export */   Elastic: () => (/* binding */ Elastic),
+/* harmony export */   Expo: () => (/* binding */ Expo),
+/* harmony export */   GSCache: () => (/* binding */ GSCache),
+/* harmony export */   Linear: () => (/* binding */ Linear),
+/* harmony export */   Power0: () => (/* binding */ Power0),
+/* harmony export */   Power1: () => (/* binding */ Power1),
+/* harmony export */   Power2: () => (/* binding */ Power2),
+/* harmony export */   Power3: () => (/* binding */ Power3),
+/* harmony export */   Power4: () => (/* binding */ Power4),
+/* harmony export */   PropTween: () => (/* binding */ PropTween),
+/* harmony export */   Quad: () => (/* binding */ Quad),
+/* harmony export */   Quart: () => (/* binding */ Quart),
+/* harmony export */   Quint: () => (/* binding */ Quint),
+/* harmony export */   Sine: () => (/* binding */ Sine),
+/* harmony export */   SteppedEase: () => (/* binding */ SteppedEase),
+/* harmony export */   Strong: () => (/* binding */ Strong),
+/* harmony export */   Timeline: () => (/* binding */ Timeline),
+/* harmony export */   TimelineLite: () => (/* binding */ Timeline),
+/* harmony export */   TimelineMax: () => (/* binding */ Timeline),
+/* harmony export */   Tween: () => (/* binding */ Tween),
+/* harmony export */   TweenLite: () => (/* binding */ Tween),
+/* harmony export */   TweenMax: () => (/* binding */ Tween),
+/* harmony export */   _checkPlugin: () => (/* binding */ _checkPlugin),
+/* harmony export */   _colorExp: () => (/* binding */ _colorExp),
+/* harmony export */   _colorStringFilter: () => (/* binding */ _colorStringFilter),
+/* harmony export */   _config: () => (/* binding */ _config),
+/* harmony export */   _forEachName: () => (/* binding */ _forEachName),
+/* harmony export */   _getCache: () => (/* binding */ _getCache),
+/* harmony export */   _getProperty: () => (/* binding */ _getProperty),
+/* harmony export */   _getSetter: () => (/* binding */ _getSetter),
+/* harmony export */   _isString: () => (/* binding */ _isString),
+/* harmony export */   _isUndefined: () => (/* binding */ _isUndefined),
+/* harmony export */   _missingPlugin: () => (/* binding */ _missingPlugin),
+/* harmony export */   _numExp: () => (/* binding */ _numExp),
+/* harmony export */   _numWithUnitExp: () => (/* binding */ _numWithUnitExp),
+/* harmony export */   _parseRelative: () => (/* binding */ _parseRelative),
+/* harmony export */   _plugins: () => (/* binding */ _plugins),
+/* harmony export */   _relExp: () => (/* binding */ _relExp),
+/* harmony export */   _removeLinkedListItem: () => (/* binding */ _removeLinkedListItem),
+/* harmony export */   _renderComplexString: () => (/* binding */ _renderComplexString),
+/* harmony export */   _replaceRandom: () => (/* binding */ _replaceRandom),
+/* harmony export */   _round: () => (/* binding */ _round),
+/* harmony export */   _roundModifier: () => (/* binding */ _roundModifier),
+/* harmony export */   _setDefaults: () => (/* binding */ _setDefaults),
+/* harmony export */   _sortPropTweensByPriority: () => (/* binding */ _sortPropTweensByPriority),
+/* harmony export */   _ticker: () => (/* binding */ _ticker),
+/* harmony export */   clamp: () => (/* binding */ clamp),
+/* harmony export */   "default": () => (/* binding */ gsap),
+/* harmony export */   distribute: () => (/* binding */ distribute),
+/* harmony export */   getUnit: () => (/* binding */ getUnit),
+/* harmony export */   gsap: () => (/* binding */ gsap),
+/* harmony export */   interpolate: () => (/* binding */ interpolate),
+/* harmony export */   mapRange: () => (/* binding */ mapRange),
+/* harmony export */   normalize: () => (/* binding */ normalize),
+/* harmony export */   pipe: () => (/* binding */ pipe),
+/* harmony export */   random: () => (/* binding */ random),
+/* harmony export */   selector: () => (/* binding */ selector),
+/* harmony export */   shuffle: () => (/* binding */ shuffle),
+/* harmony export */   snap: () => (/* binding */ snap),
+/* harmony export */   splitColor: () => (/* binding */ splitColor),
+/* harmony export */   toArray: () => (/* binding */ toArray),
+/* harmony export */   unitize: () => (/* binding */ unitize),
+/* harmony export */   wrap: () => (/* binding */ wrap),
+/* harmony export */   wrapYoyo: () => (/* binding */ wrapYoyo)
+/* harmony export */ });
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+
+function _inheritsLoose(subClass, superClass) { subClass.prototype = Object.create(superClass.prototype); subClass.prototype.constructor = subClass; subClass.__proto__ = superClass; }
+
+/*!
+ * GSAP 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/
+
+/* eslint-disable */
+var _config = {
+  autoSleep: 120,
+  force3D: "auto",
+  nullTargetWarn: 1,
+  units: {
+    lineHeight: ""
+  }
+},
+    _defaults = {
+  duration: .5,
+  overwrite: false,
+  delay: 0
+},
+    _suppressOverwrites,
+    _reverting,
+    _context,
+    _bigNum = 1e8,
+    _tinyNum = 1 / _bigNum,
+    _2PI = Math.PI * 2,
+    _HALF_PI = _2PI / 4,
+    _gsID = 0,
+    _sqrt = Math.sqrt,
+    _cos = Math.cos,
+    _sin = Math.sin,
+    _isString = function _isString(value) {
+  return typeof value === "string";
+},
+    _isFunction = function _isFunction(value) {
+  return typeof value === "function";
+},
+    _isNumber = function _isNumber(value) {
+  return typeof value === "number";
+},
+    _isUndefined = function _isUndefined(value) {
+  return typeof value === "undefined";
+},
+    _isObject = function _isObject(value) {
+  return typeof value === "object";
+},
+    _isNotFalse = function _isNotFalse(value) {
+  return value !== false;
+},
+    _windowExists = function _windowExists() {
+  return typeof window !== "undefined";
+},
+    _isFuncOrString = function _isFuncOrString(value) {
+  return _isFunction(value) || _isString(value);
+},
+    _isTypedArray = typeof ArrayBuffer === "function" && ArrayBuffer.isView || function () {},
+    // note: IE10 has ArrayBuffer, but NOT ArrayBuffer.isView().
+_isArray = Array.isArray,
+    _randomExp = /random\([^)]+\)/g,
+    _commaDelimExp = /,\s*/g,
+    _strictNumExp = /(?:-?\.?\d|\.)+/gi,
+    //only numbers (including negatives and decimals) but NOT relative values.
+_numExp = /[-+=.]*\d+[.e\-+]*\d*[e\-+]*\d*/g,
+    //finds any numbers, including ones that start with += or -=, negative numbers, and ones in scientific notation like 1e-8.
+_numWithUnitExp = /[-+=.]*\d+[.e-]*\d*[a-z%]*/g,
+    _complexStringNumExp = /[-+=.]*\d+\.?\d*(?:e-|e\+)?\d*/gi,
+    //duplicate so that while we're looping through matches from exec(), it doesn't contaminate the lastIndex of _numExp which we use to search for colors too.
+_relExp = /[+-]=-?[.\d]+/,
+    _delimitedValueExp = /[^,'"\[\]\s]+/gi,
+    // previously /[#\-+.]*\b[a-z\d\-=+%.]+/gi but didn't catch special characters.
+_unitExp = /^[+\-=e\s\d]*\d+[.\d]*([a-z]*|%)\s*$/i,
+    _globalTimeline,
+    _win,
+    _coreInitted,
+    _doc,
+    _globals = {},
+    _installScope = {},
+    _coreReady,
+    _install = function _install(scope) {
+  return (_installScope = _merge(scope, _globals)) && gsap;
+},
+    _missingPlugin = function _missingPlugin(property, value) {
+  return console.warn("Invalid property", property, "set to", value, "Missing plugin? gsap.registerPlugin()");
+},
+    _warn = function _warn(message, suppress) {
+  return !suppress && console.warn(message);
+},
+    _addGlobal = function _addGlobal(name, obj) {
+  return name && (_globals[name] = obj) && _installScope && (_installScope[name] = obj) || _globals;
+},
+    _emptyFunc = function _emptyFunc() {
+  return 0;
+},
+    _startAtRevertConfig = {
+  suppressEvents: true,
+  isStart: true,
+  kill: false
+},
+    _revertConfigNoKill = {
+  suppressEvents: true,
+  kill: false
+},
+    _revertConfig = {
+  suppressEvents: true
+},
+    _reservedProps = {},
+    _lazyTweens = [],
+    _lazyLookup = {},
+    _lastRenderedFrame,
+    _plugins = {},
+    _effects = {},
+    _nextGCFrame = 30,
+    _harnessPlugins = [],
+    _callbackNames = "",
+    _harness = function _harness(targets) {
+  var target = targets[0],
+      harnessPlugin,
+      i;
+  _isObject(target) || _isFunction(target) || (targets = [targets]);
+
+  if (!(harnessPlugin = (target._gsap || {}).harness)) {
+    // find the first target with a harness. We assume targets passed into an animation will be of similar type, meaning the same kind of harness can be used for them all (performance optimization)
+    i = _harnessPlugins.length;
+
+    while (i-- && !_harnessPlugins[i].targetTest(target)) {}
+
+    harnessPlugin = _harnessPlugins[i];
+  }
+
+  i = targets.length;
+
+  while (i--) {
+    targets[i] && (targets[i]._gsap || (targets[i]._gsap = new GSCache(targets[i], harnessPlugin))) || targets.splice(i, 1);
+  }
+
+  return targets;
+},
+    _getCache = function _getCache(target) {
+  return target._gsap || _harness(toArray(target))[0]._gsap;
+},
+    _getProperty = function _getProperty(target, property, v) {
+  return (v = target[property]) && _isFunction(v) ? target[property]() : _isUndefined(v) && target.getAttribute && target.getAttribute(property) || v;
+},
+    _forEachName = function _forEachName(names, func) {
+  return (names = names.split(",")).forEach(func) || names;
+},
+    //split a comma-delimited list of names into an array, then run a forEach() function and return the split array (this is just a way to consolidate/shorten some code).
+_round = function _round(value) {
+  return Math.round(value * 100000) / 100000 || 0;
+},
+    _roundPrecise = function _roundPrecise(value) {
+  return Math.round(value * 10000000) / 10000000 || 0;
+},
+    // increased precision mostly for timing values.
+_parseRelative = function _parseRelative(start, value) {
+  var operator = value.charAt(0),
+      end = parseFloat(value.substr(2));
+  start = parseFloat(start);
+  return operator === "+" ? start + end : operator === "-" ? start - end : operator === "*" ? start * end : start / end;
+},
+    _arrayContainsAny = function _arrayContainsAny(toSearch, toFind) {
+  //searches one array to find matches for any of the items in the toFind array. As soon as one is found, it returns true. It does NOT return all the matches; it's simply a boolean search.
+  var l = toFind.length,
+      i = 0;
+
+  for (; toSearch.indexOf(toFind[i]) < 0 && ++i < l;) {}
+
+  return i < l;
+},
+    _lazyRender = function _lazyRender() {
+  var l = _lazyTweens.length,
+      a = _lazyTweens.slice(0),
+      i,
+      tween;
+
+  _lazyLookup = {};
+  _lazyTweens.length = 0;
+
+  for (i = 0; i < l; i++) {
+    tween = a[i];
+    tween && tween._lazy && (tween.render(tween._lazy[0], tween._lazy[1], true)._lazy = 0);
+  }
+},
+    _isRevertWorthy = function _isRevertWorthy(animation) {
+  return !!(animation._initted || animation._startAt || animation.add);
+},
+    _lazySafeRender = function _lazySafeRender(animation, time, suppressEvents, force) {
+  _lazyTweens.length && !_reverting && _lazyRender();
+  animation.render(time, suppressEvents, force || !!(_reverting && time < 0 && _isRevertWorthy(animation)));
+  _lazyTweens.length && !_reverting && _lazyRender(); //in case rendering caused any tweens to lazy-init, we should render them because typically when someone calls seek() or time() or progress(), they expect an immediate render.
+},
+    _numericIfPossible = function _numericIfPossible(value) {
+  var n = parseFloat(value);
+  return (n || n === 0) && (value + "").match(_delimitedValueExp).length < 2 ? n : _isString(value) ? value.trim() : value;
+},
+    _passThrough = function _passThrough(p) {
+  return p;
+},
+    _setDefaults = function _setDefaults(obj, defaults) {
+  for (var p in defaults) {
+    p in obj || (obj[p] = defaults[p]);
+  }
+
+  return obj;
+},
+    _setKeyframeDefaults = function _setKeyframeDefaults(excludeDuration) {
+  return function (obj, defaults) {
+    for (var p in defaults) {
+      p in obj || p === "duration" && excludeDuration || p === "ease" || (obj[p] = defaults[p]);
+    }
+  };
+},
+    _merge = function _merge(base, toMerge) {
+  for (var p in toMerge) {
+    base[p] = toMerge[p];
+  }
+
+  return base;
+},
+    _mergeDeep = function _mergeDeep(base, toMerge) {
+  for (var p in toMerge) {
+    p !== "__proto__" && p !== "constructor" && p !== "prototype" && (base[p] = _isObject(toMerge[p]) ? _mergeDeep(base[p] || (base[p] = {}), toMerge[p]) : toMerge[p]);
+  }
+
+  return base;
+},
+    _copyExcluding = function _copyExcluding(obj, excluding) {
+  var copy = {},
+      p;
+
+  for (p in obj) {
+    p in excluding || (copy[p] = obj[p]);
+  }
+
+  return copy;
+},
+    _inheritDefaults = function _inheritDefaults(vars) {
+  var parent = vars.parent || _globalTimeline,
+      func = vars.keyframes ? _setKeyframeDefaults(_isArray(vars.keyframes)) : _setDefaults;
+
+  if (_isNotFalse(vars.inherit)) {
+    while (parent) {
+      func(vars, parent.vars.defaults);
+      parent = parent.parent || parent._dp;
+    }
+  }
+
+  return vars;
+},
+    _arraysMatch = function _arraysMatch(a1, a2) {
+  var i = a1.length,
+      match = i === a2.length;
+
+  while (match && i-- && a1[i] === a2[i]) {}
+
+  return i < 0;
+},
+    _addLinkedListItem = function _addLinkedListItem(parent, child, firstProp, lastProp, sortBy) {
+  if (firstProp === void 0) {
+    firstProp = "_first";
+  }
+
+  if (lastProp === void 0) {
+    lastProp = "_last";
+  }
+
+  var prev = parent[lastProp],
+      t;
+
+  if (sortBy) {
+    t = child[sortBy];
+
+    while (prev && prev[sortBy] > t) {
+      prev = prev._prev;
+    }
+  }
+
+  if (prev) {
+    child._next = prev._next;
+    prev._next = child;
+  } else {
+    child._next = parent[firstProp];
+    parent[firstProp] = child;
+  }
+
+  if (child._next) {
+    child._next._prev = child;
+  } else {
+    parent[lastProp] = child;
+  }
+
+  child._prev = prev;
+  child.parent = child._dp = parent;
+  return child;
+},
+    _removeLinkedListItem = function _removeLinkedListItem(parent, child, firstProp, lastProp) {
+  if (firstProp === void 0) {
+    firstProp = "_first";
+  }
+
+  if (lastProp === void 0) {
+    lastProp = "_last";
+  }
+
+  var prev = child._prev,
+      next = child._next;
+
+  if (prev) {
+    prev._next = next;
+  } else if (parent[firstProp] === child) {
+    parent[firstProp] = next;
+  }
+
+  if (next) {
+    next._prev = prev;
+  } else if (parent[lastProp] === child) {
+    parent[lastProp] = prev;
+  }
+
+  child._next = child._prev = child.parent = null; // don't delete the _dp just so we can revert if necessary. But parent should be null to indicate the item isn't in a linked list.
+},
+    _removeFromParent = function _removeFromParent(child, onlyIfParentHasAutoRemove) {
+  child.parent && (!onlyIfParentHasAutoRemove || child.parent.autoRemoveChildren) && child.parent.remove && child.parent.remove(child);
+  child._act = 0;
+},
+    _uncache = function _uncache(animation, child) {
+  if (animation && (!child || child._end > animation._dur || child._start < 0)) {
+    // performance optimization: if a child animation is passed in we should only uncache if that child EXTENDS the animation (its end time is beyond the end)
+    var a = animation;
+
+    while (a) {
+      a._dirty = 1;
+      a = a.parent;
+    }
+  }
+
+  return animation;
+},
+    _recacheAncestors = function _recacheAncestors(animation) {
+  var parent = animation.parent;
+
+  while (parent && parent.parent) {
+    //sometimes we must force a re-sort of all children and update the duration/totalDuration of all ancestor timelines immediately in case, for example, in the middle of a render loop, one tween alters another tween's timeScale which shoves its startTime before 0, forcing the parent timeline to shift around and shiftChildren() which could affect that next tween's render (startTime). Doesn't matter for the root timeline though.
+    parent._dirty = 1;
+    parent.totalDuration();
+    parent = parent.parent;
+  }
+
+  return animation;
+},
+    _rewindStartAt = function _rewindStartAt(tween, totalTime, suppressEvents, force) {
+  return tween._startAt && (_reverting ? tween._startAt.revert(_revertConfigNoKill) : tween.vars.immediateRender && !tween.vars.autoRevert || tween._startAt.render(totalTime, true, force));
+},
+    _hasNoPausedAncestors = function _hasNoPausedAncestors(animation) {
+  return !animation || animation._ts && _hasNoPausedAncestors(animation.parent);
+},
+    _elapsedCycleDuration = function _elapsedCycleDuration(animation) {
+  return animation._repeat ? _animationCycle(animation._tTime, animation = animation.duration() + animation._rDelay) * animation : 0;
+},
+    // feed in the totalTime and cycleDuration and it'll return the cycle (iteration minus 1) and if the playhead is exactly at the very END, it will NOT bump up to the next cycle.
+_animationCycle = function _animationCycle(tTime, cycleDuration) {
+  var whole = Math.floor(tTime = _roundPrecise(tTime / cycleDuration));
+  return tTime && whole === tTime ? whole - 1 : whole;
+},
+    _parentToChildTotalTime = function _parentToChildTotalTime(parentTime, child) {
+  return (parentTime - child._start) * child._ts + (child._ts >= 0 ? 0 : child._dirty ? child.totalDuration() : child._tDur);
+},
+    _setEnd = function _setEnd(animation) {
+  return animation._end = _roundPrecise(animation._start + (animation._tDur / Math.abs(animation._ts || animation._rts || _tinyNum) || 0));
+},
+    _alignPlayhead = function _alignPlayhead(animation, totalTime) {
+  // adjusts the animation's _start and _end according to the provided totalTime (only if the parent's smoothChildTiming is true and the animation isn't paused). It doesn't do any rendering or forcing things back into parent timelines, etc. - that's what totalTime() is for.
+  var parent = animation._dp;
+
+  if (parent && parent.smoothChildTiming && animation._ts) {
+    animation._start = _roundPrecise(parent._time - (animation._ts > 0 ? totalTime / animation._ts : ((animation._dirty ? animation.totalDuration() : animation._tDur) - totalTime) / -animation._ts));
+
+    _setEnd(animation);
+
+    parent._dirty || _uncache(parent, animation); //for performance improvement. If the parent's cache is already dirty, it already took care of marking the ancestors as dirty too, so skip the function call here.
+  }
+
+  return animation;
+},
+
+/*
+_totalTimeToTime = (clampedTotalTime, duration, repeat, repeatDelay, yoyo) => {
+	let cycleDuration = duration + repeatDelay,
+		time = _round(clampedTotalTime % cycleDuration);
+	if (time > duration) {
+		time = duration;
+	}
+	return (yoyo && (~~(clampedTotalTime / cycleDuration) & 1)) ? duration - time : time;
+},
+*/
+_postAddChecks = function _postAddChecks(timeline, child) {
+  var t;
+
+  if (child._time || !child._dur && child._initted || child._start < timeline._time && (child._dur || !child.add)) {
+    // in case, for example, the _start is moved on a tween that has already rendered, or if it's being inserted into a timeline BEFORE where the playhead is currently. Imagine it's at its end state, then the startTime is moved WAY later (after the end of this timeline), it should render at its beginning. Special case: if it's a timeline (has .add() method) and no duration, we can skip rendering because the user may be populating it AFTER adding it to a parent timeline (unconventional, but possible, and we wouldn't want it to get removed if the parent's autoRemoveChildren is true).
+    t = _parentToChildTotalTime(timeline.rawTime(), child);
+
+    if (!child._dur || _clamp(0, child.totalDuration(), t) - child._tTime > _tinyNum) {
+      child.render(t, true);
+    }
+  } //if the timeline has already ended but the inserted tween/timeline extends the duration, we should enable this timeline again so that it renders properly. We should also align the playhead with the parent timeline's when appropriate.
+
+
+  if (_uncache(timeline, child)._dp && timeline._initted && timeline._time >= timeline._dur && timeline._ts) {
+    //in case any of the ancestors had completed but should now be enabled...
+    if (timeline._dur < timeline.duration()) {
+      t = timeline;
+
+      while (t._dp) {
+        t.rawTime() >= 0 && t.totalTime(t._tTime); //moves the timeline (shifts its startTime) if necessary, and also enables it. If it's currently zero, though, it may not be scheduled to render until later so there's no need to force it to align with the current playhead position. Only move to catch up with the playhead.
+
+        t = t._dp;
+      }
+    }
+
+    timeline._zTime = -_tinyNum; // helps ensure that the next render() will be forced (crossingStart = true in render()), even if the duration hasn't changed (we're adding a child which would need to get rendered). Definitely an edge case. Note: we MUST do this AFTER the loop above where the totalTime() might trigger a render() because this _addToTimeline() method gets called from the Animation constructor, BEFORE tweens even record their targets, etc. so we wouldn't want things to get triggered in the wrong order.
+  }
+},
+    _addToTimeline = function _addToTimeline(timeline, child, position, skipChecks) {
+  child.parent && _removeFromParent(child);
+  child._start = _roundPrecise((_isNumber(position) ? position : !position && _isFromOrFromStart(child) && (!timeline._last || timeline._last._start >= timeline._time) ? timeline._last ? timeline._last._start : timeline._time : position || timeline !== _globalTimeline ? _parsePosition(timeline, position, child) : timeline._time) + child._delay); // a from()/startAt tween's internal _startAt gets added and then immediately removed, so skip _parsePosition() which calls duration() (a full walk of a dirty timeline, making large from() timelines O(n²)). Dropping it at the _last child's _start keeps the sorted insert O(1), and the playhead check avoids a render in _postAddChecks().
+
+  child._end = _roundPrecise(child._start + (child.totalDuration() / Math.abs(child.timeScale()) || 0));
+
+  _addLinkedListItem(timeline, child, "_first", "_last", timeline._sort ? "_start" : 0);
+
+  _isFromOrFromStart(child) || (timeline._recent = child);
+  skipChecks || _postAddChecks(timeline, child);
+  timeline._ts < 0 && _alignPlayhead(timeline, timeline._tTime); // if the timeline is reversed and the new child makes it longer, we may need to adjust the parent's _start (push it back)
+
+  return timeline;
+},
+    _scrollTrigger = function _scrollTrigger(animation, trigger) {
+  return (_globals.ScrollTrigger || _missingPlugin("scrollTrigger", trigger)) && _globals.ScrollTrigger.create(trigger, animation);
+},
+    _attemptInitTween = function _attemptInitTween(tween, time, force, suppressEvents, tTime) {
+  _initTween(tween, time, tTime);
+
+  if (!tween._initted) {
+    return 1;
+  }
+
+  if (!force && tween._pt && !_reverting && (tween._dur && tween.vars.lazy !== false || !tween._dur && tween.vars.lazy) && _lastRenderedFrame !== _ticker.frame) {
+    _lazyTweens.push(tween);
+
+    tween._lazy = [tTime, suppressEvents];
+    return 1;
+  }
+},
+    _parentPlayheadIsBeforeStart = function _parentPlayheadIsBeforeStart(_ref) {
+  var parent = _ref.parent;
+  return parent && parent._ts && parent._initted && !parent._lock && (parent.rawTime() < 0 || _parentPlayheadIsBeforeStart(parent));
+},
+    // check parent's _lock because when a timeline repeats/yoyos and does its artificial wrapping, we shouldn't force the ratio back to 0
+_isFromOrFromStart = function _isFromOrFromStart(_ref2) {
+  var data = _ref2.data;
+  return data === "isFromStart" || data === "isStart";
+},
+    _renderZeroDurationTween = function _renderZeroDurationTween(tween, totalTime, suppressEvents, force) {
+  var prevRatio = tween.ratio,
+      ratio = totalTime < 0 || !totalTime && (!tween._start && _parentPlayheadIsBeforeStart(tween) && !(!tween._initted && _isFromOrFromStart(tween)) || (tween._ts < 0 || tween._dp._ts < 0) && !_isFromOrFromStart(tween)) ? 0 : 1,
+      // if the tween or its parent is reversed and the totalTime is 0, we should go to a ratio of 0. Edge case: if a from() or fromTo() stagger tween is placed later in a timeline, the "startAt" zero-duration tween could initially render at a time when the parent timeline's playhead is technically BEFORE where this tween is, so make sure that any "from" and "fromTo" startAt tweens are rendered the first time at a ratio of 1.
+  repeatDelay = tween._rDelay,
+      tTime = 0,
+      pt,
+      iteration,
+      prevIteration;
+
+  if (repeatDelay && tween._repeat) {
+    // in case there's a zero-duration tween that has a repeat with a repeatDelay
+    tTime = _clamp(0, tween._tDur, totalTime);
+    iteration = _animationCycle(tTime, repeatDelay);
+    tween._yoyo && iteration & 1 && (ratio = 1 - ratio);
+
+    if (iteration !== _animationCycle(tween._tTime, repeatDelay)) {
+      // if iteration changed
+      prevRatio = 1 - ratio;
+      tween.vars.repeatRefresh && tween._initted && tween.invalidate();
+    }
+  }
+
+  if (ratio !== prevRatio || _reverting || force || tween._zTime === _tinyNum || !totalTime && tween._zTime) {
+    if (!tween._initted && _attemptInitTween(tween, totalTime, force, suppressEvents, tTime)) {
+      // if we render the very beginning (time == 0) of a fromTo(), we must force the render (normal tweens wouldn't need to render at a time of 0 when the prevTime was also 0). This is also mandatory to make sure overwriting kicks in immediately.
+      return;
+    }
+
+    prevIteration = tween._zTime;
+    tween._zTime = totalTime || (suppressEvents ? _tinyNum : 0); // when the playhead arrives at EXACTLY time 0 (right on top) of a zero-duration tween, we need to discern if events are suppressed so that when the playhead moves again (next time), it'll trigger the callback. If events are NOT suppressed, obviously the callback would be triggered in this render. Basically, the callback should fire either when the playhead ARRIVES or LEAVES this exact spot, not both. Imagine doing a timeline.seek(0) and there's a callback that sits at 0. Since events are suppressed on that seek() by default, nothing will fire, but when the playhead moves off of that position, the callback should fire. This behavior is what people intuitively expect.
+
+    suppressEvents || (suppressEvents = totalTime && !prevIteration); // if it was rendered previously at exactly 0 (_zTime) and now the playhead is moving away, DON'T fire callbacks otherwise they'll seem like duplicates.
+
+    tween.ratio = ratio;
+    tween._from && (ratio = 1 - ratio);
+    tween._time = 0;
+    tween._tTime = tTime;
+    pt = tween._pt;
+
+    while (pt) {
+      pt.r(ratio, pt.d);
+      pt = pt._next;
+    }
+
+    totalTime < 0 && _rewindStartAt(tween, totalTime, suppressEvents, true);
+    tween._onUpdate && !suppressEvents && _callback(tween, "onUpdate");
+    tTime && tween._repeat && !suppressEvents && tween.parent && _callback(tween, "onRepeat");
+
+    if ((totalTime >= tween._tDur || totalTime < 0) && tween.ratio === ratio) {
+      ratio && _removeFromParent(tween, 1);
+
+      if (!suppressEvents && !_reverting) {
+        _callback(tween, ratio ? "onComplete" : "onReverseComplete", true);
+
+        tween._prom && tween._prom();
+      }
+    }
+  } else if (!tween._zTime) {
+    tween._zTime = totalTime;
+  }
+},
+    _findNextPauseTween = function _findNextPauseTween(animation, prevTime, time) {
+  var child;
+
+  if (time > prevTime) {
+    child = animation._first;
+
+    while (child && child._start <= time) {
+      if (child.data === "isPause" && child._start > prevTime) {
+        return child;
+      }
+
+      child = child._next;
+    }
+  } else {
+    child = animation._last;
+
+    while (child && child._start >= time) {
+      if (child.data === "isPause" && child._start < prevTime) {
+        return child;
+      }
+
+      child = child._prev;
+    }
+  }
+},
+    _setDuration = function _setDuration(animation, duration, skipUncache, leavePlayhead) {
+  var repeat = animation._repeat,
+      dur = _roundPrecise(duration) || 0,
+      totalProgress = animation._tTime / animation._tDur;
+  totalProgress && !leavePlayhead && (animation._time *= dur / animation._dur);
+  animation._dur = dur;
+  animation._tDur = !repeat ? dur : repeat < 0 ? 1e10 : _roundPrecise(dur * (repeat + 1) + animation._rDelay * repeat);
+  totalProgress > 0 && !leavePlayhead && _alignPlayhead(animation, animation._tTime = animation._tDur * totalProgress);
+  animation.parent && _setEnd(animation);
+  skipUncache || _uncache(animation.parent, animation);
+  return animation;
+},
+    _onUpdateTotalDuration = function _onUpdateTotalDuration(animation) {
+  return animation instanceof Timeline ? _uncache(animation) : _setDuration(animation, animation._dur);
+},
+    _zeroPosition = {
+  _start: 0,
+  endTime: _emptyFunc,
+  totalDuration: _emptyFunc
+},
+    _parsePosition = function _parsePosition(animation, position, percentAnimation) {
+  var labels = animation.labels,
+      recent = animation._recent || _zeroPosition,
+      clippedDuration = animation.duration() >= _bigNum ? recent.endTime(false) : animation._dur,
+      //in case there's a child that infinitely repeats, users almost never intend for the insertion point of a new child to be based on a SUPER long value like that so we clip it and assume the most recently-added child's endTime should be used instead.
+  i,
+      offset,
+      isPercent;
+
+  if (_isString(position) && (isNaN(position) || position in labels)) {
+    //if the string is a number like "1", check to see if there's a label with that name, otherwise interpret it as a number (absolute value).
+    offset = position.charAt(0);
+    isPercent = position.substr(-1) === "%";
+    i = position.indexOf("=");
+
+    if (offset === "<" || offset === ">") {
+      i >= 0 && (position = position.replace(/=/, ""));
+      return (offset === "<" ? recent._start : recent.endTime(recent._repeat >= 0)) + (parseFloat(position.substr(1)) || 0) * (isPercent ? (i < 0 ? recent : percentAnimation).totalDuration() / 100 : 1);
+    }
+
+    if (i < 0) {
+      position in labels || (labels[position] = clippedDuration);
+      return labels[position];
+    }
+
+    offset = parseFloat(position.charAt(i - 1) + position.substr(i + 1));
+
+    if (isPercent && percentAnimation) {
+      offset = offset / 100 * (_isArray(percentAnimation) ? percentAnimation[0] : percentAnimation).totalDuration();
+    }
+
+    return i > 1 ? _parsePosition(animation, position.substr(0, i - 1), percentAnimation) + offset : clippedDuration + offset;
+  }
+
+  return position == null ? clippedDuration : +position;
+},
+    _createTweenType = function _createTweenType(type, params, timeline) {
+  var isLegacy = _isNumber(params[1]),
+      varsIndex = (isLegacy ? 2 : 1) + (type < 2 ? 0 : 1),
+      vars = params[varsIndex],
+      irVars,
+      parent;
+
+  isLegacy && (vars.duration = params[1]);
+  vars.parent = timeline;
+
+  if (type) {
+    irVars = vars;
+    parent = timeline;
+
+    while (parent && !("immediateRender" in irVars)) {
+      // inheritance hasn't happened yet, but someone may have set a default in an ancestor timeline. We could do vars.immediateRender = _isNotFalse(_inheritDefaults(vars).immediateRender) but that'd exact a slight performance penalty because _inheritDefaults() also runs in the Tween constructor. We're paying a small kb price here to gain speed.
+      irVars = parent.vars.defaults || {};
+      parent = _isNotFalse(parent.vars.inherit) && parent.parent;
+    }
+
+    vars.immediateRender = _isNotFalse(irVars.immediateRender);
+    type < 2 ? vars.runBackwards = 1 : vars.startAt = params[varsIndex - 1]; // "from" vars
+  }
+
+  return new Tween(params[0], vars, params[varsIndex + 1]);
+},
+    _conditionalReturn = function _conditionalReturn(value, func) {
+  return value || value === 0 ? func(value) : func;
+},
+    _clamp = function _clamp(min, max, value) {
+  return value < min ? min : value > max ? max : value;
+},
+    getUnit = function getUnit(value, v) {
+  return !_isString(value) || !(v = _unitExp.exec(value)) ? "" : v[1];
+},
+    // note: protect against padded numbers as strings, like "100.100". That shouldn't return "00" as the unit. If it's numeric, return no unit.
+clamp = function clamp(min, max, value) {
+  return _conditionalReturn(value, function (v) {
+    return _clamp(min, max, v);
+  });
+},
+    _slice = [].slice,
+    _isArrayLike = function _isArrayLike(value, nonEmpty) {
+  return value && _isObject(value) && "length" in value && (!nonEmpty && !value.length || value.length - 1 in value && _isObject(value[0])) && !value.nodeType && value !== _win;
+},
+    _flatten = function _flatten(ar, leaveStrings, accumulator) {
+  if (accumulator === void 0) {
+    accumulator = [];
+  }
+
+  return ar.forEach(function (value) {
+    var _accumulator;
+
+    return _isString(value) && !leaveStrings || _isArrayLike(value, 1) ? (_accumulator = accumulator).push.apply(_accumulator, toArray(value)) : accumulator.push(value);
+  }) || accumulator;
+},
+    // takes any value and returns an Array. If it's a string (and leaveStrings isn't true), it'll use document.querySelectorAll() and convert that to an array. It'll also accept iterables like jQuery objects.
+toArray = function toArray(value, scope, leaveStrings) {
+  return _context && !scope && _context.selector ? _context.selector(value) : _isString(value) && !leaveStrings && (_coreInitted || !_wake()) ? _slice.call((scope || _doc).querySelectorAll(value), 0) : _isArray(value) ? _flatten(value, leaveStrings) : _isArrayLike(value) ? _slice.call(value, 0) : value ? [value] : [];
+},
+    selector = function selector(value) {
+  value = toArray(value)[0] || _warn("Invalid scope") || {};
+  return function (v) {
+    var el = value.current || value.nativeElement || value;
+    return toArray(v, el.querySelectorAll ? el : el === value ? _warn("Invalid scope") || _doc.createElement("div") : value);
+  };
+},
+    shuffle = function shuffle(a) {
+  return a.sort(function () {
+    return .5 - Math.random();
+  });
+},
+    // alternative that's a bit faster and more reliably diverse but bigger:   for (let j, v, i = a.length; i; j = (Math.random() * i) | 0, v = a[--i], a[i] = a[j], a[j] = v); return a;
+// for distributing values across an Array. Can accept a number, a function or (most commonly) an object which can contain the following properties: {base, amount, from, ease, grid, axis, length, each}. Returns a function that expects the following parameters: index, target, array.
+distribute = function distribute(v) {
+  if (_isFunction(v)) {
+    return v;
+  }
+
+  var vars = _isObject(v) ? v : {
+    each: v
+  },
+      //n:1 is just to indicate v was a number; we leverage that later to set v according to the length we get. If a number is passed in, we treat it like the old stagger value where 0.1, for example, would mean that things would be distributed with 0.1 between each element in the array rather than a total "amount" that's chunked out among them all.
+  ease = _parseEase(vars.ease),
+      from = vars.from || 0,
+      base = parseFloat(vars.base) || 0,
+      cache = {},
+      isDecimal = from > 0 && from < 1,
+      ratios = isNaN(from) || isDecimal,
+      axis = vars.axis,
+      ratioX = from,
+      ratioY = from;
+
+  if (_isString(from)) {
+    ratioX = ratioY = {
+      center: .5,
+      edges: .5,
+      end: 1
+    }[from] || 0;
+  } else if (!isDecimal && ratios) {
+    ratioX = from[0];
+    ratioY = from[1];
+  }
+
+  return function (i, target, a) {
+    var l = (a || vars).length,
+        distances = cache[l],
+        originX,
+        originY,
+        x,
+        y,
+        d,
+        j,
+        max,
+        min,
+        wrapAt;
+
+    if (!distances) {
+      wrapAt = vars.grid === "auto" ? 0 : (vars.grid || [1, _bigNum])[1];
+
+      if (!wrapAt) {
+        max = -_bigNum;
+
+        while (max < (max = a[wrapAt++].getBoundingClientRect().left) && wrapAt < l) {}
+
+        wrapAt < l && wrapAt--;
+      }
+
+      distances = cache[l] = [];
+      originX = ratios ? Math.min(wrapAt, l) * ratioX - .5 : from % wrapAt;
+      originY = wrapAt === _bigNum ? 0 : ratios ? l * ratioY / wrapAt - .5 : from / wrapAt | 0;
+      max = 0;
+      min = _bigNum;
+
+      for (j = 0; j < l; j++) {
+        x = j % wrapAt - originX;
+        y = originY - (j / wrapAt | 0);
+        distances[j] = d = !axis ? _sqrt(x * x + y * y) : Math.abs(axis === "y" ? y : x);
+        d > max && (max = d);
+        d < min && (min = d);
+      }
+
+      from === "random" && shuffle(distances);
+      distances.max = max - min;
+      distances.min = min;
+      distances.v = l = (parseFloat(vars.amount) || parseFloat(vars.each) * (wrapAt > l ? l - 1 : !axis ? Math.max(wrapAt, l / wrapAt) : axis === "y" ? l / wrapAt : wrapAt) || 0) * (from === "edges" ? -1 : 1);
+      distances.b = l < 0 ? base - l : base;
+      distances.u = getUnit(vars.amount || vars.each) || 0; //unit
+
+      ease = ease && l < 0 ? _invertEase(ease) : ease;
+    }
+
+    l = (distances[i] - distances.min) / distances.max || 0;
+    return _roundPrecise(distances.b + (ease ? ease(l) : l) * distances.v) + distances.u; //round in order to work around floating point errors
+  };
+},
+    _roundModifier = function _roundModifier(v) {
+  //pass in 0.1 get a function that'll round to the nearest tenth, or 5 to round to the closest 5, or 0.001 to the closest 1000th, etc.
+  var p = Math.pow(10, ((v + "").split(".")[1] || "").length); //to avoid floating point math errors (like 24 * 0.1 == 2.4000000000000004), we chop off at a specific number of decimal places (much faster than toFixed())
+
+  return function (raw) {
+    var n = _roundPrecise(Math.round(parseFloat(raw) / v) * v * p);
+
+    return (n - n % 1) / p + (_isNumber(raw) ? 0 : getUnit(raw)); // n - n % 1 replaces Math.floor() in order to handle negative values properly. For example, Math.floor(-150.00000000000003) is 151!
+  };
+},
+    snap = function snap(snapTo, value) {
+  var isArray = _isArray(snapTo),
+      radius,
+      is2D;
+
+  if (!isArray && _isObject(snapTo)) {
+    radius = isArray = snapTo.radius || _bigNum;
+
+    if (snapTo.values) {
+      snapTo = toArray(snapTo.values);
+
+      if (is2D = !_isNumber(snapTo[0])) {
+        radius *= radius; //performance optimization so we don't have to Math.sqrt() in the loop.
+      }
+    } else {
+      snapTo = _roundModifier(snapTo.increment);
+    }
+  }
+
+  return _conditionalReturn(value, !isArray ? _roundModifier(snapTo) : _isFunction(snapTo) ? function (raw) {
+    is2D = snapTo(raw);
+    return Math.abs(is2D - raw) <= radius ? is2D : raw;
+  } : function (raw) {
+    var x = parseFloat(is2D ? raw.x : raw),
+        y = parseFloat(is2D ? raw.y : 0),
+        min = _bigNum,
+        closest = 0,
+        i = snapTo.length,
+        dx,
+        dy;
+
+    while (i--) {
+      if (is2D) {
+        dx = snapTo[i].x - x;
+        dy = snapTo[i].y - y;
+        dx = dx * dx + dy * dy;
+      } else {
+        dx = Math.abs(snapTo[i] - x);
+      }
+
+      if (dx < min) {
+        min = dx;
+        closest = i;
+      }
+    }
+
+    closest = !radius || min <= radius ? snapTo[closest] : raw;
+    return is2D || closest === raw || _isNumber(raw) ? closest : closest + getUnit(raw);
+  });
+},
+    random = function random(min, max, roundingIncrement, returnFunction) {
+  return _conditionalReturn(_isArray(min) ? !max : roundingIncrement === true ? !!(roundingIncrement = 0) : !returnFunction, function () {
+    return _isArray(min) ? min[~~(Math.random() * min.length)] : (roundingIncrement = roundingIncrement || 1e-5) && (returnFunction = roundingIncrement < 1 ? Math.pow(10, (roundingIncrement + "").length - 2) : 1) && Math.floor(Math.round((min - roundingIncrement / 2 + Math.random() * (max - min + roundingIncrement * .99)) / roundingIncrement) * roundingIncrement * returnFunction) / returnFunction;
+  });
+},
+    pipe = function pipe() {
+  for (var _len = arguments.length, functions = new Array(_len), _key = 0; _key < _len; _key++) {
+    functions[_key] = arguments[_key];
+  }
+
+  return function (value) {
+    return functions.reduce(function (v, f) {
+      return f(v);
+    }, value);
+  };
+},
+    unitize = function unitize(func, unit) {
+  return function (value) {
+    return func(parseFloat(value)) + (unit || getUnit(value));
+  };
+},
+    normalize = function normalize(min, max, value) {
+  return mapRange(min, max, 0, 1, value);
+},
+    _wrapArray = function _wrapArray(a, wrapper, value) {
+  return _conditionalReturn(value, function (index) {
+    return a[~~wrapper(index)];
+  });
+},
+    wrap = function wrap(min, max, value) {
+  // NOTE: wrap() CANNOT be an arrow function! A very odd compiling bug causes problems (unrelated to GSAP).
+  var range = max - min;
+  return _isArray(min) ? _wrapArray(min, wrap(0, min.length), max) : _conditionalReturn(value, function (value) {
+    return (range + (value - min) % range) % range + min;
+  });
+},
+    wrapYoyo = function wrapYoyo(min, max, value) {
+  var range = max - min,
+      total = range * 2;
+  return _isArray(min) ? _wrapArray(min, wrapYoyo(0, min.length - 1), max) : _conditionalReturn(value, function (value) {
+    value = (total + (value - min) % total) % total || 0;
+    return min + (value > range ? total - value : value);
+  });
+},
+    _replaceRandom = function _replaceRandom(s) {
+  return s.replace(_randomExp, function (match) {
+    //replaces all occurrences of random(...) in a string with the calculated random value. can be a range like random(-100, 100, 5) or an array like random([0, 100, 500])
+    var arIndex = match.indexOf("[") + 1,
+        values = match.substring(arIndex || 7, arIndex ? match.indexOf("]") : match.length - 1).split(_commaDelimExp);
+    return random(arIndex ? values : +values[0], arIndex ? 0 : +values[1], +values[2] || 1e-5);
+  });
+},
+    mapRange = function mapRange(inMin, inMax, outMin, outMax, value) {
+  var inRange = inMax - inMin,
+      outRange = outMax - outMin;
+  return _conditionalReturn(value, function (value) {
+    return outMin + ((value - inMin) / inRange * outRange || 0);
+  });
+},
+    interpolate = function interpolate(start, end, progress, mutate) {
+  var func = isNaN(start + end) ? 0 : function (p) {
+    return (1 - p) * start + p * end;
+  };
+
+  if (!func) {
+    var isString = _isString(start),
+        master = {},
+        p,
+        i,
+        interpolators,
+        l,
+        il;
+
+    progress === true && (mutate = 1) && (progress = null);
+
+    if (isString) {
+      start = {
+        p: start
+      };
+      end = {
+        p: end
+      };
+    } else if (_isArray(start) && !_isArray(end)) {
+      interpolators = [];
+      l = start.length;
+      il = l - 2;
+
+      for (i = 1; i < l; i++) {
+        interpolators.push(interpolate(start[i - 1], start[i])); //build the interpolators up front as a performance optimization so that when the function is called many times, it can just reuse them.
+      }
+
+      l--;
+
+      func = function func(p) {
+        p *= l;
+        var i = Math.min(il, ~~p);
+        return interpolators[i](p - i);
+      };
+
+      progress = end;
+    } else if (!mutate) {
+      start = _merge(_isArray(start) ? [] : {}, start);
+    }
+
+    if (!interpolators) {
+      for (p in end) {
+        _addPropTween.call(master, start, p, "get", end[p]);
+      }
+
+      func = function func(p) {
+        return _renderPropTweens(p, master) || (isString ? start.p : start);
+      };
+    }
+  }
+
+  return _conditionalReturn(progress, func);
+},
+    _getLabelInDirection = function _getLabelInDirection(timeline, fromTime, backward) {
+  //used for nextLabel() and previousLabel()
+  var labels = timeline.labels,
+      min = _bigNum,
+      p,
+      distance,
+      label;
+
+  for (p in labels) {
+    distance = labels[p] - fromTime;
+
+    if (distance < 0 === !!backward && distance && min > (distance = Math.abs(distance))) {
+      label = p;
+      min = distance;
+    }
+  }
+
+  return label;
+},
+    _callback = function _callback(animation, type, executeLazyFirst) {
+  var v = animation.vars,
+      callback = v[type],
+      prevContext = _context,
+      context = animation._ctx,
+      params,
+      scope,
+      result;
+
+  if (!callback) {
+    return;
+  }
+
+  params = v[type + "Params"];
+  scope = v.callbackScope || animation;
+  executeLazyFirst && _lazyTweens.length && _lazyRender(); //in case rendering caused any tweens to lazy-init, we should render them because typically when a timeline finishes, users expect things to have rendered fully. Imagine an onUpdate on a timeline that reports/checks tweened values.
+
+  context && (_context = context);
+  result = params ? callback.apply(scope, params) : callback.call(scope);
+  _context = prevContext;
+  return result;
+},
+    _interrupt = function _interrupt(animation) {
+  _removeFromParent(animation);
+
+  animation.scrollTrigger && animation.scrollTrigger.kill(!!_reverting);
+  animation.progress() < 1 && _callback(animation, "onInterrupt");
+  return animation;
+},
+    _quickTween,
+    _registerPluginQueue = [],
+    _createPlugin = function _createPlugin(config) {
+  if (!config) return;
+  config = !config.name && config["default"] || config; // UMD packaging wraps things oddly, so for example MotionPathHelper becomes {MotionPathHelper:MotionPathHelper, default:MotionPathHelper}.
+
+  if (_windowExists() || config.headless) {
+    // edge case: some build tools may pass in a null/undefined value
+    var name = config.name,
+        isFunc = _isFunction(config),
+        Plugin = name && !isFunc && config.init ? function () {
+      this._props = [];
+    } : config,
+        //in case someone passes in an object that's not a plugin, like CustomEase
+    instanceDefaults = {
+      init: _emptyFunc,
+      render: _renderPropTweens,
+      add: _addPropTween,
+      kill: _killPropTweensOf,
+      modifier: _addPluginModifier,
+      rawVars: 0
+    },
+        statics = {
+      targetTest: 0,
+      get: 0,
+      getSetter: _getSetter,
+      aliases: {},
+      register: 0
+    };
+
+    _wake();
+
+    if (config !== Plugin) {
+      if (_plugins[name]) {
+        return;
+      }
+
+      _setDefaults(Plugin, _setDefaults(_copyExcluding(config, instanceDefaults), statics)); //static methods
+
+
+      _merge(Plugin.prototype, _merge(instanceDefaults, _copyExcluding(config, statics))); //instance methods
+
+
+      _plugins[Plugin.prop = name] = Plugin;
+
+      if (config.targetTest) {
+        _harnessPlugins.push(Plugin);
+
+        _reservedProps[name] = 1;
+      }
+
+      name = (name === "css" ? "CSS" : name.charAt(0).toUpperCase() + name.substr(1)) + "Plugin"; //for the global name. "motionPath" should become MotionPathPlugin
+    }
+
+    _addGlobal(name, Plugin);
+
+    config.register && config.register(gsap, Plugin, PropTween);
+  } else {
+    _registerPluginQueue.push(config);
+  }
+},
+
+/*
+ * --------------------------------------------------------------------------------------
+ * COLORS
+ * --------------------------------------------------------------------------------------
+ */
+_255 = 255,
+    _colorLookup = {
+  aqua: [0, _255, _255],
+  lime: [0, _255, 0],
+  silver: [192, 192, 192],
+  black: [0, 0, 0],
+  maroon: [128, 0, 0],
+  teal: [0, 128, 128],
+  blue: [0, 0, _255],
+  navy: [0, 0, 128],
+  white: [_255, _255, _255],
+  olive: [128, 128, 0],
+  yellow: [_255, _255, 0],
+  orange: [_255, 165, 0],
+  gray: [128, 128, 128],
+  purple: [128, 0, 128],
+  green: [0, 128, 0],
+  red: [_255, 0, 0],
+  pink: [_255, 192, 203],
+  cyan: [0, _255, _255],
+  transparent: [_255, _255, _255, 0]
+},
+    // possible future idea to replace the hard-coded color name values - put this in the ticker.wake() where we set the _doc:
+// let ctx = _doc.createElement("canvas").getContext("2d");
+// _forEachName("aqua,lime,silver,black,maroon,teal,blue,navy,white,olive,yellow,orange,gray,purple,green,red,pink,cyan", color => {ctx.fillStyle = color; _colorLookup[color] = splitColor(ctx.fillStyle)});
+_hue = function _hue(h, m1, m2) {
+  h += h < 0 ? 1 : h > 1 ? -1 : 0;
+  return (h * 6 < 1 ? m1 + (m2 - m1) * h * 6 : h < .5 ? m2 : h * 3 < 2 ? m1 + (m2 - m1) * (2 / 3 - h) * 6 : m1) * _255 + .5 | 0;
+},
+    splitColor = function splitColor(v, toHSL, forceAlpha) {
+  var a = !v ? _colorLookup.black : _isNumber(v) ? [v >> 16, v >> 8 & _255, v & _255] : 0,
+      r,
+      g,
+      b,
+      h,
+      s,
+      l,
+      max,
+      min,
+      d,
+      wasHSL;
+
+  if (!a) {
+    if (v.substr(-1) === ",") {
+      //sometimes a trailing comma is included and we should chop it off (typically from a comma-delimited list of values like a textShadow:"2px 2px 2px blue, 5px 5px 5px rgb(255,0,0)" - in this example "blue," has a trailing comma. We could strip it out inside parseComplex() but we'd need to do it to the beginning and ending values plus it wouldn't provide protection from other potential scenarios like if the user passes in a similar value.
+      v = v.substr(0, v.length - 1);
+    }
+
+    if (_colorLookup[v]) {
+      a = _colorLookup[v];
+    } else if (v.charAt(0) === "#") {
+      if (v.length < 6) {
+        //for shorthand like #9F0 or #9F0F (could have alpha)
+        r = v.charAt(1);
+        g = v.charAt(2);
+        b = v.charAt(3);
+        v = "#" + r + r + g + g + b + b + (v.length === 5 ? v.charAt(4) + v.charAt(4) : "");
+      }
+
+      if (v.length === 9) {
+        // hex with alpha, like #fd5e53ff
+        a = parseInt(v.substr(1, 6), 16);
+        return [a >> 16, a >> 8 & _255, a & _255, parseInt(v.substr(7), 16) / 255];
+      }
+
+      v = parseInt(v.substr(1), 16);
+      a = [v >> 16, v >> 8 & _255, v & _255];
+    } else if (v.substr(0, 3) === "hsl") {
+      a = wasHSL = v.match(_strictNumExp);
+
+      if (!toHSL) {
+        h = +a[0] % 360 / 360;
+        s = +a[1] / 100;
+        l = +a[2] / 100;
+        g = l <= .5 ? l * (s + 1) : l + s - l * s;
+        r = l * 2 - g;
+        a.length > 3 && (a[3] *= 1); //cast as number
+
+        a[0] = _hue(h + 1 / 3, r, g);
+        a[1] = _hue(h, r, g);
+        a[2] = _hue(h - 1 / 3, r, g);
+      } else if (~v.indexOf("=")) {
+        //if relative values are found, just return the raw strings with the relative prefixes in place.
+        a = v.match(_numExp);
+        forceAlpha && a.length < 4 && (a[3] = 1);
+        return a;
+      }
+    } else {
+      a = v.match(_strictNumExp) || _colorLookup.transparent;
+    }
+
+    a = a.map(Number);
+  }
+
+  if (toHSL && !wasHSL) {
+    r = a[0] / _255;
+    g = a[1] / _255;
+    b = a[2] / _255;
+    max = Math.max(r, g, b);
+    min = Math.min(r, g, b);
+    l = (max + min) / 2;
+
+    if (max === min) {
+      h = s = 0;
+    } else {
+      d = max - min;
+      s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+      h = max === r ? (g - b) / d + (g < b ? 6 : 0) : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      h *= 60;
+    }
+
+    a[0] = ~~(h + .5);
+    a[1] = ~~(s * 100 + .5);
+    a[2] = ~~(l * 100 + .5);
+  }
+
+  forceAlpha && a.length < 4 && (a[3] = 1);
+  return a;
+},
+    _colorOrderData = function _colorOrderData(v) {
+  // strips out the colors from the string, finds all the numeric slots (with units) and returns an array of those. The Array also has a "c" property which is an Array of the index values where the colors belong. This is to help work around issues where there's a mis-matched order of color/numeric data like drop-shadow(#f00 0px 1px 2px) and drop-shadow(0x 1px 2px #f00). This is basically a helper function used in _formatColors()
+  var values = [],
+      c = [],
+      i = -1;
+  v.split(_colorExp).forEach(function (v) {
+    var a = v.match(_numWithUnitExp) || [];
+    values.push.apply(values, a);
+    c.push(i += a.length + 1);
+  });
+  values.c = c;
+  return values;
+},
+    _formatColors = function _formatColors(s, toHSL, orderMatchData) {
+  var result = "",
+      colors = (s + result).match(_colorExp),
+      type = toHSL ? "hsla(" : "rgba(",
+      i = 0,
+      c,
+      shell,
+      d,
+      l;
+
+  if (!colors) {
+    return s;
+  }
+
+  colors = colors.map(function (color) {
+    return (color = splitColor(color, toHSL, 1)) && type + (toHSL ? color[0] + "," + color[1] + "%," + color[2] + "%," + color[3] : color.join(",")) + ")";
+  });
+
+  if (orderMatchData) {
+    d = _colorOrderData(s);
+    c = orderMatchData.c;
+
+    if (c.join(result) !== d.c.join(result)) {
+      shell = s.replace(_colorExp, "1").split(_numWithUnitExp);
+      l = shell.length - 1;
+
+      for (; i < l; i++) {
+        result += shell[i] + (~c.indexOf(i) ? colors.shift() || type + "0,0,0,0)" : (d.length ? d : colors.length ? colors : orderMatchData).shift());
+      }
+    }
+  }
+
+  if (!shell) {
+    shell = s.split(_colorExp);
+    l = shell.length - 1;
+
+    for (; i < l; i++) {
+      result += shell[i] + colors[i];
+    }
+  }
+
+  return result + shell[l];
+},
+    _colorExp = function () {
+  var s = "(?:\\b(?:(?:rgb|rgba|hsl|hsla)\\(.+?\\))|\\B#(?:[0-9a-f]{3,4}){1,2}\\b",
+      //we'll dynamically build this Regular Expression to conserve file size. After building it, it will be able to find rgb(), rgba(), # (hexadecimal), and named color values like red, blue, purple, etc.,
+  p;
+
+  for (p in _colorLookup) {
+    s += "|" + p + "\\b";
+  }
+
+  return new RegExp(s + ")", "gi");
+}(),
+    _hslExp = /hsl[a]?\(/,
+    _colorStringFilter = function _colorStringFilter(a) {
+  var combined = a.join(" "),
+      toHSL;
+  _colorExp.lastIndex = 0;
+
+  if (_colorExp.test(combined)) {
+    toHSL = _hslExp.test(combined);
+    a[1] = _formatColors(a[1], toHSL);
+    a[0] = _formatColors(a[0], toHSL, _colorOrderData(a[1])); // make sure the order of numbers/colors match with the END value.
+
+    return true;
+  }
+},
+
+/*
+ * --------------------------------------------------------------------------------------
+ * TICKER
+ * --------------------------------------------------------------------------------------
+ */
+_tickerActive,
+    _ticker = function () {
+  var _getTime = Date.now,
+      _lagThreshold = 500,
+      _adjustedLag = 33,
+      _startTime = _getTime(),
+      _lastUpdate = _startTime,
+      _gap = 1000 / 240,
+      _nextTime = _gap,
+      _listeners = [],
+      _id,
+      _req,
+      _raf,
+      _self,
+      _delta,
+      _i,
+      _tick = function _tick(v) {
+    var elapsed = _getTime() - _lastUpdate,
+        manual = v === true,
+        overlap,
+        dispatch,
+        time,
+        frame;
+
+    (elapsed > _lagThreshold || elapsed < 0) && (_startTime += elapsed - _adjustedLag);
+    _lastUpdate += elapsed;
+    time = _lastUpdate - _startTime;
+    overlap = time - _nextTime;
+
+    if (overlap > 0 || manual) {
+      frame = ++_self.frame;
+      _delta = time - _self.time * 1000;
+      _self.time = time = time / 1000;
+      _nextTime += overlap + (overlap >= _gap ? 0 : _gap - overlap);
+      dispatch = 1;
+    }
+
+    manual || (_id = _req(_tick)); //make sure the request is made before we dispatch the "tick" event so that timing is maintained. Otherwise, if processing the "tick" requires a bunch of time (like 15ms) and we're using a setTimeout() that's based on 16.7ms, it'd technically take 31.7ms between frames otherwise.
+
+    if (dispatch) {
+      for (_i = 0; _i < _listeners.length; _i++) {
+        // use _i and check _listeners.length instead of a variable because a listener could get removed during the loop, and if that happens to an element less than the current index, it'd throw things off in the loop.
+        _listeners[_i](time, _delta, frame, v);
+      }
+    }
+  };
+
+  _self = {
+    time: 0,
+    frame: 0,
+    tick: function tick() {
+      _tick(true);
+    },
+    deltaRatio: function deltaRatio(fps) {
+      return _delta / (1000 / (fps || 60));
+    },
+    wake: function wake() {
+      if (_coreReady) {
+        if (!_coreInitted && _windowExists()) {
+          _win = _coreInitted = window;
+          _doc = _win.document || {};
+          _globals.gsap = gsap;
+          (_win.gsapVersions || (_win.gsapVersions = [])).push(gsap.version);
+
+          _install(_installScope || _win.GreenSockGlobals || !_win.gsap && _win || {});
+
+          _registerPluginQueue.forEach(_createPlugin);
+        }
+
+        _raf = typeof requestAnimationFrame !== "undefined" && requestAnimationFrame;
+        _id && _self.sleep();
+
+        _req = _raf || function (f) {
+          return setTimeout(f, _nextTime - _self.time * 1000 + 1 | 0);
+        };
+
+        _tickerActive = 1;
+
+        _tick(2);
+      }
+    },
+    sleep: function sleep() {
+      (_raf ? cancelAnimationFrame : clearTimeout)(_id);
+      _tickerActive = 0;
+      _req = _emptyFunc;
+    },
+    lagSmoothing: function lagSmoothing(threshold, adjustedLag) {
+      _lagThreshold = threshold || Infinity; // zero should be interpreted as basically unlimited
+
+      _adjustedLag = Math.min(adjustedLag || 33, _lagThreshold);
+    },
+    fps: function fps(_fps) {
+      _gap = 1000 / (_fps || 240);
+      _nextTime = _self.time * 1000 + _gap;
+    },
+    add: function add(callback, once, prioritize) {
+      var func = once ? function (t, d, f, v) {
+        callback(t, d, f, v);
+
+        _self.remove(func);
+      } : callback;
+
+      _self.remove(callback);
+
+      _listeners[prioritize ? "unshift" : "push"](func);
+
+      _wake();
+
+      return func;
+    },
+    remove: function remove(callback, i) {
+      ~(i = _listeners.indexOf(callback)) && _listeners.splice(i, 1) && _i >= i && _i--;
+    },
+    _listeners: _listeners
+  };
+  return _self;
+}(),
+    _wake = function _wake() {
+  return !_tickerActive && _ticker.wake();
+},
+    //also ensures the core classes are initialized.
+
+/*
+* -------------------------------------------------
+* EASING
+* -------------------------------------------------
+*/
+_easeMap = {},
+    _customEaseExp = /^[\d.\-M][\d.\-,\s]/,
+    _quotesExp = /["']/g,
+    _parseObjectInString = function _parseObjectInString(value) {
+  //takes a string like "{wiggles:10, type:anticipate})" and turns it into a real object. Notice it ends in ")" and includes the {} wrappers. This is because we only use this function for parsing ease configs and prioritized optimization rather than reusability.
+  var obj = {},
+      split = value.substr(1, value.length - 3).split(":"),
+      key = split[0],
+      i = 1,
+      l = split.length,
+      index,
+      val,
+      parsedVal;
+
+  for (; i < l; i++) {
+    val = split[i];
+    index = i !== l - 1 ? val.lastIndexOf(",") : val.length;
+    parsedVal = val.substr(0, index);
+    obj[key] = isNaN(parsedVal) ? parsedVal.replace(_quotesExp, "").trim() : +parsedVal;
+    key = val.substr(index + 1).trim();
+  }
+
+  return obj;
+},
+    _valueInParentheses = function _valueInParentheses(value) {
+  var open = value.indexOf("(") + 1,
+      close = value.indexOf(")"),
+      nested = value.indexOf("(", open);
+  return value.substring(open, ~nested && nested < close ? value.indexOf(")", close + 1) : close);
+},
+    _configEaseFromString = function _configEaseFromString(name) {
+  //name can be a string like "elastic.out(1,0.5)", and pass in _easeMap as obj and it'll parse it out and call the actual function like _easeMap.Elastic.easeOut.config(1,0.5). It will also parse custom ease strings as long as CustomEase is loaded and registered (internally as _easeMap._CE).
+  var split = (name + "").split("("),
+      ease = _easeMap[split[0]];
+  return ease && split.length > 1 && ease.config ? ease.config.apply(null, ~name.indexOf("{") ? [_parseObjectInString(split[1])] : _valueInParentheses(name).split(",").map(_numericIfPossible)) : _easeMap._CE && _customEaseExp.test(name) ? _easeMap._CE("", name) : ease;
+},
+    _invertEase = function _invertEase(ease) {
+  return function (p) {
+    return 1 - ease(1 - p);
+  };
+},
+    _parseEase = function _parseEase(ease, defaultEase) {
+  return !ease ? defaultEase : (_isFunction(ease) ? ease : _easeMap[ease] || _configEaseFromString(ease)) || defaultEase;
+},
+    _insertEase = function _insertEase(names, easeIn, easeOut, easeInOut) {
+  if (easeOut === void 0) {
+    easeOut = function easeOut(p) {
+      return 1 - easeIn(1 - p);
+    };
+  }
+
+  if (easeInOut === void 0) {
+    easeInOut = function easeInOut(p) {
+      return p < .5 ? easeIn(p * 2) / 2 : 1 - easeIn((1 - p) * 2) / 2;
+    };
+  }
+
+  var ease = {
+    easeIn: easeIn,
+    easeOut: easeOut,
+    easeInOut: easeInOut
+  },
+      lowercaseName;
+
+  _forEachName(names, function (name) {
+    _easeMap[name] = _globals[name] = ease;
+    _easeMap[lowercaseName = name.toLowerCase()] = easeOut;
+
+    for (var p in ease) {
+      _easeMap[lowercaseName + (p === "easeIn" ? ".in" : p === "easeOut" ? ".out" : ".inOut")] = _easeMap[name + "." + p] = ease[p];
+    }
+  });
+
+  return ease;
+},
+    _easeInOutFromOut = function _easeInOutFromOut(easeOut) {
+  return function (p) {
+    return p < .5 ? (1 - easeOut(1 - p * 2)) / 2 : .5 + easeOut((p - .5) * 2) / 2;
+  };
+},
+    _configElastic = function _configElastic(type, amplitude, period) {
+  var p1 = amplitude >= 1 ? amplitude : 1,
+      //note: if amplitude is < 1, we simply adjust the period for a more natural feel. Otherwise the math doesn't work right and the curve starts at 1.
+  p2 = (period || (type ? .3 : .45)) / (amplitude < 1 ? amplitude : 1),
+      p3 = p2 / _2PI * (Math.asin(1 / p1) || 0),
+      easeOut = function easeOut(p) {
+    return p === 1 ? 1 : p1 * Math.pow(2, -10 * p) * _sin((p - p3) * p2) + 1;
+  },
+      ease = type === "out" ? easeOut : type === "in" ? function (p) {
+    return 1 - easeOut(1 - p);
+  } : _easeInOutFromOut(easeOut);
+
+  p2 = _2PI / p2; //precalculate to optimize
+
+  ease.config = function (amplitude, period) {
+    return _configElastic(type, amplitude, period);
+  };
+
+  return ease;
+},
+    _configBack = function _configBack(type, overshoot) {
+  if (overshoot === void 0) {
+    overshoot = 1.70158;
+  }
+
+  var easeOut = function easeOut(p) {
+    return p ? --p * p * ((overshoot + 1) * p + overshoot) + 1 : 0;
+  },
+      ease = type === "out" ? easeOut : type === "in" ? function (p) {
+    return 1 - easeOut(1 - p);
+  } : _easeInOutFromOut(easeOut);
+
+  ease.config = function (overshoot) {
+    return _configBack(type, overshoot);
+  };
+
+  return ease;
+}; // a cheaper (kb and cpu) but more mild way to get a parameterized weighted ease by feeding in a value between -1 (easeIn) and 1 (easeOut) where 0 is linear.
+// _weightedEase = ratio => {
+// 	let y = 0.5 + ratio / 2;
+// 	return p => (2 * (1 - p) * p * y + p * p);
+// },
+// a stronger (but more expensive kb/cpu) parameterized weighted ease that lets you feed in a value between -1 (easeIn) and 1 (easeOut) where 0 is linear.
+// _weightedEaseStrong = ratio => {
+// 	ratio = .5 + ratio / 2;
+// 	let o = 1 / 3 * (ratio < .5 ? ratio : 1 - ratio),
+// 		b = ratio - o,
+// 		c = ratio + o;
+// 	return p => p === 1 ? p : 3 * b * (1 - p) * (1 - p) * p + 3 * c * (1 - p) * p * p + p * p * p;
+// };
+
+
+_forEachName("Linear,Quad,Cubic,Quart,Quint,Strong", function (name, i) {
+  var power = i < 5 ? i + 1 : i;
+
+  _insertEase(name + ",Power" + (power - 1), i ? function (p) {
+    return Math.pow(p, power);
+  } : function (p) {
+    return p;
+  }, function (p) {
+    return 1 - Math.pow(1 - p, power);
+  }, function (p) {
+    return p < .5 ? Math.pow(p * 2, power) / 2 : 1 - Math.pow((1 - p) * 2, power) / 2;
+  });
+});
+
+_easeMap.Linear.easeNone = _easeMap.none = _easeMap.Linear.easeIn;
+
+_insertEase("Elastic", _configElastic("in"), _configElastic("out"), _configElastic());
+
+(function (n, c) {
+  var n1 = 1 / c,
+      n2 = 2 * n1,
+      n3 = 2.5 * n1,
+      easeOut = function easeOut(p) {
+    return p < n1 ? n * p * p : p < n2 ? n * Math.pow(p - 1.5 / c, 2) + .75 : p < n3 ? n * (p -= 2.25 / c) * p + .9375 : n * Math.pow(p - 2.625 / c, 2) + .984375;
+  };
+
+  _insertEase("Bounce", function (p) {
+    return 1 - easeOut(1 - p);
+  }, easeOut);
+})(7.5625, 2.75);
+
+_insertEase("Expo", function (p) {
+  return Math.pow(2, 10 * (p - 1)) * p + p * p * p * p * p * p * (1 - p);
+}); // previously 2 ** (10 * (p - 1)) but that doesn't end up with the value quite at the right spot so we do a blended ease to ensure it lands where it should perfectly.
+
+
+_insertEase("Circ", function (p) {
+  return -(_sqrt(1 - p * p) - 1);
+});
+
+_insertEase("Sine", function (p) {
+  return p === 1 ? 1 : -_cos(p * _HALF_PI) + 1;
+});
+
+_insertEase("Back", _configBack("in"), _configBack("out"), _configBack());
+
+_easeMap.SteppedEase = _easeMap.steps = _globals.SteppedEase = {
+  config: function config(steps, immediateStart) {
+    if (steps === void 0) {
+      steps = 1;
+    }
+
+    var p1 = 1 / steps,
+        p2 = steps + (immediateStart ? 0 : 1),
+        p3 = immediateStart ? 1 : 0,
+        max = 1 - _tinyNum;
+    return function (p) {
+      return ((p2 * _clamp(0, max, p) | 0) + p3) * p1;
+    };
+  }
+};
+_defaults.ease = _easeMap["quad.out"];
+
+_forEachName("onComplete,onUpdate,onStart,onRepeat,onReverseComplete,onInterrupt", function (name) {
+  return _callbackNames += name + "," + name + "Params,";
+});
+/*
+ * --------------------------------------------------------------------------------------
+ * CACHE
+ * --------------------------------------------------------------------------------------
+ */
+
+
+var GSCache = function GSCache(target, harness) {
+  this.id = _gsID++;
+  target._gsap = this;
+  this.target = target;
+  this.harness = harness;
+  this.get = harness ? harness.get : _getProperty;
+  this.set = harness ? harness.getSetter : _getSetter;
+};
+/*
+ * --------------------------------------------------------------------------------------
+ * ANIMATION
+ * --------------------------------------------------------------------------------------
+ */
+
+var Animation = /*#__PURE__*/function () {
+  function Animation(vars) {
+    this.vars = vars;
+    this._delay = +vars.delay || 0;
+
+    if (this._repeat = vars.repeat === Infinity ? -2 : vars.repeat || 0) {
+      // TODO: repeat: Infinity on a timeline's children must flag that timeline internally and affect its totalDuration, otherwise it'll stop in the negative direction when reaching the start.
+      this._rDelay = vars.repeatDelay || 0;
+      this._yoyo = !!vars.yoyo || !!vars.yoyoEase;
+    }
+
+    this._ts = 1;
+
+    _setDuration(this, +vars.duration, 1, 1);
+
+    this.data = vars.data;
+
+    if (_context) {
+      this._ctx = _context;
+
+      _context.data.push(this);
+    }
+
+    _tickerActive || _ticker.wake();
+  }
+
+  var _proto = Animation.prototype;
+
+  _proto.delay = function delay(value) {
+    if (value || value === 0) {
+      this.parent && this.parent.smoothChildTiming && this.startTime(this._start + value - this._delay);
+      this._delay = value;
+      return this;
+    }
+
+    return this._delay;
+  };
+
+  _proto.duration = function duration(value) {
+    return arguments.length ? this.totalDuration(this._repeat > 0 ? value + (value + this._rDelay) * this._repeat : value) : this.totalDuration() && this._dur;
+  };
+
+  _proto.totalDuration = function totalDuration(value) {
+    if (!arguments.length) {
+      return this._tDur;
+    }
+
+    this._dirty = 0;
+    return _setDuration(this, this._repeat < 0 ? value : (value - this._repeat * this._rDelay) / (this._repeat + 1));
+  };
+
+  _proto.totalTime = function totalTime(_totalTime, suppressEvents) {
+    _wake();
+
+    if (!arguments.length) {
+      return this._tTime;
+    }
+
+    var parent = this._dp;
+
+    if (parent && parent.smoothChildTiming && this._ts) {
+      _alignPlayhead(this, _totalTime);
+
+      !parent._dp || parent.parent || _postAddChecks(parent, this); // edge case: if this is a child of a timeline that already completed, for example, we must re-activate the parent.
+      //in case any of the ancestor timelines had completed but should now be enabled, we should reset their totalTime() which will also ensure that they're lined up properly and enabled. Skip for animations that are on the root (wasteful). Example: a TimelineLite.exportRoot() is performed when there's a paused tween on the root, the export will not complete until that tween is unpaused, but imagine a child gets restarted later, after all [unpaused] tweens have completed. The start of that child would get pushed out, but one of the ancestors may have completed.
+
+      while (parent && parent.parent) {
+        if (parent.parent._time !== parent._start + (parent._ts >= 0 ? parent._tTime / parent._ts : (parent.totalDuration() - parent._tTime) / -parent._ts)) {
+          parent.totalTime(parent._tTime, true);
+        }
+
+        parent = parent.parent;
+      }
+
+      if (!this.parent && this._dp.autoRemoveChildren && (this._ts > 0 && _totalTime < this._tDur || this._ts < 0 && _totalTime > 0 || !this._tDur && !_totalTime)) {
+        //if the animation doesn't have a parent, put it back into its last parent (recorded as _dp for exactly cases like this). Limit to parents with autoRemoveChildren (like globalTimeline) so that if the user manually removes an animation from a timeline and then alters its playhead, it doesn't get added back in.
+        _addToTimeline(this._dp, this, this._start - this._delay);
+      }
+    }
+
+    if (this._tTime !== _totalTime || !this._dur && !suppressEvents || this._initted && Math.abs(this._zTime) === _tinyNum || !this._initted && this._dur && _totalTime || !_totalTime && !this._initted && (this.add || this._ptLookup)) {
+      // check for _ptLookup on a Tween instance to ensure it has actually finished being instantiated, otherwise if this.reverse() gets called in the Animation constructor, it could trigger a render() here even though the _targets weren't populated, thus when _init() is called there won't be any PropTweens (it'll act like the tween is non-functional)
+      this._ts || (this._pTime = _totalTime); // otherwise, if an animation is paused, then the playhead is moved back to zero, then resumed, it'd revert back to the original time at the pause
+      //if (!this._lock) { // avoid endless recursion (not sure we need this yet or if it's worth the performance hit)
+      //   this._lock = 1;
+
+      _lazySafeRender(this, _totalTime, suppressEvents); //   this._lock = 0;
+      //}
+
+    }
+
+    return this;
+  };
+
+  _proto.time = function time(value, suppressEvents) {
+    return arguments.length ? this.totalTime(Math.min(this.totalDuration(), value + _elapsedCycleDuration(this)) % (this._dur + this._rDelay) || (value ? this._dur : 0), suppressEvents) : this._time; // note: if the modulus results in 0, the playhead could be exactly at the end or the beginning, and we always defer to the END with a non-zero value, otherwise if you set the time() to the very end (duration()), it would render at the START!
+  };
+
+  _proto.totalProgress = function totalProgress(value, suppressEvents) {
+    return arguments.length ? this.totalTime(this.totalDuration() * value, suppressEvents) : this.totalDuration() ? Math.min(1, this._tTime / this._tDur) : this.rawTime() >= 0 && this._initted ? 1 : 0;
+  };
+
+  _proto.progress = function progress(value, suppressEvents) {
+    return arguments.length ? this.totalTime(this.duration() * (this._yoyo && !(this.iteration() & 1) ? 1 - value : value) + _elapsedCycleDuration(this), suppressEvents) : this.duration() ? Math.min(1, this._time / this._dur) : this.rawTime() > 0 ? 1 : 0;
+  };
+
+  _proto.iteration = function iteration(value, suppressEvents) {
+    var cycleDuration = this.duration() + this._rDelay;
+
+    return arguments.length ? this.totalTime(this._time + (value - 1) * cycleDuration, suppressEvents) : this._repeat ? _animationCycle(this._tTime, cycleDuration) + 1 : 1;
+  } // potential future addition:
+  // isPlayingBackwards() {
+  // 	let animation = this,
+  // 		orientation = 1; // 1 = forward, -1 = backward
+  // 	while (animation) {
+  // 		orientation *= animation.reversed() || (animation.repeat() && !(animation.iteration() & 1)) ? -1 : 1;
+  // 		animation = animation.parent;
+  // 	}
+  // 	return orientation < 0;
+  // }
+  ;
+
+  _proto.timeScale = function timeScale(value, suppressEvents) {
+    if (!arguments.length) {
+      return this._rts === -_tinyNum ? 0 : this._rts; // recorded timeScale. Special case: if someone calls reverse() on an animation with timeScale of 0, we assign it -_tinyNum to remember it's reversed.
+    }
+
+    if (this._rts === value) {
+      return this;
+    }
+
+    var tTime = this.parent && this._ts ? _parentToChildTotalTime(this.parent._time, this) : this._tTime,
+        // make sure to do the parentToChildTotalTime() BEFORE setting the new _ts because the old one must be used in that calculation.
+    wasReversed = this._rts < 0; // future addition? Up side: fast and minimal file size. Down side: only works on this animation; if a timeline is reversed, for example, its childrens' onReverse wouldn't get called.
+    //(+value < 0 && this._rts >= 0) && _callback(this, "onReverse", true);
+    // prioritize rendering where the parent's playhead lines up instead of this._tTime because there could be a tween that's animating another tween's timeScale in the same rendering loop (same parent), thus if the timeScale tween renders first, it would alter _start BEFORE _tTime was set on that tick (in the rendering loop), effectively freezing it until the timeScale tween finishes.
+
+    this._rts = +value || 0;
+    this._ts = this._ps || value === -_tinyNum ? 0 : this._rts; // _ts is the functional timeScale which would be 0 if the animation is paused.
+
+    var tDur = this.totalDuration();
+    if (wasReversed !== this._rts < 0 || tTime > 0 && tTime < tDur) this.totalTime(_clamp(-Math.abs(this._delay), tDur, tTime), suppressEvents !== false);
+
+    _setEnd(this); // if parent.smoothChildTiming was false, the end time didn't get updated in the _alignPlayhead() method, so do it here.
+
+
+    return _recacheAncestors(this);
+  };
+
+  _proto.paused = function paused(value) {
+    if (!arguments.length) {
+      return this._ps;
+    } // possible future addition - if an animation is removed from its parent and then .restart() or .play() or .resume() is called, perhaps we should force it back into the globalTimeline but be careful because what if it's already at its end? We don't want it to just persist forever and not get released for GC.
+    // !this.parent && !value && this._tTime < this._tDur && this !== _globalTimeline && _globalTimeline.add(this);
+
+
+    if (this._ps !== value) {
+      this._ps = value;
+
+      if (value) {
+        this._pTime = this._tTime || Math.max(-this._delay, this.rawTime()); // if the pause occurs during the delay phase, make sure that's factored in when resuming.
+
+        this._ts = this._act = 0; // _ts is the functional timeScale, so a paused tween would effectively have a timeScale of 0. We record the "real" timeScale as _rts (recorded time scale)
+      } else {
+        _wake();
+
+        this._ts = this._rts; //only defer to _pTime (pauseTime) if tTime is zero. Remember, someone could pause() an animation, then scrub the playhead and resume(). If the parent doesn't have smoothChildTiming, we render at the rawTime() because the startTime won't get updated.
+        // At progress===1, nudge _tTime so the resume render runs (autoRemoveChildren / progress(1).pause().play()). Don't suppress if a never-rendered zero-duration child (e.g. delayedCall(0) scheduled while idle) sits on the playhead — suppress would complete it silently and it would never fire.
+
+        var tTime = this.parent && !this.parent.smoothChildTiming ? this.rawTime() : this._tTime || this._pTime,
+            suppress = this.progress() === 1 && Math.abs(this._zTime) !== _tinyNum,
+            child;
+
+        if (suppress) {
+          this._tTime -= _tinyNum;
+          child = this._first;
+
+          while (child) {
+            if (!child._dur && child._zTime < 0 && child._ts && child._start <= tTime + _tinyNum) {
+              suppress = false;
+              break;
+            }
+
+            child = child._next;
+          }
+        }
+
+        this.totalTime(tTime, suppress);
+      }
+    }
+
+    return this;
+  };
+
+  _proto.startTime = function startTime(value) {
+    if (arguments.length) {
+      this._start = _roundPrecise(value);
+      var parent = this.parent || this._dp;
+      parent && (parent._sort || !this.parent) && _addToTimeline(parent, this, this._start - this._delay);
+      return this;
+    }
+
+    return this._start;
+  };
+
+  _proto.endTime = function endTime(includeRepeats) {
+    return this._start + (_isNotFalse(includeRepeats) ? this.totalDuration() : this.duration()) / Math.abs(this._ts || 1);
+  };
+
+  _proto.rawTime = function rawTime(wrapRepeats) {
+    var parent = this.parent || this._dp; // _dp = detached parent
+
+    return !parent ? this._tTime : wrapRepeats && (!this._ts || this._repeat && this._time && this.totalProgress() < 1) ? this._tTime % (this._dur + this._rDelay) : !this._ts ? this._tTime : _parentToChildTotalTime(parent.rawTime(wrapRepeats), this);
+  };
+
+  _proto.revert = function revert(config) {
+    if (config === void 0) {
+      config = _revertConfig;
+    }
+
+    var prevIsReverting = _reverting;
+    _reverting = config;
+
+    if (_isRevertWorthy(this)) {
+      this.timeline && this.timeline.revert(config);
+      this.totalTime(-0.01, config.suppressEvents);
+    }
+
+    this.data !== "nested" && config.kill !== false && this.kill();
+    _reverting = prevIsReverting;
+    return this;
+  };
+
+  _proto.globalTime = function globalTime(rawTime) {
+    var animation = this,
+        time = arguments.length ? rawTime : animation.rawTime();
+
+    while (animation) {
+      time = animation._start + time / (Math.abs(animation._ts) || 1);
+      animation = animation._dp;
+    }
+
+    return !this.parent && this._sat ? this._sat.globalTime(rawTime) : time; // the _startAt tweens for .fromTo() and .from() that have immediateRender should always be FIRST in the timeline (important for context.revert()). "_sat" stands for _startAtTween, referring to the parent tween that created the _startAt. We must discern if that tween had immediateRender so that we can know whether or not to prioritize it in revert().
+  };
+
+  _proto.repeat = function repeat(value) {
+    if (arguments.length) {
+      this._repeat = value === Infinity ? -2 : value;
+      return _onUpdateTotalDuration(this);
+    }
+
+    return this._repeat === -2 ? Infinity : this._repeat;
+  };
+
+  _proto.repeatDelay = function repeatDelay(value) {
+    if (arguments.length) {
+      var time = this._time;
+      this._rDelay = value;
+
+      _onUpdateTotalDuration(this);
+
+      return time ? this.time(time) : this;
+    }
+
+    return this._rDelay;
+  };
+
+  _proto.yoyo = function yoyo(value) {
+    if (arguments.length) {
+      this._yoyo = value;
+      return this;
+    }
+
+    return this._yoyo;
+  };
+
+  _proto.seek = function seek(position, suppressEvents) {
+    return this.totalTime(_parsePosition(this, position), _isNotFalse(suppressEvents));
+  };
+
+  _proto.restart = function restart(includeDelay, suppressEvents) {
+    this.play().totalTime(includeDelay ? -this._delay : 0, _isNotFalse(suppressEvents));
+    this._dur || (this._zTime = -_tinyNum); // ensures onComplete fires on a zero-duration animation that gets restarted.
+
+    return this;
+  };
+
+  _proto.play = function play(from, suppressEvents) {
+    from != null && this.seek(from, suppressEvents);
+    return this.reversed(false).paused(false);
+  };
+
+  _proto.reverse = function reverse(from, suppressEvents) {
+    from != null && this.seek(from || this.totalDuration(), suppressEvents);
+    return this.reversed(true).paused(false);
+  };
+
+  _proto.pause = function pause(atTime, suppressEvents) {
+    atTime != null && this.seek(atTime, suppressEvents);
+    return this.paused(true);
+  };
+
+  _proto.resume = function resume() {
+    return this.paused(false);
+  };
+
+  _proto.reversed = function reversed(value) {
+    if (arguments.length) {
+      !!value !== this.reversed() && this.timeScale(-this._rts || (value ? -_tinyNum : 0)); // in case timeScale is zero, reversing would have no effect so we use _tinyNum.
+
+      return this;
+    }
+
+    return this._rts < 0;
+  };
+
+  _proto.invalidate = function invalidate() {
+    this._initted = this._act = 0;
+    this._zTime = -_tinyNum;
+    return this;
+  };
+
+  _proto.isActive = function isActive() {
+    var parent = this.parent || this._dp,
+        start = this._start,
+        rawTime;
+    return !!(!parent || this._ts && this._initted && parent.isActive() && (rawTime = parent.rawTime(true)) >= start && rawTime < this.endTime(true) - _tinyNum);
+  };
+
+  _proto.eventCallback = function eventCallback(type, callback, params) {
+    var vars = this.vars;
+
+    if (arguments.length > 1) {
+      if (!callback) {
+        delete vars[type];
+      } else {
+        vars[type] = callback;
+        params && (vars[type + "Params"] = params);
+        type === "onUpdate" && (this._onUpdate = callback);
+      }
+
+      return this;
+    }
+
+    return vars[type];
+  };
+
+  _proto.then = function then(onFulfilled) {
+    var self = this,
+        prevProm = self._prom;
+    return new Promise(function (resolve) {
+      var f = _isFunction(onFulfilled) ? onFulfilled : _passThrough,
+          _resolve = function _resolve() {
+        var _then = self.then;
+        self.then = null; // temporarily null the then() method to avoid an infinite loop (see https://github.com/greensock/GSAP/issues/322)
+
+        prevProm && prevProm();
+        _isFunction(f) && (f = f(self)) && (f.then || f === self) && (self.then = _then);
+        resolve(f);
+        self.then = _then;
+      };
+
+      if (self._initted && self.totalProgress() === 1 && self._ts >= 0 || !self._tTime && self._ts < 0) {
+        _resolve();
+      } else {
+        self._prom = _resolve;
+      }
+    });
+  };
+
+  _proto.kill = function kill() {
+    _interrupt(this);
+  };
+
+  return Animation;
+}();
+
+_setDefaults(Animation.prototype, {
+  _time: 0,
+  _start: 0,
+  _end: 0,
+  _tTime: 0,
+  _tDur: 0,
+  _dirty: 0,
+  _repeat: 0,
+  _yoyo: false,
+  parent: null,
+  _initted: false,
+  _rDelay: 0,
+  _ts: 1,
+  _dp: 0,
+  ratio: 0,
+  _zTime: -_tinyNum,
+  _prom: 0,
+  _ps: false,
+  _rts: 1
+});
+/*
+ * -------------------------------------------------
+ * TIMELINE
+ * -------------------------------------------------
+ */
+
+
+var Timeline = /*#__PURE__*/function (_Animation) {
+  _inheritsLoose(Timeline, _Animation);
+
+  function Timeline(vars, position) {
+    var _this;
+
+    if (vars === void 0) {
+      vars = {};
+    }
+
+    _this = _Animation.call(this, vars) || this;
+    _this.labels = {};
+    _this.smoothChildTiming = !!vars.smoothChildTiming;
+    _this.autoRemoveChildren = !!vars.autoRemoveChildren;
+    _this._sort = _isNotFalse(vars.sortChildren);
+    _globalTimeline && _addToTimeline(vars.parent || _globalTimeline, _assertThisInitialized(_this), position);
+    vars.reversed && _this.reverse();
+    vars.paused && _this.paused(true);
+    vars.scrollTrigger && _scrollTrigger(_assertThisInitialized(_this), vars.scrollTrigger);
+    return _this;
+  }
+
+  var _proto2 = Timeline.prototype;
+
+  _proto2.to = function to(targets, vars, position) {
+    _createTweenType(0, arguments, this);
+
+    return this;
+  };
+
+  _proto2.from = function from(targets, vars, position) {
+    _createTweenType(1, arguments, this);
+
+    return this;
+  };
+
+  _proto2.fromTo = function fromTo(targets, fromVars, toVars, position) {
+    _createTweenType(2, arguments, this);
+
+    return this;
+  };
+
+  _proto2.set = function set(targets, vars, position) {
+    vars.duration = 0;
+    vars.parent = this;
+    _inheritDefaults(vars).repeatDelay || (vars.repeat = 0);
+    vars.immediateRender = !!vars.immediateRender;
+    new Tween(targets, vars, _parsePosition(this, position), 1);
+    return this;
+  };
+
+  _proto2.call = function call(callback, params, position) {
+    return _addToTimeline(this, Tween.delayedCall(0, callback, params), position);
+  } //ONLY for backward compatibility! Maybe delete?
+  ;
+
+  _proto2.staggerTo = function staggerTo(targets, duration, vars, stagger, position, onCompleteAll, onCompleteAllParams) {
+    vars.duration = duration;
+    vars.stagger = vars.stagger || stagger;
+    vars.onComplete = onCompleteAll;
+    vars.onCompleteParams = onCompleteAllParams;
+    vars.parent = this;
+    new Tween(targets, vars, _parsePosition(this, position));
+    return this;
+  };
+
+  _proto2.staggerFrom = function staggerFrom(targets, duration, vars, stagger, position, onCompleteAll, onCompleteAllParams) {
+    vars.runBackwards = 1;
+    _inheritDefaults(vars).immediateRender = _isNotFalse(vars.immediateRender);
+    return this.staggerTo(targets, duration, vars, stagger, position, onCompleteAll, onCompleteAllParams);
+  };
+
+  _proto2.staggerFromTo = function staggerFromTo(targets, duration, fromVars, toVars, stagger, position, onCompleteAll, onCompleteAllParams) {
+    toVars.startAt = fromVars;
+    _inheritDefaults(toVars).immediateRender = _isNotFalse(toVars.immediateRender);
+    return this.staggerTo(targets, duration, toVars, stagger, position, onCompleteAll, onCompleteAllParams);
+  };
+
+  _proto2.render = function render(totalTime, suppressEvents, force) {
+    var prevTime = this._time,
+        tDur = this._dirty ? this.totalDuration() : this._tDur,
+        dur = this._dur,
+        tTime = totalTime <= 0 ? 0 : _roundPrecise(totalTime),
+        // if a paused timeline is resumed (or its _start is updated for another reason...which rounds it), that could result in the playhead shifting a **tiny** amount and a zero-duration child at that spot may get rendered at a different ratio, like its totalTime in render() may be 1e-17 instead of 0, for example.
+    crossingStart = this._zTime < 0 !== totalTime < 0 && (this._initted || !dur),
+        time,
+        child,
+        next,
+        iteration,
+        cycleDuration,
+        prevPaused,
+        pauseTween,
+        timeScale,
+        prevStart,
+        prevIteration,
+        yoyo,
+        isYoyo;
+    this !== _globalTimeline && tTime > tDur && totalTime >= 0 && (tTime = tDur);
+
+    if (tTime !== this._tTime || force || crossingStart) {
+      if (prevTime !== this._time && dur) {
+        //if totalDuration() finds a child with a negative startTime and smoothChildTiming is true, things get shifted around internally so we need to adjust the time accordingly. For example, if a tween starts at -30 we must shift EVERYTHING forward 30 seconds and move this timeline's startTime backward by 30 seconds so that things align with the playhead (no jump).
+        tTime += this._time - prevTime;
+        totalTime += this._time - prevTime;
+      }
+
+      time = tTime;
+      prevStart = this._start;
+      timeScale = this._ts;
+      prevPaused = !timeScale;
+
+      if (crossingStart) {
+        dur || (prevTime = this._zTime); //when the playhead arrives at EXACTLY time 0 (right on top) of a zero-duration timeline, we need to discern if events are suppressed so that when the playhead moves again (next time), it'll trigger the callback. If events are NOT suppressed, obviously the callback would be triggered in this render. Basically, the callback should fire either when the playhead ARRIVES or LEAVES this exact spot, not both. Imagine doing a timeline.seek(0) and there's a callback that sits at 0. Since events are suppressed on that seek() by default, nothing will fire, but when the playhead moves off of that position, the callback should fire. This behavior is what people intuitively expect.
+
+        (totalTime || !suppressEvents) && (this._zTime = totalTime);
+      }
+
+      if (this._repeat) {
+        //adjust the time for repeats and yoyos
+        yoyo = this._yoyo;
+        cycleDuration = dur + this._rDelay;
+
+        if (this._repeat < -1 && totalTime < 0) {
+          return this.totalTime(cycleDuration * 100 + totalTime, suppressEvents, force);
+        }
+
+        time = _roundPrecise(tTime % cycleDuration); //round to avoid floating point errors. (4 % 0.8 should be 0 but some browsers report it as 0.79999999!)
+
+        if (tTime === tDur) {
+          // the tDur === tTime is for edge cases where there's a lengthy decimal on the duration and it may reach the very end but the time is rendered as not-quite-there (remember, tDur is rounded to 4 decimals whereas dur isn't)
+          iteration = this._repeat;
+          time = dur;
+        } else {
+          prevIteration = _roundPrecise(tTime / cycleDuration); // full decimal version of iterations, not the previous iteration (we're reusing prevIteration variable for efficiency)
+
+          iteration = ~~prevIteration;
+
+          if (iteration && iteration === prevIteration) {
+            time = dur;
+            iteration--;
+          }
+
+          time > dur && (time = dur);
+        }
+
+        prevIteration = _animationCycle(this._tTime, cycleDuration);
+        !prevTime && this._tTime && prevIteration !== iteration && this._tTime - prevIteration * cycleDuration - this._dur <= 0 && (prevIteration = iteration); // edge case - if someone does addPause() at the very beginning of a repeating timeline, that pause is technically at the same spot as the end which causes this._time to get set to 0 when the totalTime would normally place the playhead at the end. See https://gsap.com/forums/topic/23823-closing-nav-animation-not-working-on-ie-and-iphone-6-maybe-other-older-browser/?tab=comments#comment-113005 also, this._tTime - prevIteration * cycleDuration - this._dur <= 0 just checks to make sure it wasn't previously in the "repeatDelay" portion
+
+        if (yoyo && iteration & 1) {
+          time = dur - time;
+          isYoyo = 1;
+        }
+        /*
+        make sure children at the end/beginning of the timeline are rendered properly. If, for example,
+        a 3-second long timeline rendered at 2.9 seconds previously, and now renders at 3.2 seconds (which
+        would get translated to 2.8 seconds if the timeline yoyos or 0.2 seconds if it just repeats), there
+        could be a callback or a short tween that's at 2.95 or 3 seconds in which wouldn't render. So
+        we need to push the timeline to the end (and/or beginning depending on its yoyo value). Also we must
+        ensure that zero-duration tweens at the very beginning or end of the Timeline work.
+        */
+
+
+        if (iteration !== prevIteration && !this._lock) {
+          var rewinding = yoyo && prevIteration & 1,
+              doesWrap = rewinding === (yoyo && iteration & 1);
+          iteration < prevIteration && (rewinding = !rewinding);
+          prevTime = rewinding ? 0 : tTime % dur ? dur : tTime; // if the playhead is landing exactly at the end of an iteration, use that totalTime rather than only the duration, otherwise it'll skip the 2nd render since it's effectively at the same time.
+
+          this._lock = 1;
+          this.render(prevTime || (isYoyo ? 0 : _roundPrecise(iteration * cycleDuration)), suppressEvents, !dur)._lock = 0;
+          this._tTime = tTime; // if a user gets the iteration() inside the onRepeat, for example, it should be accurate.
+
+          !suppressEvents && this.parent && _callback(this, "onRepeat");
+
+          if (this.vars.repeatRefresh && !isYoyo) {
+            this.invalidate()._lock = 1;
+            prevIteration = iteration; // otherwise, the onStart() may fire on the 2nd iteration.
+          }
+
+          if (prevTime && prevTime !== this._time || prevPaused !== !this._ts || this.vars.onRepeat && !this.parent && !this._act) {
+            // if prevTime is 0 and we render at the very end, _time will be the end, thus won't match. So in this edge case, prevTime won't match _time but that's okay. If it gets killed in the onRepeat, eject as well.
+            return this;
+          }
+
+          dur = this._dur; // in case the duration changed in the onRepeat
+
+          tDur = this._tDur;
+
+          if (doesWrap) {
+            this._lock = 2;
+            prevTime = rewinding ? dur : -0.0001;
+            this.render(prevTime, true);
+            this.vars.repeatRefresh && !isYoyo && this.invalidate();
+          }
+
+          this._lock = 0;
+
+          if (!this._ts && !prevPaused) {
+            return this;
+          }
+        }
+      }
+
+      if (this._hasPause && !this._forcing && this._lock < 2) {
+        pauseTween = _findNextPauseTween(this, _roundPrecise(prevTime), _roundPrecise(time));
+
+        if (pauseTween) {
+          tTime -= time - (time = pauseTween._start);
+        }
+      }
+
+      this._tTime = tTime;
+      this._time = time;
+      this._act = !!timeScale; // as long as it's not paused, force it to be active so that if the user renders independent of the parent timeline, it'll be forced to re-render on the next tick.
+
+      if (!this._initted) {
+        this._onUpdate = this.vars.onUpdate;
+        this._initted = 1;
+        this._zTime = totalTime;
+        prevTime = 0; // upon init, the playhead should always go forward; someone could invalidate() a completed timeline and then if they restart(), that would make child tweens render in reverse order which could lock in the wrong starting values if they build on each other, like tl.to(obj, {x: 100}).to(obj, {x: 0}).
+      }
+
+      if (!prevTime && tTime && dur && !suppressEvents && !prevIteration) {
+        _callback(this, "onStart");
+
+        if (this._tTime !== tTime) {
+          // in case the onStart triggered a render at a different spot, eject. Like if someone did animation.pause(0.5) or something inside the onStart.
+          return this;
+        }
+      }
+
+      if (time >= prevTime && totalTime >= 0) {
+        child = this._first;
+
+        while (child) {
+          next = child._next;
+
+          if ((child._act || time >= child._start) && child._ts && pauseTween !== child) {
+            if (child.parent !== this) {
+              // an extreme edge case - the child's render could do something like kill() the "next" one in the linked list, or reparent it. In that case we must re-initiate the whole render to be safe.
+              return this.render(totalTime, suppressEvents, force);
+            }
+
+            child.render(child._ts > 0 ? (time - child._start) * child._ts : (child._dirty ? child.totalDuration() : child._tDur) + (time - child._start) * child._ts, suppressEvents, force);
+
+            if (time !== this._time || !this._ts && !prevPaused) {
+              //in case a tween pauses or seeks the timeline when rendering, like inside of an onUpdate/onComplete
+              pauseTween = 0;
+              next && (tTime += this._zTime = -_tinyNum); // it didn't finish rendering, so flag zTime as negative so that the next time render() is called it'll be forced (to render any remaining children)
+
+              break;
+            }
+          }
+
+          child = next;
+        }
+      } else {
+        child = this._last;
+        var adjustedTime = totalTime < 0 ? totalTime : time; //when the playhead goes backward beyond the start of this timeline, we must pass that information down to the child animations so that zero-duration tweens know whether to render their starting or ending values.
+
+        while (child) {
+          next = child._prev;
+
+          if ((child._act || adjustedTime <= child._end) && child._ts && pauseTween !== child) {
+            if (child.parent !== this) {
+              // an extreme edge case - the child's render could do something like kill() the "next" one in the linked list, or reparent it. In that case we must re-initiate the whole render to be safe.
+              return this.render(totalTime, suppressEvents, force);
+            }
+
+            child.render(child._ts > 0 ? (adjustedTime - child._start) * child._ts : (child._dirty ? child.totalDuration() : child._tDur) + (adjustedTime - child._start) * child._ts, suppressEvents, force || _reverting && _isRevertWorthy(child)); // if reverting, we should always force renders of initted tweens (but remember that .fromTo() or .from() may have a _startAt but not _initted yet). If, for example, a .fromTo() tween with a stagger (which creates an internal timeline) gets reverted BEFORE some of its child tweens render for the first time, it may not properly trigger them to revert.
+
+            if (time !== this._time || !this._ts && !prevPaused) {
+              //in case a tween pauses or seeks the timeline when rendering, like inside of an onUpdate/onComplete
+              pauseTween = 0;
+              next && (tTime += this._zTime = adjustedTime ? -_tinyNum : _tinyNum); // it didn't finish rendering, so adjust zTime so that so that the next time render() is called it'll be forced (to render any remaining children)
+
+              break;
+            }
+          }
+
+          child = next;
+        }
+      }
+
+      if (pauseTween && !suppressEvents) {
+        this.pause();
+        pauseTween.render(time >= prevTime ? 0 : -_tinyNum)._zTime = time >= prevTime ? 1 : -1;
+
+        if (this._ts) {
+          //the callback resumed playback! So since we may have held back the playhead due to where the pause is positioned, go ahead and jump to where it's SUPPOSED to be (if no pause happened).
+          this._start = prevStart; //if the pause was at an earlier time and the user resumed in the callback, it could reposition the timeline (changing its startTime), throwing things off slightly, so we make sure the _start doesn't shift.
+
+          _setEnd(this);
+
+          return this.render(totalTime, suppressEvents, force);
+        }
+      }
+
+      this._onUpdate && !suppressEvents && _callback(this, "onUpdate", true);
+      if (tTime === tDur && this._tTime >= this.totalDuration() || !tTime && prevTime) if (prevStart === this._start || Math.abs(timeScale) !== Math.abs(this._ts)) if (!this._lock) {
+        // remember, a child's callback may alter this timeline's playhead or timeScale which is why we need to add some of these checks.
+        (totalTime || !dur) && (tTime === tDur && this._ts > 0 || !tTime && this._ts < 0) && _removeFromParent(this, 1); // don't remove if the timeline is reversed and the playhead isn't at 0, otherwise tl.progress(1).reverse() won't work. Only remove if the playhead is at the end and timeScale is positive, or if the playhead is at 0 and the timeScale is negative.
+
+        if (!suppressEvents && !(totalTime < 0 && !prevTime) && (tTime || prevTime || !tDur)) {
+          _callback(this, tTime === tDur && totalTime >= 0 ? "onComplete" : "onReverseComplete", true);
+
+          this._prom && !(tTime < tDur && this.timeScale() > 0) && this._prom();
+        }
+      }
+    }
+
+    return this;
+  };
+
+  _proto2.add = function add(child, position) {
+    var _this2 = this;
+
+    _isNumber(position) || (position = _parsePosition(this, position, child));
+
+    if (!(child instanceof Animation)) {
+      if (_isArray(child)) {
+        child.forEach(function (obj) {
+          return _this2.add(obj, position);
+        });
+        return this;
+      }
+
+      if (_isString(child)) {
+        return this.addLabel(child, position);
+      }
+
+      if (_isFunction(child)) {
+        child = Tween.delayedCall(0, child);
+      } else {
+        return this;
+      }
+    }
+
+    return this !== child ? _addToTimeline(this, child, position) : this; //don't allow a timeline to be added to itself as a child!
+  };
+
+  _proto2.getChildren = function getChildren(nested, tweens, timelines, ignoreBeforeTime) {
+    if (nested === void 0) {
+      nested = true;
+    }
+
+    if (tweens === void 0) {
+      tweens = true;
+    }
+
+    if (timelines === void 0) {
+      timelines = true;
+    }
+
+    if (ignoreBeforeTime === void 0) {
+      ignoreBeforeTime = -_bigNum;
+    }
+
+    var a = [],
+        child = this._first;
+
+    while (child) {
+      if (child._start >= ignoreBeforeTime) {
+        if (child instanceof Tween) {
+          tweens && a.push(child);
+        } else {
+          timelines && a.push(child);
+          nested && a.push.apply(a, child.getChildren(true, tweens, timelines));
+        }
+      }
+
+      child = child._next;
+    }
+
+    return a;
+  };
+
+  _proto2.getById = function getById(id) {
+    var animations = this.getChildren(1, 1, 1),
+        i = animations.length;
+
+    while (i--) {
+      if (animations[i].vars.id === id) {
+        return animations[i];
+      }
+    }
+  };
+
+  _proto2.remove = function remove(child) {
+    if (_isString(child)) {
+      return this.removeLabel(child);
+    }
+
+    if (_isFunction(child)) {
+      return this.killTweensOf(child);
+    }
+
+    child.parent === this && _removeLinkedListItem(this, child);
+
+    if (child === this._recent) {
+      this._recent = this._last;
+    }
+
+    return _uncache(this);
+  };
+
+  _proto2.totalTime = function totalTime(_totalTime2, suppressEvents) {
+    if (!arguments.length) {
+      return this._tTime;
+    }
+
+    this._forcing = 1;
+
+    if (!this._dp && this._ts) {
+      //special case for the global timeline (or any other that has no parent or detached parent).
+      this._start = _roundPrecise(_ticker.time - (this._ts > 0 ? _totalTime2 / this._ts : (this.totalDuration() - _totalTime2) / -this._ts));
+    }
+
+    _Animation.prototype.totalTime.call(this, _totalTime2, suppressEvents);
+
+    this._forcing = 0;
+    return this;
+  };
+
+  _proto2.addLabel = function addLabel(label, position) {
+    this.labels[label] = _parsePosition(this, position);
+    return this;
+  };
+
+  _proto2.removeLabel = function removeLabel(label) {
+    delete this.labels[label];
+    return this;
+  };
+
+  _proto2.addPause = function addPause(position, callback, params) {
+    var t = Tween.delayedCall(0, callback || _emptyFunc, params);
+    t.data = "isPause";
+    this._hasPause = 1;
+    return _addToTimeline(this, t, _parsePosition(this, position));
+  };
+
+  _proto2.removePause = function removePause(position) {
+    var child = this._first;
+    position = _parsePosition(this, position);
+
+    while (child) {
+      if (child._start === position && child.data === "isPause") {
+        _removeFromParent(child);
+      }
+
+      child = child._next;
+    }
+  };
+
+  _proto2.killTweensOf = function killTweensOf(targets, props, onlyActive) {
+    var tweens = this.getTweensOf(targets, onlyActive),
+        i = tweens.length;
+
+    while (i--) {
+      _overwritingTween !== tweens[i] && tweens[i].kill(targets, props);
+    }
+
+    return this;
+  };
+
+  _proto2.getTweensOf = function getTweensOf(targets, onlyActive) {
+    var a = [],
+        parsedTargets = toArray(targets),
+        child = this._first,
+        isGlobalTime = _isNumber(onlyActive),
+        // a number is interpreted as a global time. If the animation spans
+    children;
+
+    while (child) {
+      if (child instanceof Tween) {
+        if (_arrayContainsAny(child._targets, parsedTargets) && (isGlobalTime ? (!_overwritingTween || child._initted && child._ts) && child.globalTime(0) <= onlyActive && child.globalTime(child.totalDuration()) > onlyActive : !onlyActive || child.isActive())) {
+          // note: if this is for overwriting, it should only be for tweens that aren't paused and are initted.
+          a.push(child);
+        }
+      } else if ((children = child.getTweensOf(parsedTargets, onlyActive)).length) {
+        a.push.apply(a, children);
+      }
+
+      child = child._next;
+    }
+
+    return a;
+  } // potential future feature - targets() on timelines
+  // targets() {
+  // 	let result = [];
+  // 	this.getChildren(true, true, false).forEach(t => result.push(...t.targets()));
+  // 	return result.filter((v, i) => result.indexOf(v) === i);
+  // }
+  ;
+
+  _proto2.tweenTo = function tweenTo(position, vars) {
+    vars = vars || {};
+
+    var tl = this,
+        endTime = _parsePosition(tl, position),
+        _vars = vars,
+        startAt = _vars.startAt,
+        _onStart = _vars.onStart,
+        onStartParams = _vars.onStartParams,
+        immediateRender = _vars.immediateRender,
+        initted,
+        tween = Tween.to(tl, _setDefaults({
+      ease: vars.ease || "none",
+      lazy: false,
+      immediateRender: false,
+      time: endTime,
+      overwrite: "auto",
+      duration: vars.duration || Math.abs((endTime - (startAt && "time" in startAt ? startAt.time : tl._time)) / tl.timeScale()) || _tinyNum,
+      onStart: function onStart() {
+        tl.pause();
+
+        if (!initted) {
+          var duration = vars.duration || Math.abs((endTime - (startAt && "time" in startAt ? startAt.time : tl._time)) / tl.timeScale());
+          tween._dur !== duration && _setDuration(tween, duration, 0, 1).render(tween._time, true, true);
+          initted = 1;
+        }
+
+        _onStart && _onStart.apply(tween, onStartParams || []); //in case the user had an onStart in the vars - we don't want to overwrite it.
+      }
+    }, vars));
+
+    return immediateRender ? tween.render(0) : tween;
+  };
+
+  _proto2.tweenFromTo = function tweenFromTo(fromPosition, toPosition, vars) {
+    return this.tweenTo(toPosition, _setDefaults({
+      startAt: {
+        time: _parsePosition(this, fromPosition)
+      }
+    }, vars));
+  };
+
+  _proto2.recent = function recent() {
+    return this._recent;
+  };
+
+  _proto2.nextLabel = function nextLabel(afterTime) {
+    if (afterTime === void 0) {
+      afterTime = this._time;
+    }
+
+    return _getLabelInDirection(this, _parsePosition(this, afterTime));
+  };
+
+  _proto2.previousLabel = function previousLabel(beforeTime) {
+    if (beforeTime === void 0) {
+      beforeTime = this._time;
+    }
+
+    return _getLabelInDirection(this, _parsePosition(this, beforeTime), 1);
+  };
+
+  _proto2.currentLabel = function currentLabel(value) {
+    return arguments.length ? this.seek(value, true) : this.previousLabel(this._time + _tinyNum);
+  };
+
+  _proto2.shiftChildren = function shiftChildren(amount, adjustLabels, ignoreBeforeTime) {
+    if (ignoreBeforeTime === void 0) {
+      ignoreBeforeTime = 0;
+    }
+
+    var child = this._first,
+        labels = this.labels,
+        p;
+    amount = _roundPrecise(amount);
+
+    while (child) {
+      if (child._start >= ignoreBeforeTime) {
+        child._start += amount;
+        child._end += amount;
+      }
+
+      child = child._next;
+    }
+
+    if (adjustLabels) {
+      for (p in labels) {
+        if (labels[p] >= ignoreBeforeTime) {
+          labels[p] += amount;
+        }
+      }
+    }
+
+    return _uncache(this);
+  };
+
+  _proto2.invalidate = function invalidate(soft) {
+    var child = this._first;
+    this._lock = 0;
+
+    while (child) {
+      child.invalidate(soft);
+      child = child._next;
+    }
+
+    return _Animation.prototype.invalidate.call(this, soft);
+  };
+
+  _proto2.clear = function clear(includeLabels) {
+    if (includeLabels === void 0) {
+      includeLabels = true;
+    }
+
+    var child = this._first,
+        next;
+
+    while (child) {
+      next = child._next;
+      this.remove(child);
+      child = next;
+    }
+
+    this._dp && (this._time = this._tTime = this._pTime = 0);
+    includeLabels && (this.labels = {});
+    return _uncache(this);
+  };
+
+  _proto2.totalDuration = function totalDuration(value) {
+    var max = 0,
+        self = this,
+        child = self._last,
+        prevStart = _bigNum,
+        prev,
+        start,
+        parent;
+
+    if (arguments.length) {
+      return self.timeScale((self._repeat < 0 ? self.duration() : self.totalDuration()) / (self.reversed() ? -value : value));
+    }
+
+    if (self._dirty) {
+      parent = self.parent;
+
+      while (child) {
+        prev = child._prev; //record it here in case the tween changes position in the sequence...
+
+        child._dirty && child.totalDuration(); //could change the tween._startTime, so make sure the animation's cache is clean before analyzing it.
+
+        start = child._start;
+
+        if (start > prevStart && self._sort && child._ts && !self._lock) {
+          //in case one of the tweens shifted out of order, it needs to be re-inserted into the correct position in the sequence
+          self._lock = 1; //prevent endless recursive calls - there are methods that get triggered that check duration/totalDuration when we add().
+
+          _addToTimeline(self, child, start - child._delay, 1)._lock = 0;
+        } else {
+          prevStart = start;
+        }
+
+        if (start < 0 && child._ts) {
+          //children aren't allowed to have negative startTimes unless smoothChildTiming is true, so adjust here if one is found.
+          max -= start;
+
+          if (!parent && !self._dp || parent && parent.smoothChildTiming) {
+            self._start += _roundPrecise(start / self._ts);
+            self._time -= start;
+            self._tTime -= start;
+          }
+
+          self.shiftChildren(-start, false, -1e999);
+          prevStart = 0;
+        }
+
+        child._end > max && child._ts && (max = child._end);
+        child = prev;
+      }
+
+      _setDuration(self, self === _globalTimeline && self._time > max ? self._time : max, 1, 1);
+
+      self._dirty = 0;
+    }
+
+    return self._tDur;
+  };
+
+  Timeline.updateRoot = function updateRoot(time) {
+    if (_globalTimeline._ts) {
+      _lazySafeRender(_globalTimeline, _parentToChildTotalTime(time, _globalTimeline));
+
+      _lastRenderedFrame = _ticker.frame;
+    }
+
+    if (_ticker.frame >= _nextGCFrame) {
+      _nextGCFrame += _config.autoSleep || 120;
+      var child = _globalTimeline._first;
+      if (!child || !child._ts) if (_config.autoSleep && _ticker._listeners.length < 2) {
+        while (child && !child._ts) {
+          child = child._next;
+        }
+
+        child || _ticker.sleep();
+      }
+    }
+  };
+
+  return Timeline;
+}(Animation);
+
+_setDefaults(Timeline.prototype, {
+  _lock: 0,
+  _hasPause: 0,
+  _forcing: 0
+});
+
+var _addComplexStringPropTween = function _addComplexStringPropTween(target, prop, start, end, setter, stringFilter, funcParam) {
+  //note: we call _addComplexStringPropTween.call(tweenInstance...) to ensure that it's scoped properly. We may call it from within a plugin too, thus "this" would refer to the plugin.
+  var pt = new PropTween(this._pt, target, prop, 0, 1, _renderComplexString, null, setter),
+      index = 0,
+      matchIndex = 0,
+      result,
+      startNums,
+      color,
+      endNum,
+      chunk,
+      startNum,
+      hasRandom,
+      a;
+  pt.b = start;
+  pt.e = end;
+  start += ""; //ensure values are strings
+
+  end += "";
+
+  if (hasRandom = ~end.indexOf("random(")) {
+    end = _replaceRandom(end);
+  }
+
+  if (stringFilter) {
+    a = [start, end];
+    stringFilter(a, target, prop); //pass an array with the starting and ending values and let the filter do whatever it needs to the values.
+
+    start = a[0];
+    end = a[1];
+  }
+
+  startNums = start.match(_complexStringNumExp) || [];
+
+  while (result = _complexStringNumExp.exec(end)) {
+    endNum = result[0];
+    chunk = end.substring(index, result.index);
+
+    if (color) {
+      color = (color + 1) % 5;
+    } else if (chunk.substr(-5) === "rgba(") {
+      color = 1;
+    }
+
+    if (endNum !== startNums[matchIndex++]) {
+      startNum = parseFloat(startNums[matchIndex - 1]) || 0; //these nested PropTweens are handled in a special way - we'll never actually call a render or setter method on them. We'll just loop through them in the parent complex string PropTween's render method.
+
+      pt._pt = {
+        _next: pt._pt,
+        p: chunk || matchIndex === 1 ? chunk : ",",
+        //note: SVG spec allows omission of comma/space when a negative sign is wedged between two numbers, like 2.5-5.3 instead of 2.5,-5.3 but when tweening, the negative value may switch to positive, so we insert the comma just in case.
+        s: startNum,
+        c: endNum.charAt(1) === "=" ? _parseRelative(startNum, endNum) - startNum : parseFloat(endNum) - startNum,
+        m: color && color < 4 ? Math.round : 0
+      };
+      index = _complexStringNumExp.lastIndex;
+    }
+  }
+
+  pt.c = index < end.length ? end.substring(index, end.length) : ""; //we use the "c" of the PropTween to store the final part of the string (after the last number)
+
+  pt.fp = funcParam;
+
+  if (_relExp.test(end) || hasRandom) {
+    pt.e = 0; //if the end string contains relative values or dynamic random(...) values, delete the end it so that on the final render we don't actually set it to the string with += or -= characters (forces it to use the calculated value).
+  }
+
+  this._pt = pt; //start the linked list with this new PropTween. Remember, we call _addComplexStringPropTween.call(tweenInstance...) to ensure that it's scoped properly. We may call it from within a plugin too, thus "this" would refer to the plugin.
+
+  return pt;
+},
+    _addPropTween = function _addPropTween(target, prop, start, end, index, targets, modifier, stringFilter, funcParam, optional) {
+  _isFunction(end) && (end = end(index || 0, target, targets));
+  var currentValue = target[prop],
+      parsedStart = start !== "get" ? start : !_isFunction(currentValue) ? currentValue : funcParam ? target[prop.indexOf("set") || !_isFunction(target["get" + prop.substr(3)]) ? prop : "get" + prop.substr(3)](funcParam) : target[prop](),
+      setter = !_isFunction(currentValue) ? _setterPlain : funcParam ? _setterFuncWithParam : _setterFunc,
+      pt;
+
+  if (_isString(end)) {
+    if (~end.indexOf("random(")) {
+      end = _replaceRandom(end);
+    }
+
+    if (end.charAt(1) === "=") {
+      pt = _parseRelative(parsedStart, end) + (getUnit(parsedStart) || 0);
+
+      if (pt || pt === 0) {
+        // to avoid isNaN, like if someone passes in a value like "!= whatever"
+        end = pt;
+      }
+    }
+  }
+
+  if (!optional || parsedStart !== end || _forceAllPropTweens) {
+    if (!isNaN(parsedStart * end) && end !== "") {
+      // fun fact: any number multiplied by "" is evaluated as the number 0!
+      pt = new PropTween(this._pt, target, prop, +parsedStart || 0, end - (parsedStart || 0), typeof currentValue === "boolean" ? _renderBoolean : _renderPlain, 0, setter);
+      funcParam && (pt.fp = funcParam);
+      modifier && pt.modifier(modifier, this, target);
+      return this._pt = pt;
+    }
+
+    !currentValue && !(prop in target) && _missingPlugin(prop, end);
+    return _addComplexStringPropTween.call(this, target, prop, parsedStart, end, setter, stringFilter || _config.stringFilter, funcParam);
+  }
+},
+    //creates a copy of the vars object and processes any function-based values (putting the resulting values directly into the copy) as well as strings with "random()" in them. It does NOT process relative values.
+_processVars = function _processVars(vars, index, target, targets, tween) {
+  _isFunction(vars) && (vars = _parseFuncOrString(vars, tween, index, target, targets));
+
+  if (!_isObject(vars) || vars.style && vars.nodeType || _isArray(vars) || _isTypedArray(vars)) {
+    return _isString(vars) ? _parseFuncOrString(vars, tween, index, target, targets) : vars;
+  }
+
+  var copy = {},
+      p;
+
+  for (p in vars) {
+    copy[p] = _parseFuncOrString(vars[p], tween, index, target, targets);
+  }
+
+  return copy;
+},
+    _checkPlugin = function _checkPlugin(property, vars, tween, index, target, targets) {
+  var plugin, pt, ptLookup, i;
+
+  if (_plugins[property] && (plugin = new _plugins[property]()).init(target, plugin.rawVars ? vars[property] : _processVars(vars[property], index, target, targets, tween), tween, index, targets) !== false) {
+    tween._pt = pt = new PropTween(tween._pt, target, property, 0, 1, plugin.render, plugin, 0, plugin.priority);
+
+    if (tween !== _quickTween) {
+      ptLookup = tween._ptLookup[tween._targets.indexOf(target)]; //note: we can't use tween._ptLookup[index] because for staggered tweens, the index from the fullTargets array won't match what it is in each individual tween that spawns from the stagger.
+
+      i = plugin._props.length;
+
+      while (i--) {
+        ptLookup[plugin._props[i]] = pt;
+      }
+    }
+  }
+
+  return plugin;
+},
+    _overwritingTween,
+    //store a reference temporarily so we can avoid overwriting itself.
+_forceAllPropTweens,
+    _initTween = function _initTween(tween, time, tTime) {
+  var vars = tween.vars,
+      ease = vars.ease,
+      startAt = vars.startAt,
+      immediateRender = vars.immediateRender,
+      lazy = vars.lazy,
+      onUpdate = vars.onUpdate,
+      runBackwards = vars.runBackwards,
+      yoyoEase = vars.yoyoEase,
+      keyframes = vars.keyframes,
+      autoRevert = vars.autoRevert,
+      dur = tween._dur,
+      prevStartAt = tween._startAt,
+      targets = tween._targets,
+      parent = tween.parent,
+      fullTargets = parent && parent.data === "nested" ? parent.vars.targets : targets,
+      autoOverwrite = tween._overwrite === "auto" && !_suppressOverwrites,
+      tl = tween.timeline,
+      reverseEase = vars.easeReverse || yoyoEase,
+      cleanVars,
+      i,
+      p,
+      pt,
+      target,
+      hasPriority,
+      gsData,
+      harness,
+      plugin,
+      ptLookup,
+      index,
+      harnessVars,
+      overwritten;
+  tl && (!keyframes || !ease) && (ease = "none");
+  tween._ease = _parseEase(ease, _defaults.ease);
+  tween._rEase = reverseEase && (_parseEase(reverseEase) || tween._ease);
+  tween._from = !tl && !!vars.runBackwards; //nested timelines should never run backwards - the backwards-ness is in the child tweens.
+
+  if (tween._from) tween.ratio = 1;
+
+  if (!tl || keyframes && !vars.stagger) {
+    //if there's an internal timeline, skip all the parsing because we passed that task down the chain.
+    harness = targets[0] ? _getCache(targets[0]).harness : 0;
+    harnessVars = harness && vars[harness.prop]; //someone may need to specify CSS-specific values AND non-CSS values, like if the element has an "x" property plus it's a standard DOM element. We allow people to distinguish by wrapping plugin-specific stuff in a css:{} object for example.
+
+    cleanVars = _copyExcluding(vars, _reservedProps);
+
+    if (prevStartAt) {
+      prevStartAt._zTime < 0 && prevStartAt.progress(1); // in case it's a lazy startAt that hasn't rendered yet.
+
+      time < 0 && runBackwards && immediateRender && !autoRevert ? prevStartAt.render(-1, true) : prevStartAt.revert(runBackwards && dur ? _revertConfigNoKill : _startAtRevertConfig); // if it's a "startAt" (not "from()" or runBackwards: true), we only need to do a shallow revert (keep transforms cached in CSSPlugin)
+      // don't just _removeFromParent(prevStartAt.render(-1, true)) because that'll leave inline styles. We're creating a new _startAt for "startAt" tweens that re-capture things to ensure that if the pre-tween values changed since the tween was created, they're recorded.
+
+      prevStartAt._lazy = 0;
+    }
+
+    if (startAt) {
+      _removeFromParent(tween._startAt = Tween.set(targets, _setDefaults({
+        data: "isStart",
+        overwrite: false,
+        parent: parent,
+        immediateRender: true,
+        lazy: !prevStartAt && _isNotFalse(lazy),
+        startAt: null,
+        delay: 0,
+        onUpdate: onUpdate && function () {
+          return _callback(tween, "onUpdate");
+        },
+        stagger: 0
+      }, startAt))); //copy the properties/values into a new object to avoid collisions, like var to = {x:0}, from = {x:500}; timeline.fromTo(e, from, to).fromTo(e, to, from);
+
+
+      tween._startAt._dp = 0; // don't allow it to get put back into root timeline! Like when revert() is called and totalTime() gets set.
+
+      tween._startAt._sat = tween; // used in globalTime(). _sat stands for _startAtTween
+
+      time < 0 && (_reverting || !immediateRender && !autoRevert) && tween._startAt.revert(_revertConfigNoKill); // rare edge case, like if a render is forced in the negative direction of a non-initted tween.
+
+      if (immediateRender) {
+        if (dur && time <= 0 && tTime <= 0) {
+          // check tTime here because in the case of a yoyo tween whose playhead gets pushed to the end like tween.progress(1), we should allow it through so that the onComplete gets fired properly.
+          time && (tween._zTime = time);
+          return; //we skip initialization here so that overwriting doesn't occur until the tween actually begins. Otherwise, if you create several immediateRender:true tweens of the same target/properties to drop into a Timeline, the last one created would overwrite the first ones because they didn't get placed into the timeline yet before the first render occurs and kicks in overwriting.
+        }
+      }
+    } else if (runBackwards && dur) {
+      // from() tweens must be handled uniquely: their beginning values must be rendered but we don't want overwriting to occur yet (when time is still 0). Wait until the tween actually begins before doing all the routines like overwriting. At that time, we should render at the END of the tween to ensure that things initialize correctly (remember, from() tweens go backwards)
+      if (!prevStartAt) {
+        time && (immediateRender = false); //in rare cases (like if a from() tween runs and then is invalidate()-ed), immediateRender could be true but the initial forced-render gets skipped, so there's no need to force the render in this context when the _time is greater than 0
+
+        p = _setDefaults({
+          overwrite: false,
+          data: "isFromStart",
+          //we tag the tween with as "isFromStart" so that if [inside a plugin] we need to only do something at the very END of a tween, we have a way of identifying this tween as merely the one that's setting the beginning values for a "from()" tween. For example, clearProps in CSSPlugin should only get applied at the very END of a tween and without this tag, from(...{height:100, clearProps:"height", delay:1}) would wipe the height at the beginning of the tween and after 1 second, it'd kick back in.
+          lazy: immediateRender && !prevStartAt && _isNotFalse(lazy),
+          immediateRender: immediateRender,
+          //zero-duration tweens render immediately by default, but if we're not specifically instructed to render this tween immediately, we should skip this and merely _init() to record the starting values (rendering them immediately would push them to completion which is wasteful in that case - we'd have to render(-1) immediately after)
+          stagger: 0,
+          parent: parent //ensures that nested tweens that had a stagger are handled properly, like gsap.from(".class", {y: gsap.utils.wrap([-100,100]), stagger: 0.5})
+
+        }, cleanVars);
+        harnessVars && (p[harness.prop] = harnessVars); // in case someone does something like .from(..., {css:{}})
+
+        _removeFromParent(tween._startAt = Tween.set(targets, p));
+
+        tween._startAt._dp = 0; // don't allow it to get put back into root timeline!
+
+        tween._startAt._sat = tween; // used in globalTime()
+
+        time < 0 && (_reverting ? tween._startAt.revert(_revertConfigNoKill) : tween._startAt.render(-1, true));
+        tween._zTime = time;
+
+        if (!immediateRender) {
+          _initTween(tween._startAt, _tinyNum, _tinyNum); //ensures that the initial values are recorded
+
+        } else if (!time) {
+          return;
+        }
+      }
+    }
+
+    tween._pt = tween._ptCache = 0;
+    lazy = dur && _isNotFalse(lazy) || lazy && !dur;
+
+    for (i = 0; i < targets.length; i++) {
+      target = targets[i];
+      gsData = target._gsap || _harness(targets)[i]._gsap;
+      tween._ptLookup[i] = ptLookup = {};
+      _lazyLookup[gsData.id] && _lazyTweens.length && _lazyRender(); //if other tweens of the same target have recently initted but haven't rendered yet, we've got to force the render so that the starting values are correct (imagine populating a timeline with a bunch of sequential tweens and then jumping to the end)
+
+      index = fullTargets === targets ? i : fullTargets.indexOf(target);
+
+      if (harness && (plugin = new harness()).init(target, harnessVars || cleanVars, tween, index, fullTargets) !== false) {
+        tween._pt = pt = new PropTween(tween._pt, target, plugin.name, 0, 1, plugin.render, plugin, 0, plugin.priority);
+
+        plugin._props.forEach(function (name) {
+          ptLookup[name] = pt;
+        });
+
+        plugin.priority && (hasPriority = 1);
+      }
+
+      if (!harness || harnessVars) {
+        for (p in cleanVars) {
+          if (_plugins[p] && (plugin = _checkPlugin(p, cleanVars, tween, index, target, fullTargets))) {
+            plugin.priority && (hasPriority = 1);
+          } else {
+            ptLookup[p] = pt = _addPropTween.call(tween, target, p, "get", cleanVars[p], index, fullTargets, 0, vars.stringFilter);
+          }
+        }
+      }
+
+      tween._op && tween._op[i] && tween.kill(target, tween._op[i]);
+
+      if (autoOverwrite && tween._pt) {
+        _overwritingTween = tween;
+
+        _globalTimeline.killTweensOf(target, ptLookup, tween.globalTime(time)); // make sure the overwriting doesn't overwrite THIS tween!!!
+
+
+        overwritten = !tween.parent;
+        _overwritingTween = 0;
+      }
+
+      tween._pt && lazy && (_lazyLookup[gsData.id] = 1);
+    }
+
+    hasPriority && _sortPropTweensByPriority(tween);
+    tween._onInit && tween._onInit(tween); //plugins like RoundProps must wait until ALL of the PropTweens are instantiated. In the plugin's init() function, it sets the _onInit on the tween instance. May not be pretty/intuitive, but it's fast and keeps file size down.
+  }
+
+  tween._onUpdate = onUpdate;
+  tween._initted = (!tween._op || tween._pt) && !overwritten; // if overwrittenProps resulted in the entire tween being killed, do NOT flag it as initted or else it may render for one tick.
+
+  keyframes && time <= 0 && tl.render(_bigNum, true, true); // if there's a 0% keyframe, it'll render in the "before" state for any staggered/delayed animations thus when the following tween initializes, it'll use the "before" state instead of the "after" state as the initial values.
+},
+    _updatePropTweens = function _updatePropTweens(tween, property, value, start, startIsRelative, ratio, time, skipRecursion) {
+  var ptCache = (tween._pt && tween._ptCache || (tween._ptCache = {}))[property],
+      pt,
+      rootPT,
+      lookup,
+      i;
+
+  if (!ptCache) {
+    ptCache = tween._ptCache[property] = [];
+    lookup = tween._ptLookup;
+    i = tween._targets.length;
+
+    while (i--) {
+      pt = lookup[i][property];
+
+      if (pt && pt.d && pt.d._pt) {
+        // it's a plugin, so find the nested PropTween
+        pt = pt.d._pt;
+
+        while (pt && pt.p !== property && pt.fp !== property) {
+          // "fp" is functionParam for things like setting CSS variables which require .setProperty("--var-name", value)
+          pt = pt._next;
+        }
+      }
+
+      if (!pt) {
+        // there is no PropTween associated with that property, so we must FORCE one to be created and ditch out of this
+        // if the tween has other properties that already rendered at new positions, we'd normally have to rewind to put them back like tween.render(0, true) before forcing an _initTween(), but that can create another edge case like tweening a timeline's progress would trigger onUpdates to fire which could move other things around. It's better to just inform users that .resetTo() should ONLY be used for tweens that already have that property. For example, you can't gsap.to(...{ y: 0 }) and then tween.restTo("x", 200) for example.
+        _forceAllPropTweens = 1; // otherwise, when we _addPropTween() and it finds no change between the start and end values, it skips creating a PropTween (for efficiency...why tween when there's no difference?) but in this case we NEED that PropTween created so we can edit it.
+
+        tween.vars[property] = "+=0";
+
+        _initTween(tween, time);
+
+        _forceAllPropTweens = 0;
+        return skipRecursion ? _warn(property + " not eligible for reset. Try splitting into individual properties") : 1; // if someone tries to do a quickTo() on a special property like borderRadius which must get split into 4 different properties, that's not eligible for .resetTo().
+      }
+
+      ptCache.push(pt);
+    }
+  }
+
+  i = ptCache.length;
+
+  while (i--) {
+    rootPT = ptCache[i];
+    pt = rootPT._pt || rootPT; // complex values may have nested PropTweens. We only accommodate the FIRST value.
+
+    pt.s = (start || start === 0) && !startIsRelative ? start : pt.s + (start || 0) + ratio * pt.c;
+    pt.c = value - pt.s;
+    rootPT.e && (rootPT.e = _round(value) + getUnit(rootPT.e)); // mainly for CSSPlugin (end value)
+
+    rootPT.b && (rootPT.b = pt.s + getUnit(rootPT.b)); // (beginning value)
+  }
+},
+    _addAliasesToVars = function _addAliasesToVars(targets, vars) {
+  var harness = targets[0] ? _getCache(targets[0]).harness : 0,
+      propertyAliases = harness && harness.aliases,
+      copy,
+      p,
+      i,
+      aliases;
+
+  if (!propertyAliases) {
+    return vars;
+  }
+
+  copy = _merge({}, vars);
+
+  for (p in propertyAliases) {
+    if (p in copy) {
+      aliases = propertyAliases[p].split(",");
+      i = aliases.length;
+
+      while (i--) {
+        copy[aliases[i]] = copy[p];
+      }
+    }
+  }
+
+  return copy;
+},
+    // parses multiple formats, like {"0%": {x: 100}, {"50%": {x: -20}} and { x: {"0%": 100, "50%": -20} }, and an "ease" can be set on any object. We populate an "allProps" object with an Array for each property, like {x: [{}, {}], y:[{}, {}]} with data for each property tween. The objects have a "t" (time), "v", (value), and "e" (ease) property. This allows us to piece together a timeline later.
+_parseKeyframe = function _parseKeyframe(prop, obj, allProps, easeEach) {
+  var ease = obj.ease || easeEach || "power1.inOut",
+      p,
+      a;
+
+  if (_isArray(obj)) {
+    a = allProps[prop] || (allProps[prop] = []); // t = time (out of 100), v = value, e = ease
+
+    obj.forEach(function (value, i) {
+      return a.push({
+        t: i / (obj.length - 1) * 100,
+        v: value,
+        e: ease
+      });
+    });
+  } else {
+    for (p in obj) {
+      a = allProps[p] || (allProps[p] = []);
+      p === "ease" || a.push({
+        t: parseFloat(prop),
+        v: obj[p],
+        e: ease
+      });
+    }
+  }
+},
+    _parseFuncOrString = function _parseFuncOrString(value, tween, i, target, targets) {
+  return _isFunction(value) ? value.call(tween, i, target, targets) : _isString(value) && ~value.indexOf("random(") ? _replaceRandom(value) : value;
+},
+    _staggerTweenProps = _callbackNames + "repeat,repeatDelay,yoyo,repeatRefresh,yoyoEase,easeReverse,autoRevert",
+    _staggerPropsToSkip = {};
+
+_forEachName(_staggerTweenProps + ",id,stagger,delay,duration,paused,scrollTrigger", function (name) {
+  return _staggerPropsToSkip[name] = 1;
+});
+
+_staggerTweenProps = _staggerTweenProps.split(",");
+/*
+ * --------------------------------------------------------------------------------------
+ * TWEEN
+ * --------------------------------------------------------------------------------------
+ */
+
+var Tween = /*#__PURE__*/function (_Animation2) {
+  _inheritsLoose(Tween, _Animation2);
+
+  function Tween(targets, vars, position, skipInherit) {
+    var _this3;
+
+    if (typeof vars === "number") {
+      position.duration = vars;
+      vars = position;
+      position = null;
+    }
+
+    _this3 = _Animation2.call(this, skipInherit ? vars : _inheritDefaults(vars)) || this;
+    var _this3$vars = _this3.vars,
+        duration = _this3$vars.duration,
+        delay = _this3$vars.delay,
+        immediateRender = _this3$vars.immediateRender,
+        stagger = _this3$vars.stagger,
+        overwrite = _this3$vars.overwrite,
+        keyframes = _this3$vars.keyframes,
+        defaults = _this3$vars.defaults,
+        scrollTrigger = _this3$vars.scrollTrigger,
+        parent = vars.parent || _globalTimeline,
+        parsedTargets = (_isArray(targets) || _isTypedArray(targets) ? _isNumber(targets[0]) : "length" in vars) ? [targets] : toArray(targets),
+        tl,
+        i,
+        copy,
+        l,
+        p,
+        curTarget,
+        staggerFunc,
+        staggerVarsToMerge;
+    _this3._targets = parsedTargets.length ? _harness(parsedTargets) : _warn("GSAP target " + targets + " not found. https://gsap.com", !_config.nullTargetWarn) || [];
+    _this3._ptLookup = []; //PropTween lookup. An array containing an object for each target, having keys for each tweening property
+
+    _this3._overwrite = overwrite;
+
+    if (keyframes || stagger || _isFuncOrString(duration) || _isFuncOrString(delay)) {
+      vars = _this3.vars;
+      var easeReverse = vars.easeReverse || vars.yoyoEase;
+      tl = _this3.timeline = new Timeline({
+        data: "nested",
+        defaults: defaults || {},
+        targets: parent && parent.data === "nested" ? parent.vars.targets : parsedTargets
+      }); // we need to store the targets because for staggers and keyframes, we end up creating an individual tween for each but function-based values need to know the index and the whole Array of targets.
+
+      tl.kill();
+      tl.parent = tl._dp = _assertThisInitialized(_this3);
+      tl._start = 0;
+
+      if (stagger || _isFuncOrString(duration) || _isFuncOrString(delay)) {
+        l = parsedTargets.length;
+        staggerFunc = stagger && distribute(stagger);
+
+        if (_isObject(stagger)) {
+          //users can pass in callbacks like onStart/onComplete in the stagger object. These should fire with each individual tween.
+          for (p in stagger) {
+            if (~_staggerTweenProps.indexOf(p)) {
+              staggerVarsToMerge || (staggerVarsToMerge = {});
+              staggerVarsToMerge[p] = stagger[p];
+            }
+          }
+        }
+
+        for (i = 0; i < l; i++) {
+          copy = _copyExcluding(vars, _staggerPropsToSkip);
+          copy.stagger = 0;
+          easeReverse && (copy.easeReverse = easeReverse);
+          staggerVarsToMerge && _merge(copy, staggerVarsToMerge);
+          curTarget = parsedTargets[i]; //don't just copy duration or delay because if they're a string or function, we'd end up in an infinite loop because _isFuncOrString() would evaluate as true in the child tweens, entering this loop, etc. So we parse the value straight from vars and default to 0.
+
+          copy.duration = +_parseFuncOrString(duration, _assertThisInitialized(_this3), i, curTarget, parsedTargets);
+          copy.delay = (+_parseFuncOrString(delay, _assertThisInitialized(_this3), i, curTarget, parsedTargets) || 0) - _this3._delay;
+
+          if (!stagger && l === 1 && copy.delay) {
+            // if someone does delay:"random(1, 5)", repeat:-1, for example, the delay shouldn't be inside the repeat.
+            _this3._delay = delay = copy.delay;
+            _this3._start += delay;
+            copy.delay = 0;
+          }
+
+          tl.to(curTarget, copy, staggerFunc ? staggerFunc(i, curTarget, parsedTargets) : 0);
+          tl._ease = _easeMap.none;
+        }
+
+        tl.duration() ? duration = delay = 0 : _this3.timeline = 0; // if the timeline's duration is 0, we don't need a timeline internally!
+      } else if (keyframes) {
+        _inheritDefaults(_setDefaults(tl.vars.defaults, {
+          ease: "none"
+        }));
+
+        tl._ease = _parseEase(keyframes.ease || vars.ease || "none");
+        var time = 0,
+            a,
+            kf,
+            v;
+
+        if (_isArray(keyframes)) {
+          keyframes.forEach(function (frame) {
+            return tl.to(parsedTargets, frame, ">");
+          });
+          tl.duration(); // to ensure tl._dur is cached because we tap into it for performance purposes in the render() method.
+        } else {
+          copy = {};
+
+          for (p in keyframes) {
+            p === "ease" || p === "easeEach" || _parseKeyframe(p, keyframes[p], copy, keyframes.easeEach);
+          }
+
+          for (p in copy) {
+            a = copy[p].sort(function (a, b) {
+              return a.t - b.t;
+            });
+            time = 0;
+
+            for (i = 0; i < a.length; i++) {
+              kf = a[i];
+              v = {
+                ease: kf.e,
+                duration: (kf.t - (i ? a[i - 1].t : 0)) / 100 * duration
+              };
+              v[p] = kf.v;
+              tl.to(parsedTargets, v, time);
+              time += v.duration;
+            }
+          }
+
+          tl.duration() < duration && tl.to({}, {
+            duration: duration - tl.duration()
+          }); // in case keyframes didn't go to 100%
+        }
+      }
+
+      duration || _this3.duration(duration = tl.duration());
+    } else {
+      _this3.timeline = 0; //speed optimization, faster lookups (no going up the prototype chain)
+    }
+
+    if (overwrite === true && !_suppressOverwrites) {
+      _overwritingTween = _assertThisInitialized(_this3);
+
+      _globalTimeline.killTweensOf(parsedTargets);
+
+      _overwritingTween = 0;
+    }
+
+    _addToTimeline(parent, _assertThisInitialized(_this3), position);
+
+    vars.reversed && _this3.reverse();
+    vars.paused && _this3.paused(true);
+
+    if (immediateRender || !duration && !keyframes && _this3._start === _roundPrecise(parent._time) && _isNotFalse(immediateRender) && _hasNoPausedAncestors(_assertThisInitialized(_this3)) && parent.data !== "nested") {
+      _this3._tTime = -_tinyNum; //forces a render without having to set the render() "force" parameter to true because we want to allow lazying by default (using the "force" parameter always forces an immediate full render)
+
+      _this3.render(Math.max(0, -delay) || 0); //in case delay is negative
+
+    }
+
+    scrollTrigger && _scrollTrigger(_assertThisInitialized(_this3), scrollTrigger);
+    return _this3;
+  }
+
+  var _proto3 = Tween.prototype;
+
+  _proto3.render = function render(totalTime, suppressEvents, force) {
+    var prevTime = this._time,
+        tDur = this._tDur,
+        dur = this._dur,
+        isNegative = totalTime < 0,
+        tTime = totalTime > tDur - _tinyNum && !isNegative ? tDur : totalTime < _tinyNum ? 0 : totalTime,
+        time,
+        pt,
+        iteration,
+        cycleDuration,
+        prevIteration,
+        isYoyo,
+        ratio,
+        timeline;
+
+    if (!dur) {
+      _renderZeroDurationTween(this, totalTime, suppressEvents, force);
+    } else if (tTime !== this._tTime || !totalTime || force || !this._initted && this._tTime || this._startAt && this._zTime < 0 !== isNegative || this._lazy) {
+      // this senses if we're crossing over the start time, in which case we must record _zTime and force the render, but we do it in this lengthy conditional way for performance reasons (usually we can skip the calculations): this._initted && (this._zTime < 0) !== (totalTime < 0)
+      time = tTime;
+      timeline = this.timeline;
+
+      if (this._repeat) {
+        //adjust the time for repeats and yoyos
+        cycleDuration = dur + this._rDelay;
+
+        if (this._repeat < -1 && isNegative) {
+          return this.totalTime(cycleDuration * 100 + totalTime, suppressEvents, force);
+        }
+
+        time = _roundPrecise(tTime % cycleDuration); //round to avoid floating point errors. (4 % 0.8 should be 0 but some browsers report it as 0.79999999!)
+
+        if (tTime === tDur) {
+          // the tDur === tTime is for edge cases where there's a lengthy decimal on the duration and it may reach the very end but the time is rendered as not-quite-there (remember, tDur is rounded to 4 decimals whereas dur isn't)
+          iteration = this._repeat;
+          time = dur;
+        } else {
+          prevIteration = _roundPrecise(tTime / cycleDuration); // full decimal version of iterations, not the previous iteration (we're reusing prevIteration variable for efficiency)
+
+          iteration = ~~prevIteration;
+
+          if (iteration && iteration === prevIteration) {
+            time = dur;
+            iteration--;
+          } else if (time > dur) {
+            time = dur;
+          }
+        }
+
+        isYoyo = this._yoyo && iteration & 1;
+        if (isYoyo) time = dur - time;
+        prevIteration = _animationCycle(this._tTime, cycleDuration);
+
+        if (time === prevTime && !force && this._initted && iteration === prevIteration) {
+          //could be during the repeatDelay part. No need to render and fire callbacks.
+          this._tTime = tTime;
+          return this;
+        }
+
+        if (iteration !== prevIteration) {
+          //repeatRefresh functionality
+          if (this.vars.repeatRefresh && !isYoyo && !this._lock && time !== cycleDuration && this._initted) {
+            // this._time will === cycleDuration when we render at EXACTLY the end of an iteration. Without this condition, it'd often do the repeatRefresh render TWICE (again on the very next tick).
+            this._lock = force = 1; //force, otherwise if lazy is true, the _attemptInitTween() will return and we'll jump out and get caught bouncing on each tick.
+
+            this.render(_roundPrecise(cycleDuration * iteration), true).invalidate()._lock = 0;
+          }
+        }
+      }
+
+      if (!this._initted) {
+        if (_attemptInitTween(this, isNegative ? totalTime : time, force, suppressEvents, tTime)) {
+          this._tTime = 0; // in constructor if immediateRender is true, we set _tTime to -_tinyNum to have the playhead cross the starting point but we can't leave _tTime as a negative number.
+
+          return this;
+        }
+
+        if (prevTime !== this._time && !(force && this.vars.repeatRefresh && iteration !== prevIteration)) {
+          // rare edge case - during initialization, an onUpdate in the _startAt (.fromTo()) might force this tween to render at a different spot in which case we should ditch this render() call so that it doesn't revert the values. But we also don't want to dump if we're doing a repeatRefresh render!
+          return this;
+        }
+
+        if (dur !== this._dur) {
+          // while initting, a plugin like InertiaPlugin might alter the duration, so rerun from the start to ensure everything renders as it should.
+          return this.render(totalTime, suppressEvents, force);
+        }
+      }
+
+      if (this._rEase) {
+        var inv = time < prevTime;
+
+        if (inv !== this._inv) {
+          var segDur = inv ? prevTime : dur - prevTime;
+          this._inv = inv;
+          if (this._from) this.ratio = 1 - this.ratio;
+          this._invRatio = this.ratio;
+          this._invTime = prevTime;
+          this._invRecip = segDur ? (inv ? -1 : 1) / segDur : 0;
+          this._invScale = inv ? -this.ratio : 1 - this.ratio;
+          this._invEase = inv ? this._rEase : this._ease;
+        }
+
+        this.ratio = ratio = this._invRatio + this._invScale * this._invEase((time - this._invTime) * this._invRecip);
+      } else {
+        this.ratio = ratio = this._ease(time / dur);
+      }
+
+      if (this._from) this.ratio = ratio = 1 - ratio;
+      this._tTime = tTime;
+      this._time = time;
+
+      if (!this._act && this._ts) {
+        this._act = 1; //as long as it's not paused, force it to be active so that if the user renders independent of the parent timeline, it'll be forced to re-render on the next tick.
+
+        this._lazy = 0;
+      }
+
+      if (!prevTime && tTime && !suppressEvents && !prevIteration) {
+        _callback(this, "onStart");
+
+        if (this._tTime !== tTime) {
+          // in case the onStart triggered a render at a different spot, eject. Like if someone did animation.pause(0.5) or something inside the onStart.
+          return this;
+        }
+      }
+
+      pt = this._pt;
+
+      while (pt) {
+        pt.r(ratio, pt.d);
+        pt = pt._next;
+      }
+
+      timeline && timeline.render(totalTime < 0 ? totalTime : timeline._dur * timeline._ease(time / this._dur), suppressEvents, force) || this._startAt && (this._zTime = totalTime);
+
+      if (this._onUpdate && !suppressEvents) {
+        isNegative && _rewindStartAt(this, totalTime, suppressEvents, force); //note: for performance reasons, we tuck this conditional logic inside less traveled areas (most tweens don't have an onUpdate). We'd just have it at the end before the onComplete, but the values should be updated before any onUpdate is called, so we ALSO put it here and then if it's not called, we do so later near the onComplete.
+
+        _callback(this, "onUpdate");
+      }
+
+      this._repeat && iteration !== prevIteration && this.vars.onRepeat && !suppressEvents && this.parent && _callback(this, "onRepeat");
+
+      if ((tTime === this._tDur || !tTime) && this._tTime === tTime) {
+        isNegative && !this._onUpdate && _rewindStartAt(this, totalTime, true, true);
+        (totalTime || !dur) && (tTime === this._tDur && this._ts > 0 || !tTime && this._ts < 0) && _removeFromParent(this, 1); // don't remove if we're rendering at exactly a time of 0, as there could be autoRevert values that should get set on the next tick (if the playhead goes backward beyond the startTime, negative totalTime). Don't remove if the timeline is reversed and the playhead isn't at 0, otherwise tl.progress(1).reverse() won't work. Only remove if the playhead is at the end and timeScale is positive, or if the playhead is at 0 and the timeScale is negative.
+
+        if (!suppressEvents && !(isNegative && !prevTime) && (tTime || prevTime || isYoyo)) {
+          // if prevTime and tTime are zero, we shouldn't fire the onReverseComplete. This could happen if you gsap.to(... {paused:true}).play();
+          _callback(this, tTime === tDur ? "onComplete" : "onReverseComplete", true);
+
+          this._prom && !(tTime < tDur && this.timeScale() > 0) && this._prom();
+        }
+      }
+    }
+
+    return this;
+  };
+
+  _proto3.targets = function targets() {
+    return this._targets;
+  };
+
+  _proto3.invalidate = function invalidate(soft) {
+    // "soft" gives us a way to clear out everything EXCEPT the recorded pre-"from" portion of from() tweens. Otherwise, for example, if you tween.progress(1).render(0, true true).invalidate(), the "from" values would persist and then on the next render, the from() tweens would initialize and the current value would match the "from" values, thus animate from the same value to the same value (no animation). We tap into this in ScrollTrigger's refresh() where we must push a tween to completion and then back again but honor its init state in case the tween is dependent on another tween further up on the page.
+    (!soft || !this.vars.runBackwards) && (this._startAt = 0);
+    this._pt = this._op = this._onUpdate = this._lazy = this.ratio = 0;
+    this._ptLookup = [];
+    this.timeline && this.timeline.invalidate(soft);
+    return _Animation2.prototype.invalidate.call(this, soft);
+  };
+
+  _proto3.resetTo = function resetTo(property, value, start, startIsRelative, skipRecursion) {
+    _tickerActive || _ticker.wake();
+    this._ts || this.play();
+    var time = Math.min(this._dur, (this._dp._time - this._start) * this._ts),
+        ratio;
+    this._initted || _initTween(this, time);
+    ratio = this._ease(time / this._dur); // don't just get tween.ratio because it may not have rendered yet.
+    // possible future addition to allow an object with multiple values to update, like tween.resetTo({x: 100, y: 200}); At this point, it doesn't seem worth the added kb given the fact that most users will likely opt for the convenient gsap.quickTo() way of interacting with this method.
+    // if (_isObject(property)) { // performance optimization
+    // 	for (p in property) {
+    // 		if (_updatePropTweens(this, p, property[p], value ? value[p] : null, start, ratio, time)) {
+    // 			return this.resetTo(property, value, start, startIsRelative); // if a PropTween wasn't found for the property, it'll get forced with a re-initialization so we need to jump out and start over again.
+    // 		}
+    // 	}
+    // } else {
+
+    if (_updatePropTweens(this, property, value, start, startIsRelative, ratio, time, skipRecursion)) {
+      return this.resetTo(property, value, start, startIsRelative, 1); // if a PropTween wasn't found for the property, it'll get forced with a re-initialization so we need to jump out and start over again.
+    } //}
+
+
+    _alignPlayhead(this, 0);
+
+    this.parent || _addLinkedListItem(this._dp, this, "_first", "_last", this._dp._sort ? "_start" : 0);
+    return this.render(0);
+  };
+
+  _proto3.kill = function kill(targets, vars) {
+    if (vars === void 0) {
+      vars = "all";
+    }
+
+    if (!targets && (!vars || vars === "all")) {
+      this._lazy = this._pt = 0;
+      this.parent ? _interrupt(this) : this.scrollTrigger && this.scrollTrigger.kill(!!_reverting);
+      return this;
+    }
+
+    if (this.timeline) {
+      var tDur = this.timeline.totalDuration();
+      this.timeline.killTweensOf(targets, vars, _overwritingTween && _overwritingTween.vars.overwrite !== true)._first || _interrupt(this); // if nothing is left tweening, interrupt.
+
+      this.parent && tDur !== this.timeline.totalDuration() && _setDuration(this, this._dur * this.timeline._tDur / tDur, 0, 1); // if a nested tween is killed that changes the duration, it should affect this tween's duration. We must use the ratio, though, because sometimes the internal timeline is stretched like for keyframes where they don't all add up to whatever the parent tween's duration was set to.
+
+      return this;
+    }
+
+    var parsedTargets = this._targets,
+        killingTargets = targets ? toArray(targets) : parsedTargets,
+        propTweenLookup = this._ptLookup,
+        firstPT = this._pt,
+        overwrittenProps,
+        curLookup,
+        curOverwriteProps,
+        props,
+        p,
+        pt,
+        i;
+
+    if ((!vars || vars === "all") && _arraysMatch(parsedTargets, killingTargets)) {
+      vars === "all" && (this._pt = 0);
+      return _interrupt(this);
+    }
+
+    overwrittenProps = this._op = this._op || [];
+
+    if (vars !== "all") {
+      //so people can pass in a comma-delimited list of property names
+      if (_isString(vars)) {
+        p = {};
+
+        _forEachName(vars, function (name) {
+          return p[name] = 1;
+        });
+
+        vars = p;
+      }
+
+      vars = _addAliasesToVars(parsedTargets, vars);
+    }
+
+    i = parsedTargets.length;
+
+    while (i--) {
+      if (~killingTargets.indexOf(parsedTargets[i])) {
+        curLookup = propTweenLookup[i];
+
+        if (vars === "all") {
+          overwrittenProps[i] = vars;
+          props = curLookup;
+          curOverwriteProps = {};
+        } else {
+          curOverwriteProps = overwrittenProps[i] = overwrittenProps[i] || {};
+          props = vars;
+        }
+
+        for (p in props) {
+          pt = curLookup && curLookup[p];
+
+          if (pt) {
+            if (!("kill" in pt.d) || pt.d.kill(p) === true) {
+              _removeLinkedListItem(this, pt, "_pt");
+            }
+
+            delete curLookup[p];
+          }
+
+          if (curOverwriteProps !== "all") {
+            curOverwriteProps[p] = 1;
+          }
+        }
+      }
+    }
+
+    this._initted && !this._pt && firstPT && _interrupt(this); //if all tweening properties are killed, kill the tween. Without this line, if there's a tween with multiple targets and then you killTweensOf() each target individually, the tween would technically still remain active and fire its onComplete even though there aren't any more properties tweening.
+
+    return this;
+  };
+
+  Tween.to = function to(targets, vars) {
+    return new Tween(targets, vars, arguments[2]);
+  };
+
+  Tween.from = function from(targets, vars) {
+    return _createTweenType(1, arguments);
+  };
+
+  Tween.delayedCall = function delayedCall(delay, callback, params, scope) {
+    return new Tween(callback, 0, {
+      immediateRender: false,
+      lazy: false,
+      overwrite: false,
+      delay: delay,
+      onComplete: callback,
+      onReverseComplete: callback,
+      onCompleteParams: params,
+      onReverseCompleteParams: params,
+      callbackScope: scope
+    }); // we must use onReverseComplete too for things like timeline.add(() => {...}) which should be triggered in BOTH directions (forward and reverse)
+  };
+
+  Tween.fromTo = function fromTo(targets, fromVars, toVars) {
+    return _createTweenType(2, arguments);
+  };
+
+  Tween.set = function set(targets, vars) {
+    vars.duration = 0;
+    vars.repeatDelay || (vars.repeat = 0);
+    return new Tween(targets, vars);
+  };
+
+  Tween.killTweensOf = function killTweensOf(targets, props, onlyActive) {
+    return _globalTimeline.killTweensOf(targets, props, onlyActive);
+  };
+
+  return Tween;
+}(Animation);
+
+_setDefaults(Tween.prototype, {
+  _targets: [],
+  _lazy: 0,
+  _startAt: 0,
+  _op: 0,
+  _onInit: 0
+}); //add the pertinent timeline methods to Tween instances so that users can chain conveniently and create a timeline automatically. (removed due to concerns that it'd ultimately add to more confusion especially for beginners)
+// _forEachName("to,from,fromTo,set,call,add,addLabel,addPause", name => {
+// 	Tween.prototype[name] = function() {
+// 		let tl = new Timeline();
+// 		return _addToTimeline(tl, this)[name].apply(tl, toArray(arguments));
+// 	}
+// });
+//for backward compatibility. Leverage the timeline calls.
+
+
+_forEachName("staggerTo,staggerFrom,staggerFromTo", function (name) {
+  Tween[name] = function () {
+    var tl = new Timeline(),
+        params = _slice.call(arguments, 0);
+
+    params.splice(name === "staggerFromTo" ? 5 : 4, 0, 0);
+    return tl[name].apply(tl, params);
+  };
+});
+/*
+ * --------------------------------------------------------------------------------------
+ * PROPTWEEN
+ * --------------------------------------------------------------------------------------
+ */
+
+
+var _setterPlain = function _setterPlain(target, property, value) {
+  return target[property] = value;
+},
+    _setterFunc = function _setterFunc(target, property, value) {
+  return target[property](value);
+},
+    _setterFuncWithParam = function _setterFuncWithParam(target, property, value, data) {
+  return target[property](data.fp, value);
+},
+    _setterAttribute = function _setterAttribute(target, property, value) {
+  return target.setAttribute(property, value);
+},
+    _getSetter = function _getSetter(target, property) {
+  return _isFunction(target[property]) ? _setterFunc : _isUndefined(target[property]) && target.setAttribute ? _setterAttribute : _setterPlain;
+},
+    _renderPlain = function _renderPlain(ratio, data) {
+  return data.set(data.t, data.p, Math.round((data.s + data.c * ratio) * 1000000) / 1000000, data);
+},
+    _renderBoolean = function _renderBoolean(ratio, data) {
+  return data.set(data.t, data.p, !!(data.s + data.c * ratio), data);
+},
+    _renderComplexString = function _renderComplexString(ratio, data) {
+  var pt = data._pt,
+      s = "";
+
+  if (!ratio && data.b) {
+    //b = beginning string
+    s = data.b;
+  } else if (ratio === 1 && data.e) {
+    //e = ending string
+    s = data.e;
+  } else {
+    while (pt) {
+      s = pt.p + (pt.m ? pt.m(pt.s + pt.c * ratio) : Math.round((pt.s + pt.c * ratio) * 10000) / 10000) + s; //we use the "p" property for the text inbetween (like a suffix). And in the context of a complex string, the modifier (m) is typically just Math.round(), like for RGB colors.
+
+      pt = pt._next;
+    }
+
+    s += data.c; //we use the "c" of the PropTween to store the final chunk of non-numeric text.
+  }
+
+  data.set(data.t, data.p, s, data);
+},
+    _renderPropTweens = function _renderPropTweens(ratio, data) {
+  var pt = data._pt;
+
+  while (pt) {
+    pt.r(ratio, pt.d);
+    pt = pt._next;
+  }
+},
+    _addPluginModifier = function _addPluginModifier(modifier, tween, target, property) {
+  var pt = this._pt,
+      next;
+
+  while (pt) {
+    next = pt._next;
+    pt.p === property && pt.modifier(modifier, tween, target);
+    pt = next;
+  }
+},
+    _killPropTweensOf = function _killPropTweensOf(property) {
+  var pt = this._pt,
+      hasNonDependentRemaining,
+      next;
+
+  while (pt) {
+    next = pt._next;
+
+    if (pt.p === property && !pt.op || pt.op === property) {
+      _removeLinkedListItem(this, pt, "_pt");
+    } else if (!pt.dep) {
+      hasNonDependentRemaining = 1;
+    }
+
+    pt = next;
+  }
+
+  return !hasNonDependentRemaining;
+},
+    _setterWithModifier = function _setterWithModifier(target, property, value, data) {
+  data.mSet(target, property, data.m.call(data.tween, value, data.mt), data);
+},
+    _sortPropTweensByPriority = function _sortPropTweensByPriority(parent) {
+  var pt = parent._pt,
+      next,
+      pt2,
+      first,
+      last; //sorts the PropTween linked list in order of priority because some plugins need to do their work after ALL of the PropTweens were created (like RoundPropsPlugin and ModifiersPlugin)
+
+  while (pt) {
+    next = pt._next;
+    pt2 = first;
+
+    while (pt2 && pt2.pr > pt.pr) {
+      pt2 = pt2._next;
+    }
+
+    if (pt._prev = pt2 ? pt2._prev : last) {
+      pt._prev._next = pt;
+    } else {
+      first = pt;
+    }
+
+    if (pt._next = pt2) {
+      pt2._prev = pt;
+    } else {
+      last = pt;
+    }
+
+    pt = next;
+  }
+
+  parent._pt = first;
+}; //PropTween key: t = target, p = prop, r = renderer, d = data, s = start, c = change, op = overwriteProperty (ONLY populated when it's different than p), pr = priority, _next/_prev for the linked list siblings, set = setter, m = modifier, mSet = modifierSetter (the original setter, before a modifier was added)
+
+
+var PropTween = /*#__PURE__*/function () {
+  function PropTween(next, target, prop, start, change, renderer, data, setter, priority) {
+    this.t = target;
+    this.s = start;
+    this.c = change;
+    this.p = prop;
+    this.r = renderer || _renderPlain;
+    this.d = data || this;
+    this.set = setter || _setterPlain;
+    this.pr = priority || 0;
+    this._next = next;
+
+    if (next) {
+      next._prev = this;
+    }
+  }
+
+  var _proto4 = PropTween.prototype;
+
+  _proto4.modifier = function modifier(func, tween, target) {
+    this.mSet = this.mSet || this.set; //in case it was already set (a PropTween can only have one modifier)
+
+    this.set = _setterWithModifier;
+    this.m = func;
+    this.mt = target; //modifier target
+
+    this.tween = tween;
+  };
+
+  return PropTween;
+}(); //Initialization tasks
+
+_forEachName(_callbackNames + "parent,duration,ease,delay,overwrite,runBackwards,startAt,yoyo,immediateRender,repeat,repeatDelay,data,paused,reversed,lazy,callbackScope,stringFilter,id,yoyoEase,stagger,inherit,repeatRefresh,keyframes,autoRevert,scrollTrigger,easeReverse", function (name) {
+  return _reservedProps[name] = 1;
+});
+
+_globals.TweenMax = _globals.TweenLite = Tween;
+_globals.TimelineLite = _globals.TimelineMax = Timeline;
+_globalTimeline = new Timeline({
+  sortChildren: false,
+  defaults: _defaults,
+  autoRemoveChildren: true,
+  id: "root",
+  smoothChildTiming: true
+});
+_config.stringFilter = _colorStringFilter;
+
+var _media = [],
+    _listeners = {},
+    _emptyArray = [],
+    _lastMediaTime = 0,
+    _contextID = 0,
+    _dispatch = function _dispatch(type) {
+  return (_listeners[type] || _emptyArray).map(function (f) {
+    return f();
+  });
+},
+    _onMediaChange = function _onMediaChange() {
+  var time = Date.now(),
+      matches = [];
+
+  if (time - _lastMediaTime > 2) {
+    _dispatch("matchMediaInit");
+
+    _media.forEach(function (c) {
+      var queries = c.queries,
+          conditions = c.conditions,
+          match,
+          p,
+          anyMatch,
+          toggled;
+
+      for (p in queries) {
+        match = _win.matchMedia(queries[p]).matches; // Firefox doesn't update the "matches" property of the MediaQueryList object correctly - it only does so as it calls its change handler - so we must re-create a media query here to ensure it's accurate.
+
+        match && (anyMatch = 1);
+
+        if (match !== conditions[p]) {
+          conditions[p] = match;
+          toggled = 1;
+        }
+      }
+
+      if (toggled) {
+        c.revert();
+        anyMatch && matches.push(c);
+      }
+    });
+
+    _dispatch("matchMediaRevert");
+
+    matches.forEach(function (c) {
+      return c.onMatch(c, function (func) {
+        return c.add(null, func);
+      });
+    });
+    _lastMediaTime = time;
+
+    _dispatch("matchMedia");
+  }
+};
+
+var Context = /*#__PURE__*/function () {
+  function Context(func, scope) {
+    this.selector = scope && selector(scope);
+    this.data = [];
+    this._r = []; // returned/cleanup functions
+
+    this.isReverted = false;
+    this.id = _contextID++; // to work around issues that frameworks like Vue cause by making things into Proxies which make it impossible to do something like _media.indexOf(this) because "this" would no longer refer to the Context instance itself - it'd refer to a Proxy! We needed a way to identify the context uniquely
+
+    func && this.add(func);
+  }
+
+  var _proto5 = Context.prototype;
+
+  _proto5.add = function add(name, func, scope) {
+    // possible future addition if we need the ability to add() an animation to a context and for whatever reason cannot create that animation inside of a context.add(() => {...}) function.
+    // if (name && _isFunction(name.revert)) {
+    // 	this.data.push(name);
+    // 	return (name._ctx = this);
+    // }
+    if (_isFunction(name)) {
+      scope = func;
+      func = name;
+      name = _isFunction;
+    }
+
+    var self = this,
+        f = function f() {
+      var prev = _context,
+          prevSelector = self.selector,
+          result;
+      prev && prev !== self && prev.data.push(self);
+      scope && (self.selector = selector(scope));
+      _context = self;
+      result = func.apply(self, arguments);
+      _isFunction(result) && self._r.push(result);
+      _context = prev;
+      self.selector = prevSelector;
+      self.isReverted = false;
+      return result;
+    };
+
+    self.last = f;
+    return name === _isFunction ? f(self, function (func) {
+      return self.add(null, func);
+    }) : name ? self[name] = f : f;
+  };
+
+  _proto5.ignore = function ignore(func) {
+    var prev = _context;
+    _context = null;
+    func(this);
+    _context = prev;
+  };
+
+  _proto5.getTweens = function getTweens() {
+    var a = [];
+    this.data.forEach(function (e) {
+      return e instanceof Context ? a.push.apply(a, e.getTweens()) : e instanceof Tween && !(e.parent && e.parent.data === "nested") && a.push(e);
+    });
+    return a;
+  };
+
+  _proto5.clear = function clear() {
+    this._r.length = this.data.length = 0;
+  };
+
+  _proto5.kill = function kill(revert, matchMedia) {
+    var _this4 = this;
+
+    if (revert) {
+      (function () {
+        var tweens = _this4.getTweens(),
+            i = _this4.data.length,
+            t;
+
+        while (i--) {
+          // Flip plugin tweens are very different in that they should actually be pushed to their end. The plugin replaces the timeline's .revert() method to do exactly that. But we also need to remove any of those nested tweens inside the flip timeline so that they don't get individually reverted.
+          t = _this4.data[i];
+
+          if (t.data === "isFlip") {
+            t.revert();
+            t.getChildren(true, true, false).forEach(function (tween) {
+              return tweens.splice(tweens.indexOf(tween), 1);
+            });
+          }
+        } // save as an object so that we can cache the globalTime for each tween to optimize performance during the sort
+
+
+        tweens.map(function (t) {
+          return {
+            g: t._dur || t._delay || t._sat && !t._sat.vars.immediateRender ? t.globalTime(0) : -Infinity,
+            t: t
+          };
+        }).sort(function (a, b) {
+          return b.g - a.g || -Infinity;
+        }).forEach(function (o) {
+          return o.t.revert(revert);
+        }); // note: all of the _startAt tweens should be reverted in reverse order that they were created, and they'll all have the same globalTime (-1) so the " || -1" in the sort keeps the order properly.
+
+        i = _this4.data.length;
+
+        while (i--) {
+          // make sure we loop backwards so that, for example, SplitTexts that were created later on the same element get reverted first
+          t = _this4.data[i];
+
+          if (t instanceof Timeline) {
+            if (t.data !== "nested") {
+              t.scrollTrigger && t.scrollTrigger.revert();
+              t.kill(); // don't revert() the timeline because that's duplicating efforts since we already reverted all the tweens
+            }
+          } else {
+            !(t instanceof Tween) && t.revert && t.revert(revert);
+          }
+        }
+
+        _this4._r.forEach(function (f) {
+          return f(revert, _this4);
+        });
+
+        _this4.isReverted = true;
+      })();
+    } else {
+      this.data.forEach(function (e) {
+        return e.kill && e.kill();
+      });
+    }
+
+    this.clear();
+
+    if (matchMedia) {
+      var i = _media.length;
+
+      while (i--) {
+        // previously, we checked _media.indexOf(this), but some frameworks like Vue enforce Proxy objects that make it impossible to get the proper result that way, so we must use a unique ID number instead.
+        _media[i].id === this.id && _media.splice(i, 1);
+      }
+
+      this._mqs && this._mqs.forEach(function (mq) {
+        return mq.removeListener ? mq.removeListener(_onMediaChange) : mq.removeEventListener("change", _onMediaChange);
+      });
+      this._mqs = null;
+    }
+  } // killWithCleanup() {
+  // 	this.kill();
+  // 	this._r.forEach(f => f(false, this));
+  // }
+  ;
+
+  _proto5.revert = function revert(config) {
+    this.kill(config || {});
+  };
+
+  return Context;
+}();
+
+var MatchMedia = /*#__PURE__*/function () {
+  function MatchMedia(scope) {
+    this.contexts = [];
+    this.scope = scope;
+    _context && _context.data.push(this);
+  }
+
+  var _proto6 = MatchMedia.prototype;
+
+  _proto6.add = function add(conditions, func, scope) {
+    _isObject(conditions) || (conditions = {
+      matches: conditions
+    });
+    var context = new Context(0, scope || this.scope),
+        cond = context.conditions = {},
+        mq,
+        p,
+        active;
+    _context && !context.selector && (context.selector = _context.selector); // in case a context is created inside a context. Like a gsap.matchMedia() that's inside a scoped gsap.context()
+
+    this.contexts.push(context);
+    func = context.add("onMatch", func);
+    context.queries = conditions;
+
+    for (p in conditions) {
+      if (p === "all") {
+        active = 1;
+      } else {
+        mq = _win.matchMedia(conditions[p]);
+
+        if (mq) {
+          _media.indexOf(context) < 0 && _media.push(context);
+          (cond[p] = mq.matches) && (active = 1);
+          mq.addListener ? mq.addListener(_onMediaChange) : mq.addEventListener("change", _onMediaChange);
+          (context._mqs || (context._mqs = [])).push(mq);
+        }
+      }
+    }
+
+    active && func(context, function (f) {
+      return context.add(null, f);
+    });
+    return this;
+  } // refresh() {
+  // 	let time = _lastMediaTime,
+  // 		media = _media;
+  // 	_lastMediaTime = -1;
+  // 	_media = this.contexts;
+  // 	_onMediaChange();
+  // 	_lastMediaTime = time;
+  // 	_media = media;
+  // }
+  ;
+
+  _proto6.revert = function revert(config) {
+    this.kill(config || {});
+  };
+
+  _proto6.kill = function kill(revert) {
+    this.contexts.forEach(function (c) {
+      return c.kill(revert, true);
+    });
+  };
+
+  return MatchMedia;
+}();
+/*
+ * --------------------------------------------------------------------------------------
+ * GSAP
+ * --------------------------------------------------------------------------------------
+ */
+
+
+var _gsap = {
+  registerPlugin: function registerPlugin() {
+    for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
+      args[_key2] = arguments[_key2];
+    }
+
+    args.forEach(function (config) {
+      return _createPlugin(config);
+    });
+  },
+  timeline: function timeline(vars) {
+    return new Timeline(vars);
+  },
+  getTweensOf: function getTweensOf(targets, onlyActive) {
+    return _globalTimeline.getTweensOf(targets, onlyActive);
+  },
+  getProperty: function getProperty(target, property, unit, uncache) {
+    _isString(target) && (target = toArray(target)[0]); //in case selector text or an array is passed in
+
+    var getter = _getCache(target || {}).get,
+        format = unit ? _passThrough : _numericIfPossible;
+
+    unit === "native" && (unit = "");
+    return !target ? target : !property ? function (property, unit, uncache) {
+      return format((_plugins[property] && _plugins[property].get || getter)(target, property, unit, uncache));
+    } : format((_plugins[property] && _plugins[property].get || getter)(target, property, unit, uncache));
+  },
+  quickSetter: function quickSetter(target, property, unit) {
+    target = toArray(target);
+
+    if (target.length > 1) {
+      var setters = target.map(function (t) {
+        return gsap.quickSetter(t, property, unit);
+      }),
+          l = setters.length;
+      return function (value) {
+        var i = l;
+
+        while (i--) {
+          setters[i](value);
+        }
+      };
+    }
+
+    target = target[0] || {};
+
+    var Plugin = _plugins[property],
+        cache = _getCache(target),
+        p = cache.harness && (cache.harness.aliases || {})[property] || property,
+        // in case it's an alias, like "rotate" for "rotation".
+    setter = Plugin ? function (value) {
+      var p = new Plugin();
+      _quickTween._pt = 0;
+      p.init(target, unit ? value + unit : value, _quickTween, 0, [target]);
+      p.render(1, p);
+      _quickTween._pt && _renderPropTweens(1, _quickTween);
+    } : cache.set(target, p);
+
+    return Plugin ? setter : function (value) {
+      return setter(target, p, unit ? value + unit : value, cache, 1);
+    };
+  },
+  quickTo: function quickTo(target, property, vars) {
+    var _setDefaults2;
+
+    var tween = gsap.to(target, _setDefaults((_setDefaults2 = {}, _setDefaults2[property] = "+=0.1", _setDefaults2.paused = true, _setDefaults2.stagger = 0, _setDefaults2), vars || {})),
+        func = function func(value, start, startIsRelative) {
+      return tween.resetTo(property, value, start, startIsRelative);
+    };
+
+    func.tween = tween;
+    return func;
+  },
+  isTweening: function isTweening(targets) {
+    return _globalTimeline.getTweensOf(targets, true).length > 0;
+  },
+  defaults: function defaults(value) {
+    value && value.ease && (value.ease = _parseEase(value.ease, _defaults.ease));
+    return _mergeDeep(_defaults, value || {});
+  },
+  config: function config(value) {
+    return _mergeDeep(_config, value || {});
+  },
+  registerEffect: function registerEffect(_ref3) {
+    var name = _ref3.name,
+        effect = _ref3.effect,
+        plugins = _ref3.plugins,
+        defaults = _ref3.defaults,
+        extendTimeline = _ref3.extendTimeline;
+    (plugins || "").split(",").forEach(function (pluginName) {
+      return pluginName && !_plugins[pluginName] && !_globals[pluginName] && _warn(name + " effect requires " + pluginName + " plugin.");
+    });
+
+    _effects[name] = function (targets, vars, tl) {
+      return effect(toArray(targets), _setDefaults(vars || {}, defaults), tl);
+    };
+
+    if (extendTimeline) {
+      Timeline.prototype[name] = function (targets, vars, position) {
+        return this.add(_effects[name](targets, _isObject(vars) ? vars : (position = vars) && {}, this), position);
+      };
+    }
+  },
+  registerEase: function registerEase(name, ease) {
+    _easeMap[name] = _parseEase(ease);
+  },
+  parseEase: function parseEase(ease, defaultEase) {
+    return arguments.length ? _parseEase(ease, defaultEase) : _easeMap;
+  },
+  getById: function getById(id) {
+    return _globalTimeline.getById(id);
+  },
+  exportRoot: function exportRoot(vars, includeDelayedCalls) {
+    if (vars === void 0) {
+      vars = {};
+    }
+
+    var tl = new Timeline(vars),
+        child,
+        next;
+    tl.smoothChildTiming = _isNotFalse(vars.smoothChildTiming);
+
+    _globalTimeline.remove(tl);
+
+    tl._dp = 0; //otherwise it'll get re-activated when adding children and be re-introduced into _globalTimeline's linked list (then added to itself).
+
+    tl._time = tl._tTime = _globalTimeline._time;
+    child = _globalTimeline._first;
+
+    while (child) {
+      next = child._next;
+
+      if (includeDelayedCalls || !(!child._dur && child instanceof Tween && child.vars.onComplete === child._targets[0])) {
+        _addToTimeline(tl, child, child._start - child._delay);
+      }
+
+      child = next;
+    }
+
+    _addToTimeline(_globalTimeline, tl, 0);
+
+    return tl;
+  },
+  context: function context(func, scope) {
+    return func ? new Context(func, scope) : _context;
+  },
+  matchMedia: function matchMedia(scope) {
+    return new MatchMedia(scope);
+  },
+  matchMediaRefresh: function matchMediaRefresh() {
+    return _media.forEach(function (c) {
+      var cond = c.conditions,
+          found,
+          p;
+
+      for (p in cond) {
+        if (cond[p]) {
+          cond[p] = false;
+          found = 1;
+        }
+      }
+
+      found && c.revert();
+    }) || _onMediaChange();
+  },
+  addEventListener: function addEventListener(type, callback) {
+    var a = _listeners[type] || (_listeners[type] = []);
+    ~a.indexOf(callback) || a.push(callback);
+  },
+  removeEventListener: function removeEventListener(type, callback) {
+    var a = _listeners[type],
+        i = a && a.indexOf(callback);
+    i >= 0 && a.splice(i, 1);
+  },
+  utils: {
+    wrap: wrap,
+    wrapYoyo: wrapYoyo,
+    distribute: distribute,
+    random: random,
+    snap: snap,
+    normalize: normalize,
+    getUnit: getUnit,
+    clamp: clamp,
+    splitColor: splitColor,
+    toArray: toArray,
+    selector: selector,
+    mapRange: mapRange,
+    pipe: pipe,
+    unitize: unitize,
+    interpolate: interpolate,
+    shuffle: shuffle
+  },
+  install: _install,
+  effects: _effects,
+  ticker: _ticker,
+  updateRoot: Timeline.updateRoot,
+  plugins: _plugins,
+  globalTimeline: _globalTimeline,
+  core: {
+    PropTween: PropTween,
+    globals: _addGlobal,
+    Tween: Tween,
+    Timeline: Timeline,
+    Animation: Animation,
+    getCache: _getCache,
+    _removeLinkedListItem: _removeLinkedListItem,
+    reverting: function reverting() {
+      return _reverting;
+    },
+    context: function context(toAdd) {
+      if (toAdd && _context) {
+        _context.data.push(toAdd);
+
+        toAdd._ctx = _context;
+      }
+
+      return _context;
+    },
+    suppressOverwrites: function suppressOverwrites(value) {
+      return _suppressOverwrites = value;
+    }
+  }
+};
+
+_forEachName("to,from,fromTo,delayedCall,set,killTweensOf", function (name) {
+  return _gsap[name] = Tween[name];
+});
+
+_ticker.add(Timeline.updateRoot);
+
+_quickTween = _gsap.to({}, {
+  duration: 0
+}); // ---- EXTRA PLUGINS --------------------------------------------------------
+
+var _getPluginPropTween = function _getPluginPropTween(plugin, prop) {
+  var pt = plugin._pt;
+
+  while (pt && pt.p !== prop && pt.op !== prop && pt.fp !== prop) {
+    pt = pt._next;
+  }
+
+  return pt;
+},
+    _addModifiers = function _addModifiers(tween, modifiers) {
+  var targets = tween._targets,
+      p,
+      i,
+      pt;
+
+  for (p in modifiers) {
+    i = targets.length;
+
+    while (i--) {
+      pt = tween._ptLookup[i][p];
+
+      if (pt && (pt = pt.d)) {
+        if (pt._pt) {
+          // is a plugin
+          pt = _getPluginPropTween(pt, p);
+        }
+
+        pt && pt.modifier && pt.modifier(modifiers[p], tween, targets[i], p);
+      }
+    }
+  }
+},
+    _buildModifierPlugin = function _buildModifierPlugin(name, modifier) {
+  return {
+    name: name,
+    headless: 1,
+    rawVars: 1,
+    //don't pre-process function-based values or "random()" strings.
+    init: function init(target, vars, tween) {
+      tween._onInit = function (tween) {
+        var temp, p;
+
+        if (_isString(vars)) {
+          temp = {};
+
+          _forEachName(vars, function (name) {
+            return temp[name] = 1;
+          }); //if the user passes in a comma-delimited list of property names to roundProps, like "x,y", we round to whole numbers.
+
+
+          vars = temp;
+        }
+
+        if (modifier) {
+          temp = {};
+
+          for (p in vars) {
+            temp[p] = modifier(vars[p]);
+          }
+
+          vars = temp;
+        }
+
+        _addModifiers(tween, vars);
+      };
+    }
+  };
+}; //register core plugins
+
+
+var gsap = _gsap.registerPlugin({
+  name: "attr",
+  init: function init(target, vars, tween, index, targets) {
+    var p, pt, v;
+    this.tween = tween;
+
+    for (p in vars) {
+      v = target.getAttribute(p) || "";
+      pt = this.add(target, "setAttribute", (v || 0) + "", vars[p], index, targets, 0, 0, p);
+      pt.op = p;
+      pt.b = v; // record the beginning value so we can revert()
+
+      this._props.push(p);
+    }
+  },
+  render: function render(ratio, data) {
+    var pt = data._pt;
+
+    while (pt) {
+      _reverting ? pt.set(pt.t, pt.p, pt.b, pt) : pt.r(ratio, pt.d); // if reverting, go back to the original (pt.b)
+
+      pt = pt._next;
+    }
+  }
+}, {
+  name: "endArray",
+  headless: 1,
+  init: function init(target, value) {
+    var i = value.length;
+
+    while (i--) {
+      this.add(target, i, target[i] || 0, value[i], 0, 0, 0, 0, 0, 1);
+    }
+  }
+}, _buildModifierPlugin("roundProps", _roundModifier), _buildModifierPlugin("modifiers"), _buildModifierPlugin("snap", snap)) || _gsap; //to prevent the core plugins from being dropped via aggressive tree shaking, we must include them in the variable declaration in this way.
+
+Tween.version = Timeline.version = gsap.version = "3.15.1";
+_coreReady = 1;
+_windowExists() && _wake();
+var Power0 = _easeMap.Power0,
+    Power1 = _easeMap.Power1,
+    Power2 = _easeMap.Power2,
+    Power3 = _easeMap.Power3,
+    Power4 = _easeMap.Power4,
+    Linear = _easeMap.Linear,
+    Quad = _easeMap.Quad,
+    Cubic = _easeMap.Cubic,
+    Quart = _easeMap.Quart,
+    Quint = _easeMap.Quint,
+    Strong = _easeMap.Strong,
+    Elastic = _easeMap.Elastic,
+    Back = _easeMap.Back,
+    SteppedEase = _easeMap.SteppedEase,
+    Bounce = _easeMap.Bounce,
+    Sine = _easeMap.Sine,
+    Expo = _easeMap.Expo,
+    Circ = _easeMap.Circ;
+
+ //export some internal methods/orojects for use in CSSPlugin so that we can externalize that file and allow custom builds that exclude it.
+
+
+
+/***/ },
+
+/***/ "./node_modules/gsap/index.js"
+/*!************************************!*\
+  !*** ./node_modules/gsap/index.js ***!
+  \************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   TweenMax: () => (/* binding */ TweenMaxWithCSS),
+/* harmony export */   "default": () => (/* binding */ gsapWithCSS),
+/* harmony export */   gsap: () => (/* binding */ gsapWithCSS)
+/* harmony export */ });
+/* harmony import */ var _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./gsap-core.js */ "./node_modules/gsap/gsap-core.js");
+/* harmony import */ var _CSSPlugin_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./CSSPlugin.js */ "./node_modules/gsap/CSSPlugin.js");
+
+
+var gsapWithCSS = _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap.registerPlugin(_CSSPlugin_js__WEBPACK_IMPORTED_MODULE_1__.CSSPlugin) || _gsap_core_js__WEBPACK_IMPORTED_MODULE_0__.gsap,
+    // to protect from tree shaking
+TweenMaxWithCSS = gsapWithCSS.core.Tween;
+
+
+/***/ },
+
+/***/ "react"
+/*!************************!*\
+  !*** external "React" ***!
+  \************************/
+(module) {
+
+module.exports = window["React"];
+
+/***/ },
+
+/***/ "react-dom/client"
+/*!***************************!*\
+  !*** external "ReactDOM" ***!
+  \***************************/
+(module) {
+
+module.exports = window["ReactDOM"];
+
+/***/ },
+
+/***/ "react/jsx-runtime"
+/*!**********************************!*\
+  !*** external "ReactJSXRuntime" ***!
+  \**********************************/
+(module) {
+
+module.exports = window["ReactJSXRuntime"];
+
+/***/ }
+
+/******/ 	});
+/************************************************************************/
+/******/ 	// The module cache
+/******/ 	const __webpack_module_cache__ = {};
+/******/ 	
+/******/ 	// The require function
+/******/ 	function __webpack_require__(moduleId) {
+/******/ 		// Check if module is in cache
+/******/ 		const cachedModule = __webpack_module_cache__[moduleId];
+/******/ 		if (cachedModule !== undefined) {
+/******/ 			return cachedModule.exports;
+/******/ 		}
+/******/ 		// Create a new module (and put it into the cache)
+/******/ 		const module = __webpack_module_cache__[moduleId] = {
+/******/ 			// no module.id needed
+/******/ 			// no module.loaded needed
+/******/ 			exports: {}
+/******/ 		};
+/******/ 	
+/******/ 		// Execute the module function
+/******/ 		if (!(moduleId in __webpack_modules__)) {
+/******/ 			delete __webpack_module_cache__[moduleId];
+/******/ 			const e = new Error("Cannot find module '" + moduleId + "'");
+/******/ 			e.code = 'MODULE_NOT_FOUND';
+/******/ 			throw e;
+/******/ 		}
+/******/ 		__webpack_modules__[moduleId](module, module.exports, __webpack_require__);
+/******/ 	
+/******/ 		// Return the exports of the module
+/******/ 		return module.exports;
+/******/ 	}
+/******/ 	
+/************************************************************************/
+/******/ 	/* webpack/runtime/define property getters */
+/******/ 	// define getter/value functions for harmony exports
+/******/ 	__webpack_require__.d = (exports, definition) => {
+/******/ 		for(var key in definition) {
+/******/ 			if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 				Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
+/******/ 			}
+/******/ 		}
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/hasOwnProperty shorthand */
+/******/ 	__webpack_require__.o = (obj, prop) => (Object.hasOwn(obj, prop));
+/******/ 	
+/******/ 	/* webpack/runtime/make namespace object */
+/******/ 	// define __esModule on exports
+/******/ 	__webpack_require__.r = (exports) => {
+/******/ 		Object.defineProperties(exports, { [Symbol.toStringTag]: { value: 'Module' }, __esModule: { value: true } });
+/******/ 	};
+/******/ 	
+/************************************************************************/
+let __webpack_exports__ = {};
+// This entry needs to be wrapped in an IIFE because it needs to be isolated against other modules in the chunk.
+(() => {
+/*!**********************!*\
+  !*** ./src/index.js ***!
+  \**********************/
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var react_dom_client__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react-dom/client */ "react-dom/client");
+/* harmony import */ var _components_Navbar__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./components/Navbar */ "./src/components/Navbar.js");
+/* harmony import */ var _components_Footer__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./components/Footer */ "./src/components/Footer.js");
+/* harmony import */ var _components_ContactForm__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/ContactForm */ "./src/components/ContactForm.js");
+/* harmony import */ var _components_Chatbot__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./components/Chatbot */ "./src/components/Chatbot.js");
+/* harmony import */ var _components_ReviewForm__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./components/ReviewForm */ "./src/components/ReviewForm.js");
+/* harmony import */ var _components_ProjectGallery__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./components/ProjectGallery */ "./src/components/ProjectGallery.js");
+/* harmony import */ var _components_InspectionForm__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./components/InspectionForm */ "./src/components/InspectionForm.js");
+/* harmony import */ var _scripts_reveal__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./scripts/reveal */ "./src/scripts/reveal.js");
+/* harmony import */ var _scripts_layers__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./scripts/layers */ "./src/scripts/layers.js");
+/* harmony import */ var _scripts_analytics__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./scripts/analytics */ "./src/scripts/analytics.js");
+/* harmony import */ var _scripts_pop__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./scripts/pop */ "./src/scripts/pop.js");
+/* harmony import */ var _scripts_motion__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./scripts/motion */ "./src/scripts/motion.js");
+/* harmony import */ var _scripts_gsap_motion__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./scripts/gsap-motion */ "./src/scripts/gsap-motion.js");
+/* harmony import */ var _scripts_welcome__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./scripts/welcome */ "./src/scripts/welcome.js");
+/* harmony import */ var _scripts_consent__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./scripts/consent */ "./src/scripts/consent.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// window.pcrSite se define en functions.php (inc/site-config.php)
+
+const site = window.pcrSite || {};
+const mounts = {
+  "pcr-navbar": _components_Navbar__WEBPACK_IMPORTED_MODULE_1__["default"],
+  "pcr-footer": _components_Footer__WEBPACK_IMPORTED_MODULE_2__["default"],
+  "pcr-contact-form": _components_ContactForm__WEBPACK_IMPORTED_MODULE_3__["default"],
+  "pcr-chatbot": _components_Chatbot__WEBPACK_IMPORTED_MODULE_4__["default"],
+  "pcr-review-form": _components_ReviewForm__WEBPACK_IMPORTED_MODULE_5__["default"],
+  "pcr-project-gallery": _components_ProjectGallery__WEBPACK_IMPORTED_MODULE_6__["default"],
+  "pcr-inspection-form": _components_InspectionForm__WEBPACK_IMPORTED_MODULE_7__["default"]
+};
+Object.entries(mounts).forEach(([id, Component]) => {
+  const el = document.getElementById(id);
+  if (el) (0,react_dom_client__WEBPACK_IMPORTED_MODULE_0__.createRoot)(el).render(/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(Component, {
+    site: site,
+    el: el
+  }));
+});
+(0,_scripts_reveal__WEBPACK_IMPORTED_MODULE_8__["default"])();
+(0,_scripts_reveal__WEBPACK_IMPORTED_MODULE_8__.initParallax)();
+(0,_scripts_layers__WEBPACK_IMPORTED_MODULE_9__["default"])();
+(0,_scripts_analytics__WEBPACK_IMPORTED_MODULE_10__["default"])();
+(0,_scripts_motion__WEBPACK_IMPORTED_MODULE_12__["default"])();
+(0,_scripts_gsap_motion__WEBPACK_IMPORTED_MODULE_13__["default"])();
+(0,_scripts_consent__WEBPACK_IMPORTED_MODULE_15__["default"])();
+(0,_scripts_pop__WEBPACK_IMPORTED_MODULE_11__["default"])();
+(0,_scripts_welcome__WEBPACK_IMPORTED_MODULE_14__["default"])();
+})();
+
+/******/ })()
+;
+//# sourceMappingURL=index.js.map

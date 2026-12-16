@@ -1,7 +1,8 @@
 <?php
 /**
  * Marcas y membresías, en dos grupos separados (pedido de Juan, revisión 2026-12-07):
- *  - materials: fabricantes cuyos sistemas instala PCR (GAF, Brava, Mule-Hide)
+ *  - materials: fabricantes cuyos sistemas instala PCR (GAF, Brava, Mule-Hide; Duro-Last y Garland agregados por
+ *    Juan en su correo del 2026-12-11, donde dice que están certificados con ambas)
  *  - memberships: Diamond Certified y NRCA, que son membresías y no certificaciones de material
  * La sección sigue en el mismo lugar de la home: la ubicación final de las membresías está pendiente de confirmar.
  * Logos tomados del sitio anterior (joroofinginc.com), en assets/logos/brands/.
@@ -22,6 +23,8 @@ $groups = array(
       array('file' => 'gaf', 'name' => 'GAF', 'role' => 'shingle roofing', 'url' => 'https://www.gaf.com/'),
       array('file' => 'brava', 'name' => 'Brava Roof Tile', 'role' => 'synthetic tile', 'url' => 'https://www.bravarooftile.com/'),
       array('file' => 'mule-hide', 'name' => 'Mule-Hide', 'role' => 'flat roofing / tpo', 'url' => 'https://www.mulehide.com/'),
+      array('file' => 'duro-last', 'name' => 'Duro-Last', 'role' => 'single-ply membrane', 'url' => 'https://duro-last.com/', 'wide' => true), // logo horizontal: más ancho
+      array('file' => 'garland', 'name' => 'Garland', 'role' => 'commercial roofing', 'url' => 'https://www.garlandco.com/'),
     ),
   ),
   array(
@@ -68,7 +71,7 @@ $line = $dark ? 'border-fog/15' : 'border-ink/10';
               <li class="border-b border-r <?php echo $line; ?> <?php echo $member ? '' : 'last:col-span-2 sm:last:col-span-1'; ?>">
                 <a href="<?php echo esc_url($b['url']); ?>" target="_blank" rel="noopener noreferrer" class="group flex h-full flex-col items-center justify-between gap-6 px-6 pb-5 pt-10 transition-colors duration-300 <?php echo $dark ? 'hover:bg-fog/[0.06]' : 'hover:bg-fog'; ?>">
                   <?php if ($dark) : ?><span class="flex aspect-square w-full max-w-[10rem] items-center justify-center p-4 shadow-xl shadow-black/20 transition-transform duration-500 group-hover:-translate-y-1 bg-fog"><?php endif; ?>
-                  <img src="<?php echo esc_url($dir . $b['file'] . '.webp'); ?>" alt="<?php echo esc_attr($b['name']); ?> logo" width="160" height="160" loading="lazy" decoding="async" class="<?php echo $dark ? 'h-full max-h-28' : 'h-24 md:h-28'; ?> w-auto max-w-[9rem] object-contain opacity-70 grayscale transition duration-500 group-hover:opacity-100 group-hover:grayscale-0">
+                  <img src="<?php echo esc_url($dir . $b['file'] . '.webp'); ?>" alt="<?php echo esc_attr($b['name']); ?> logo" width="160" height="160" loading="lazy" decoding="async" class="<?php echo $dark ? 'h-full max-h-28' : 'h-24 md:h-28'; ?> w-auto <?php echo empty($b['wide']) ? 'max-w-[9rem]' : 'max-w-full'; ?> object-contain opacity-70 grayscale transition duration-500 group-hover:opacity-100 group-hover:grayscale-0">
                   <?php if ($dark) : ?></span><?php endif; ?>
                   <span class="flex w-full items-center justify-between font-mono text-xs <?php echo $dark ? 'text-fog/70' : 'text-ink-muted'; ?>">
                     <span><?php echo esc_html($b['role']); ?></span>

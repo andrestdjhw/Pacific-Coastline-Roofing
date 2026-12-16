@@ -87,7 +87,7 @@ function pcr_site_config() {
 
     // Datos de contacto tomados del sitio actual (joroofinginc.com, revisado 2026-12-03).
     // ⚠ VALIDAR con el cliente antes del lanzamiento (brief p. 27 y 29; propuesta de marca p. 57-58):
-    //   el sitio actual muestra dos direcciones (Alameda y San Francisco) y el correo usa el dominio de J.O. Roofing.
+    //   dirección y teléfonos ya confirmados por Juan (2026-12-11); el correo sigue con el dominio de J.O. Roofing.
     // Los componentes (Topbar, Footer, Chatbot) solo muestran los datos que tengan valor.
     'contact' => array(
       // Teléfono principal: el que el sitio actual usa en "Call Us Now" y en sus CTA (prompt de 828).
@@ -96,14 +96,19 @@ function pcr_site_config() {
       'phones'     => array(
         array('label' => '', 'number' => '(415) 629-8604'),
       ),
-      // Auditoría de Eunice (2026-12-07, punto 5): un solo número público para no confundir ni dividir el NAP.
-      // Las líneas del sitio anterior quedan aquí por si el cliente pide volver a mostrarlas en Contact:
-      //   Office (415) 715-4042 · Yelp line (415) 368-8942 (etiqueta interna, no mostrar así).
-      'phonesSecondary' => array(),
+      // Correo de Juan (2026-12-11) + decisión de Danny (2026-12-15): (415) 629-8604 sigue como número principal
+      // en todo el sitio (auditoría, punto 5: un solo número en header, footer y schema) y las demás líneas
+      // solo se listan en la página de Contact (template-parts/contact-details.php).
+      // Ojo: la oficina ahora es 715-4240 (el sitio anterior decía 715-4042).
+      'phonesSecondary' => array(
+        array('label' => 'Juan direct', 'number' => '(415) 368-8942'),
+        array('label' => 'Office', 'number' => '(415) 715-4240'),
+        array('label' => 'AI receptionist', 'number' => '(415) 289-5889'),
+      ),
       'email'      => 'info@joroofinginc.com',
-      // Dirección del encabezado del sitio actual. El sitio también lista 197 Desmond St, San Francisco, CA 94134.
-      'address'    => '1059 Santa Clara Ave, Alameda, CA 94501',
-      'addressUrl' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('1059 Santa Clara Ave, Alameda, CA 94501'),
+      // Dirección principal confirmada por Juan (correo del 2026-12-11). Antes: 1059 Santa Clara Ave, Alameda.
+      'address'    => '197 Desmond St, San Francisco, CA 94134',
+      'addressUrl' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('197 Desmond St, San Francisco, CA 94134'),
       'hours'      => 'Mon – Fri, 8:00 AM – 5:00 PM',
       // Licencia CSLB publicada en el sitio actual (a nombre de J.O. Roofing Inc).
       'license'    => 'CSLB Lic. #1091379',
@@ -113,8 +118,8 @@ function pcr_site_config() {
       'whatsapp'   => '14156298604',
       // Enlace para dejar una reseña en Google (perfil de Google Business del sitio actual).
       'reviewUrl'  => 'https://g.page/r/CR1GOpiRHNPXEBM/review',
-      // Mapa de cobertura (el mismo embed de San Francisco que usa el sitio actual).
-      'mapEmbed'   => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100939.98555140098!2d-122.5076399776751!3d37.75781499630449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan%20Francisco%2C%20California!5e0!3m2!1sen!2sus!4v1664388476810!5m2!1sen!2sus',
+      // Mapa con la dirección principal (antes: embed genérico de San Francisco del sitio anterior).
+      'mapEmbed'   => 'https://www.google.com/maps?output=embed&q=' . rawurlencode('197 Desmond St, San Francisco, CA 94134'),
     ),
 
     // Perfiles oficiales del sitio actual. Solo se muestran los que tengan valor.

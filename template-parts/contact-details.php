@@ -15,7 +15,7 @@ $a = wp_parse_args($args, array(
 
 $c = pcr_site_config()['contact'];
 $phones = !empty($c['phones']) ? $c['phones'] : (!empty($c['phone']) ? array(array('label' => '', 'number' => $c['phone'])) : array());
-// Las líneas secundarias (oficina y Yelp) solo aparecen en la página de Contact.
+// Las líneas secundarias (directo de Juan, oficina, recepcionista) solo aparecen en la página de Contact.
 if (is_page('contact') && !empty($c['phonesSecondary'])) {
   $phones = array_merge($phones, $c['phonesSecondary']);
 }
