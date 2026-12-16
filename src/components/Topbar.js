@@ -72,9 +72,16 @@ export default function Topbar({ site, hidden }) {
 
   if (!hasTopbar(site)) return null
 
-  // Solo la calle (lo que va antes de la primera coma de la dirección)
-  const street = (contact.address || "").split(",")[0].trim()
+  // Direcciones (pedido de Juan, 2026-12-16): la principal y la de Alameda. Solo se muestra la calle
+  // (lo que va antes de la primera coma); la dirección completa queda para lectores de pantalla.
+  const addresses = (contact.addresses && contact.addresses.length)
+    ? contact.addresses
+    : (contact.address ? [{ address: contact.address, url: contact.addressUrl }] : [])
+  const street = a => (a || "").split(",")[0].trim()
   const linkClass = "inline-flex min-h-6 min-w-6 items-center justify-center gap-2 text-fog/80 transition-colors hover:text-white"
+  // Mismo estilo, pero oculto hasta un ancho dado (sin "inline-flex" fijo, que le ganaba a "hidden").
+  // Las clases van escritas completas para que Tailwind las genere.
+  const linkFrom = { lg: linkClass.replace("inline-flex", "hidden lg:inline-flex"), xl: linkClass.replace("inline-flex", "hidden xl:inline-flex") }
 
   return (
     // Se colapsa al hacer scroll para no ocupar espacio en la barra fija
@@ -90,6 +97,13 @@ export default function Topbar({ site, hidden }) {
                 <span className="whitespace-nowrap font-medium">{contact.phone}</span>
               </a>
             )}
+            {contact.phoneOffice && (
+              // Oficina: desde lg (en pantallas chicas no cabe junto al resto)
+              <a href={`tel:+1${contact.phoneOffice.replace(/\D/g, "")}`} className={linkFrom.lg} tabIndex={hidden ? -1 : undefined}>
+                <span className="text-fog/50">office</span>
+                <span className="whitespace-nowrap font-medium">{contact.phoneOffice}</span>
+              </a>
+            )}
             {contact.email && (
               <a href={`mailto:${contact.email}`} className={linkClass} tabIndex={hidden ? -1 : undefined}>
                 <Icon d={MAIL} />
@@ -99,13 +113,18 @@ export default function Topbar({ site, hidden }) {
             )}
           </div>
 
-          {/* Centro: calle de la oficina, abre Google Maps en otra pestaña. En móvil solo el pin. */}
-          {contact.addressUrl ? (
-            <a href={contact.addressUrl} target="_blank" rel="noopener noreferrer" className={`${linkClass} justify-self-center`} tabIndex={hidden ? -1 : undefined}>
-              <Icon d={PIN} />
-              <span className="sr-only whitespace-nowrap md:not-sr-only">{street || "find us"}</span>
-              <span className="sr-only">{contact.address ? `, ${contact.address}` : ""}, Google Maps (opens in a new tab)</span>
-            </a>
+          {/* Centro: calles de las dos oficinas, cada una abre Google Maps en otra pestaña.
+              En móvil solo el pin de la principal; la segunda aparece desde lg. */}
+          {addresses.length > 0 ? (
+            <div className="flex items-center gap-5 justify-self-center">
+              {addresses.map((a, i) => (
+                <a key={a.address} href={a.url} target="_blank" rel="noopener noreferrer" className={i > 0 ? linkFrom.xl : linkClass} tabIndex={hidden ? -1 : undefined}>
+                  <Icon d={PIN} />
+                  <span className="sr-only whitespace-nowrap md:not-sr-only">{street(a.address) || "find us"}</span>
+                  <span className="sr-only">, {a.address}, Google Maps (opens in a new tab)</span>
+                </a>
+              ))}
+            </div>
           ) : (
             <span aria-hidden="true" />
           )}

@@ -33,10 +33,11 @@ if (!empty($c['whatsapp'])) {
 if (!empty($c['email'])) {
   $rows[] = array('label' => 'email', 'html' => sprintf('<a class="break-all hover:text-accent" href="mailto:%1$s">%1$s</a>', esc_html($c['email'])));
 }
-if (!empty($c['address'])) {
-  $rows[] = array('label' => 'address', 'html' => !empty($c['addressUrl'])
-    ? sprintf('<a class="hover:text-accent" href="%s" target="_blank" rel="noopener noreferrer">%s<span class="sr-only"> (opens in a new tab)</span></a>', esc_url($c['addressUrl']), esc_html($c['address']))
-    : esc_html($c['address']));
+$addrs = !empty($c['addresses']) ? $c['addresses'] : (!empty($c['address']) ? array(array('address' => $c['address'], 'url' => isset($c['addressUrl']) ? $c['addressUrl'] : '')) : array());
+foreach ($addrs as $i => $ad) {
+  $rows[] = array('label' => $i ? 'address 2' : 'address', 'html' => !empty($ad['url'])
+    ? sprintf('<a class="hover:text-accent" href="%s" target="_blank" rel="noopener noreferrer">%s<span class="sr-only"> (opens in a new tab)</span></a>', esc_url($ad['url']), esc_html($ad['address']))
+    : esc_html($ad['address']));
 }
 if (!empty($c['hours'])) {
   $rows[] = array('label' => 'hours', 'html' => esc_html($c['hours']));

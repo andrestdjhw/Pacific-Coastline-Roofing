@@ -46,6 +46,9 @@ function pcr_site_config() {
     'logoMonogram' => get_theme_file_uri('/assets/logos/monogram.png'),
     // - logoExtended: logo pequeño + línea con muescas a todo el ancho (firma al final del footer).
     'logoExtended' => get_theme_file_uri('/assets/logos/logo-extended.png'),
+    // - logoLegacy: logo anterior de J.O. Roofing Inc. (pedido de Juan, 2026-12-16), solo como referencia de
+    //   transición junto a "Formerly J.O. Roofing" para que los clientes de siempre reconozcan la empresa.
+    'logoLegacy'   => get_theme_file_uri('/assets/logos/jo-roofing-legacy.webp'),
 
     // Columnas del footer (CLAUDE_PCR.md §5.11): Services, Systems, Company, Resources.
     'footerColumns' => array(
@@ -109,6 +112,13 @@ function pcr_site_config() {
       // Dirección principal confirmada por Juan (correo del 2026-12-11). Antes: 1059 Santa Clara Ave, Alameda.
       'address'    => '197 Desmond St, San Francisco, CA 94134',
       'addressUrl' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('197 Desmond St, San Francisco, CA 94134'),
+      // Pedido de Juan (2026-12-16): la barra superior muestra también la oficina y la segunda dirección.
+      // La principal (address) sigue siendo la del schema y el mapa.
+      'phoneOffice' => '(415) 715-4240',
+      'addresses'  => array(
+        array('address' => '197 Desmond St, San Francisco, CA 94134', 'url' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('197 Desmond St, San Francisco, CA 94134')),
+        array('address' => '1059 Santa Clara Ave, Alameda, CA 94501', 'url' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('1059 Santa Clara Ave, Alameda, CA 94501')),
+      ),
       'hours'      => 'Mon – Fri, 8:00 AM – 5:00 PM',
       // Licencia CSLB publicada en el sitio actual (a nombre de J.O. Roofing Inc).
       'license'    => 'CSLB Lic. #1091379',

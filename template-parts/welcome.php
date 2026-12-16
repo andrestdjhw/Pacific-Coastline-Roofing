@@ -42,6 +42,13 @@ if (is_page(array('contact', 'privacy-policy', 'terms-and-conditions')) || is_40
       <p id="pcr-welcome-body" class="text-plain mt-6 max-w-lg text-lg font-light leading-relaxed text-ink-muted">
         J.O. Roofing is now Pacific Coastline Roofing. The people on your roof are the same.
       </p>
+      <!-- Logo anterior → nombre nuevo (pedido de Juan, 2026-12-16): el primer momento en que un cliente de siempre
+           llega al sitio. El header queda solo con el logo nuevo (CLAUDE_PCR.md §2). -->
+      <div class="mt-6 flex items-center gap-4">
+        <img src="<?php echo esc_url(pcr_site_config()['logoLegacy']); ?>" alt="J.O. Roofing Inc. logo, our former name" width="640" height="462" decoding="async" class="h-14 w-auto sm:h-16">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0 text-accent" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        <p class="font-mono text-xs leading-relaxed text-ink-muted">the logo you knew,<br><span class="text-ink">now pacific coastline roofing</span></p>
+      </div>
       <p class="mt-6 border-t border-ink/15 pt-4 font-mono text-sm text-ink">protect it · explain it · leave it better</p>
 
       <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-3">

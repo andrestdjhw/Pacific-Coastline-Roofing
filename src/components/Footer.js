@@ -14,7 +14,8 @@ export default function Footer({ site }) {
   const rows = [
     contact.phone && { label: "phone", value: <a href={tel(contact.phone)} className="inline-block py-1 hover:text-white">{contact.phone}</a> },
     contact.email && { label: "email", value: <a href={`mailto:${contact.email}`} className="inline-block break-all py-1 hover:text-white">{contact.email}</a> },
-    contact.address && { label: "office", value: contact.address },
+    contact.phoneOffice && { label: "office", value: <a href={tel(contact.phoneOffice)} className="inline-block py-1 hover:text-white">{contact.phoneOffice}</a> },
+    ...((contact.addresses && contact.addresses.length) ? contact.addresses.map(a => a.address) : [contact.address]).filter(Boolean).map((a, i) => ({ label: i ? "address 2" : "address", value: a })),
     contact.hours && { label: "hours", value: contact.hours },
     contact.license && { label: "license", value: contact.bonded ? `${contact.license} · ${contact.bonded}` : contact.license }
   ].filter(Boolean)
@@ -40,6 +41,13 @@ export default function Footer({ site }) {
             <p className="font-display text-2xl font-bold uppercase md:text-3xl">Holding the line.</p>
             {site.descriptor && <p className="mt-2 font-mono text-sm text-fog/60">{site.descriptor}</p>}
           </div>
+          {/* Logo anterior (pedido de Juan, 2026-12-16): referencia para los clientes de siempre */}
+          {site.logoLegacy && (
+            <div className="flex items-center gap-4">
+              <p className="font-mono text-xs text-fog/60 md:text-right">same company,<br />new name</p>
+              <img src={site.logoLegacy} alt="J.O. Roofing Inc. logo, our former name" width="640" height="462" loading="lazy" decoding="async" className="h-16 w-auto md:h-20" />
+            </div>
+          )}
         </div>
       </div>
 

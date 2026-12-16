@@ -25,6 +25,11 @@ get_header(); ?>
       <div class="text-ink" data-reveal="up">
         <span class="pcr-mask aspect-[90/34] w-full max-w-sm" style="--src: url('<?php echo esc_url(pcr_site_config()['logoStacked']); ?>')" role="img" aria-label="Pacific Coastline Roofing logo"></span>
         <p class="mt-6 font-mono text-sm text-ink-muted"><?php echo esc_html(pcr_site_config()['descriptor']); ?></p>
+        <!-- Logo anterior (pedido de Juan, 2026-12-16): para que los clientes de siempre reconozcan la empresa -->
+        <div class="mt-8 flex items-center gap-5 border-t border-ink/10 pt-6">
+          <img src="<?php echo esc_url(pcr_site_config()['logoLegacy']); ?>" alt="J.O. Roofing Inc. logo, our former name" width="640" height="462" loading="lazy" decoding="async" class="h-20 w-auto">
+          <p class="font-mono text-xs leading-relaxed text-ink-muted">the logo you knew.<br>same owner, same crews,<br>now pacific coastline roofing.</p>
+        </div>
         <!-- Foto real de obra de PCR (WhatsApp de Juan) para equilibrar la columna izquierda frente a la historia -->
         <figure class="!m-0 pt-12"><!-- margin vía padding: el reset de figure de WP (sin capa) le gana a mt-* -->
           <div class="aspect-[4/5] overflow-hidden bg-ink/5">
